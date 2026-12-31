@@ -465,3 +465,20 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 明确 china-rir 依赖闭包包含 BGP RIB 与五个 RIR 输入；china 依赖闭包包含 BGP RIB 与 ASN metadata。
 - 当前为设计规范，不代表 snapshot parser/collector 已实现；M2-M7 仍未完成。
 - 文档提交：`7214624a341824d51467498c0728b70d52829b10`。
+
+
+### 依赖许可证严格度闭包门禁 CI 验证成功
+- GitHub Actions Run `52941136819` 完成，结论 success，head commit=`d044a480c0df9f02cfe368bf5c779d9d16fe84bc`。
+- Source catalog/schema/四份 file-level Manifest 校验成功；单元测试全部通过；GeoSite 与 GeoIP metadata dry-run 成功；Artifact 上传成功。
+- 新增依赖许可证严格度门禁已纳入 CI：派生源不能比其任何输入依赖更宽松；依赖环、悬空 source_id 和自依赖均受校验。
+- 本次 artifact：`source-file-manifest-dry-run`，ID `18320645071`，大小 `320344` bytes，SHA-256=`sha256:3b8f3a493c08114dc4d5e315c4ef760524588edcf294b798ed88737af85f4a95`，保留至 2027-01-30。
+- Run URL：https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52941136819
+- Artifact URL：https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52941136819/artifacts/18320645071
+- 本次只验证元数据依赖图、许可严格度和现有 CI，不下载任何 China Operator IP 数据，不改变 review 门禁。
+- 实际日志核验摘录：
+- OK: source catalog (24 entries)
+- OK: manifest manifests/file-level/geoip.china-operator-ip.bgp-china46.json
+- OK: manifest manifests/file-level/geoip.china-operator-ip.operator-asns.json
+- OK: manifest manifests/file-level/geoip.china-operator-ip.rir-china-rir46.json
+- OK: manifest manifests/file-level/geoip.dbip-country-lite.2026-12.json
+- Ran 23 tests in 0.023s
