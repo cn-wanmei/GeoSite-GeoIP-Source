@@ -83,6 +83,15 @@ class RIRMetadataParserTests(unittest.TestCase):
         )
         self.assertEqual(result["utc_offset"], "")
 
+
+    def test_normalizes_five_zero_utc_offset_and_preserves_raw_value(self):
+        result = parse_rir_header(
+            ["2|afrinic|1|2|00000000|20261231|00000"],
+            "afrinic",
+        )
+        self.assertEqual(result["utc_offset"], "0")
+        self.assertEqual(result["utc_offset_raw"], "00000")
+
     def test_rejects_missing_version_line(self):
         with self.assertRaisesRegex(ValueError, "no RIR version line found"):
             parse_rir_header(["# comment", "", "# another comment"], "apnic")
