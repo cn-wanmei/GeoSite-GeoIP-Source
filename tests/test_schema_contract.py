@@ -66,6 +66,16 @@ class SourceManifestSchemaTests(unittest.TestCase):
         errors = list(validator.iter_errors(entry))
         self.assertEqual(errors, [], [error.message for error in errors])
 
+
+    def test_dbip_official_checksums_scope_is_decompressed_payload(self):
+        manifest = json.loads(
+            (ROOT / "manifests" / "file-level" / "geoip.dbip-country-lite.2026-12.json").read_text(encoding="utf-8")
+        )
+        self.assertEqual(manifest["artifact"]["checksums_scope"], "decompressed-payload")
+        validator = Draft202012Validator(SCHEMA, format_checker=FormatChecker())
+        errors = list(validator.iter_errors(manifest))
+        self.assertEqual(errors, [], [error.message for error in errors])
+
     def test_schema_is_valid_draft_2020_12(self):
         Draft202012Validator.check_schema(SCHEMA)
 
