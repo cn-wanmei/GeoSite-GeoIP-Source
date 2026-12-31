@@ -75,6 +75,14 @@ class RIRMetadataParserTests(unittest.TestCase):
         result = parse_rir_header(source_lines(), "apnic")
         self.assertEqual(result["records"], 2)
 
+
+    def test_accepts_blank_utc_offset_as_unspecified(self):
+        result = parse_rir_header(
+            ["2|afrinic|1|2|00000000|20261231|"],
+            "afrinic",
+        )
+        self.assertEqual(result["utc_offset"], "")
+
     def test_rejects_missing_version_line(self):
         with self.assertRaisesRegex(ValueError, "no RIR version line found"):
             parse_rir_header(["# comment", "", "# another comment"], "apnic")
