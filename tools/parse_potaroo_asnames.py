@@ -22,7 +22,7 @@ MAX_ASN = 4_294_967_295
 
 
 class VisibleTextParser(HTMLParser):
-    """Extract visible text while ignoring script/style payloads."""
+    """Extract visible text while preserving HTML row boundaries."""
 
     def __init__(self) -> None:
         super().__init__(convert_charrefs=True)
@@ -30,19 +30,21 @@ class VisibleTextParser(HTMLParser):
         self.hidden_depth = 0
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
-        if tag.lower() in {"script", "style", "noscript"}:
+        tag = tag.lower()
+        if tag in {"script", "style", "noscript"}:
             self.hidden_depth += 1
-        elif tag.lower() in {"br", "p", "div", "tr", "li"}:
-            self.parts.append("\\n")
-        elif tag.lower() in {"td", "th"}:
+        elif tag in {"br", "p", "div", "tr", "li"}:
+            self.parts.append("\n")
+        elif tag in {"td", "th"}:
             self.parts.append(" ")
 
     def handle_endtag(self, tag: str) -> None:
-        if tag.lower() in {"script", "style", "noscript"} and self.hidden_depth:
+        tag = tag.lower()
+        if tag in {"script", "style", "noscript"} and self.hidden_depth:
             self.hidden_depth -= 1
-        elif tag.lower() in {"br", "p", "div", "tr", "li"}:
-            self.parts.append("\\n")
-        elif tag.lower() in {"td", "th"}:
+        elif tag in {"br", "p", "div", "tr", "li"}:
+            self.parts.append("\n")
+        elif tag in {"td", "th"}:
             self.parts.append(" ")
 
     def handle_data(self, data: str) -> None:
@@ -50,7 +52,12 @@ class VisibleTextParser(HTMLParser):
             self.parts.append(data)
 
     def visible_text(self) -> str:
-        return re.sub(r"\s+", " ", " ".join(self.parts)).strip()
+        lines: list[str] = []
+        for raw_line in "".join(self.parts).splitlines():
+            line = re.sub(r"\s+", " ", raw_line).strip()
+            if line:
+                lines.append(line)
+        return "\n".join(lines)
 
 
 def parse_potaroo_asnames(raw: bytes) -> dict[str, Any]:
@@ -76,18 +83,24 @@ def parse_potaroo_asnames(raw: bytes) -> dict[str, Any]:
         matches = list(ASN_PATTERN.finditer(row_text))
         if not matches:
             continue
+
+        # The first ASN token in each HTML row is the record key. Some rows
+        # repeat it immediately after the anchor; skip that duplicate label.
         match = matches[0]
         if len(matches) > 1 and int(matches[1].group(1)) == int(match.group(1)):
             between = row_text[match.end():matches[1].start()]
-            if not between.strip(" \\t\\r\\n-–—:"):
-                # Some rows repeat the ASN as a link label and a visible prefix.
+            if not between.strip(" \t\r\n-–—:"):
                 match = matches[1]
+
         asn = int(match.group(1))
         if asn < 1 or asn > MAX_ASN:
-            raise ValueError(f"line {line_number}: ASN is outside the valid 32-bit public range: AS{asn}")
-        description = re.sub(r"\\s+", " ", row_text[match.end():]).strip(" \\t\\r\\n-–—:")
+            raise ValueError(
+                f"line {line_number}: ASN is outside the valid 32-bit public range: AS{asn}"
+            )
+        description = re.sub(r"\s+", " ", row_text[match.end():]).strip(" \t\r\n-–—:")
         if not description:
             raise ValueError(f"line {line_number}: AS{asn} has an empty description")
+
         previous = seen.get(asn)
         if previous is not None:
             if previous != description:
@@ -99,6 +112,9 @@ def parse_potaroo_asnames(raw: bytes) -> dict[str, Any]:
             "asn_text": f"AS{asn}",
             "description": description,
         })
+
+    if not records:
+        raise ValueError("no ASN records found in Potaroo HTML")
 
     records.sort(key=lambda item: item["asn"])
     digest = hashlib.sha256(raw).hexdigest()
