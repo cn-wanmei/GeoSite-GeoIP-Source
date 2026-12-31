@@ -10,7 +10,7 @@
     "configs/geosite-lite.yaml",
     "patches/cn-remove.txt"
   ],
-  "commit_sha": "1c2632157e3aa3e80c66d0ac74a9bc620a61e18",
+  "commit_sha": "1c2632157e3aa3e80c66d0ac74a9bc620a61e18d",
   "license": "GPL-3.0",
   "license_scope": "repository",
   "license_file": "LICENSE",
