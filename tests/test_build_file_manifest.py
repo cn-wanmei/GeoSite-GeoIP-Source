@@ -1,4 +1,6 @@
-import unittest
+import unittest, json
+from pathlib import Path
+from jsonschema import Draft202012Validator, FormatChecker
 from tools.build_file_manifest import compare_file_sets, select_files, build_entry
 class Tests(unittest.TestCase):
  def test_truncated_rejected(self):
@@ -13,4 +15,12 @@ class Tests(unittest.TestCase):
   s={"source_id":"geosite.test.source","repository":"example/data","commit_sha":"a"*40,"dataset_kind":"geosite","license_status":"review","license":"UNKNOWN","reason":"pending"}
   e=build_entry(s,{"path":"data/a","sha":"b"*40,"size":1},"2026-12-31T00:00:00Z")
   self.assertIsNone(e["artifact"]["sha256"]); self.assertFalse(e["collection_policy"]["fetch_allowed"]); self.assertFalse(e["collection_policy"]["retain_allowed"]); self.assertFalse(e["collection_policy"]["public_distribution_allowed"])
+
+ def test_generated_entry_matches_manifest_schema(self):
+  s={"source_id":"geosite.test.source","repository":"example/data","commit_sha":"a"*40,"dataset_kind":"geosite","license_status":"review","license":"UNKNOWN","reason":"pending"}
+  e=build_entry(s,{"path":"data/example","sha":"b"*40,"size":10},"2026-12-31T00:00:00Z")
+  schema=json.loads((Path(__file__).resolve().parents[1]/"schemas/source-manifest.schema.json").read_text(encoding="utf-8"))
+  errors=list(Draft202012Validator(schema,format_checker=FormatChecker()).iter_errors(e))
+  self.assertEqual(errors, [])
+
 if __name__=="__main__": unittest.main()
