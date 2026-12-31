@@ -443,9 +443,15 @@
       "path": "*.srs",
       "observed_file_count": 2032,
       "license": "GPL-3.0-or-later",
-      "license_status": "review",
-      "reason": "Actual SRS dataset branch; generated data coverage and source provenance require further review.",
-      "collection_mode": "metadata-and-controlled-review"
+      "license_status": "approved",
+      "reason": "Per user-confirmed GeoSite policy, the SagerNet/sing-geosite repository GPL-3.0-or-later license is applied to the pinned rule-set branch snapshot. The complete LICENSE from pinned repository main commit dd64ae0ebf2ee69166c0510042b3e96c085f27df is copied with each branch snapshot. Stable and unstable are independent and never overwrite each other.",
+      "collection_mode": "immutable-git-snapshot",
+      "license_scope": "repository",
+      "evidence_urls": [
+        "https://github.com/SagerNet/sing-geosite/tree/5bc9041258ec02e28d4a92d26524bdb3cbb3097f",
+        "https://github.com/SagerNet/sing-geosite/blob/dd64ae0ebf2ee69166c0510042b3e96c085f27df/LICENSE"
+      ],
+      "required_attribution": "Source: SagerNet/sing-geosite (https://github.com/SagerNet/sing-geosite), GPL-3.0-or-later; branch rule-set, pinned commit 5bc9041258ec02e28d4a92d26524bdb3cbb3097f; license text pinned at dd64ae0ebf2ee69166c0510042b3e96c085f27df."
     },
     {
       "source_id": "geosite.sagernet.sing-geosite-unstable",
@@ -456,9 +462,15 @@
       "path": "*.srs",
       "observed_file_count": 2032,
       "license": "GPL-3.0-or-later",
-      "license_status": "review",
-      "reason": "Unstable branch retained as a separate snapshot; never overwrite stable branch data.",
-      "collection_mode": "metadata-and-controlled-review"
+      "license_status": "approved",
+      "reason": "Per user-confirmed GeoSite policy, the SagerNet/sing-geosite repository GPL-3.0-or-later license is applied to the pinned rule-set branch snapshot. The complete LICENSE from pinned repository main commit dd64ae0ebf2ee69166c0510042b3e96c085f27df is copied with each branch snapshot. Stable and unstable are independent and never overwrite each other.",
+      "collection_mode": "immutable-git-snapshot",
+      "license_scope": "repository",
+      "evidence_urls": [
+        "https://github.com/SagerNet/sing-geosite/tree/8faf00604aab4e74f42767c5d8a221d75e1c47c6",
+        "https://github.com/SagerNet/sing-geosite/blob/dd64ae0ebf2ee69166c0510042b3e96c085f27df/LICENSE"
+      ],
+      "required_attribution": "Source: SagerNet/sing-geosite (https://github.com/SagerNet/sing-geosite), GPL-3.0-or-later; branch rule-set-unstable, pinned commit 8faf00604aab4e74f42767c5d8a221d75e1c47c6; license text pinned at dd64ae0ebf2ee69166c0510042b3e96c085f27df."
     },
     {
       "source_id": "geosite.v2fly.domain-list-community",
