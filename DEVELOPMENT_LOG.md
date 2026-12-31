@@ -1569,3 +1569,14 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - geo-ip-blocks Andorra JSON：已归档，待本轮 CI。
 - as-metadata：完整 CSV 许可与结构已审查；仅 30 行 fixture + metadata manifest 在库，完整 CSV / JSON 未归档。
 - 代码与工作流变更提交后需检查 Actions；若失败，读取 job logs、定位根因、修复并复验。
+
+
+## 2026-12-31：geo-ip-blocks / as-metadata CI 验收
+
+- GitHub Actions Run `52962795071`，Job `163979506779`，head commit `1571746b408424031192f530d1d350267ad45b3e`，completed / success。
+- 前缀样本命令：country、registration-country、asn 三项全部 OK；as-metadata CSV fixture 30 records OK。
+- 单元测试：107/107 通过。
+- GeoSite metadata dry-run：5,636 条；GeoIP metadata dry-run：33 条；Artifact `source-file-manifest-dry-run` ID `18328343050`，320,341 bytes，保留 30 天。
+- CI 上传日志出现 Node.js 20、punycode、url.parse deprecation warnings；均非阻断，不影响本轮成功结论，后续评估 actions 版本升级。
+- 首次读取 job steps 时误将参数名写成 `repository_full_name`，工具 schema 要求 `repo_full_name`，请求在调用层被拒绝且没有任何仓库变更；改用正确字段后成功读取 job 与 logs。
+- 本轮最终验证结果只证明 geo-ip-blocks Andorra 样本和 30 行 as-metadata fixture / parser / manifest 通过；完整 as.csv、as.json 仍未归档。

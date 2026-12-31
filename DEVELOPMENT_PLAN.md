@@ -107,4 +107,11 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 - [x] 新增 30 行真实 CSV 测试 fixture、CSV parser 和 metadata-only file manifest。
 - [ ] 完整 as.csv 未成功写入仓库：6.3 MB GitHub contents / blob 写入返回 h2 protocol error；回读 404 确认未落盘。后续改用分块上传或本地 git push / CI 下载方案，成功回读 blob SHA 与 SHA256 后再标记归档。
 - [ ] as.json 72.7 MB 仍未读取，需采用流式下载/处理，禁止通过当前连接器一次性读入。
-- [ ] 当前新增代码与测试等待 GitHub Actions 复验；未见 run success 前不标记 CI 完成。
+- [x] 新增代码、样本解析器、manifest 与测试经 GitHub Actions Run `52962795071` 验证成功：Job `163979506779`，107/107 tests；GeoSite 5,636 / GeoIP 33 metadata dry-run 通过，artifact `18328343050`。
+
+
+## 本轮 CI 验收补记（2026-12-31）
+- [x] Run `52962795071` / Job `163979506779` completed/success，head commit `1571746b408424031192f530d1d350267ad45b3e`。
+- [x] 3 种前缀 JSON parser（country、registration-country、asn）与 as-metadata CSV fixture parser 全部通过；单元测试 107/107。
+- [x] GeoSite metadata dry-run 5,636 条；GeoIP metadata dry-run 33 条；artifact `source-file-manifest-dry-run` ID `18328343050`，320,341 bytes，保留 30 天。
+- [ ] 完整 as.csv 与 as.json 仍未归档；本轮成功仅覆盖 30 行 fixture，不得把全量数据采集标记完成。

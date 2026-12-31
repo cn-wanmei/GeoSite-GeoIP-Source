@@ -92,3 +92,10 @@ country-ip-blocks、as-ip-blocks、as-metadata 三个仓库 README 明确声明�
 - geo-ip-blocks Andorra JSON：已实际归档并有 SHA256 / Git blob / file-level manifest。
 - as-metadata：许可证与完整 CSV 内容结构已审查；完整 CSV 未进入仓库，JSON 未读取成功；当前仅 source metadata + test fixture。
 - 全量 country / ASN 文件仍未全部采集。
+
+
+### CI 验收结果
+- Run `52962795071` / Job `163979506779`：success，107/107 tests。
+- country / registration-country / asn 三种 JSON parser 以及 30 行 as-metadata CSV fixture 均通过。
+- GeoSite 5,636、GeoIP 33 条 metadata dry-run 成功；artifact ID `18328343050`。
+- 该 CI 不会将 as-metadata 完整 CSV / JSON 变成已归档文件；两者仍为后续采集任务。
