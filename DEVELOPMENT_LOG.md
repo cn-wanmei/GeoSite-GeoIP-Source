@@ -875,3 +875,14 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - Potaroo + 五大 RIR 完整真实 ASN 关联：**未完成**。
 - 下一步读取 Run 52952174430 的完整日志，根据 UTCoffset 的真实值修复 parser；随后继续处理可能出现的 registry-specific status、summary count、header record count 差异；直至五大 RIR 全部通过，生成只含 aggregate evidence 的最终报告。
 - 最终通过后再更新 DEVELOPMENT_PLAN；许可证仍保持 review / metadata-only，不生成公开原始数据或逐 ASN 关联明细。
+
+
+### AFRINIC header 与 available ASN 记录格式补充（2026-12-31）
+- Run **52952174430** 已完成，离线测试通过；真实数据阶段再次成功下载 Potaroo（13,220,814 bytes，123,827 unique ASN）及 AFRINIC APNIC mirror（1,016,808 bytes），随后 header 校验发现真实 UTCoffset 原始值为 `00000`。
+- 根因：原 parser 仅接受空值、`0` 或带符号 HHMM，未覆盖 AFRINIC 使用的五位全零偏移表示。修复：将 `00000` 规范化为 `0`，并增加 `utc_offset_raw` 保留原始值；新测试覆盖该值。
+- 对照 NRO RIR Statistics Exchange Format v2.3（ARIN 发布的官方 PDF）第 2.4.1 节及 3.2 节，确认 version header 的 UTCoffset 表示本地 RIR 相对 UTC 偏移；available 资源的 country code 可以为 `ZZ` 或空值，date 可为 `00000000` 或空值。
+- 因此进一步修复 ASN parser：非归属状态（例如 available / reserved）允许 country_code 为空并规范化为 null；allocated / assigned / assigned-anycast 仍要求有效两位大写 country code。Schema 的 country_code 类型同步改为 string/null；RIR header metadata 新增 utc_offset_raw。
+- 相关提交：RIR metadata parser `4de0366af650a0035f2d8b7db6a503bade681b44`（增加 00000 处理）；RIR ASN parser `0dac24b13b7f8551199933b4d4423d80cb4c7e00`；RIR ASN tests `db6cb7047556b48740194a756084de49110b0cd0`；Schema `8ed306fe76bd7fb2a6bf643c510e63585abf8f4b`；UTCoffset 测试 `2e63330c3f5d5863bb5c7ac3181acb7482848901`。
+- Run **52952174430** 的失败根因已明确为 UTCoffset `00000`，不是网络下载失败，也不是 ASN 数据本身异常；此前诊断日志将原始值记录为 `'00000'`。
+- 最新 live workflow Run **52952481920**（head commit `db6cb7047556b48740194a756084de49110b0cd0`）在本节写入时仍执行中；需读取其完整日志确认新 parser 是否通过 AFRINIC header 和 ASN rows。
+- 当前仍未完成五大 RIR 全部解析和 Potaroo/RIR 全量 ASN join；不得把已取得的 Potaroo 123,827 条解析结果或 AFRINIC 文件下载成功写成五大 RIR 关联成功。
