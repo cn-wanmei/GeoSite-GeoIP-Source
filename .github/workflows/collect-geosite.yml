@@ -30,6 +30,8 @@ jobs:
           git -C /tmp/domain-list-community checkout --detach a54b319844636541ebe75d7b0d35cf390cd631a6
       - name: Collect original data and provenance
         run: python tools/collect_geosite.py --upstream-dir /tmp/domain-list-community --target-dir sources/geosite/v2fly/domain-list-community
+      - name: Verify upstream file set, Git blob SHA, SHA256 and attribution
+        run: python tools/validate_geosite_snapshot.py --upstream-dir /tmp/domain-list-community --target-dir sources/geosite/v2fly/domain-list-community
       - name: Record collection result
         run: |
           python - <<'PY'
