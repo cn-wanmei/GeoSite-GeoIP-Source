@@ -135,3 +135,12 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 扩展 Manifest Schema 的 `artifact.checksums`，支持记录上游 MD5/SHA1 证据；SHA-256 字段仍独立。
 - CI 已扩展为校验已提交的 `manifests/file-level/*.json`，新增 DB-IP 发行 Manifest 与署名门禁测试。
 - 官方证据：https://db-ip.com/db/download/ip-to-country-lite 。本次仅更新元数据与规范，未下载或归档数据库内容。
+
+
+## 2026-12-31：DB-IP 发行级 Manifest 与 CI 校验成功
+- GitHub Actions Run `52937004094` 成功，执行 head commit `72c2c56e483a1aad1b25e7f0b0a09764d436582c`。
+- Source catalog、JSON Schema 及已提交的 `manifests/file-level/*.json` 校验全部成功；单元测试 17/17 通过。
+- GeoSite 5,636 条、GeoIP Git 来源 33 条元数据生成成功；DB-IP Country Lite 2026-12 file-level Manifest 单独通过 schema 和许可证门禁校验。
+- Actions artifact：`source-file-manifest-dry-run`，ID `18316799376`，大小 320,342 bytes，保留 30 天；下载入口：https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52937004094/artifacts/18316799376
+- DB-IP 的官方 MD5/SHA1 作为上游校验提示记录；项目 SHA-256 尚未计算。Manifest 允许受控 fetch/retain，但公开分发仍为 false，直至各输出渠道实现署名传递。
+- 随后将 GeoIP dry-run 摘要中的 DB-IP 状态同步为已登记、受控采集允许、公开分发待署名集成，避免摘要保留旧状态。
