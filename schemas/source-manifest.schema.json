@@ -203,6 +203,12 @@
             "reference-only"
           ]
         },
+        "checksums_scope": {
+          "enum": [
+            "downloaded-file",
+            "decompressed-payload"
+          ]
+        },
         "checksums": {
           "type": "object",
           "additionalProperties": false,
