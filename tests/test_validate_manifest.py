@@ -183,7 +183,8 @@ class IpverseCc0DatasetRegressionTests(unittest.TestCase):
                 self.assertEqual(source["commit_sha"], commit_sha)
                 self.assertEqual(source["license_status"], "approved")
                 self.assertIn("CC0-1.0", source["license"])
-                self.assertEqual(source["license_scope"], "dataset")
+                expected_scope = "repository" if source_id == "geoip.ipverse.geo-ip-blocks" else "dataset"
+                self.assertEqual(source["license_scope"], expected_scope)
                 self.assertEqual(source["collection_mode"], "cc0-dataset-snapshot")
                 self.assertEqual(len(source["evidence_urls"]), 2)
                 self.assertTrue(all(commit_sha in url for url in source["evidence_urls"]))
