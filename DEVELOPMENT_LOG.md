@@ -409,3 +409,31 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - Run URL：https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52940871141
 - Artifact URL：https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52940871141/artifacts/18320535421
 - 本次 CI 是 metadata/schema/测试流水线，不下载 China Operator IP 内容，也不改变其 review 门禁；DB-IP 的真实数据校验由 Run `52939845840` 独立完成。
+
+
+## 2026-12-31：China Operator IP 动态上游依赖登记与依赖图校验器实现
+### 目标
+- 将生成链路审计得到的动态外部输入从文档描述提升为 source catalog 中的独立 source_id。
+- 防止上游聚合源的依赖关系只写在自然语言中，后续漏审输入或遗漏许可证门禁。
+### Source Catalog 变更
+- 保留原有 `geoip.china-operator-ip` 结果源，并新增 `dependency_source_ids`，显式指向 8 个动态输入源。
+- 新增 RIPE RIS RIB、RouteViews RIB、Potaroo autnums、AFRINIC/APNIC/ARIN/LACNIC/RIPE NCC 五个 RIR delegated statistics 独立登记。
+- 八个动态输入均使用 `commit_sha=null`、`ref=live-feed`、`license_status=review`、`collection_mode=metadata-only`；不把动态源伪装为 Git 固定 commit，也不允许数据下载或分发。
+- 每个来源登记官方 URL、用途、许可证待核验原因；RIPE RIS、RouteViews、APNIC、AFRINIC、ARIN 和 Potaroo 记录官方证据链接。
+### Validator 实现
+- 扩展 `tools/validate_manifest.py`：验证 `dependency_source_ids` 类型、非空字符串、依赖唯一性、禁止自依赖、依赖目标必须存在，并执行有向依赖图环检测。
+- 保留原有 source_id 唯一性、license state、commit SHA 格式和 restricted/public 门禁。
+- 新增 3 个测试：有效依赖边、悬空依赖 ID、依赖环检测。
+### 提交记录
+- Source Catalog：`664fb8d419ba9c475b7695658261c20654e034ba`。
+- Validator：`65d4726d6f362af490a34cd685baae6187b74562`。
+- Unit tests：`fdd0c3339aafd88011f171d03543f21e19c56ef4`。
+- 当前 CI 结果待实际 Actions 执行，不能提前判定成功。
+### 许可边界
+- 新增的八个动态输入仍处于 review；这次只是建立独立来源身份和依赖闭包，不代表获得再分发许可。
+- China Operator IP 的结果 Manifest 继续禁止 fetch/retain/public distribution。
+### 后续安排
+1. 检查依赖图 validator 的真实 CI 运行结果，依据失败日志修复。
+2. 为动态输入设计 immutable snapshot Manifest，记录 URL、collector/registry、captured_at、响应头、字节数、SHA-256、原始上游摘要和生成器 commit。
+3. 为五个 RIR feed 解析 serial/date/header，避免把 `latest` URL 当作 immutable release。
+4. 为 BGP RIB 输入记录 BGPKit Broker 的实际响应与最终下载 URL，区分 RIS 与 RouteViews 来源。
