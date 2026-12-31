@@ -89,3 +89,28 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - GitHub Actions Run `52933122646` 成功，head commit `4da51a8176e120aefe52dc2d3b05772cd873f389`；单元测试 13/13 通过，三个来源的 5,636 条 file-level metadata 再次生成成功并上传 artifact。
 - stable/unstable 逐文件比较结果：路径集合完全一致（2,032 个共同路径，无单侧新增/删除）；但 2,032 个共同路径的 Git blob SHA 全部不同，0 个相同。说明两个分支的 SRS 编译文件不能互相覆盖或视为相同快照；该差异是对象级证据，不是内容语义差异解释。
 - 生成清单仍是 metadata-only；没有内容下载、SHA-256 计算、长期保留或公开发布。
+
+
+## 2026-12-31：GeoIP Git 上游 file-level Manifest 只读 dry-run
+### 实际实施
+- 扩展 `tools/build_file_manifest.py`，支持 geosite / geoip / all 三种 scope，继续使用固定 commit Git Trees API，不下载文件内容。
+- GeoIP 仅纳入三类 Git 来源：v2fly/geoip 的 `config.json`、Loyalsoldier/geoip 的 `config.json`、gaoyifan/china-operator-ip 固定分支根目录全部 `*.txt`。
+- 两个 config.json 明确标记为 generator-config，不冒充 GeoIP 数据库；China Operator IP 的 BGP 与 RIR 文件按独立文件路径记录。
+- 增加精确路径和 root-only 过滤测试，继续逐条执行 Manifest Schema 校验，并保持所有 fetch/retain/public distribution 关闭。
+- 新增 `docs/GEOIP_FILE_LEVEL_MANIFEST_DRY_RUN.md`。
+### 本轮实时上游版本
+- v2fly/geoip master：`bd11b354751ae8b63d3d1b4f9a5d9b8a64da997f`，Git tree 未截断，31 个 blob；本轮选择 config.json 1 个。
+- Loyalsoldier/geoip master：`18316e94e87170d4888258b87d1920e05ff2b721`，Git tree 未截断，95 个 blob；本轮选择 config.json 1 个。
+- gaoyifan/china-operator-ip ip-lists：`84ecef74760e3fb28e4a55a54847b0469c161b68`，Git tree 未截断，34 个 blob；本轮按根目录 `*.txt` 选择，包含隐藏文件及 BGP/RIR 分列。
+### 重要输入发现
+- v2fly/geoip config 使用 DB-IP Country Lite MMDB，并额外添加 private/test 列表；该仓库的构建配置不是原始 DB-IP 数据库。
+- Loyalsoldier config 混合 GeoLite2 Country/ASN CSV、China Operator IP、Tor、Cloudflare、Telegram、Google、Fastly、AWS CloudFront 等输入；任何聚合产物必须按输入逐项检查许可证。
+- China Operator IP 的 `china*.txt` 与 `china-rir*.txt` 来源语义不同，不得合并为单一“中国 IP”源。
+### 限制
+- 本阶段只生成元数据清单，不下载 IP 列表内容，不计算 SHA-256，不将 review/restricted 数据公开。
+- DB-IP Lite 虽登记为 approved-with-obligations，仍须固定官方月度发行版本、记录真实内容 SHA-256 和署名后才能进入受控采集；本轮尚未采集。
+- MaxMind GeoLite2 仍 restricted；其 30 天旧版销毁义务与永久归档策略冲突。
+### 下一步
+1. 执行 GeoIP scope CI，确认新增测试和清单生成成功。
+2. 将 DB-IP Lite 官方月度数据独立登记为非 Git release feed，核验官方下载 URL、版本、许可和署名要求。
+3. 逐项拆解 Loyalsoldier config 中的外部 feed 与第三方列表，建立依赖图，不把聚合仓库许可证继承给输入。
