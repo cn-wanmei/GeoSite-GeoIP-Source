@@ -54,7 +54,7 @@ class RIRASNAllocationTests(unittest.TestCase):
     def test_accepts_asn_zero_reserved_range_from_rir(self):
         lines = [
             "2|apnic|1|1|19830101|20261231|0",
-            "apnic|*|asn|0|1|00000000|reserved",
+            "apnic|US|asn|0|1|00000000|reserved",
         ]
         parsed = parse_rir_asn_allocations(lines, "apnic")
         self.assertEqual(parsed["allocations"][0]["asn_start"], 0)
