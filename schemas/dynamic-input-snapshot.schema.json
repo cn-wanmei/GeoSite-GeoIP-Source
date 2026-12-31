@@ -146,7 +146,21 @@
                   "source_url": {"type": "string", "format": "uri"},
                   "parsed_record_count": {"type": ["integer", "null"], "minimum": 0},
                   "parser_version": {"type": ["string", "null"]},
-                  "country_code_source": {"type": "string", "minLength": 1}
+                  "country_code_source": {"type": "string", "minLength": 1},
+                  "input_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+                  "asn_records": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "required": ["asn", "asn_text", "description"],
+                      "properties": {
+                        "asn": {"type": "integer", "minimum": 1, "maximum": 4294967295},
+                        "asn_text": {"type": "string", "pattern": "^AS[1-9][0-9]*$"},
+                        "description": {"type": "string", "minLength": 1}
+                      }
+                    }
+                  }
                 }
               }
             }
