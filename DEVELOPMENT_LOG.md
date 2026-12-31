@@ -1179,3 +1179,9 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 新增 `docs/POTAROO_RIR_PERMISSION_REQUEST_TEMPLATE.md`，为 Potaroo 与五个 RIR 分别定义需确认的 bulk download、temporary processing、历史快照、衍生数据库、公开再分发、商业用途、署名和删除义务问题，并提供英文邮件模板。
 - 模板尚未发送；本轮没有代表项目向任何外部机构发信，也没有收到新的许可批准。
 - 后续需逐个数据权利方发送并归档答复；在答复覆盖具体数据产品与拟执行行为之前，source status 保持 review。
+
+
+### 滚动窗口审计计数更新
+- 许可 Source Catalog CI Run `52955444407` 是新增成功运行，进入 Actions 最近 100 次窗口后，最早的一次历史失败运行移出窗口。
+- 因此本次最终回读时，最近 100 次 runs 为 50 failures；此前 51 failures 是审计执行时的准确窗口统计。两组数字差异来自滚动窗口，不是失败记录被删除或改写。
+- 已重新将当前最近 100 次 runs 的所有 failure Run ID 与本日志全文比对，缺失数为 0；此前审计的 51 个 Run ID 也全部仍保留在本日志。
