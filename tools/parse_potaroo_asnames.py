@@ -14,7 +14,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from typing import Any
 
-PARSER_VERSION = "1.1.0"
+PARSER_VERSION = "1.2.0"
 SOURCE_ID = "geoip.china-operator-ip.asn.potaroo"
 SOURCE_URL = "https://bgp.potaroo.net/cidr/autnums.html"
 ASN_PATTERN = re.compile(r"(?<![A-Za-z0-9-])AS([0-9]{1,10})(?=\s|$)", re.IGNORECASE)
@@ -32,13 +32,17 @@ class VisibleTextParser(HTMLParser):
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         if tag.lower() in {"script", "style", "noscript"}:
             self.hidden_depth += 1
-        elif tag.lower() in {"br", "p", "div", "tr", "td", "th", "li"}:
+        elif tag.lower() in {"br", "p", "div", "tr", "li"}:
+            self.parts.append("\\n")
+        elif tag.lower() in {"td", "th"}:
             self.parts.append(" ")
 
     def handle_endtag(self, tag: str) -> None:
         if tag.lower() in {"script", "style", "noscript"} and self.hidden_depth:
             self.hidden_depth -= 1
-        elif tag.lower() in {"br", "p", "div", "tr", "td", "th", "li"}:
+        elif tag.lower() in {"br", "p", "div", "tr", "li"}:
+            self.parts.append("\\n")
+        elif tag.lower() in {"td", "th"}:
             self.parts.append(" ")
 
     def handle_data(self, data: str) -> None:
@@ -63,26 +67,27 @@ def parse_potaroo_asnames(raw: bytes) -> dict[str, Any]:
         raise ValueError(f"cannot parse HTML document: {exc}") from exc
 
     text = document.visible_text()
-    matches = list(ASN_PATTERN.finditer(text))
-    if not matches:
+    if not text:
         raise ValueError("no ASN records found in Potaroo HTML")
 
     records: list[dict[str, Any]] = []
     seen: dict[int, str] = {}
-    for index, match in enumerate(matches):
+    for line_number, row_text in enumerate(text.splitlines(), start=1):
+        matches = list(ASN_PATTERN.finditer(row_text))
+        if not matches:
+            continue
+        match = matches[0]
+        if len(matches) > 1 and int(matches[1].group(1)) == int(match.group(1)):
+            between = row_text[match.end():matches[1].start()]
+            if not between.strip(" \\t\\r\\n-–—:"):
+                # Some rows repeat the ASN as a link label and a visible prefix.
+                match = matches[1]
         asn = int(match.group(1))
         if asn < 1 or asn > MAX_ASN:
-            raise ValueError(f"ASN is outside the valid 32-bit public range: AS{asn}")
-        if index + 1 < len(matches) and int(matches[index + 1].group(1)) == asn:
-            between = text[match.end():matches[index + 1].start()]
-            if not between.strip(" \t\r\n-–—:"):
-                # Potaroo can repeat an ASN as a link label and as the first
-                # visible token of its own description; use the latter token.
-                continue
-        end = matches[index + 1].start() if index + 1 < len(matches) else len(text)
-        description = re.sub(r"\s+", " ", text[match.end():end]).strip(" \t\r\n-–—:")
+            raise ValueError(f"line {line_number}: ASN is outside the valid 32-bit public range: AS{asn}")
+        description = re.sub(r"\\s+", " ", row_text[match.end():]).strip(" \\t\\r\\n-–—:")
         if not description:
-            raise ValueError(f"AS{asn} has an empty description")
+            raise ValueError(f"line {line_number}: AS{asn} has an empty description")
         previous = seen.get(asn)
         if previous is not None:
             if previous != description:
