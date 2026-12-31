@@ -152,3 +152,12 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 - rule-set：2032 个 SRS 文件，1150310 bytes；数据 commit 5bc9041258ec02e28d4a92d26524bdb3cbb3097f；GPL LICENSE commit dd64ae0ebf2ee69166c0510042b3e96c085f27df。
 - rule-set-unstable：2032 个 SRS 文件，1150309 bytes；数据 commit 8faf00604aab4e74f42767c5d8a221d75e1c47c6；GPL LICENSE commit dd64ae0ebf2ee69166c0510042b3e96c085f27df。
 - stable 与 unstable 独立归档；逐文件 Git blob SHA、SHA256、大小、完整 GPL LICENSE、项目来源和鸣谢均已核验。
+
+
+## P2：GeoSite 原始数据直接采集（2026-12-31）
+- [x] v2fly/domain-list-community：MIT，固定 commit a54b319844636541ebe75d7b0d35cf390cd631a6，data/ 1,572 文件，835,107 bytes；Run 52964302868 success，Run 52964619539 加入全量独立复核，验证器输出 VALIDATED 1572 files。
+- [x] SagerNet/sing-geosite stable：GPL-3.0-or-later，rule-set commit 5bc9041258ec02e28d4a92d26524bdb3cbb3097f，2,032 个 SRS，1,150,310 bytes。
+- [x] SagerNet/sing-geosite unstable：GPL-3.0-or-later，rule-set-unstable commit 8faf00604aab4e74f42767c5d8a221d75e1c47c6，2,032 个 SRS，1,150,309 bytes。
+- [x] sing stable/unstable 全量文件集合、Git blob SHA、SHA256、大小、GPL LICENSE 和鸣谢验证通过；Run 52965091138 / Job 163987112445 success。
+- [ ] MetaCubeX/meta-rules-dat：GPL-3.0 仓库，但 geosite.yaml 依赖外部输入；先拆分依赖来源，再采集其许可允许的原始规则。
+- [ ] 继续发现其他 MIT/Apache/GPL/CC 系列许可允许分发的 GeoSite 上游，逐个固定版本采集并保留 attribution。
