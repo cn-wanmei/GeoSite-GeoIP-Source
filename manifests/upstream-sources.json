@@ -436,7 +436,8 @@
         "https://github.com/crazy-max/WindowsSpyBlocker/blob/87266541e57a5f4332d8fd939f2a03675566e17c/LICENSE",
         "https://github.com/crazy-max/WindowsSpyBlocker/blob/87266541e57a5f4332d8fd939f2a03675566e17c/data/hosts/spy.txt"
       ],
-      "required_attribution": "WindowsSpyBlocker by CrazyMax (https://github.com/crazy-max/WindowsSpyBlocker), MIT License; preserve copyright and permission notice."
+      "required_attribution": "WindowsSpyBlocker by CrazyMax (https://github.com/crazy-max/WindowsSpyBlocker), MIT License; preserve copyright and permission notice.",
+      "license_file": "LICENSE"
     },
     {
       "source_id": "geosite.felixonmars.dnsmasq-china-list",
@@ -455,7 +456,8 @@
         "https://github.com/felixonmars/dnsmasq-china-list/blob/cec9ce1eb38bc8feced1282cf494a82e4e8b1e5f/LICENSE",
         "https://github.com/felixonmars/dnsmasq-china-list/blob/cec9ce1eb38bc8feced1282cf494a82e4e8b1e5f/README.md"
       ],
-      "required_attribution": "dnsmasq-china-list by Felix Yan (https://github.com/felixonmars/dnsmasq-china-list), WTFPL v2. Thanks to Felix Yan and contributors."
+      "required_attribution": "dnsmasq-china-list by Felix Yan (https://github.com/felixonmars/dnsmasq-china-list), WTFPL v2. Thanks to Felix Yan and contributors.",
+      "license_file": "LICENSE"
     },
     {
       "source_id": "geosite.gfwlist.gfwlist",
@@ -474,7 +476,8 @@
         "https://github.com/gfwlist/gfwlist/blob/5655e711d6ee48678d03e12865d22b0d8c908e2f/COPYING.txt",
         "https://github.com/gfwlist/gfwlist/blob/5655e711d6ee48678d03e12865d22b0d8c908e2f/gfwlist.txt"
       ],
-      "required_attribution": "GFWList (https://github.com/gfwlist/gfwlist), LGPL-2.1; preserve COPYING.txt and upstream attribution."
+      "required_attribution": "GFWList (https://github.com/gfwlist/gfwlist), LGPL-2.1; preserve COPYING.txt and upstream attribution.",
+      "license_file": "COPYING.txt"
     },
     {
       "source_id": "geosite.metacubex.meta-rules-dat-config",
