@@ -686,3 +686,15 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 3. 下一阶段实现 BGPKit Broker metadata-only discovery 的离线响应解析器与 fixture；在许可证审查完成前不发起 live-feed 请求。
 4. 后续补齐 Potaroo ASN metadata 的离线解析器与 fixture。
 5. DB-IP Summary printf 修复仍需一次手动 workflow_dispatch 运行做运行时确认。
+
+
+### RIR parser 首轮边界增强 CI 验证
+- Run 52945448099（parser commit c317166ac20e6c89363ebd6375d7a4fdd6653ff1）success；Job 163921781964 所有步骤成功，36 tests passed，Source catalog 24 entries、4 份 file-level Manifest、GeoSite/GeoIP metadata dry-run 和 artifact 上传均通过。
+- Run 52945452159（tests commit 89f56bb02ea5bdcc572e145b3bb238b8401746ee）success；Job 163921796791 所有步骤成功，40 tests passed，artifact ID 18322301223，大小 320345 bytes，SHA-256 d8a621342bdf03b8047f721d7f3d8822aae483c529db192589595cbd6e9d0237。
+- 两次 CI 均未访问任何动态上游 URL，属于本地解析器/Schema/metadata dry-run 验证。
+
+### UTCoffset 时区边界再次收紧（CI 待验证）
+- 进一步复核时发现前一版虽然拒绝大于 +14 小时的偏移，但仍允许 -13:00 / -14:00；为避免把不可能的民用时区偏移当作合法 RIR header，按 UTC 偏移范围收紧为负向最大 -12:00、正向最大 +14:00，分钟必须在 00-59，+14:00 为正向边界。
+- 新增 -1300 回归测试。
+- parser 提交：7ff690ecb15c7614946f33eb2fbcd08bd5b644e5；test 提交：c4d98e2a315712d8a7851de2ab9f0f20b7e45ae0。
+- 对应 Run 52945550374、52945555928 在本节写入时仍 queued；必须待真实 CI 完成后再更新结论。
