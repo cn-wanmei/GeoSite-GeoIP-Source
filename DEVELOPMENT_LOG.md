@@ -1444,3 +1444,36 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - AFRINIC、APNIC、ARIN、LACNIC 与 Potaroo 询证线程本次仍未发现答复或自动回执。
 - 该搜索结果仅说明当前 Gmail 查询范围内未检索到新回复，不代表收件机构已确认送达或拒绝。
 - 实质许可答复仍为 0；Potaroo 与五大 RIR 六项 source 继续 review / metadata-only，不得长期留存或公开分发原始数据及逐 ASN 关联明细。
+
+## 2026-12-31：优先引入 CC0 GeoIP / ASN 替代数据源
+
+### 用户要求与执行策略
+- 用户要求 Source 后续优先跳过需要单独许可的数据，寻找明确允许分发的替代上游。
+- 优先采用数据产品本身明确声明 CC0 / PDDL / permissive dataset license 的发布物；不将第三方编译者许可扩展到底层原始输入。
+- 许可证据不足的原始输入继续 review / metadata-only，不再为当前迭代阻塞可用替代源。
+
+### 本轮核验的 ipverse 数据产品
+- country-ip-blocks：commit 69be18f77c1e71c7875682ed4cd3702bb324109a；tree fb2e43c4e761297c9f437128281e774060c5e55f；README blob 2380abded22eeb69b46147ffc4cff1d25538b411。
+- geo-ip-blocks：commit 3111af18fd633592809f0610378d726c6c9f7bc1；tree df45ca9d82425fd28d10986e5eba9921086e220e；README blob c4e96e0ffbd2dcda3bab78b7b1b023294922995d。
+- as-ip-blocks：commit 5e04faf85910a460da324ac2fae514f890fc7d22；tree 2203da170367cd3ed7aace2b1dab2baea54db006；README blob 1e81501f1d7b8f43030d4eb17e3685ada0ba0cbe。
+- as-metadata：commit 88e788704a02e73521e64e092fc576ba3fd24787；tree 8bdb49255c9e9f46d4589014c0efe99f4c07dd67；README blob 9c9c866c75f0e51fb440e5d8274b3c000b6f5783。
+- 四个 LICENSE blob SHA 均为 0e259d42c996742e9e3cba14c677129b2c1b6311，内容为 CC0 1.0 Universal Legal Code；四个 README 均明确声明数据以 CC0 发布。
+
+### 数据语义与许可边界
+- country-ip-blocks：五大 RIR delegation 注册国家代码，只映射 rir_registered_country_code，不是实际 IP 地理位置。
+- geo-ip-blocks：network-registration 国家口径，覆盖部分子分配/重分配，不等于实际流量来源地。
+- as-ip-blocks：最近 90 天有 BGP announce 的 AS 前缀，属于路由可见性，不是完整分配登记或所有权证明。
+- as-metadata：ASN 组织、RIR 注册国家和 BGP 派生拓扑字段；countryCode 保持注册国家语义。
+- 只批准 ipverse 发布的 CC0 编译产品，不批准底层原始 RIR、WHOIS、RouteViews、RIPE RIS 或 geofeed 原始数据直接采集/再分发。
+- ipverse/bot-ip-blocks 虽有 CC0 仓库许可，但由多个供应商 feed 归一化；逐供应商条款未审查，本轮不纳入 approved，保持 review / metadata-only。
+
+### 文件与 CI
+- 更新 manifests/upstream-sources.json，新增 4 个 CC0 数据源，source catalog 从 27 条增至 31 条。
+- 新增 docs/IPVERSE_CC0_DATASET_AUDIT.md，更新 docs/LICENSE_REVIEW_MATRIX.md、DEVELOPMENT_PLAN.md、README.md。
+- tests/test_validate_manifest.py 新增回归测试，锁定四项来源的 pinned commit、CC0、approved、dataset scope 和证据链接。
+- 自动化脚本第一次尝试发生 JS SyntaxError（Markdown 模板字符串中的反引号未转义），错误发生在 API 调用前，无仓库副作用；随后改用不含反引号的字符串构造重试。
+- 本轮仅登记和审查，不下载完整数据、不生成文件级 SHA256、不创建正式 snapshot。CI 运行结果待后续回读。
+
+### 下一步
+- 按固定 commit 选取小样本：单国家 JSON、单 ASN JSON、as.json/CSV 小样本，验证 schema、CIDR、重复、IPv4/IPv6 分离和字段语义。
+- 通过后再实施全量 snapshot；若发现 CC0 发布者未持有具体底层权利或第三方提出限制，立即将相关 source 回退 review 并隔离。
