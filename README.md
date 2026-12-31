@@ -30,7 +30,8 @@
 - [x] 初始化项目说明与开发文档。
 - [x] P0：新增 4 个明确声明 CC0 的 ipverse GeoIP/ASN 编译数据源（许可仅覆盖发布产品，不扩展到底层原始输入）。
 - [ ] P0：继续审查其余上游与逐文件权利链。
-- [ ] P1：采集清单、来源注册表与快照机制。
+- [x] P1：source catalog 扩展至 31 条，其中新增 4 个明确 CC0 的 ipverse 编译数据产品；CI Run 52960779349 success，94/94 tests。
+- [ ] P1：为四个新增来源建立 file-level manifests 并完成小样本采集。
 - [ ] P2：GeoSite / GeoIP 首轮采集及完整性校验。
 - [ ] P3：稳定的 manifest 与下游交接。
 
