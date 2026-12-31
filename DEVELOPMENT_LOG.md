@@ -635,3 +635,29 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 根因：测试过度依赖 jsonschema 的错误消息字段措辞，不是 Schema 约束失效，也不是 Validator 放行非法摘要。
 - 修复：断言 Schema 错误中包含 not of type 和 null，并将完整 errors 作为断言上下文；保持 Schema 的 metadata-only SHA-256 禁止规则不变。
 - 修复提交后必须重新运行 CI，确认新增六项测试全部通过。
+
+
+### 动态输入快照 M2 首轮 CI 失败、修复与最终成功
+- 首轮 CI Run 52943802175 失败；Source catalog/schema 和动态快照 Schema/source catalog 检查均成功，失败仅发生在 test_metadata_only_cannot_claim_content_hash。
+- 原始日志确认 Schema 正确拒绝 metadata-only 输入中的非空 SHA-256；测试却错误要求错误消息包含 sha256 或 not-yet-collected，而 jsonschema 返回的是值不属于 null 类型的标准错误文本。
+- 根因是测试断言依赖错误消息中的字段措辞，不是 Schema 约束失效。
+- 修复提交：8f5ea7a321ab3095419eba261a6eaa0eb32c51ff；断言改为检查 not of type 和 null，并保留完整错误上下文。
+- 后续 CI Run 52943968414 成功，Job 163916863947 全部步骤成功；单元测试 29/29；GeoSite metadata dry-run 5,636 条；GeoIP metadata dry-run 33 条；Artifact 上传成功，ID 18321081567，大小 320,343 bytes，SHA-256 feaad137aa0eb105d66369a6400d20a568e5481640360cf755d8708ad7359846。
+- Run URL：https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52943968414
+- Artifact URL：https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52943968414/artifacts/18321081567
+- M2 当前验收范围仅为 Schema、Validator、source catalog 关联、许可门禁和确定性 snapshot_id 单元测试；没有生成真实上游快照，也没有下载外部数据。
+
+## 2026-12-31：实现 RIR delegated version/header 本地 metadata parser
+### 依据与实现范围
+- 按 APNIC 发布的 RIR Statistics Exchange Format 规范，version line 格式为 version|registry|serial|records|startdate|enddate|UTCoffset；注释行和空行允许出现在文件中。
+- 官方规范还明确 records 不包括空行、summary lines、version line 和 comments；国家代码表示资源首次分配/指派给的组织所在国家，不是当前实际使用地的权威声明。
+- 本实现只解析 version line，不解析或保留资源记录，不访问网络、不下载 latest 文件；通过传入本地文件流完成验证。
+### 代码与测试
+- 新增 tools/parse_rir_metadata.py：校验 format version=2、registry 白名单与调用方期望 registry 一致、serial/records 非负整数、日期为真实 YYYYMMDD、UTCoffset 格式；遇到首条 version line 后立即停止读取。
+- 新增 tests/test_parse_rir_metadata.py：覆盖注释/空行、正常解析、registry mismatch、未知版本、非法 records、无效日期、只读 header 不继续消费数据行、缺失 version line。
+- 更新动态输入快照规范与 DEVELOPMENT_PLAN，区分“本地文件头 parser 已实现”与“实时 RIR 网络采集尚未实现”。
+### 安全边界
+- 五个 RIR 动态输入仍为 review；没有请求 AFRINIC/APNIC/ARIN/LACNIC/RIPE NCC 的 latest URL，没有下载或保留数据，没有计算内容 SHA-256。
+- APNIC 格式文档属于格式证据，不等于任何 RIR 的数据再分发授权；许可门禁保持关闭。
+### 验证状态
+- RIR parser 与新增测试已提交；等待本轮 CI 验证，不能提前标记 M4 完成。

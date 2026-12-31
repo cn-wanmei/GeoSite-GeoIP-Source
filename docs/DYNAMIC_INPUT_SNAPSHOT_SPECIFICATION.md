@@ -1,6 +1,6 @@
 # 动态上游输入快照规范
 
-**状态：** 设计基线 + M2 首版实现（2026-12-31）；当前仅支持 metadata-only 快照验证，不代表动态上游已完成实时采集。  
+**状态：** M2 快照 Schema/Validator 已通过 CI；M4 RIR version/header 本地解析器首版已实现。当前不执行上游网络采集，动态来源仍按许可证状态实施 metadata-only 门禁。  
 **适用范围：** GeoIP 动态 BGP RIB、RIR delegated statistics、ASN 名称/国家元数据及其派生结果  
 **目的：** 解决只固定生成器 commit、却没有固定动态输入版本，导致无法复现历史 IP 列表的问题。
 
@@ -110,7 +110,7 @@ Potaroo 的再分发许可尚未确认前，保持 metadata-only，不将其内�
 1. **M1：** 建立 source-level dependency graph（已完成初版）。
 2. **M2：** 通用 snapshot JSON Schema、source catalog 关联校验、许可证 metadata-only 门禁和确定性 snapshot_id validator 已实现首版；需由 CI 继续验证。
 3. **M3：** 实现 BGPKit Broker metadata-only discovery，先只记录 collector、时间和候选 URL，不下载 RIB。
-4. **M4：** 实现五个 RIR latest 文件头 metadata parser；许可证通过后再下载并校验内容。
+4. **M4：** 五个 RIR 通用 version/header 解析器已实现首版，支持本地文件头读取、registry 匹配、serial/records/date/UTCoffset 格式验证；尚未对五个实时上游执行网络采集。许可证通过后才考虑下载并校验内容。
 5. **M5：** 实现 Potaroo ASN metadata parser；许可证通过后再下载。
 6. **M6：** 将输入快照与生成输出 SHA-256、generator commit、CI run 绑定。
 7. **M7：** Database 消费经过验证的 snapshot；Rules 只允许通过依赖闭包门禁的输出进入 Raw 分发。
