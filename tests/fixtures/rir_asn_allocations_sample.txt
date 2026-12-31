@@ -1,0 +1,8 @@
+# APNIC delegated extended sample (synthetic test fixture)
+2|apnic|1767139200|6|19830101|20261231|+1000
+apnic|CN|asn|4538|1|19930603|allocated
+apnic|CN|asn|9800|4|20000101|assigned
+apnic|US|asn|64500|10|20200101|allocated
+apnic|*|ipv4|1.0.1.0|256|20110414|allocated
+apnic|JP|asn|64500|1|20210101|assigned
+apnic|CN|asn|4294967295|1|20200101|reserved

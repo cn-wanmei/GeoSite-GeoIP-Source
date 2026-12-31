@@ -1,0 +1,112 @@
+name: Controlled DB-IP Country Lite verification
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/collect-dbip-country-lite.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: dbip-country-lite-2026-12
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Download official DB-IP release
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p evidence
+          curl --fail --location --silent --show-error --retry 2 \
+            "https://download.db-ip.com/free/dbip-country-lite-2026-12.mmdb.gz" \
+            --output /tmp/dbip-country-lite-2026-12.mmdb.gz
+      - name: Verify official checksums and calculate SHA-256
+        id: verify
+        shell: bash
+        run: |
+          set -euo pipefail
+          GZ_FILE=/tmp/dbip-country-lite-2026-12.mmdb.gz
+          MMDB_FILE=/tmp/dbip-country-lite-2026-12.mmdb
+          EXPECTED_MD5=7e1ded689363cdb717d68a6fa678accb
+          EXPECTED_SHA1=4b021e5c70e810a04ef3eee0eafe85b4b232dd9c
+
+          # DB-IP publishes MD5/SHA1 for the uncompressed MMDB payload.
+          # The URL downloads a gzip transport wrapper; never compare its
+          # compressed bytes against the page's MMDB checksums.
+          gzip --test "$GZ_FILE"
+          gzip -dc "$GZ_FILE" > "$MMDB_FILE"
+
+          ACTUAL_MD5="$(md5sum "$MMDB_FILE" | awk '{print $1}')"
+          ACTUAL_SHA1="$(sha1sum "$MMDB_FILE" | awk '{print $1}')"
+          GZ_SHA256="$(sha256sum "$GZ_FILE" | awk '{print $1}')"
+          MMDB_SHA256="$(sha256sum "$MMDB_FILE" | awk '{print $1}')"
+          GZ_SIZE="$(stat -c '%s' "$GZ_FILE")"
+          MMDB_SIZE="$(stat -c '%s' "$MMDB_FILE")"
+
+          echo "Downloaded gzip bytes: $GZ_SIZE"
+          echo "Decompressed MMDB bytes: $MMDB_SIZE"
+          echo "Actual MMDB MD5: $ACTUAL_MD5"
+          echo "Expected MMDB MD5: $EXPECTED_MD5"
+          echo "Actual MMDB SHA1: $ACTUAL_SHA1"
+          echo "Expected MMDB SHA1: $EXPECTED_SHA1"
+          echo "Compressed gzip SHA256: $GZ_SHA256"
+          echo "Uncompressed MMDB SHA256: $MMDB_SHA256"
+
+          if [[ "$ACTUAL_MD5" != "$EXPECTED_MD5" ]]; then
+            echo "::error::DB-IP uncompressed MMDB MD5 mismatch: expected=$EXPECTED_MD5 actual=$ACTUAL_MD5"
+            exit 1
+          fi
+          if [[ "$ACTUAL_SHA1" != "$EXPECTED_SHA1" ]]; then
+            echo "::error::DB-IP uncompressed MMDB SHA1 mismatch: expected=$EXPECTED_SHA1 actual=$ACTUAL_SHA1"
+            exit 1
+          fi
+
+          cat > evidence/dbip-country-lite-2026-12-verification.txt <<EOF
+          source=https://download.db-ip.com/free/dbip-country-lite-2026-12.mmdb.gz
+          release=2026-12
+          license=CC-BY-4.0
+          official_checksum_scope=decompressed-mmdb-payload
+          official_md5=$ACTUAL_MD5
+          official_sha1=$ACTUAL_SHA1
+          downloaded_gzip_sha256=$GZ_SHA256
+          decompressed_mmdb_sha256=$MMDB_SHA256
+          downloaded_gzip_bytes=$GZ_SIZE
+          decompressed_mmdb_bytes=$MMDB_SIZE
+          gzip_integrity=passed
+          official_checksum_verification=passed
+          binary_retained=false
+          public_distribution_allowed=false
+          attribution=IP Geolocation by DB-IP — https://db-ip.com
+          EOF
+          {
+            echo "### DB-IP Country Lite 2026-12 verification"
+            echo ""
+            echo "- Official MD5/SHA1: matched against decompressed MMDB payload"
+            printf -- '- Downloaded gzip SHA256: `%s`\n' "$GZ_SHA256"
+            printf -- '- Decompressed MMDB SHA256: `%s`\n' "$MMDB_SHA256"
+            printf -- '- Downloaded gzip bytes: `%s`\n' "$GZ_SIZE"
+            printf -- '- Decompressed MMDB bytes: `%s`\n' "$MMDB_SIZE"
+            echo "- Gzip integrity: passed"
+            echo "- Raw database retained: no (temporary files removed after verification)"
+            echo "- Public distribution: remains disabled pending end-to-end attribution"
+          } >> "$GITHUB_STEP_SUMMARY"
+          echo "sha256=$GZ_SHA256" >> "$GITHUB_OUTPUT"
+          echo "size=$GZ_SIZE" >> "$GITHUB_OUTPUT"
+      - name: Remove downloaded database
+        if: always()
+        shell: bash
+        run: rm -f /tmp/dbip-country-lite-2026-12.mmdb.gz /tmp/dbip-country-lite-2026-12.mmdb
+      - name: Upload verification evidence only
+        uses: actions/upload-artifact@v4
+        with:
+          name: dbip-country-lite-2026-12-verification
+          path: evidence/dbip-country-lite-2026-12-verification.txt
+          if-no-files-found: error
+          retention-days: 30

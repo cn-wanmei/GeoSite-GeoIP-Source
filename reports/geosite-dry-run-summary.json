@@ -1,0 +1,79 @@
+{
+  "report_version": "1.0.0",
+  "captured_at": "2026-12-31T08:39:24Z",
+  "mode": "read-only-dry-run",
+  "content_downloaded": false,
+  "content_sha256_computed": false,
+  "raw_files_retained": false,
+  "total_file_metadata_entries": 5636,
+  "sources": [
+    {
+      "source_id": "geosite.v2fly.domain-list-community",
+      "repository": "v2fly/domain-list-community",
+      "ref": "master",
+      "commit_sha": "a54b319844636541ebe75d7b0d35cf390cd631a6",
+      "tree_sha": "a54b319844636541ebe75d7b0d35cf390cd631a6",
+      "tree_truncated": false,
+      "selected_file_count": 1572,
+      "filter": "data/*"
+    },
+    {
+      "source_id": "geosite.sagernet.sing-geosite-stable",
+      "repository": "SagerNet/sing-geosite",
+      "ref": "rule-set",
+      "commit_sha": "5bc9041258ec02e28d4a92d26524bdb3cbb3097f",
+      "tree_sha": "5bc9041258ec02e28d4a92d26524bdb3cbb3097f",
+      "tree_truncated": false,
+      "selected_file_count": 2032,
+      "filter": "root *.srs"
+    },
+    {
+      "source_id": "geosite.sagernet.sing-geosite-unstable",
+      "repository": "SagerNet/sing-geosite",
+      "ref": "rule-set-unstable",
+      "commit_sha": "8faf00604aab4e74f42767c5d8a221d75e1c47c6",
+      "tree_sha": "8faf00604aab4e74f42767c5d8a221d75e1c47c6",
+      "tree_truncated": false,
+      "selected_file_count": 2032,
+      "filter": "root *.srs"
+    }
+  ],
+  "sing_stable_vs_unstable": {
+    "stable_count": 2032,
+    "unstable_count": 2032,
+    "common_path_count": 2032,
+    "stable_only_count": 0,
+    "unstable_only_count": 0,
+    "same_path_different_blob_count": 2032,
+    "same_path_same_blob_count": 0,
+    "stable_only_sample": [],
+    "unstable_only_sample": [],
+    "different_blob_sample": [
+      "geosite-0x0.srs",
+      "geosite-115.srs",
+      "geosite-1337x.srs",
+      "geosite-17zuoye.srs",
+      "geosite-18comic.srs",
+      "geosite-2ch.srs",
+      "geosite-2gis.srs",
+      "geosite-2kgames.srs",
+      "geosite-36kr.srs",
+      "geosite-36kr@ads.srs"
+    ]
+  },
+  "license_gate": "all three sources remain review; fetch/retain/publication disabled",
+  "artifact": {
+    "workflow_run": 52932967064,
+    "artifact_id": 18316691871,
+    "name": "geosite-file-manifest-dry-run",
+    "size_bytes": 314938,
+    "retention_days": 30,
+    "sha256": "ed2d15ff3e5ccdf2bacf467de7cea153208e2c764f645c73ef9a067be3e4f43a",
+    "url": "https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52932967064/artifacts/18316691871"
+  },
+  "limitations": [
+    "Git blob SHA is not downloaded-content SHA-256.",
+    "Repository license does not prove rights for every contributed dataset.",
+    "SRS path/blob comparison is not semantic equivalence."
+  ]
+}

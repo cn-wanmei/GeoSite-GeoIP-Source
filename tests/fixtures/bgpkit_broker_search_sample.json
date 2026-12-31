@@ -1,0 +1,12 @@
+{
+  "total": 3,
+  "count": 3,
+  "page": 1,
+  "page_size": 100,
+  "error": null,
+  "data": [
+    {"ts_start":"2026-12-31T00:00:00+00:00","ts_end":"2026-12-31T00:00:00+00:00","collector_id":"rrc00","data_type":"rib","url":"https://data.ris.ripe.net/rrc00/2026.12/bview.20261231.0000.gz","rough_size":120000000,"exact_size":118000000},
+    {"ts_start":"2026-12-31T00:00:00+00:00","ts_end":"2026-12-31T00:15:00+00:00","collector_id":"rrc00","data_type":"updates","url":"https://data.ris.ripe.net/rrc00/2026.12/updates.20261231.0000.gz","rough_size":1000000,"exact_size":950000},
+    {"ts_start":"2026-12-31T02:00:00+00:00","ts_end":"2026-12-31T02:00:00+00:00","collector_id":"rrc21","data_type":"rib","url":"https://data.ris.ripe.net/rrc21/2026.12/bview.20261231.0200.gz","rough_size":90000000,"exact_size":88000000}
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "source_id": "geoip.ipverse.as-ip-blocks",
+  "dataset_kind": "ip-prefix",
+  "service_or_category": null,
+  "upstream": {
+    "repository": "ipverse/as-ip-blocks",
+    "web_url": "https://github.com/ipverse/as-ip-blocks",
+    "web_file_url": "https://github.com/ipverse/as-ip-blocks/blob/5e04faf85910a460da324ac2fae514f890fc7d22/as/1234/aggregated.json",
+    "ref_type": "commit",
+    "ref_name": "5e04faf85910a460da324ac2fae514f890fc7d22",
+    "commit_sha": "5e04faf85910a460da324ac2fae514f890fc7d22",
+    "source_path": "as/1234/aggregated.json",
+    "upstream_default_branch": "master",
+    "content_format": "json",
+    "upstream_license_file": "LICENSE"
+  },
+  "snapshot": {
+    "immutable": true,
+    "captured_at": "2026-12-31T12:02:18.210Z",
+    "tree_or_blob_sha": "1d6816b716270b9e179e29dd3c976bdcf02a5a54"
+  },
+  "artifact": {
+    "artifact_type": "raw-source-file",
+    "file_name": "as/1234/aggregated.json",
+    "sha256": "aee2ad2a9a75fc52aef266ac14fd7416bd6c0d5f10f91c1e1a071061efd4298d",
+    "sha256_status": "verified",
+    "size_bytes": 332,
+    "content_retention": "retain-immutable"
+  },
+  "provenance": [],
+  "license_review": {
+    "status": "approved",
+    "declared_license": "CC0-1.0",
+    "license_scope": "dataset",
+    "evidence_urls": [
+      "https://github.com/ipverse/as-ip-blocks/blob/5e04faf85910a460da324ac2fae514f890fc7d22/README.md",
+      "https://github.com/ipverse/as-ip-blocks/blob/5e04faf85910a460da324ac2fae514f890fc7d22/LICENSE"
+    ],
+    "obligations": [],
+    "review_notes": "CC0 1.0 applies to this published ipverse compiled dataset product only; it does not license raw underlying RIR/BGP/WHOIS/geofeed inputs.",
+    "reviewed_at": "2026-12-31"
+  },
+  "collection_policy": {
+    "fetch_allowed": true,
+    "retain_allowed": true,
+    "public_distribution_allowed": true,
+    "required_attribution": null,
+    "policy_notes": "CC0 dataset-level product. Preserve source/commit/blob/SHA256. Country/ASN semantics must remain separate; this is a pilot sample, not a full country or global ASN snapshot."
+  },
+  "tags": [
+    "ipverse",
+    "cc0",
+    "pilot-sample"
+  ]
+}

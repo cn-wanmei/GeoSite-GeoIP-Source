@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_kind": "ip-prefix",
+  "upstream": {
+    "repository": "gaoyifan/china-operator-ip",
+    "web_url": "https://github.com/gaoyifan/china-operator-ip",
+    "ref_type": "commit",
+    "ref_name": "ip-lists@84ecef74760e3fb28e4a55a54847b0469c161b68",
+    "commit_sha": "84ecef74760e3fb28e4a55a54847b0469c161b68",
+    "upstream_default_branch": null,
+    "content_format": "plain-text CIDR list",
+    "upstream_license_file": "LICENSE",
+    "source_path": ".operator-asns.txt",
+    "web_file_url": "https://github.com/gaoyifan/china-operator-ip/blob/84ecef74760e3fb28e4a55a54847b0469c161b68/.operator-asns.txt"
+  },
+  "snapshot": {
+    "immutable": true,
+    "captured_at": "2026-12-31T17:30:00Z",
+    "etag": null,
+    "last_modified": null,
+    "tree_or_blob_sha": "c8b2ba16b1c3461ea3c0b1811c4bf97dab227754"
+  },
+  "artifact": {
+    "artifact_type": "raw-source-file",
+    "sha256": null,
+    "sha256_status": "not-yet-collected",
+    "content_retention": "metadata-only",
+    "file_name": ".operator-asns.txt",
+    "size_bytes": 33364
+  },
+  "provenance": [
+    {
+      "source_id": "geoip.china-operator-ip",
+      "relationship": "derived-from",
+      "source_commit_sha": "84ecef74760e3fb28e4a55a54847b0469c161b68",
+      "source_path": ".operator-asns.txt"
+    }
+  ],
+  "license_review": {
+    "status": "review",
+    "declared_license": "MIT repository license; underlying list provenance pending",
+    "license_scope": "repository",
+    "evidence_urls": [
+      "https://github.com/gaoyifan/china-operator-ip/blob/ip-lists/LICENSE",
+      "https://github.com/gaoyifan/china-operator-ip/tree/ip-lists"
+    ],
+    "obligations": [
+      "如后续复制仓库内文件，保留 MIT 版权声明和许可文本。",
+      "必须继续查明列表底层数据生成来源及再分发权；仓库 MIT 声明不自动证明所有数据输入均可再分发。"
+    ],
+    "review_notes": "运营商 ASN 输入清单，与 CIDR 聚合结果分离；具体生成/维护语义待进一步核实。 固定 ip-lists commit 的 Git tree/blob 元数据已核验；本记录仅登记文件身份和语义，不下载内容、不授予采集或分发许可。",
+    "reviewed_at": "2026-12-31"
+  },
+  "collection_policy": {
+    "fetch_allowed": false,
+    "retain_allowed": false,
+    "public_distribution_allowed": false,
+    "retention_days": null,
+    "required_attribution": "Copyright (c) 2017 Yifan Gao; see upstream MIT LICENSE",
+    "policy_notes": "仅 metadata-only。完成 BGP/RIR/ASN 底层数据来源及许可复核前，不采集、不保留、不公开分发。"
+  },
+  "tags": [
+    "geoip",
+    "china-operator-ip",
+    "review",
+    "metadata-only",
+    "operator-asn"
+  ],
+  "source_id": "geoip.china-operator-ip.operator-asn",
+  "service_or_category": "operator-asn-input"
+}
