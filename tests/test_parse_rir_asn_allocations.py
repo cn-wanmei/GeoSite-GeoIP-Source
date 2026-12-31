@@ -78,6 +78,23 @@ class RIRASNAllocationTests(unittest.TestCase):
         self.assertEqual(result["match_status"], "matched")
         self.assertEqual(result["matches"][0]["status"], "ASSIGNED-ANYCAST")
 
+
+    def test_allows_blank_country_code_for_available_asn_record(self):
+        lines = [
+            "2|afrinic|1|1|00000000|20261231|00000",
+            "afrinic||asn|64500|1|00000000|available",
+        ]
+        parsed = parse_rir_asn_allocations(lines, "afrinic")
+        self.assertIsNone(parsed["allocations"][0]["country_code"])
+
+    def test_requires_country_code_for_assigned_asn_record(self):
+        lines = [
+            "2|afrinic|1|1|00000000|20261231|00000",
+            "afrinic||asn|64500|1|20200101|assigned",
+        ]
+        with self.assertRaisesRegex(ValueError, "requires a country code"):
+            parse_rir_asn_allocations(lines, "afrinic")
+
     def test_rejects_invalid_asn_query(self):
         with self.assertRaisesRegex(ValueError, "asn must be an integer"):
             match_asn_to_rir_allocations(0, [self.dataset])
