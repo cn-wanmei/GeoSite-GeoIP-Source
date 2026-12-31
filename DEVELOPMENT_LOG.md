@@ -1289,3 +1289,79 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 2. artifact 到期前保留其 ID、digest 和 run URL；若需长期审计，保存验证文本摘要（不保存受限或无必要的二进制）。
 3. DB-IP 的 CC BY 4.0 attribution 仍须接入所有公开输出格式，完成前不开放 public distribution。
 4. 不把此专项工作流的 success 外推为 Source 全部 workflows 或整个 GeoIP 采集链路通过。
+
+
+## 2026-12-31：继续推进——许可回执跟踪与动态网络前缀 Feed 审查
+
+### 1. 执行前状态
+- Source 仓库操作前 main HEAD：`2359ff2cbdefbc438fcc4cb038ac9ff83bbe2477`。
+- 回读 `DEVELOPMENT_LOG.md`、`DEVELOPMENT_PLAN.md`、`docs/LICENSE_INQUIRY_REGISTER.md`、`manifests/upstream-sources.json` 和 DB-IP workflow。
+- catalog 原有 24 个 source entries；六个 Potaroo/RIR 相关条目均 review / metadata-only。
+- DB-IP workflow main 已包含 `printf` 修复，但没有修复后的新 run。
+
+### 2. 许可邮件回执跟踪
+- 使用 Gmail 搜索收件箱，检索 AFRINIC、APNIC、ARIN、LACNIC、RIPE NCC 和 Potaroo 相关来信。
+- 找到 RIPE NCC Support 自动回执：thread/message ID `1a2cbda0e035885f`，UTC `2026-12-31T11:26:32Z`，主题含工单 `#1167775`。
+- 完整读取邮件正文，确认内容仅为“ticket has been created”，可通过回复原邮件追加评论。
+- 登记文件已更新：`docs/LICENSE_INQUIRY_REGISTER.md` 增加工单号、回执 ID、UTC 时间、分类和下一步。
+- 其他五家在本次查询条件下未找到回信；不得推断邮件已投递或被拒绝。
+- 实质许可答复仍为 0；六项 source 仍 review / metadata-only。
+
+### 3. 动态网络前缀 Feed 官方审查
+本轮只读取官方文档和当前公开 feed 响应以确认数据语义；没有将 feed 内容保存进仓库，没有创建快照，没有进行下游分发。
+
+#### Cloudflare
+- 官方来源：`https://www.cloudflare.com/ips-v4`、`https://www.cloudflare.com/ips-v6`；官方文档 `https://developers.cloudflare.com/fundamentals/concepts/cloudflare-ip-addresses/`。
+- 官方文档说明这些共享前缀服务于 proxied hostname 到 origin 的流量；Cloudflare 其他产品使用的 IP ranges 不一定连接客户 origin。
+- catalog 的 `geoip.cloudflare-prefixes` 限定为该官方 proxy/origin-facing 列表，不宣称覆盖所有 Cloudflare 产品网络。
+- 仅找到用途和更新方式说明，未找到明确第三方长期留存/衍生/公开再分发许可；保持 review / metadata-only。
+
+#### Google
+- 官方 feeds：`https://www.gstatic.com/ipranges/goog.json`、`https://www.gstatic.com/ipranges/cloud.json`；官方说明 `https://docs.cloud.google.com/vpc/docs/configure-private-google-access`。
+- `goog.json` 是 Google-owned ranges；`cloud.json` 是 Google Cloud customer resource global/regional ranges，包含 service/scope。
+- 两个 feed 都含 `syncToken`、`creationTime`；必须独立快照并保留全部字段。官方文档说明特定默认域名 API/service 范围计算需要从 goog 集合扣除 cloud 集合，不能将两个 feed 直接合并并称为 Google API IP。
+- catalog 新增 `geoip.google-prefixes.goog`、`geoip.google-prefixes.cloud`，原 `geoip.google-prefixes` 作为 composite descriptor 显式依赖两者。
+- 三项均 review / metadata-only。
+
+#### Fastly
+- CDN Public IP API：`https://api.fastly.com/public-ip-list`，官方文档明确 JSON 字段 `addresses`、`ipv6_addresses`。
+- 另有 Agent Relay geofeed：`https://ip-geolocation.fastly.com/agent-relay`，格式为包含 prefix、country、region、city、postal code 的 geofeed，供 privacy products / AI agent relay prefixes 使用；并非 CDN Public IP List 的一部分。
+- catalog 新增独立 `geoip.fastly-agent-relay-prefixes`；`geoip.fastly-prefixes` 限定为 CDN public IP。
+- 官方文档说明 feed 用途和格式，但未发现明确的第三方再分发许可；两项均 review / metadata-only。
+
+#### Telegram
+- 官方静态 CIDR 文件：`https://core.telegram.org/resources/cidr.txt`，当前公开响应含 IPv4/IPv6 CIDR。
+- 官方 API 文档 `https://core.telegram.org/api/datacenter` 说明 `help.getConfig` 的 DC access points 可随负载和用户位置变化。
+- 静态 CIDR 文件与动态 DC endpoints 不是同一个数据产品；不能声称 CIDR 文件覆盖 Telegram 全部服务 IP。
+- catalog 保留现有官方 CIDR source，但在 reason 中写明语义边界；许可仍 review / metadata-only。
+
+#### Tor
+- 官方 exporter：`https://check.torproject.org/api/bulk`；当前 exit list：`https://check.torproject.org/torbulkexitlist`；历史数据入口 `https://collector.torproject.org/`。
+- 官方页面称其为近实时 Tor exit address 列表，并链接 exporter software repository。代码 Free Software 不等于生成 feed 数据本身获得同一许可证。
+- feed 是 exit addresses，不是所有 Tor relays 或 CIDR 聚合；历史 CollecTor 数据许可需另行审查。
+- catalog reason 已补充边界，保持 review / metadata-only。
+
+### 4. GitHub 文件变更
+- 新增 `docs/LIVE_NETWORK_PREFIX_FEEDS_AUDIT.md`，记录上述官方来源、语义、许可缺口、catalog 变更和后续事项。Commit：`927cbf77f031b23136ef811f711c8deb1b497e20`。
+- 更新 `manifests/upstream-sources.json`：catalog 从 24 项增至 27 项；新增两个 Google feed、一个 Fastly Agent Relay feed；原 Google composite entry 显式依赖两个 feed；Cloudflare、Fastly CDN、Telegram、Tor 语义说明收紧。Commit：`2c8e799f06c032b9f50d75fc4ffa42a4ef2b6f8b`。
+- 更新 `docs/LICENSE_REVIEW_MATRIX.md`：加入专项审查摘要。
+- 更新 `DEVELOPMENT_PLAN.md`：标记 feed 语义审查和 source registry 拆分完成；许可证批准仍未完成。
+- 更新 `docs/LICENSE_INQUIRY_REGISTER.md`：登记 RIPE NCC #1167775 自动回执。
+
+### 5. 本轮执行错误及恢复
+1. 第一次 GitHub 状态读取脚本使用了错误的 JavaScript rest 解构顺序（rest element 必须位于最后）；脚本在任何 API 调用前解析失败，无仓库副作用。修正为普通数组索引后成功。
+2. 第二次本地脚本出现 JavaScript `Invalid or unexpected token` 语法错误；同样发生在 API 调用前，无仓库副作用。改为分段读取和普通字符串构造后成功。
+3. 首次尝试读取候选文件路径时返回 GitHub 404（所猜路径在仓库中不存在）；未创建或修改文件。随后读取 Git tree，确认实际验证逻辑位于 `tools/validate_manifest.py`、测试位于 `tests/test_validate_manifest.py`，继续基于真实文件工作。
+4. 本轮没有下载或保留任何上述动态 feed 的数据文件；无数据快照、无下游发布。
+
+### 6. CI 和验收边界
+- source catalog 更新位于 `.github/workflows/validate-manifest.yml` 的 `manifests/**` push path filter 范围内，应触发 Validate source manifests workflow。
+- 本日志更新前尚未取得该次更新对应的 Actions run ID / 结论；因此当前不能声称 catalog 变更 CI 已通过。
+- catalog 逻辑检查：新增 source IDs 唯一；Google composite dependency IDs 均有对应 entries；所有新 feed 保持 review / metadata-only，未放开公开模式。
+- 后续必须回读 Actions 最新 runs、jobs、logs，记录实际 CI 结论和任何错误。
+
+### 7. 后续安排
+1. 回读本轮 catalog commit 触发的 Actions run，验证 27-entry catalog、dependency closure、dynamic snapshot schema、92+ 单元测试和 metadata dry-run。
+2. 对六家许可询证持续监控；RIPE NCC 以 ticket #1167775 为主线程跟踪，不将自动回执当成许可。
+3. 对 Cloudflare、Google goog/cloud、Fastly CDN/Agent Relay、Telegram CIDR、Tor Exit List 分别寻找 feed-level 明确许可或官方书面答复；保持隔离。
+4. 继续处理其他上游源与采集工程，不将未批准 feed 接入自动公开构建链路。
