@@ -13,7 +13,7 @@ import sys
 from pathlib import Path
 from typing import Any, Iterable
 
-from parse_rir_metadata import parse_rir_header, parse_date
+try:\n    from .parse_rir_metadata import parse_rir_header, parse_date\nexcept ImportError:  # pragma: no cover - direct script execution\n    from parse_rir_metadata import parse_rir_header, parse_date
 
 MAX_ASN = 4_294_967_295
 ATTRIBUTING_STATUSES = {"allocated", "assigned"}
