@@ -267,3 +267,30 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - Run URL：https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52939163411
 - DB-IP Workflow 的诊断改进已在后续提交 `1ba47084225f173a8c7fc0112a33cc06d59034e2` 写入 main：下一次手动运行将输出实际 MD5/SHA1/SHA256 和大小，并明确报告具体哪项校验失败。
 - DB-IP 官方页面复核仍确认 MMDB 官方 MD5/SHA1 为 `7e1ded689363cdb717d68a6fa678accb` / `4b021e5c70e810a04ef3eee0eafe85b4b232dd9c`；新 Workflow 尚未运行，实际摘要待下一次执行。
+
+
+## 2026-12-31：DB-IP 官方校验和作用对象错误修复（根因确认）
+### 根因（由用户提供的真实运行日志 + 官方页面交叉确认）
+- DB-IP 下载 URL 返回 gzip 传输文件：`dbip-country-lite-2026-12.mmdb.gz`。用户运行日志显示压缩文件大小为 4,166,653 bytes。
+- DB-IP 官方 Country Lite 页面列出的 MMDB 文件大小为 8.0 MB，并给出 MD5 `7e1ded689363cdb717d68a6fa678accb`、SHA1 `4b021e5c70e810a04ef3eee0eafe85b4b232dd9c`。这些摘要属于解压后的 MMDB payload，而不是 gzip 压缩传输文件。
+- 之前 Workflow 错误地对 .mmdb.gz 直接计算 MD5/SHA1，再与官方针对 .mmdb 的摘要比较，必然不匹配。用户的实际摘要 `64014be7...` / `efa03018...` 是压缩文件摘要，不能用于判断解压后 MMDB 是否正确。
+- 交叉证据：DB-IP 官方页面列示解压 MMDB 大小 8.0 MB；公开目录索引列示对应 gzip 文件大小 4,166,653 bytes、未压缩文件 8,412,283 bytes。用户运行日志的 gzip 字节数与压缩文件目录项完全一致。第三方目录只用于核对传输/解压大小，不作为替代下载源或许可依据。
+### 实际修复
+- Workflow 先执行 `gzip --test`，再将 gzip 内容解压到 runner 临时目录。
+- 官方 MD5/SHA1 改为针对解压后的 `.mmdb` payload 计算和比较。
+- 分别计算下载 gzip 文件 SHA-256 与解压 MMDB payload SHA-256，避免混淆压缩容器与实际数据库内容。
+- 证据文本分别记录 compressed/uncompressed SHA256、压缩/解压字节数，并声明 official checksum scope 为 decompressed-mmdb-payload。
+- 清理步骤同时删除 .mmdb.gz 和解压后的 .mmdb 临时文件；无论成功失败均不归档二进制，仅上传文本证据。
+### Manifest / Schema 修正
+- 在 artifact 中新增可选 `checksums_scope`，枚举 `downloaded-file` / `decompressed-payload`，避免不同编码层的校验和被混用。
+- DB-IP Manifest 将官方 MD5/SHA1 的 scope 明确设为 `decompressed-payload`；`artifact.sha256` 与 `size_bytes` 仍对应下载的原始 .mmdb.gz 文件，待 Workflow 成功后回填。
+- 新增 Schema 契约测试文件提交；现有 manifest schema Draft 2020-12 校验保留。
+### 提交记录
+- Workflow：`9b19680b0ade52fe16ed389db58a87289668df4c`。
+- DB-IP Manifest：`b6f4027aa17050e5dc9a9155e519b3e63c620e82`。
+- Schema：`79e8b77c63d88638325e65276b18ea93865504be`。
+- Schema tests：`fe3276153176ea129211d46de4292905346d4bd0`。
+### 当前状态与后续
+- 根因已明确，代码和 Manifest 已修正；尚未以新的 GitHub Actions 实际运行证明官方摘要匹配，不能标记 DB-IP 校验完成。
+- 等待本轮 CI 验证 schema/tests；随后手动触发 Controlled DB-IP Country Lite verification，检查 MD5/SHA1（针对解压 payload）与 gzip SHA-256 / MMDB SHA-256。
+- 若解压 payload 仍与官方摘要不符，再调查官方 URL 返回内容/发行文件变更；不更换第三方镜像、不放宽校验、不修改官方预期摘要。
