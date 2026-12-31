@@ -35,7 +35,7 @@
 - [x] GeoSite：v2fly MIT 固定版本 1,572 个原始数据文件已归档；sing-geosite GPL-3.0-or-later stable/unstable 各 2,032 个 SRS 文件已归档。
 - [x] GeoSite：MetaCubeX 外部输入已拆分；dnsmasq-china-list、GFWList、WindowsSpyBlocker 已按各自许可证归档；无许可证的 xishang 和含未审查外部输入的 TrackerList 保持 review。
 - [ ] P2：GeoSite / GeoIP 首轮采集及完整性校验。
-- [ ] P3：稳定的 manifest 与下游交接。
+- [x] P3：固定 commit 的不可变 file-level JSONL manifest 已发布至 `manifests/generated/geosite/`，Database 已消费 v2fly / sing stable / unstable 三份清单并导入 5,636 条标签元数据（metadata-only）。
 
 GeoSite 已完成 v2fly、sing-geosite stable/unstable，以及 MetaCubeX 三个可许可外部输入源的固定版本归档；目前共 5,646 个原始文件、7,243,170 bytes，包含逐文件 SHA256、Git blob SHA、许可证文本和来源鸣谢。GeoIP 仍处于独立采集阶段，现有 ipverse 内容仅为小样本，不代表完整 GeoIP 数据集。
 
@@ -49,3 +49,11 @@ GeoSite 已完成 v2fly、sing-geosite stable/unstable，以及 MetaCubeX 三个
 
 
 - [x] GeoSite：MetaCubeX 自有 GPL-3.0 配置源文件独立归档（2 个 YAML 配置 + 1 个补丁文件），不与其第三方输入或生成产物混同。
+
+
+## 不可变 GeoSite file-level Manifest 交接（2026-12-31）
+
+- Source 发布目录：[`manifests/generated/geosite/`](manifests/generated/geosite/)，每份 JSONL 以 `source_id@commit_sha.jsonl` 命名，固定版本不可覆盖。
+- 当前发布 7 份清单，共 5,646 条文件级元数据：v2fly 1,572、sing stable 2,032、sing unstable 2,032、其他已批准外部输入 10。
+- Publisher 工作流：Run 52975864361 首次发布成功；Run 52975867069 重复执行 7/7 unchanged，证明幂等。
+- Database 已从三份主干清单实际导入 5,636 条标签元数据，Run 52976238093 success；尚未解析域名规则内容或生成可分发规则。
