@@ -509,3 +509,10 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - OK: manifest manifests/file-level/geoip.china-operator-ip.rir-china-rir46.json
 - OK: manifest manifests/file-level/geoip.dbip-country-lite.2026-12.json
 - Ran 23 tests in 0.024s
+
+
+### RIR country-code 语义澄清
+- APNIC RIR statistics exchange format 中的 `cc` 表示资源最初分配/指派给的组织所在国家代码，不是该 IP 当前实际使用地的权威声明。
+- 因此 `china-rir` 的命名/描述必须限定为“登记国家代码 CN 的 RIR fallback”，不能宣称等同于中国境内实际使用 IP。
+- 将该语义限制补入 `docs/CHINA_OPERATOR_IP_GENERATION_AUDIT.md`；Source Catalog 中动态源的链接字段统一命名为 `evidence_urls`，避免把格式/入口资料误称为许可证授权证据。
+- 审计文档更新提交：`30cb8629302e7aa765b91952fc9afed50bc64c84`。Source Catalog 的证据链接字段已完成语义澄清。
