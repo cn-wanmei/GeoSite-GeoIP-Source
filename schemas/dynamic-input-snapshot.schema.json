@@ -89,7 +89,24 @@
                   "broker_query_at": {"type": "string", "format": "date-time"},
                   "rib_type": {"enum": ["RIB", "bview"]},
                   "rib_timestamp": {"type": ["string", "null"], "format": "date-time"},
-                  "broker_response_sha256": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"}
+                  "broker_response_sha256": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"},
+                  "rib_items": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "required": ["collector_id", "rib_timestamp", "rib_end_timestamp", "url", "rough_size", "exact_size"],
+                      "properties": {
+                        "collector_id": {"type": "string", "minLength": 1},
+                        "rib_timestamp": {"type": "string", "format": "date-time"},
+                        "rib_end_timestamp": {"type": "string", "format": "date-time"},
+                        "url": {"type": "string", "format": "uri"},
+                        "rough_size": {"type": "integer", "minimum": 0},
+                        "exact_size": {"type": "integer", "minimum": 0}
+                      }
+                    }
+                  }
                 }
               }
             }
