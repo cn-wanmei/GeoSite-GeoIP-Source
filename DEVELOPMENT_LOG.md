@@ -627,3 +627,11 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 1. 通过 CI 验证 Schema、Validator 与六项回归测试。
 2. 在许可证仍为 review 的情况下，只实现不访问上游的解析器单元测试和静态格式 fixture；真实网络 metadata discovery 需在合规边界明确后再启用。
 3. 后续分别实现 BGPKit Broker metadata-only discovery、RIR 文件头 parser 和 Potaroo metadata parser；每项都必须绑定实际响应证据，不伪造快照时间或 URL。
+
+
+### 动态快照 M2 首轮 CI 失败与测试断言修复
+- 新增动态快照验证器后的首轮 CI Run 52943802175 失败；Job 163916298047 中，Source catalog/schema 检查和动态快照 Schema/source catalog 加载步骤均成功，失败仅发生在新增单元测试 test_metadata_only_cannot_claim_content_hash。
+- 原始日志显示 Schema 正确拒绝 metadata-only 输入中伪造的非空 SHA-256；失败原因是测试断言错误地要求错误消息必须包含 sha256 或 not-yet-collected，而 jsonschema 实际返回的是值不属于 null 类型的标准错误文本。
+- 根因：测试过度依赖 jsonschema 的错误消息字段措辞，不是 Schema 约束失效，也不是 Validator 放行非法摘要。
+- 修复：断言 Schema 错误中包含 not of type 和 null，并将完整 errors 作为断言上下文；保持 Schema 的 metadata-only SHA-256 禁止规则不变。
+- 修复提交后必须重新运行 CI，确认新增六项测试全部通过。

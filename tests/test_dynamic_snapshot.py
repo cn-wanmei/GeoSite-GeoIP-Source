@@ -86,7 +86,7 @@ class DynamicSnapshotTests(unittest.TestCase):
         item["sha256"] = "c" * 64
         snapshot["snapshot_id"] = calculate_snapshot_id(snapshot)
         errors = validate_snapshot(snapshot, SCHEMA, CATALOG)
-        self.assertTrue(any("sha256" in error or "not-yet-collected" in error for error in errors))
+        self.assertTrue(any("not of type" in error and "null" in error for error in errors), errors)
 
     def test_snapshot_id_is_recomputed(self):
         snapshot = make_snapshot()
