@@ -92,10 +92,10 @@
       "repository": "AFRINIC delegated extended statistics",
       "ref": "live-feed",
       "commit_sha": null,
-      "path": "https://ftp.afrinic.net/pub/stats/afrinic/delegated-afrinic-extended-latest",
+      "path": "https://ftp.afrinic.net/stats/afrinic/delegated-afrinic-extended-latest",
       "license": "Official data terms not yet confirmed",
       "license_status": "review",
-      "reason": "Daily RIR allocation/assignment snapshot used for CN registry fallback; source availability and format are confirmed, redistribution rights remain under review.",
+      "reason": "Daily RIR allocation/assignment snapshot used for CN registry fallback and ASN allocation provenance; corrected to the HTTPS statistics directory documented by AFRINIC. Redistribution rights remain under review.",
       "collection_mode": "metadata-only",
       "evidence_urls": [
         "https://www.afrinic.net/ip-resources-management"
