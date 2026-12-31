@@ -923,3 +923,47 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 新增 parser/live join 测试，验证 unknown country 不制造 false conflict，并统计 country attribution unavailable。
 - 相关提交：parser `2849c66d8312333fe6895132a7ad22abf7297088`；live join `c9bdbb320e0e73c095eab9b21005ef1f763afeec`；parser tests `cec0f1a8fade5f3da93b389653572405fee9929b`；live tests `2b84083faec9ebc6f02b1e95dc2e2a13cdcfc676`、`d9769fbb4117a1179773c87d111fcdb747f8521c`；spec `702f2d0a5e9c9edc3e4678dc08a515318ec0051a`。
 - Run **52952953249** 失败仅因 country_code 空值校验；AFRINIC 和 Potaroo 两项真实解析已成功，APNIC 真实文件已下载但解析中止。最新代码将重试全部流程并继续三个剩余 RIR。
+
+
+## 2026-12-31：Potaroo ASN 与五大 RIR ASN 真实数据关联验证完成
+
+### 最终执行结果
+<badge>Run 52953219870：success</badge>
+- GitHub Actions Job：`163947706946`。
+- 数据捕获时间：`2026-12-31T11:06:16.246506+00:00`。
+- Live workflow 全步骤成功：离线回归测试、Potaroo 真实下载/解析、五大 RIR 真实下载/解析、ASN 区间关联、临时目录清理。
+- 同 commit 普通 Source CI Run **52953219899** success：source catalog、schema、unit tests、GeoSite/GeoIP metadata dry-run manifests 和报告上传均通过。
+- Live validator 专项测试：7/7 passed。
+
+### 真实来源与 SHA256
+- Potaroo：13,220,814 bytes；123,827 unique ASN；parser 1.2.0；SHA256 `4c0764c18a81b441a7389a1d35b3ea67c4fc0fee955f50d131a2e06b48063d08`。
+- AFRINIC：canonical URL 为官方 `https://ftp.afrinic.net/stats/afrinic/delegated-afrinic-extended-latest`，runner TLS timeout 后使用 APNIC mirror；实际下载 URL `https://ftp.apnic.net/stats/afrinic/delegated-afrinic-extended-latest`；1,016,808 bytes；4,350 ASN rows；SHA256 `eef5242d974ab9741ea2594b815e71356056a77db89849859113705428b94c02`。
+- APNIC：9,348,928 bytes；format 2.3；14,978 ASN rows；SHA256 `9a7fabc7ee871a46f78f2e2505cf0fc7d4e24596dc1328f8315ea63799901f06`。
+- ARIN：13,018,174 bytes；format 2.3；33,368 ASN rows；SHA256 `53e315bdbda45c5f768365a1fbd09ca6f09cb3a1ff252351be17128d4e717c37`。
+- LACNIC：4,625,485 bytes；format 2.3；16,729 ASN rows；SHA256 `51fa970f69fff2869f164aafebe0a6af3c0e3ec2ff983cbb3a4d68b9ad695343`。
+- RIPE NCC：18,173,772 bytes；format 2；48,687 ASN rows；SHA256 `5fcf5ffed7e4de62e87e83b730cf112696f82848526c08e7c174cb65866ed5d1`。
+- 五大 RIR ASN allocation records 总计 118,112；非 ASN 资源记录总计 661,367。所有 RIR header enddate 为 20261230。
+
+### 最终聚合关联统计
+- Potaroo unique ASN：123,827。
+- matched：**123,813**。
+- not-found：**14**；同时 `status_excluded_match_count=14`，说明这 14 个 ASN 仅命中 reserved/available 等非归属状态，未按有效分配/指派记录归属。
+- conflict：0。
+- multi_registry_match_count：0。
+- country_conflict_count：0。
+- country_attribution_unavailable_match_count：1。
+- rir_attributing_records_without_country_count：1。
+- 原始数据未保留；逐 ASN 关联明细未输出。
+- 完整来源 URL、serial、format version、header、文件大小、SHA256、统计解释与限制见 `docs/POTAROO_RIR_LIVE_VALIDATION_2026-12-31.md`。
+
+### 数据安全与许可证结论
+- 五大 RIR 与 Potaroo 的真实数据只在 runner TemporaryDirectory 中处理，流程结束清理。
+- 未上传原始文件、未上传逐 ASN 关联明细、未创建数据 artifact。
+- 仓库仅提交聚合报告与来源证据；source catalog 的 license_review / metadata-only 门禁不变。
+- 本次验证证明当前快照的解析和 ASN range join 可重复执行；不代表 Potaroo/RIR 许可已批准，也不证明 RIR country_code 是当前路由地理位置。
+
+### 当前进度与后续安排
+- P2 中 Potaroo + 五大 RIR 真实数据关联验证已完成并在 DEVELOPMENT_PLAN 标记完成。
+- P0 上游许可证审查仍进行中；Potaroo 和各 RIR 的数据再分发权尚未批准。
+- 后续先完成逐源 license review、数据保留与再分发边界审查；审批前不将原始数据或逐 ASN 关联结果导入公开分发链路。
+- 后续可在授权与许可范围明确后建立定期 snapshot diff、变化审计和 ASN allocation 历史追踪；不自动把当前聚合结果扩展为公开 country GeoIP 数据。
