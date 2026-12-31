@@ -100,6 +100,15 @@ class RIRMetadataParserTests(unittest.TestCase):
         )
         self.assertEqual(result["format_version"], "2.3")
 
+
+    def test_accepts_blank_header_dates_as_unknown(self):
+        result = parse_rir_header(
+            ["2.3|apnic|1|2|||+1000"],
+            "apnic",
+        )
+        self.assertIsNone(result["startdate"])
+        self.assertIsNone(result["enddate"])
+
     def test_rejects_missing_version_line(self):
         with self.assertRaisesRegex(ValueError, "no RIR version line found"):
             parse_rir_header(["# comment", "", "# another comment"], "apnic")
