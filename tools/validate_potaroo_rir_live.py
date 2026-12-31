@@ -122,7 +122,7 @@ def aggregate_join(potaroo: dict[str, Any], rir_datasets: list[dict[str, Any]]) 
                 continue
             row = rows[position]
             if row["asn_start"] <= record["asn"] <= row["asn_end"]:
-                if row["status"] in ATTRIBUTING_STATUSES:
+                if row["status"].lower() in ATTRIBUTING_STATUSES:
                     hits.append(row)
                 else:
                     status_excluded_match_count += 1
