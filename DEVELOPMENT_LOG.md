@@ -1185,3 +1185,65 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 许可 Source Catalog CI Run `52955444407` 是新增成功运行，进入 Actions 最近 100 次窗口后，最早的一次历史失败运行移出窗口。
 - 因此本次最终回读时，最近 100 次 runs 为 50 failures；此前 51 failures 是审计执行时的准确窗口统计。两组数字差异来自滚动窗口，不是失败记录被删除或改写。
 - 已重新将当前最近 100 次 runs 的所有 failure Run ID 与本日志全文比对，缺失数为 0；此前审计的 51 个 Run ID 也全部仍保留在本日志。
+
+
+## 2026-12-31：六个上游数据产品首轮许可询证发送与留痕
+
+### 本轮执行基线
+- 仓库：`cn-wanmei/GeoSite-GeoIP-Source`
+- 操作前 main HEAD：`c1a33d6d58c4dd59c0219bebb4b016fe3fb5ba5a`
+- 操作前询证模板 blob SHA：`311e705f00ae5d4e285b49836fe538b8f63a4033`
+- 操作前许可审查文档 blob SHA：`ae7ad3110e2198119b9fe57cdad3eb603eb57119`
+- 操作前开发规划 blob SHA：`cc0872aa16b3c2cf6be2608153a549b08f194409`
+- 执行日期：2026-12-31。
+
+### 1. 官方联系渠道核实
+逐一查阅公开联系渠道，确定六个独立收件地址：
+- Potaroo：`gih@apnic.net`，依据 APNIC 公开资料中的 Geoff Huston 联系信息。该地址与 Potaroo autnums 数据权利方的关系仍需收件方确认。
+- AFRINIC：`membership@afrinic.net`，官方 Contact Us 页面列为 Registry Queries。
+- APNIC：`info@apnic.net`，APNIC 官方公开资料中的通用联系地址。
+- ARIN：`info@arin.net`，官方 Contact Us 页面列为 general questions。
+- LACNIC：`sugerencias@lacnic.net`，官方页面列为 suggestions and concerns。
+- RIPE NCC：`ncc@ripe.net`，RIPE NCC 官方法律/隐私联系页面公布；邮件要求转交 delegated statistics 负责人。
+- 参考网页：AFRINIC <https://www.afrinic.net/contact>；APNIC <https://help.apnic.net/s/contactsupport>；ARIN <https://www.arin.net/contact/>；LACNIC <https://www2.labs.lacnic.net/630/2/lacnic/contact-us>；RIPE NCC <https://www.ripe.net/about-us/legal/contact-form-privacy-and-confidentiality-terms/>；Potaroo 数据页 <https://bgp.potaroo.net/cidr/autnums.html>。
+
+### 2. 六封邮件发送结果
+邮件均以单一数据产品为范围独立发送，项目身份使用 cn-wanmei / GeoSite-GeoIP project，并链接 Source 仓库。邮件逐项询问自动批量下载、临时缓存、历史快照、结构化数据库、跨源衍生数据、公开再分发、商业用途、署名/许可证/下游义务、保留/删除及额外协议或费用。
+
+| 数据产品 | 收件人 | Gmail message ID | 发送接口结果 |
+|---|---|---|---|
+| Potaroo autnums.html | gih@apnic.net | `1a2cbd9c7777860c` | success |
+| AFRINIC delegated-extended | membership@afrinic.net | `1a2cbd9cd7350cee` | success |
+| APNIC delegated-extended | info@apnic.net | `1a2cbd9d4422f76e` | success |
+| ARIN delegated-extended | info@arin.net | `1a2cbd9da97b38fe` | success |
+| LACNIC delegated-extended | sugerencias@lacnic.net | `1a2cbd9e2370049c` | success |
+| RIPE NCC delegated-extended | ncc@ripe.net | `1a2cbd9ebc35574d` | success |
+
+- 六封邮件均取得独立 message/thread ID；这证明邮件服务接受并提交发送，不等于收件服务器最终投递、收件人已读或已获得许可。
+- 发送工具未返回 RFC3339 date 字段，故只记录日期，不虚构精确发送时间。
+- 逐源登记文件：`docs/LICENSE_INQUIRY_REGISTER.md`。
+
+### 3. 文件变更
+- 新建 `docs/LICENSE_INQUIRY_REGISTER.md`：记录六个收件地址、渠道依据、Gmail message ID、询证范围和答复跟踪规则。提交：`c562b16ef53671647bbe7e83822ceeb4542c44a2`。
+- 更新 `docs/POTAROO_RIR_PERMISSION_REQUEST_TEMPLATE.md`：将状态由“尚未发送”改为“已用于六个来源首轮询证，尚未收到许可答复”。
+- 更新 `docs/POTAROO_RIR_DATA_LICENSE_AUDIT.md`：增加首轮询证发送记录、联系渠道说明、邮件内容范围和后续规则。
+- 更新 `DEVELOPMENT_PLAN.md`：首轮询证标记完成，书面许可答复仍待取得。
+- 本日志完整记录本轮发送、错误、修复与边界。
+
+### 4. 执行错误与修复记录
+1. Gmail 账户身份读取步骤首次返回内部错误；该步骤不执行邮件发送。后续实际发送操作逐封执行，六封均返回成功 message ID。未将账户读取错误误报为发送失败。
+2. 首次构造新登记文件的本地脚本因模板字符串内反引号未转义产生 JavaScript 语法错误。错误发生在 GitHub create-file API 调用前，未创建任何文件、未生成 commit。随后改为普通字符串拼接/字面量构造内容，重试创建成功，commit 为 `c562b16ef53671647bbe7e83822ceeb4542c44a2`。
+3. 未发生重复邮件发送；每个数据产品仅有一条成功回执。
+
+### 5. 许可状态与 CI 边界
+- 六个 source catalog 条目没有改变：仍为 `review` / `metadata-only`。
+- 未下载新原始数据，未保留新快照，未发布原始记录或逐 ASN 明细，未承诺费用或签署协议。
+- 本轮只涉及邮件和文档，无代码、Schema 或 workflow 变更；未触发 CI。本轮不得声称 CI 已验证这些文档。
+- 历史 CI 成功仅代表此前对应代码和数据门禁测试，不代表本轮询证获得批准。
+
+### 6. 下一步
+1. 监控六个独立邮件线程的投递退信、自动回复、转介和正式答复。
+2. 将答复原文及官方条款链接按 source_id 独立归档。
+3. 建立每个来源的许可行为矩阵，分别判断 fetch、temporary process、retain、derive、public distribution、commercial use。
+4. 若收件地址退信或被转介，切换至对应机构官方表单/数据团队渠道并记录完整过程。
+5. 在有明确授权证据之前，六个来源继续 review / metadata-only，不进入常规采集、永久归档和公开 Database / Rules 构建链路。
