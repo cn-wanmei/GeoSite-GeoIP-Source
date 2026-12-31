@@ -104,3 +104,9 @@ country-ip-blocks、as-ip-blocks、as-metadata 三个仓库 README 明确声明�
 ### 上游摘要与仓库归档状态澄清
 - `as.csv` 完整上游内容的 SHA256 已写入 `manifests/file-level/geoip.ipverse.as-metadata.csv-source.json`，状态为 `verified`；`content_retention` 仍为 `metadata-only`。
 - 因此可以用该 SHA256 校验后续下载的完整上游文件，但不得据此宣称本仓库已保存 6.3 MB 原始 CSV。
+
+
+### as.csv SHA256 回归验证
+- 上游完整 CSV SHA256：`76f3e3e551d6c13ac1589a760ad5ef3f9dfc7aa6e0f37bbcbf644f40be2e9b46`，size `6,297,901` bytes，Git blob `164eb1c7349810b46080f55fc61430fea50e278b`。
+- SHA256 已写入 metadata-only manifest；Run `52963227412` / Job `163980939252` success，107/107 tests，file manifest schema 校验通过。
+- 完整 CSV 原文仍未归档；SHA256 只作为固定上游文件的已验证校验值。

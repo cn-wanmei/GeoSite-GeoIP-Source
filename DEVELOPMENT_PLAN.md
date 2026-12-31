@@ -107,6 +107,7 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 - [x] 新增 30 行真实 CSV 测试 fixture、CSV parser 和 metadata-only file manifest。
 - [ ] 完整 as.csv 未成功写入仓库：6.3 MB GitHub contents / blob 写入返回 h2 protocol error；回读 404 确认未落盘。完整上游文件 SHA256 已验证并记录在 metadata-only manifest；后续仍需分块上传或本地 git push / CI 下载原文，成功回读文件后才可标记归档。
 - [ ] as.json 72.7 MB 仍未读取，需采用流式下载/处理，禁止通过当前连接器一次性读入。
+- [x] 完整 as.csv 上游 SHA256 已核实并写入 metadata-only manifest（`sha256_status=verified`），但完整原文仍未归档；Run `52963227412` 验证 manifest 与回归测试通过。
 - [x] 新增代码、样本解析器、manifest 与测试经 GitHub Actions Run `52962795071` 验证成功：Job `163979506779`，107/107 tests；GeoSite 5,636 / GeoIP 33 metadata dry-run 通过，artifact `18328343050`。
 
 

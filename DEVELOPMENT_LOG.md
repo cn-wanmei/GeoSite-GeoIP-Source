@@ -1586,4 +1586,11 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 复核完整 CSV 已从上游完整读取，UTF-8 字节数与 Git tree 文件大小均为 6,297,901 bytes；计算得到 SHA256，并用 Git blob 算法确认原始字节对应上游 blob SHA `164eb1c7349810b46080f55fc61430fea50e278b`。
 - 将 SHA256 写入 `geoip.ipverse.as-metadata.csv-source.json`，`sha256_status=verified`；保留 `artifact_type=source-metadata-only`、`content_retention=metadata-only`，明确区分“上游文件摘要已验证”与“原文已归档”。
 - 更新回归测试，锁定摘要值与 metadata-only 状态。完整 CSV 仍未写入 Source 仓库，之前的 h2 protocol error 未被误报为成功。
-- 此次 manifest / tests 变更触发新 CI；验收结果待后续记录。
+- 此次 manifest / tests 变更触发 Run `52963227412` / Job `163980939252`，completed / success；107/107 tests，8 个 file-level manifests schema 通过，country / registration-country / asn / 30-row CSV parser 全通过；GeoSite 5,636 / GeoIP 33 metadata dry-run 通过；artifact ID `18329266069`（320,342 bytes）。
+
+
+## 2026-12-31：上游 CSV SHA256 manifest 回归 CI 验收
+- Run `52963227412` / Job `163980939252`，head commit `f5c0b41c5376f4631caf3ac830ad228aa6f7d690`，completed / success。
+- 107/107 tests；8 个 file-level manifests schema 全部通过；country、registration-country、asn JSON 样本与 30-row as-metadata CSV fixture 验证通过。
+- GeoSite dry-run 5,636 条、GeoIP dry-run 33 条；artifact `source-file-manifest-dry-run` ID `18329266069`，320,342 bytes。
+- 上游 as.csv 完整 SHA256 已由固定 commit 全文件内容计算并写入 manifest；content_retention 仍为 metadata-only，完整 CSV 原文未存入仓库。
