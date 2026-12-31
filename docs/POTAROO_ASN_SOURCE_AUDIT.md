@@ -38,3 +38,11 @@
 1. 对真实保存的页面响应执行离线解析，核对实际记录数、重复项和异常行；不得把本地测试 fixture 冒充真实响应。
 2. 单独审查 Potaroo 页面/数据的再分发条款，未批准前保持 metadata-only。
 3. 与 RIR ASN delegated records 建立独立关联键和 provenance，country code 只取自明确来源。
+
+
+## 真实页面解析验证补充（2026-12-31）
+
+- 经 GitHub Actions 临时获取真实 Potaroo 页面，响应大小 13,220,814 bytes；离线解析器 1.2.0 成功解析 123,827 个唯一 ASN。该次任务后续在 AFRINIC header 校验阶段失败，因此这不是完整五大 RIR 关联成功报告。
+- 真实页面暴露出三类 HTML/文本边界：ASN 同时作为 anchor label 和可见文本前缀重复、组织描述内包含形如 AS<number> 的字符串、同一 HTML table row 内出现多个 ASN token。解析器已改为按 HTML 行边界解析，每行只取第一个 ASN token，并处理紧邻重复 token。
+- 解析器仍只保留 ASN 与原始 description；description 内的其他 ASN 字符串不作为独立记录。相同 ASN 的跨行冲突仍严格失败。
+- 当前 Potaroo 许可仍为 review / metadata-only；真实页面仅在 GitHub runner 临时环境解析，未上传原始 HTML 或 ASN 明细。
