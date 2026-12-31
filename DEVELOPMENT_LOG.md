@@ -706,3 +706,27 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 最终 parser UTCoffset 接受 0 或带符号 HHMM，负向最大 -12:00、正向最大 +14:00，分钟 00-59，+14:00 不允许非零分钟；并拒绝 startdate 晚于 enddate。新增 -1300 测试通过。
 - 这两次 CI 仅做离线单元测试和 metadata dry-run，不访问任何 RIR/BGP 上游，不代表实时采集已启用。
 - DEVELOPMENT_PLAN 与本规范同步更新；本轮 parser 工作验收完成。下一步转向 BGPKit Broker 离线响应格式审计与 fixture，不发起 live-feed 请求。
+
+
+## 2026-12-31：BGPKIT Broker 离线响应解析器首版
+### 上游结构审计
+- 核验上游仓库 bgpkit/bgpkit-broker，main commit c979db24e34ef545b9709e10f7aa0e672a738663（2026-12-06），仓库软件 LICENSE 为 MIT；明确 MIT 仅适用于 Broker 软件，不能扩张解释为 RIPE RIS / RouteViews MRT 数据授权。
+- 对照上游 README、src/item.rs、src/query.rs、src/lib.rs，确认 BrokerItem 字段为 ts_start、ts_end、collector_id、data_type、url、rough_size、exact_size；查询响应包括 total/count/page/page_size/error/data；data_type 区分 rib 与 updates。
+- 新增 docs/BGPKIT_BROKER_RESPONSE_AUDIT.md，记录上游 commit、字段契约、分页语义、解析边界、许可证区分和后续步骤。
+### 实现内容
+- 新增 tools/parse_bgpkit_broker_response.py：解析本地保存的 Broker JSON，不联网；检查 JSON/error/data/count，按精确 collector_id 筛选 RIB，拒绝 updates 冒充 RIB；校验时区时间、时间区间、HTTP(S) URL、非负文件大小；缺少指定 collector 的 RIB 时整体失败。
+- 每个 collector 只选择响应中最新 RIB；输出 per-collector rib_items（collector、时间、URL、rough_size/exact_size），并对输入原始 JSON bytes 计算 broker_response_sha256。broker_query_at 必须由调用方提供，不自动伪造。
+- 新增 tests/fixtures/bgpkit_broker_search_sample.json 与 tests/test_parse_bgpkit_broker_response.py，覆盖正常解析、updates 排除、缺少 collector、重复 collector、count 不匹配、API error、未知类型、无时区、非 HTTP URL、负大小等情形。
+- 扩展 schemas/dynamic-input-snapshot.schema.json，允许 BGP metadata.rib_items 保存每个 collector 的独立 RIB 身份，避免单一 rib_timestamp 丢失多 collector 时间差异。
+- 更新动态快照规范，明确真实 API 响应与本地 fixture 的边界。
+### 安全边界
+- 本轮未调用 BGPKIT Broker API，未获取真实 latest/search 响应，未下载或保留 MRT 文件。
+- Fixture 仅为结构测试数据，不是实际上游快照，不可用于生产 Snapshot Manifest。
+- RIPE RIS 与 RouteViews 输入仍为 review / metadata-only；Broker 软件 MIT 不等于原始 BGP 数据授权。
+### CI 状态
+- parser 提交 02c9add54aaa05ce369177a00bfa8c960d95bf55；fixture 提交 d5a48239820d1ef2163426ce0278f77ee8ee0bbb；测试提交 c978025d57a6dcc3efb12711980de104d6491edd；Schema 提交 25e829a00a9e89e1a44f7aaf0367bfe0145ab0b2；审计文档提交 20e446a2b6a46b779eeef8f19a27930c634e8843。
+- 上述连续 push 触发多个 CI Run（Run 52945808635、52945825783、52945830993、52945841761）。本节记录时尚未取得全部最终结论；必须读取最终 head commit 对应的 CI 和 Job log 后，才可将该实现标记通过。
+### 后续
+1. 核验最终 CI 结果；如失败读取日志、修复根因并记录。
+2. 若 CI 通过，更新计划状态；下一步实现真实响应采集前的请求参数规范、响应原始字节留存/摘要流程，但仍不执行 live API 查询。
+3. 许可证审查继续独立推进；未批准前不下载 RIB、不留存原始 BGP 数据、不公开分发。
