@@ -1173,3 +1173,9 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - CI 回读确认六个来源的 `license_status=review`、`collection_mode=metadata-only`，Source Catalog schema 与依赖门禁通过。
 - 当前 main HEAD 后续还有纯文档提交（许可审查文档、join spec、LICENSE_REVIEW_MATRIX、DEVELOPMENT_LOG/PLAN）；这些文档提交不在 workflow push path filter 中，因此没有再触发 CI。source catalog 实际变更本身已由 Run 52955444407 验证。
 - 本次 CI 仍出现 Node.js 20 runtime、Node punycode 与 url.parse deprecation warnings；均非失败，继续列入 action dependency maintenance，不影响 92/92 测试和 metadata dry-run 结果。
+
+
+### 许可询证执行材料
+- 新增 `docs/POTAROO_RIR_PERMISSION_REQUEST_TEMPLATE.md`，为 Potaroo 与五个 RIR 分别定义需确认的 bulk download、temporary processing、历史快照、衍生数据库、公开再分发、商业用途、署名和删除义务问题，并提供英文邮件模板。
+- 模板尚未发送；本轮没有代表项目向任何外部机构发信，也没有收到新的许可批准。
+- 后续需逐个数据权利方发送并归档答复；在答复覆盖具体数据产品与拟执行行为之前，source status 保持 review。
