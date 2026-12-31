@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "source_id": "geosite.crazy-max.windows-spy-blocker",
-  "dataset_kind": "geosite-domain-rules",
+  "dataset_kind": "geosite",
   "upstream": {
     "repository": "crazy-max/WindowsSpyBlocker",
     "web_url": "https://github.com/crazy-max/WindowsSpyBlocker",
