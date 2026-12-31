@@ -661,3 +661,28 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - APNIC 格式文档属于格式证据，不等于任何 RIR 的数据再分发授权；许可门禁保持关闭。
 ### 验证状态
 - RIR parser 与新增测试已提交；等待本轮 CI 验证，不能提前标记 M4 完成。
+
+
+## 2026-12-31：历史 CI 失败复核与 RIR 本地解析器边界校验增强
+
+### 历史 CI 失败审计结论
+- 复核 GitHub Actions 最近 43 次 Source workflow run，并回读 DEVELOPMENT_LOG.md 中“六次失败逐项复盘”章节。
+- 原先用户提到的六次失败（Run 52936685254、52938725761、52939330204、52939557576、52940443473、52940747117）均已有独立根因、修复提交和后续验证记录；其中 DB-IP 两次校验失败属于同一个“把解压 payload 摘要错用于 gzip 文件”根因，但仍分别记录各自 Run。
+- 另发现六次复盘之后新增的 M2 快照 Validator 首轮失败 Run 52943802175。该失败此前已在日志后文单独记录，不属于早先六次统计；其根因是测试断言错误依赖 jsonschema 错误消息措辞，Schema 本身正确拒绝 metadata-only 非空 SHA-256。修复提交 8f5ea7a321ab3095419eba261a6eaa0eb32c51ff，后续 Run 52943968414 成功，29/29 测试通过。
+- 因此截至本次审计，历史失败不是“只有六个”：早先六次均闭环，之后另有一项 M2 测试断言失败也已修复并通过 CI。另有 DB-IP Summary 的 printf 修复尚缺一次 workflow_dispatch 运行验证，代码已修复但运行时验证仍未闭环。
+- 最新既有 RIR parser CI Run 52944171661 成功，Job 163917535967 的 source catalog/schema、dynamic snapshot schema、单元测试、GeoSite/GeoIP metadata dry-run 和 artifact 上传步骤全部成功。
+
+### RIR delegated version/header parser 边界审查
+- 回读 tools/parse_rir_metadata.py 与 tests/test_parse_rir_metadata.py 后发现 UTCoffset 原实现只做宽松正则匹配，会接受 +99、+9999 等不合理偏移；同时没有拒绝 startdate 晚于 enddate 的矛盾头部。
+- 修复为只接受 0 或带符号 HHMM 格式，并校验分钟不超过 59、小时不超过 14、+14/-14 边界分钟必须为 00；增加 startdate 不得晚于 enddate 的一致性检查。
+- 新增四项回归测试：超范围小时、非法分钟、14 小时边界非法分钟、起止日期倒置。
+- 修改提交：parser c317166ac20e6c89363ebd6375d7a4fdd6653ff1；tests 89f56bb02ea5bdcc572e145b3bb238b8401746ee。
+- 两次 push 分别触发 CI：Run 52945448099（parser commit）和 Run 52945452159（测试 commit）。本日志写入时两次均为 queued，尚不能宣称新测试已通过；后续必须读取两次真实结论及 Job logs。
+- 本轮不访问任何 RIR 网络端点、不下载/保留上游数据、不改变八个动态来源 review/metadata-only 状态。
+
+### 本次验证边界与后续安排
+1. 等待并核验 Run 52945448099、52945452159；若失败，先读取完整 Job log，再修复根因并追加记录。
+2. CI 成功后更新 DEVELOPMENT_PLAN 与动态快照规范，将 RIR parser 标为“本地头部格式解析已通过 CI”，不可标为“实时采集完成”。
+3. 下一阶段实现 BGPKit Broker metadata-only discovery 的离线响应解析器与 fixture；在许可证审查完成前不发起 live-feed 请求。
+4. 后续补齐 Potaroo ASN metadata 的离线解析器与 fixture。
+5. DB-IP Summary printf 修复仍需一次手动 workflow_dispatch 运行做运行时确认。
