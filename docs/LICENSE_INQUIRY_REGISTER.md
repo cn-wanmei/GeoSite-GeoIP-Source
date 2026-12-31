@@ -5,7 +5,7 @@
 - 询证方式：通过项目维护者授权的 Gmail 账户逐封发送
 - 发件身份：`admin@cnli.top`（已从发送邮件头回读核验）
 - 发送状态：六封邮件均已从 Gmail 回读核验，均带 `SENT` 标签
-- 许可结论：尚未收到答复；六项仍为 `license_status=review`、`collection_mode=metadata-only`
+- 许可结论：尚未收到任何实质许可答复；RIPE NCC 已自动创建支持工单 #1167775，其余五家尚无可见回信。六项仍为 `license_status=review`、`collection_mode=metadata-only`
 - 重要边界：发送询证不构成权利方授权；不得据此开启长期采集、永久留存、公开镜像或分发。
 
 ## 1. 发送记录
@@ -56,3 +56,26 @@
 - 模糊答复、仅确认公开可访问、仅允许个人研究或仅允许非商业使用，不得自动升级为 unrestricted approved。
 - 如对方要求签署协议、注册、付费或接受额外义务，先向项目负责人报告，不擅自接受。
 - 如地址退信或被告知不负责，改用该机构官方联系表单/法律或数据团队渠道，并记录失败和替代路径。
+
+
+## 5. 首轮自动回执跟踪（2026-12-31）
+
+### RIPE NCC
+- 原询证 message ID：`1a2cbd9ebc35574d`。
+- 自动回执 message/thread ID：`1a2cbda0e035885f`。
+- 发件方：`ncc@ripe.net`。
+- 收件时间：`2026-12-31T11:26:32Z`。
+- 主题：`#1167775 - Permission clarification request: RIPE NCC delegated-extended statistics`。
+- 工单号：`1167775`。
+- 回执原文要点：RIPE NCC Support 确认 ticket has been created，并提示直接回复该邮件可追加评论。
+- 分类：`acknowledgement / ticket-created`，不是数据许可答复，不代表任何 fetch、temporary processing、retention、derivation、public redistribution 或 commercial use 获批。
+- 下一步：等待工单人工答复；如需补充信息，应在原线程中回复以保留工单关联。
+
+### 其他五家
+- 截至本次复核，Gmail 收件箱中没有找到 AFRINIC、APNIC、ARIN、LACNIC 或 Potaroo 维护者对本轮询证的答复/自动回执。
+- 该结论仅表示本次查询条件下未检索到邮件，不代表收件服务器已确认投递或机构拒绝。
+
+## 6. 当前统一状态
+- 6 封询证邮件已发送；RIPE NCC 产生 1 个支持工单自动回执。
+- 实质许可答复：0。
+- 所有 6 个 source 继续 `review` / `metadata-only`。
