@@ -388,3 +388,13 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 根因：测试固化了历史待采集状态，没有随着真实数据校验完成同步更新。不是校验器或新 SHA-256 错误。
 - 修复：更新 `tests/test_dbip_manifest.py`，断言状态为 `verified`、SHA-256 为 64 位小写十六进制，并断言 gzip 下载文件大小为 4,166,653 bytes；继续保留 public distribution=false 的原有断言。
 - 测试修复提交：`bdc0916caea937d7d398d86120b662a4bb597596`。该提交触发的 CI 待实际运行确认。
+
+
+### China Operator IP 数据条款首轮审查补充
+- 通过官方资料确认 RIPE RIS 使用商业场景的专门条件：面向第三方提供付费服务/产品/报告或商业衍生品时，需要 RIPE NCC 标识、RIS 链接和指定说明，且许可可撤销；同时明确 RIPE Database Terms 与 RIS MRT 是不同数据服务，不能混用条款。
+- RouteViews 官方材料要求产品/服务使用者注明来源；本轮未找到可据以批准所有再分发场景的完整通用数据许可证。
+- APNIC RIR Statistics Exchange Format 说明 delegated statistics 是每日更新的分配/指派状态快照及统一交换格式；格式标准不等于数据再分发许可。AFRINIC 官方说明 extended statistics 每日发布，delegated statistics 仅列 allocated/assigned。
+- Potaroo autnums 页面已定位，但本轮未找到明确许可证/再分发条款。
+- 新增上述条款定位、适用边界和未决问题至 `docs/CHINA_OPERATOR_IP_GENERATION_AUDIT.md`，没有擅自把任何 review 状态改为 approved。
+- 官方证据链接已写入审计文档：RIPE RIS commercial use / RIPE Database Terms / RouteViews archive/API / APNIC RIR statistics format / AFRINIC IP resources management / ARIN extended delegation statistics / Potaroo CIDR Report。
+- 文档更新提交：`dfae556d3187b823bb44888a07fea6a7aae5b205`。
