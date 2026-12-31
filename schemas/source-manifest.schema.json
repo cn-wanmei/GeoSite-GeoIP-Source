@@ -1,0 +1,343 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/cn-wanmei/GeoSite-GeoIP-Source/main/schemas/source-manifest.schema.json",
+  "title": "GeoSite-GeoIP Source Manifest",
+  "description": "A provenance-preserving manifest entry for an upstream dataset, immutable source snapshot, file artifact, and license obligations.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "source_id",
+    "dataset_kind",
+    "upstream",
+    "snapshot",
+    "artifact",
+    "license_review",
+    "collection_policy"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "source_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._-]+$"
+    },
+    "dataset_kind": {
+      "enum": [
+        "geosite",
+        "geoip",
+        "asn",
+        "ip-prefix",
+        "metadata",
+        "generator-config",
+        "generated-artifact",
+        "implementation-reference"
+      ]
+    },
+    "service_or_category": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "upstream": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "repository",
+        "web_url",
+        "ref_type",
+        "ref_name",
+        "commit_sha",
+        "source_path"
+      ],
+      "properties": {
+        "repository": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$"
+        },
+        "web_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "web_file_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri"
+        },
+        "ref_type": {
+          "enum": [
+            "branch",
+            "tag",
+            "commit",
+            "release"
+          ]
+        },
+        "ref_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "commit_sha": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "source_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "upstream_default_branch": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "content_format": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "upstream_license_file": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "snapshot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "immutable",
+        "captured_at",
+        "tree_or_blob_sha"
+      ],
+      "properties": {
+        "immutable": {
+          "type": "boolean"
+        },
+        "captured_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "tree_or_blob_sha": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "etag": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "last_modified": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "artifact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "artifact_type",
+        "sha256_status"
+      ],
+      "properties": {
+        "artifact_type": {
+          "enum": [
+            "raw-source-file",
+            "upstream-generated-file",
+            "source-metadata-only",
+            "generator-config",
+            "reference-only"
+          ]
+        },
+        "file_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sha256": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "sha256_status": {
+          "enum": [
+            "not-yet-collected",
+            "verified",
+            "not-applicable",
+            "prohibited-to-retain"
+          ]
+        },
+        "size_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "content_retention": {
+          "enum": [
+            "retain-immutable",
+            "metadata-only",
+            "temporary-processing-only",
+            "reference-only"
+          ]
+        }
+      }
+    },
+    "provenance": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "source_id",
+          "relationship"
+        ],
+        "properties": {
+          "source_id": {
+            "type": "string"
+          },
+          "relationship": {
+            "enum": [
+              "derived-from",
+              "merged-from",
+              "generated-from",
+              "mirrors",
+              "references",
+              "transforms"
+            ]
+          },
+          "source_commit_sha": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^[0-9a-f]{40}$"
+          },
+          "source_path": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "license_review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "declared_license",
+        "evidence_urls",
+        "obligations",
+        "review_notes"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "approved",
+            "approved-with-obligations",
+            "restricted",
+            "review",
+            "blocked"
+          ]
+        },
+        "declared_license": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "license_scope": {
+          "enum": [
+            "repository",
+            "dataset",
+            "file",
+            "upstream-terms",
+            "unknown"
+          ]
+        },
+        "evidence_urls": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "obligations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "review_notes": {
+          "type": "string"
+        },
+        "reviewed_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        }
+      }
+    },
+    "collection_policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "fetch_allowed",
+        "retain_allowed",
+        "public_distribution_allowed",
+        "policy_notes"
+      ],
+      "properties": {
+        "fetch_allowed": {
+          "type": "boolean"
+        },
+        "retain_allowed": {
+          "type": "boolean"
+        },
+        "public_distribution_allowed": {
+          "type": "boolean"
+        },
+        "retention_days": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "required_attribution": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "policy_notes": {
+          "type": "string"
+        }
+      }
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}
