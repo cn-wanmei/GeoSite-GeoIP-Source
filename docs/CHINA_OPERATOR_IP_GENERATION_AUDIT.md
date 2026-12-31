@@ -114,3 +114,59 @@ Workflow 触发条件包括：
 3. 核验 Potaroo autnums 数据的许可/使用条件。
 4. 设计可复现的输入快照 Manifest，记录动态输入 URL、captured_at、响应头、SHA-256、字节数及生成器 commit。
 5. 继续为每个 China Operator 输出文件建立独立 source_id 和 file-level Manifest；许可未放行前不下载内容。
+
+
+## 9. 外部数据使用条款首轮审查（2026-12-31）
+
+本节区分“数据可公开访问”“数据格式公开”和“允许再分发/制作衍生数据库”三个不同概念。公开下载不自动等于开放许可证。
+
+### 9.1 RIPE RIS（对应 rrc00、rrc21、rrc12）
+
+- 上游说明 RIS 通过全球 Remote Route Collectors 收集 BGP 路由数据，并公开 RIS MRT 文件归档。
+- RIPE NCC 对商业使用另有明确条件：若基于 RIS 数据向第三方提供付费服务、产品、报告或其他衍生物，或将 RIS 数据与其他来源组合包装为商业产品，需遵守其商业使用条件，包括 RIPE NCC 标识、指向 RIPE RIS 的链接及指定说明文字；许可可撤销。
+- RIPE Database Terms 另对 RIPE Database 数据的重新打包、下载、编译、再分发和再利用设有限制。该条款针对 RIPE Database 数据，不应未经分析就直接套用到 RIS MRT 数据；两者必须分开建模。
+- 当前结论：RIPE RIS 原始 MRT 对本项目的免费公开分发授权边界仍需核对适用的服务条款及具体使用场景。未完成前保持 review。
+
+官方证据：
+- https://www.ripe.net/analyse/internet-measurements/routing-information-service-ris/
+- https://www.ripe.net/analyse/internet-measurements/routing-information-service-ris/commercial-use/
+- https://www.ripe.net/manage-ips-and-asns/db/support/documentation/terms/
+
+### 9.2 RouteViews（对应 route-views6）
+
+- RouteViews 提供公开 BGP RIB/UPDATE archive；官方材料对将 RouteViews 数据用于产品或服务的使用者提出来源致谢要求。
+- 本轮未找到足以确认所有非商业/商业再分发场景的完整通用数据许可证文本。来源致谢要求不能替代再分发授权判断。
+- 当前结论：记录 RouteViews 为独立 BGP 输入源，保存 collector、实际 RIB URL、时间和摘要；公开衍生数据前需进一步确认许可范围。保持 review。
+
+官方证据：
+- https://archive.routeviews.org/
+- https://api.routeviews.org/
+- https://assets.routeviews.org/presos/RV-AfPIF2025.pdf
+
+### 9.3 五个 RIR delegated statistics
+
+- APNIC 发布的 RIR Statistics Exchange Format 规定统计文件按日生成，描述当前分配/指派状态快照，并规定文件命名、字段、校验和与交换方式；该规范本身是数据格式/交换规范，不等同于对下游再分发权利的完整授权。
+- AFRINIC 官方说明 extended statistics 每日发布，覆盖其管理的资源状态；delegated statistics 仅显示 allocated/assigned 资源。
+- 本轮未取得五个 RIR 对应数据文件的统一开放数据许可证证据，不能把 APNIC 格式规范推断为五个 RIR 的统一许可。
+- 当前结论：五个 RIR 分别登记为独立输入，逐个保留官方来源、更新时间、文件头 serial/date、MD5/签名、内容 SHA-256 和实际采集时间；许可状态继续 review。
+
+官方证据：
+- https://www.apnic.net/about-apnic/corporate-documents/documents/resource-guidelines/rir-statistics-exchange-format/
+- https://www.afrinic.net/ip-resources-management
+- https://www.arin.net/reference/research/statistics/nro_stats/
+
+### 9.4 Potaroo autnums
+
+- 上游生成脚本下载 `https://bgp.potaroo.net/cidr/autnums.html`，提取 ASN 名称和国家代码。
+- 本轮定位到 CIDR Report 页面，但未找到明确的数据许可证或再分发条款。不能将网页可访问或 ASN 信息公开视为自动开放授权。
+- 当前结论：Potaroo ASN 名称/国家表单独登记为 review；优先寻找其原始权威来源或获得可明确再利用的替代 ASN metadata 源。
+
+官方入口：
+- https://bgp.potaroo.net/cidr/
+
+### 9.5 许可证门禁决定
+
+- 本轮仅完成条款定位与风险分类，不代表任何输入已获项目再分发批准。
+- 上游仓库 MIT 仅作为代码许可证证据；不覆盖上述外部数据。
+- 对每个输出文件执行依赖闭包检查：若其生成依赖任何 review/restricted 输入，则不得进入 public distribution。
+- 在许可证状态有证据地变更前，China Operator IP 的三个现有 file-level Manifest 继续保持 review，所有自动 fetch/retain/public distribution 继续关闭。
