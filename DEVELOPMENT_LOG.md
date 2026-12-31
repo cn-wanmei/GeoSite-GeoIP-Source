@@ -1730,3 +1730,10 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 此项只批准 MetaCubeX 仓库自身配置文件。配置引用的外部输入仍各自按上游许可判断；`meta-rules-dat` release 编译产物仍 review，不允许用该配置许可证替代第三方输入许可。
 - 首次 CI Run 52968501723 失败：新配置文件 manifests 和 catalog 使用了 39 字符缩写 commit SHA，schema 要求完整 40 字符 SHA。已核对上游完整 commit 为 `1c2632157e3aa3e80c66d0ac74a9bc620a61e18d`。
 - 修复时发现对 catalog 全文执行前缀替换，把既有 MetaCubeX config entry 的正确 SHA 误追加了一个 `d`，形成 41 字符；随后逐项将 config 与 config-files 两个 source entry 的 commit_sha 和 evidence URLs 规范为同一个完整 40 字符 SHA。修复提交 `eadcbe3bffe8815f82a325cae1163ab56b3aeb34`；等待最终 CI。
+
+
+### MetaCubeX GPL 配置归档最终验收
+- Run 52968627510 / Job 163998845848 completed/success：113/113 tests；source catalog 38 entries；GeoSite dry-run 5,646 metadata entries；GeoIP dry-run 33 entries；artifact 18331251832（360,892 bytes）。
+- MetaCubeX 配置文件三份 manifest 全部通过 schema；完整 GPL-3.0 LICENSE、固定 commit、SHA256、Git blob SHA、大小和 attribution 均已校验。
+- 当前 GeoSite 原始归档总量 5,646 文件、7,243,170 bytes：v2fly 1,572；sing stable/unstable 4,064；dnsmasq/GFWList/WindowsSpyBlocker 7；MetaCubeX 自有配置/补丁 3。
+- MetaCubeX release 编译产物仍为 review；xishang0128/rules 无许可声明、XIU2 TrackerListCollection 含未逐项审查的外部输入，仍不采集。
