@@ -262,6 +262,86 @@
       "collection_mode": "metadata-only"
     },
     {
+      "source_id": "geoip.ipverse.as-ip-blocks",
+      "dataset_kind": "ip-prefix",
+      "repository": "ipverse/as-ip-blocks",
+      "ref": "master",
+      "commit_sha": "5e04faf85910a460da324ac2fae514f890fc7d22",
+      "path": "as/ (per-ASN JSON and IPv4/IPv6 aggregated TXT)",
+      "license": "CC0-1.0 Universal (dataset-level declaration)",
+      "license_status": "approved",
+      "license_scope": "dataset",
+      "collection_mode": "cc0-dataset-snapshot",
+      "reason": "Upstream publishes this compiled dataset under CC0 1.0 Universal. Approval is limited to the ipverse dataset product at the pinned commit, not its underlying raw RIR/BGP/WHOIS/geofeed inputs. Aggregated BGP-announced prefixes for ASNs active within 90 days; not a complete allocation registry or ownership proof.",
+      "evidence_urls": [
+        "https://github.com/ipverse/as-ip-blocks/blob/5e04faf85910a460da324ac2fae514f890fc7d22/README.md",
+        "https://github.com/ipverse/as-ip-blocks/blob/5e04faf85910a460da324ac2fae514f890fc7d22/LICENSE"
+      ],
+      "tree_sha": "2203da170367cd3ed7aace2b1dab2baea54db006",
+      "readme_blob_sha": "1e81501f1d7b8f43030d4eb17e3685ada0ba0cbe",
+      "license_blob_sha": "0e259d42c996742e9e3cba14c677129b2c1b6311"
+    },
+    {
+      "source_id": "geoip.ipverse.as-metadata",
+      "dataset_kind": "metadata",
+      "repository": "ipverse/as-metadata",
+      "ref": "master",
+      "commit_sha": "88e788704a02e73521e64e092fc576ba3fd24787",
+      "path": "as.json; as.csv",
+      "license": "CC0-1.0 Universal (dataset-level declaration)",
+      "license_status": "approved",
+      "license_scope": "dataset",
+      "collection_mode": "cc0-dataset-snapshot",
+      "reason": "Upstream publishes this compiled dataset under CC0 1.0 Universal. Approval is limited to the ipverse dataset product at the pinned commit, not its underlying raw RIR/BGP/WHOIS/geofeed inputs. ASN organization metadata; countryCode is RIR registration country, not IP geolocation; topology metrics may be derived/heuristic.",
+      "evidence_urls": [
+        "https://github.com/ipverse/as-metadata/blob/88e788704a02e73521e64e092fc576ba3fd24787/README.md",
+        "https://github.com/ipverse/as-metadata/blob/88e788704a02e73521e64e092fc576ba3fd24787/LICENSE"
+      ],
+      "tree_sha": "8bdb49255c9e9f46d4589014c0efe99f4c07dd67",
+      "readme_blob_sha": "9c9c866c75f0e51fb440e5d8274b3c000b6f5783",
+      "license_blob_sha": "0e259d42c996742e9e3cba14c677129b2c1b6311"
+    },
+    {
+      "source_id": "geoip.ipverse.country-ip-blocks",
+      "dataset_kind": "ip-prefix",
+      "repository": "ipverse/country-ip-blocks",
+      "ref": "master",
+      "commit_sha": "69be18f77c1e71c7875682ed4cd3702bb324109a",
+      "path": "country/ (per-country JSON and IPv4/IPv6 aggregated TXT)",
+      "license": "CC0-1.0 Universal (dataset-level declaration)",
+      "license_status": "approved",
+      "license_scope": "dataset",
+      "collection_mode": "cc0-dataset-snapshot",
+      "reason": "Upstream publishes this compiled dataset under CC0 1.0 Universal. Approval is limited to the ipverse dataset product at the pinned commit, not its underlying raw RIR/BGP/WHOIS/geofeed inputs. RIR delegation country codes; administrative registration semantics only, not actual traffic geolocation.",
+      "evidence_urls": [
+        "https://github.com/ipverse/country-ip-blocks/blob/69be18f77c1e71c7875682ed4cd3702bb324109a/README.md",
+        "https://github.com/ipverse/country-ip-blocks/blob/69be18f77c1e71c7875682ed4cd3702bb324109a/LICENSE"
+      ],
+      "tree_sha": "fb2e43c4e761297c9f437128281e774060c5e55f",
+      "readme_blob_sha": "2380abded22eeb69b46147ffc4cff1d25538b411",
+      "license_blob_sha": "0e259d42c996742e9e3cba14c677129b2c1b6311"
+    },
+    {
+      "source_id": "geoip.ipverse.geo-ip-blocks",
+      "dataset_kind": "ip-prefix",
+      "repository": "ipverse/geo-ip-blocks",
+      "ref": "master",
+      "commit_sha": "3111af18fd633592809f0610378d726c6c9f7bc1",
+      "path": "country/ (per-country JSON and IPv4/IPv6 aggregated TXT)",
+      "license": "CC0-1.0 Universal (dataset-level declaration)",
+      "license_status": "approved",
+      "license_scope": "dataset",
+      "collection_mode": "cc0-dataset-snapshot",
+      "reason": "Upstream publishes this compiled dataset under CC0 1.0 Universal. Approval is limited to the ipverse dataset product at the pinned commit, not its underlying raw RIR/BGP/WHOIS/geofeed inputs. Network-registration country codes including sub-allocation/reassignment; not actual traffic geolocation.",
+      "evidence_urls": [
+        "https://github.com/ipverse/geo-ip-blocks/blob/3111af18fd633592809f0610378d726c6c9f7bc1/README.md",
+        "https://github.com/ipverse/geo-ip-blocks/blob/3111af18fd633592809f0610378d726c6c9f7bc1/LICENSE"
+      ],
+      "tree_sha": "df45ca9d82425fd28d10986e5eba9921086e220e",
+      "readme_blob_sha": "c4e96e0ffbd2dcda3bab78b7b1b023294922995d",
+      "license_blob_sha": "0e259d42c996742e9e3cba14c677129b2c1b6311"
+    },
+    {
       "source_id": "geoip.loyalsoldier.geoip",
       "dataset_kind": "geoip",
       "repository": "Loyalsoldier/geoip",
