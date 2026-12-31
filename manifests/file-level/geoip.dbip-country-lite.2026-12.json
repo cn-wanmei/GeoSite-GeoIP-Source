@@ -17,7 +17,7 @@
   },
   "snapshot": {
     "immutable": true,
-    "captured_at": "2026-12-31T09:15:00Z",
+    "captured_at": "2026-12-31T09:29:22Z",
     "tree_or_blob_sha": null,
     "etag": null,
     "last_modified": null
@@ -33,7 +33,11 @@
     },
     "content_retention": "retain-immutable",
     "checksums_scope": "decompressed-payload",
-    "size_bytes": 4166653
+    "size_bytes": 4166653,
+    "decompressed_payload": {
+      "sha256": "83d74f5ddede7aa8a842e4025318f5428e06db969593a9210b92c80b17c09c1d",
+      "size_bytes": 8412283
+    }
   },
   "provenance": [],
   "license_review": {
@@ -48,7 +52,7 @@
       "在分发或使用数据时明确署名 DB-IP.com，并保留许可证及来源链接。",
       "Web 应用在展示或使用数据库结果的页面提供指向 https://db-ip.com 的链接。"
     ],
-    "review_notes": "DB-IP 官方 Country Lite 页面确认 2026-12 月度发行、CC BY 4.0、MMDB 格式及官方 MD5/SHA1。官方页面列示的 8.0 MB 与 MD5/SHA1 对应解压后的 MMDB payload，而官方下载 URL 返回 gzip 压缩传输文件；因此 checksums_scope=decompressed-payload。项目 SHA-256 尚待在同一次受控运行中分别计算 gzip 下载文件与解压 MMDB payload；付费 DB-IP 产品不在此记录范围。 2026-12-31 受控验证成功：GitHub Actions Run 52939845840（https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52939845840）；官方 MD5/SHA1 均与解压 payload 匹配。下载 gzip SHA-256=377db6bea7629904eace4bfc84291d1bf9008bc05c71a1b24af2ffa37b10c521，gzip bytes=4166653；解压 MMDB SHA-256=83d74f5ddede7aa8a842e4025318f5428e06db969593a9210b92c80b17c09c1d，MMDB bytes=8412283。该运行仅生成文本校验证据并清理二进制，不构成公开分发许可。",
+    "review_notes": "DB-IP 官方 Country Lite 页面确认 2026-12 月度发行、CC BY 4.0、MMDB 格式及官方 MD5/SHA1。官方 MD5/SHA1 对应解压后的 MMDB payload，因此 checksums_scope=decompressed-payload。2026-12-31 受控验证成功：GitHub Actions Run 52939845840（https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52939845840）；解压 payload 的 MD5=7e1ded689363cdb717d68a6fa678accb、SHA1=4b021e5c70e810a04ef3eee0eafe85b4b232dd9c 均与官方值匹配。下载 gzip SHA-256=377db6bea7629904eace4bfc84291d1bf9008bc05c71a1b24af2ffa37b10c521，大小=4166653 bytes；解压 MMDB SHA-256=83d74f5ddede7aa8a842e4025318f5428e06db969593a9210b92c80b17c09c1d，大小=8412283 bytes。二进制仅在 runner 临时目录验证后删除，未持久化；公开分发仍关闭，等待 DB-IP 署名义务接入全部输出渠道。",
     "reviewed_at": "2026-12-31"
   },
   "collection_policy": {
