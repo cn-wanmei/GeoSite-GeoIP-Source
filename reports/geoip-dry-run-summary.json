@@ -61,7 +61,7 @@
     "Git blob SHA is not downloaded-content SHA-256.",
     "Repository license does not automatically cover every third-party input.",
     "No GeoIP raw data files were downloaded or retained.",
-    "DB-IP Lite requires monthly release pinning, actual content SHA-256 and attribution before controlled collection.",
-    "MaxMind GeoLite2 remains restricted; vendor feeds remain review."
+    "MaxMind GeoLite2 remains restricted; vendor feeds remain review.",
+    "DB-IP Country Lite 2026-12 is separately registered as an official CC BY 4.0 release; controlled fetch/retention are permitted with attribution, SHA-256 remains pending, and public distribution remains disabled until attribution is wired into every output."
   ]
 }
