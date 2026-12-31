@@ -330,9 +330,9 @@
       "path": "country/ (per-country JSON and IPv4/IPv6 aggregated TXT)",
       "license": "CC0-1.0 Universal (dataset-level declaration)",
       "license_status": "approved",
-      "license_scope": "dataset",
+      "license_scope": "repository",
       "collection_mode": "cc0-dataset-snapshot",
-      "reason": "Upstream publishes this compiled dataset under CC0 1.0 Universal. Approval is limited to the ipverse dataset product at the pinned commit, not its underlying raw RIR/BGP/WHOIS/geofeed inputs. Network-registration country codes including sub-allocation/reassignment; not actual traffic geolocation.",
+      "reason": "GitHub repository metadata identifies CC0-1.0 and the pinned root LICENSE contains CC0 1.0 Universal. Unlike the other three ipverse datasets, the README does not repeat an explicit license statement; therefore the scope is recorded as repository-level rather than dataset-level. Approval is limited to the compiled files in this repository at the pinned commit, not raw underlying WHOIS/geofeed inputs. This dataset reflects network-registration country codes and sub-allocations, not actual traffic geolocation.",
       "evidence_urls": [
         "https://github.com/ipverse/geo-ip-blocks/blob/3111af18fd633592809f0610378d726c6c9f7bc1/README.md",
         "https://github.com/ipverse/geo-ip-blocks/blob/3111af18fd633592809f0610378d726c6c9f7bc1/LICENSE"
