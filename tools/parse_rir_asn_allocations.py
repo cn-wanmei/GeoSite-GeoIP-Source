@@ -69,7 +69,7 @@ def parse_rir_asn_allocations(lines: Iterable[str], expected_registry: str) -> d
         start, count = int(start_text), int(count_text)
         if start < 0 or count < 1 or start > MAX_ASN or start + count - 1 > MAX_ASN:
             raise ValueError(f"line {line_number}: ASN range is outside the valid 32-bit public range")
-        if date != "00000000":
+        if date not in {"", "00000000"}:
             parse_date(date, f"line {line_number} date")
         if not status:
             raise ValueError(f"line {line_number}: status must be non-empty")
@@ -79,7 +79,7 @@ def parse_rir_asn_allocations(lines: Iterable[str], expected_registry: str) -> d
             "asn_start": start,
             "asn_end": start + count - 1,
             "asn_count": count,
-            "date": date,
+            "date": date or None,
             "status": status,
         })
 
