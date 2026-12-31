@@ -1,0 +1,42 @@
+# RIR delegated ASN 分配与国家归属关联模型
+
+## 目标
+
+把 Potaroo 提供的 ASN 名称/组织描述，与 RIR delegated-extended 文件中的 ASN 分配范围建立独立关联。国家/地区字段只取自 RIR 明确的 ASN 分配记录，不从 Potaroo 描述尾缀推断。
+
+## RIR delegated-extended ASN 记录
+
+标准记录采用 pipe 分隔字段：
+`registry|cc|type|start|value|date|status`。
+
+当 `type=asn` 时：
+- `start` 是 ASN 范围起点；
+- `value` 是范围内 ASN 数量，不是结束 ASN；
+- 结束值按 `start + value - 1` 计算；
+- `cc` 是该 RIR delegated 记录明确提供的国家/地区代码；
+- `status` 必须保留，不能把 reserved/available 当作已分配归属。
+
+## 本仓库实现
+
+新增 `tools/parse_rir_asn_allocations.py`：
+- 复用本地 RIR header parser 校验版本、registry、serial、日期和 UTCoffset。
+- 只解析 type=asn 的行；其他资源类型计数后忽略。
+- 校验 registry 一致、country code 两字母大写、ASN 起点/数量/结束值在 32-bit public ASN 范围内、日期格式和状态字段。
+- 不展开 ASN range，保存起点/结束点/数量，避免不必要的巨大列表。
+- `match_asn_to_rir_allocations` 仅将 allocated/assigned 状态用于国家关联；reserved/available 不作为国家归属。
+- 多个 RIR 数据集对同一 ASN 指向不同国家时，返回 conflict，不擅自选边。
+- 无匹配返回 not-found；单一国家返回 matched。
+- 结果始终保留 registry、country_code、status、allocation range、date 等 provenance。
+
+## 测试与边界
+
+- Fixture `tests/fixtures/rir_asn_allocations_sample.txt` 为合成测试数据，不是任何 RIR 的真实快照。
+- 本轮不下载真实 delegated 文件，不创建生产映射，不改变 source catalog 的 review / metadata-only 状态。
+- Potaroo 描述中出现的 US/GB/EU 等后缀不会覆盖 RIR 国家字段；如两者不一致，后续质量报告应并列展示来源与冲突，不做静默修正。
+
+## 后续
+
+1. 增加对五大 RIR 各自真实文件样本的兼容性验证（只在合法授权范围内使用）。
+2. 为不同 RIR 的 ASN allocation 建立 file-level provenance Manifest。
+3. 建立 Potaroo ASN 名称与 RIR ASN 范围的 join report，保留 matched/conflict/not-found。
+4. 继续许可证审查，未批准前保持 metadata-only。
