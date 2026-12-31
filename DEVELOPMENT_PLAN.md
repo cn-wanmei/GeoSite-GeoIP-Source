@@ -62,3 +62,5 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 - [ ] 获取 Potaroo 维护者及五个 RIR 对批量复制、历史保留、衍生数据库、公开镜像/再分发的明确条款或书面答复。
 - [ ] 按来源分别更新许可证结论；不得用 RIR format standard 或公开下载可用性代替再分发许可。
 - [ ] 许可证证据批准前，禁止将这些来源的原始数据和逐 ASN 关联明细进入公开 Database / Rules。
+
+- [x] 六个 source catalog 许可说明更新通过 CI：Run `52955444407` success，92/92 tests、GeoSite 5,636 / GeoIP 33 metadata dry-run 成功；六项仍为 review / metadata-only。
