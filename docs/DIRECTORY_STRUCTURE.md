@@ -69,3 +69,9 @@ docs/
 - sources/geosite/v2fly/domain-list-community/data/：v2fly MIT 固定版本 1,572 个原始规则文件；同目录附 LICENSE、README、UPSTREAM_MANIFEST.json、UPSTREAM_NOTICE.md。
 - sources/geosite/sagernet/sing-geosite/rule-set/：sing-geosite stable 2,032 个 SRS；附 GPL-3.0-or-later LICENSE、manifest 与 notice。
 - sources/geosite/sagernet/sing-geosite/rule-set-unstable/：sing-geosite unstable 2,032 个 SRS；与 stable 独立保存，附同样的许可证和 provenance 文件。
+
+
+## GeoSite 第三批外部来源目录
+- sources/geosite/felixonmars/dnsmasq-china-list/：WTFPL v2，3 个 dnsmasq 配置原始文件，附 LICENSE、manifest、notice。
+- sources/geosite/gfwlist/gfwlist/：LGPL-2.1，原始 gfwlist.txt，附 COPYING.txt、manifest、notice。
+- sources/geosite/crazy-max/WindowsSpyBlocker/：MIT，3 个 hosts 原始文件，附 LICENSE、manifest、notice。
