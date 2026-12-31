@@ -114,5 +114,15 @@ class ManifestValidationTests(unittest.TestCase):
         errors = validate_catalog(catalog)
         self.assertTrue(any("dependency cycle" in item for item in errors))
 
+    def test_catalog_rejects_less_restrictive_parent_than_dependency(self):
+        catalog = {
+            "sources": [
+                {"source_id": "parent", "license_status": "approved", "collection_mode": "public", "dependency_source_ids": ["input"]},
+                {"source_id": "input", "license_status": "review", "collection_mode": "metadata-only"},
+            ]
+        }
+        errors = validate_catalog(catalog)
+        self.assertTrue(any("less restrictive than dependency" in item for item in errors))
+
 if __name__ == "__main__":
     unittest.main()
