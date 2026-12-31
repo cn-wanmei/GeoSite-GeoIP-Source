@@ -15,7 +15,6 @@ UPSTREAMS = {
  "metacubex": {"repository":"MetaCubeX/meta-rules-dat","commit":"1c2632157e3aa3e80c66d0ac74a9bc620a61e18d","branch":"master"},
 }
 YAML_FILES=("configs/geosite.yaml","configs/geosite-lite.yaml")
-YAML_KEY_RE=re.compile(r"^ {2}(?! )([A-Za-z0-9_!.-]+):(?:\s|$)",re.MULTILINE)
 
 def request(url, raw=False):
  headers={"User-Agent":"GeoSite-GeoIP-Source"}
@@ -49,7 +48,15 @@ def sing_rule_sets(tree):
  return {"filenames":names,"base_labels":{x.split("@",1)[0] for x in names},"attribute_variants":variants,"attribute_counts":dict(sorted(attrs.items()))}
 
 def metacubex_keys(content):
- return sorted(set(YAML_KEY_RE.findall(content)))
+ keys=[]; in_rules=False
+ for line in content.splitlines():
+  if line and not line.startswith(" "):
+   in_rules=(line.strip()=="rules:")
+   continue
+  if in_rules:
+   match=re.match(r"^  ([A-Za-z0-9_!.-]+):(?:\\s|$)",line)
+   if match: keys.append(match.group(1))
+ return sorted(set(keys))
 
 def compare_sets(left,right):
  return {"common_count":len(left&right),"left_only":sorted(left-right),"right_only":sorted(right-left)}
