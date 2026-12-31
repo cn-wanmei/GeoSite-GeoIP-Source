@@ -203,3 +203,6 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 - [x] 独立登记 `geosite.metacubex.meta-rules-dat-config-files`，与外部输入依赖审核记录分离。
 - [x] 归档 geosite.yaml、geosite-lite.yaml、cn-remove.txt 三个配置/补丁文件及完整 GPL-3.0 LICENSE、provenance、鸣谢。
 - [x] 修正完整 commit SHA（40 字符）及 catalog evidence URLs；等待 CI 最终验收。
+
+- [x] MetaCubeX GPL-3.0 generator-config 三文件独立归档；Run 52968627510 / Job 163998845848 success，113/113 tests，catalog 38 entries，GeoSite dry-run 5,646 / GeoIP 33。
+- [x] GeoSite 当前固定版本原始归档合计 5,646 文件，7,243,170 bytes。
