@@ -1,0 +1,106 @@
+# CI 历史失败审计报告
+
+审计日期：2026-12-31  
+审计范围：GitHub Actions API 返回的本仓库全部 218 次 workflow runs（分页 1–3）；同时复核 Database、Rules 两个关联仓库的全部当前 workflow runs。  
+审计原则：历史失败记录保持原样；只以修复提交后的新运行判断是否闭环，不重写历史结论。
+
+## 一、Source 全量统计
+
+| Workflow | 总运行 | 成功 | 失败 | 当前最新运行 |
+|---|---:|---:|---:|---|
+| Validate source manifests | 159 | 118 | 41 | Run 52968627510，success |
+| Live Potaroo and five-RIR ASN validation | 51 | 7 | 44 | Run 52964488352，success |
+| Controlled DB-IP Country Lite verification | 5 | 3 | 2 | Run 52964488289，success |
+| Collect sing-geosite licensed branches | 1 | 1 | 0 | success |
+| Collect licensed GeoSite upstreams | 2 | 2 | 0 | success |
+| **合计** | **218** | **131** | **87** | **各工作流最新运行均成功** |
+
+失败数按 workflow run 的 conclusion 统计，不把同一根因的连续提交/重试折算成一个事件。历史失败保留是正常的 GitHub 审计记录，不代表当前 main 仍然失败。
+
+## 二、失败类别与修复闭环
+
+### A. Source manifest 校验：41 次历史失败
+
+主要根因类别：
+1. Source manifest / file-level manifest 与 JSON Schema 不一致，包括不支持的 dataset_kind、枚举值、完整 commit SHA 长度及字段约束。
+2. 新来源接入时 catalog、file-level manifests、builder TARGETS 和测试未在同一提交序列同步，触发 KeyError、缺少 dry-run 目标或来源路径无法解析。
+3. Git blob SHA 回归测试误用非 NUL 分隔符；WindowsSpyBlocker 文件 SHA256 初始登记值不准确。
+4. attribution 测试要求上游项目 URL，但部分 required_attribution 只写项目名；MetaCubeX commit SHA 曾出现 39/41 字符错误。
+5. 外部输入加入后，精确路径目标、来源级与文件级 manifest 必须同步维护。
+
+修复证据（代表性失败及后续闭环）：
+- Run 52966588270：dataset_kind 不符合 schema；改为允许值并由后续 CI 验证。
+- Run 52966936953：Git blob SHA 测试 NUL 分隔符错误；修正测试实现。
+- Run 52967037941、52967144825、52967584189：WindowsSpyBlocker SHA256 不一致；用 CI 对仓库真实文件执行 hashlib 重算，并同步修正 file-level 与 source-level manifest。
+- Run 52967463895：required_attribution 缺少上游项目链接；补齐项目 URL。
+- Run 52967901085、52967907328、52967911813、52967997062：外部 GeoSite 来源的 TARGETS / exact_paths 注册与测试不同步；补齐三个来源的精确路径目标，Run 52967997062 成功。
+- Run 52968318179、52968387523、52968501723：MetaCubeX 配置文件 commit SHA 长度错误；逐项规范 catalog 与 manifests 为同一个完整 40 位 SHA，避免全局替换造成 41 位错误。
+
+最终验收：
+- Run 52968627510 / Job 163998845848：completed / success。
+- 113/113 tests passed。
+- catalog 38 entries。
+- GeoSite dry-run 5,646 metadata entries；GeoIP dry-run 33 metadata entries。
+- Artifact 18331251832，360,892 bytes。
+- 对应 CI 日志未见 ERROR、Traceback 或测试失败。
+
+### B. Potaroo + 五大 RIR ASN live validation：44 次历史失败
+
+主要根因类别：
+1. 真实 RIR 文件与早期假设不同：空 country code、空日期、空 header 日期、未知日期哨兵 00000000、format version 2.3、AFRINIC UTC offset 表达。
+2. AFRINIC 官方端点 TLS 握手超时，需要按策略回退到 APNIC mirror，并准确记录 canonical URL、实际 URL 和 fallback attempt provenance。
+3. Potaroo HTML 页面记录边界、重复 ASN anchor/文本、组织描述中嵌入 ASN token 等解析边界问题。
+4. ASN 关联逻辑需要识别 assigned-anycast，并且不能把未知国家代码错误推断成冲突或地理归属。
+
+修复原则：
+- 对真实数据差异进行显式兼容，不伪造国家代码、不补写未知日期。
+- 保留 null / unknown 语义；只有非 null 的登记国家代码参与冲突比较。
+- Potaroo 按 HTML 行/记录边界解析，只从记录起始位置提取 ASN；相同记录去重，真正冲突重复仍拒绝。
+- 镜像回退必须保留原始请求 URL、实际使用 URL 和尝试结果。
+
+最终验收：
+- Run 52964488352 / Job 163985121808：completed / success。
+- 离线回归测试 7/7。
+- Potaroo 123,827 unique ASN；五大 RIR 118,112 ASN allocation records。
+- matched 123,813；not-found 14；country conflict 0。
+- AFRINIC、APNIC、ARIN、LACNIC、RIPE NCC 均完成解析；AFRINIC 主端点 TLS timeout 后使用 APNIC mirror，日志保留该事实。
+- 只做临时下载、解析和关联；原始 RIR 文件、逐 ASN 明细未上传或长期保留。
+- **该技术验证不代表 Potaroo 或五大 RIR 的数据再分发许可获批**；六项来源继续 review / metadata-only。
+
+### C. DB-IP Country Lite 受控校验：2 次历史失败
+
+主要根因已在既有日志中完整记录：
+- 早期将 DB-IP 官方 MD5/SHA1 用于 gzip 传输文件比较；官方摘要实际对应解压后的 MMDB payload。
+- Manifest checksum scope、Schema 字段和 sha256_status 状态曾在分步提交时出现短暂不一致。
+- Step Summary 的 shell 引号/反引号曾产生 command-not-found 诊断噪声，后续修正。
+
+最终验收：
+- Run 52964488289 / Job 163985121941：completed / success。
+- gzip 完整性校验通过；官方 MD5/SHA1 针对解压后的 MMDB payload 比较；计算并记录 gzip 与 payload 摘要。
+- Artifact 18329532016，613 bytes，为验证证据，不是数据库文件。
+- 原始数据库在 runner 临时目录使用后清理；公开分发仍关闭，CC BY 4.0 attribution obligations 仍须在所有目标渠道落实。
+
+## 三、关联仓库 CI 核验
+
+- Database：全部 1 次运行成功。Run 52958429164 / Job 163965054983，10/10 tests；internal 与 public 合成 fixture 校验通过。没有发现失败 run。
+- Rules：共 2 次运行，1 次失败、1 次成功。失败 Run 52959052498 的合成 fixture 漏登记 web/geoip-lookup-page target；生成器正确失败关闭。修复后 Run 52959293437 / Job 163967912994 success，7/7 tests，sidecar 生成成功。
+- Rules 的通过仅覆盖合成 fixture 和 attribution sidecar，不代表真实 DB-IP 署名已注入客户端产物，也不代表 Egern 适配器或 Raw 分发已实现。
+
+## 四、当前状态与剩余风险
+
+1. 截至本次审计，Source 五个 workflow 的最新运行均为 success；Database 与 Rules 的最新运行也为 success。
+2. Source 当前 main HEAD：8cf54a0913858bde1edde9fa29ca5b53752761bf。Source 最新 manifest CI 的 head SHA 为 eadcbe3bffe8815f82a325cae1163ab56b3aeb34；其后 main 的相关提交为文档更新。不得混淆 workflow head SHA 与当前 main HEAD。
+3. 仍有非阻断依赖弃用警告：actions/checkout@v4、actions/setup-python@v5、actions/upload-artifact@v4 的 Node.js 20 runtime 警告，以及 Node punycode、url.parse deprecation。它们不是本轮 87 次失败的根因，但应在后续单独升级并验证。
+4. 外部 RIR/Potaroo 数据许可仍未批准；live validation 不等于允许归档、长期留存、衍生数据库或公开分发。
+5. DB-IP Lite 的真实文件完整性验证已成功，但 attribution obligation 未贯通所有客户端/网页输出前仍不得公开分发。
+6. 所有历史失败 run 均保留，不删除、不伪装成功；后续以修复后的新 run 和当前分支状态作为验收依据。
+
+## 五、后续动作
+
+- [x] 读取 Source 全部 218 次 Actions runs 并按 workflow 统计。
+- [x] 读取关联 Database、Rules 的全部 Actions runs。
+- [x] 读取代表性失败 job logs，核对根因、修复提交和后续成功 run。
+- [x] 重新核验三个仓库 main HEAD 与各工作流最新结果。
+- [ ] 单独规划并升级 Node.js 24 兼容的 GitHub Actions 依赖，消除弃用警告。
+- [ ] 继续 Source 上游许可审查与新增来源的可复现采集自动化；未批准来源继续保持 review / metadata-only。
+- [ ] Database 真实 Source manifest ingestion 尚未实现；Rules 客户端适配器、Egern 语法测试和 Raw 分发尚未实现。
