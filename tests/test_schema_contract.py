@@ -72,6 +72,8 @@ class SourceManifestSchemaTests(unittest.TestCase):
             (ROOT / "manifests" / "file-level" / "geoip.dbip-country-lite.2026-12.json").read_text(encoding="utf-8")
         )
         self.assertEqual(manifest["artifact"]["checksums_scope"], "decompressed-payload")
+        self.assertEqual(manifest["artifact"]["decompressed_payload"]["sha256"], "83d74f5ddede7aa8a842e4025318f5428e06db969593a9210b92c80b17c09c1d")
+        self.assertEqual(manifest["artifact"]["decompressed_payload"]["size_bytes"], 8412283)
         validator = Draft202012Validator(SCHEMA, format_checker=FormatChecker())
         errors = list(validator.iter_errors(manifest))
         self.assertEqual(errors, [], [error.message for error in errors])
