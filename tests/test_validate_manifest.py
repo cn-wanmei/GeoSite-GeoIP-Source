@@ -261,7 +261,7 @@ class MetaCubeXExternalGeositeSourceTests(unittest.TestCase):
                     path = ROOT / spec["root"] / rel
                     payload = path.read_bytes()
                     git_blob = hashlib.sha1(
-                        b"blob " + str(len(payload)).encode("ascii") + b"\\0" + payload
+                        b"blob " + str(len(payload)).encode("ascii") + b"\0" + payload
                     ).hexdigest()
                     row = next(item for item in manifest["files"] if item["path"] == rel)
                     self.assertEqual(row["git_blob_sha"], git_blob)
