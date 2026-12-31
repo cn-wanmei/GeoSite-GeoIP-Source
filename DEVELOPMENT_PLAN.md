@@ -132,3 +132,10 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 - 固定 commit：a54b319844636541ebe75d7b0d35cf390cd631a6；许可证 MIT，完整 LICENSE 随数据归档。
 - 采集文件：1572 个；总字节数：835107。
 - 每个文件均记录 Git blob SHA、SHA256 和大小；manifest、README、LICENSE、来源链接及鸣谢已入库。
+
+
+## 2026-12-31：v2fly GeoSite MIT 数据直接采集
+- 上游：v2fly/domain-list-community；项目名 Domain List Community。
+- 固定 commit：a54b319844636541ebe75d7b0d35cf390cd631a6；许可证 MIT，完整 LICENSE 随数据归档。
+- 采集文件：1572 个；总字节数：835107。
+- 每个文件均记录 Git blob SHA、SHA256 和大小；manifest、README、LICENSE、来源链接及鸣谢已入库。

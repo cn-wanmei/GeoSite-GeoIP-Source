@@ -1622,3 +1622,10 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 修复提交：ded29ba86da644286bc94f799ce874bd0a32d920。该提交以原始完整 tree 为基础保留 sources/geosite/v2fly/domain-list-community 子树和本轮文档/配置变更。
 - 当前 HEAD 必须以 GitHub main 实时回读为准；后续验证需要检查原有工具、测试、schema、GeoIP 文件与 CI workflow 均仍存在。
 - 本次工作流成功证明固定版本数据已归档；后续仍需补充自动回归校验（上游 tree 文件数与 manifest 对比、逐文件 SHA256 重算、许可证文件和来源 notice 检查）。
+
+
+## 2026-12-31：v2fly GeoSite MIT 数据直接采集
+- 上游：v2fly/domain-list-community；项目名 Domain List Community。
+- 固定 commit：a54b319844636541ebe75d7b0d35cf390cd631a6；许可证 MIT，完整 LICENSE 随数据归档。
+- 采集文件：1572 个；总字节数：835107。
+- 每个文件均记录 Git blob SHA、SHA256 和大小；manifest、README、LICENSE、来源链接及鸣谢已入库。
