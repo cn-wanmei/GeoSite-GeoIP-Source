@@ -739,3 +739,31 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 最终 main HEAD 经 GitHub API 回读为 b028d7fab1fbb477efea829860c80937d5e54b8b（开发日志提交）。
 - 本轮仅验证离线响应 JSON 解析，不访问 BGPKIT API、不下载 RIB；fixture 不可作为真实上游 snapshot。M3 仅完成离线解析准备，真实 metadata discovery 仍未实施。
 - DEVELOPMENT_PLAN 与动态输入快照规范已同步更新。后续应先设计请求参数和原始响应字节证据流程，再独立处理许可证审查；在未授权前保持不发起 live query、不下载、不留存、不分发。
+
+
+## 2026-12-31：Potaroo ASN 名称数据格式审计与离线解析器
+### 上游审计与发现
+- 核验 gaoyifan/china-operator-ip 当前 master commit：0b3040f232618790058cfe2df3094768cd8d2dbe（2026-12-30）。
+- 读取上游 justfile 的 prepare_autnums：下载 https://bgp.potaroo.net/cidr/autnums.html，使用 awk -F'[<>]' '{print $3,$5}' 并过滤 ^AS，生成 asnames.txt。此逻辑证明上游消费的是 HTML 中 ASN 锚点及相邻名称文本，而非普通 CSV/空格分列文件。
+- Potaroo 页面当前可见条目同时显示 ASN、组织/名称描述及末尾地区标记；但上游脚本将 ASN 与描述作为单一名称文本处理。本项目不把描述尾部的 US/GB/EU 等字符串擅自转换成国家代码，也不把 Potaroo 名称信息当作 ASN 注册地或路由实际覆盖范围证明。
+- Potaroo 许可仍未确认，source catalog 中 geoip.china-operator-ip.asn.potaroo 保持 review / metadata-only；本轮没有下载或留存完整上游 HTML。
+### 实现内容
+- 新增 tools/parse_potaroo_asnames.py：只解析本地保存 HTML，不发起网络请求；提取可见文本并忽略 script/style/noscript；兼容锚点和纯文本记录；校验 UTF-8、ASN 1..4294967295、描述非空；相同记录去重、冲突重复直接失败；按 ASN 排序；计算原始输入 SHA256。
+- 输出 source_id、source_url、parser_version、input_sha256、parsed_record_count、country_code_source 和 asn_records（asn/asn_text/description）。country_code_source 明确为解析器不单独提供国家字段。
+- 新增 tests/fixtures/potaroo_autnums_sample.html、tests/test_parse_potaroo_asnames.py，覆盖锚点/纯文本、排序、SHA256、隐藏脚本、空文档、UTF-8、ASN 边界、空描述、重复及冲突记录。
+- 新增 docs/POTAROO_ASN_SOURCE_AUDIT.md；扩展 schemas/dynamic-input-snapshot.schema.json，增加 input_sha256 与结构化 asn_records 字段。
+### 提交与 CI 状态
+- Parser：df40afb1ab4bdcab90e1b8fec417de0b86a26d3f。
+- Fixture：d3e8891fb3354e8a050312dae1cf1888b1cc3fcb。
+- Tests：71f88d446e3180fe5df267c58832b321d0529b09。
+- Audit doc：5254a48b9b3cac8e271064562d9f1a0f3ae96f3a。
+- Schema：b4bb5f1bdc52c563dcd84d0329c75a7fe8ebd174。
+- 对应 CI Run 52948098904、52948103760、52948107658、52948117388 在本节写入时分别 in_progress / queued；尚未取得最终结论，不能标记实现验收完成。
+### 本轮执行边界
+- 没有调用 Potaroo 采集端点，没有下载完整 HTML，没有生成生产 ASN 快照；fixture 是少量结构测试样例。
+- 解析器只产出 ASN 与原始描述，不产出国家分类。中国 ASN 分类必须与 RIR delegated、BGP 可见性和人工规则分别交叉验证。
+### 后续
+1. 读取最终 Schema head 对应 CI 与 Job 日志；失败则定位根因、修复、重跑并追加记录。
+2. CI 通过后才将计划项勾选完成。
+3. 后续再审查 Potaroo 数据使用/再分发许可；未批准前继续 metadata-only。
+4. 设计 ASN 与 RIR delegated 数据的确定性关联模型，禁止名称尾部地区标记直接覆盖 RIR country。
