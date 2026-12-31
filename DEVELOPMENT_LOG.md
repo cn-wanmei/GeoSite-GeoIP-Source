@@ -928,7 +928,7 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 ## 2026-12-31：Potaroo ASN 与五大 RIR ASN 真实数据关联验证完成
 
 ### 最终执行结果
-<badge>Run 52953219870：success</badge>
+**Run 52953219870：success**
 - GitHub Actions Job：`163947706946`。
 - 数据捕获时间：`2026-12-31T11:06:16.246506+00:00`。
 - Live workflow 全步骤成功：离线回归测试、Potaroo 真实下载/解析、五大 RIR 真实下载/解析、ASN 区间关联、临时目录清理。
