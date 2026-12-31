@@ -302,3 +302,46 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 最终整合提交 CI Run `52939636194` 成功，head commit `67efdddaa0edecc1167fda413daa0332798b4a47`；Source catalog/schema 通过，单元测试 19/19 通过，GeoSite 5,636 条、GeoIP 33 条 metadata dry-run 通过，Artifact 上传成功。
 - Run URL：https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52939636194
 - 本次成功仅证明 schema、manifest 与 metadata CI 正常；并未运行 DB-IP 下载校验 Workflow，不能据此声称 DB-IP MD5/SHA1 已匹配。
+
+
+## 2026-12-31：DB-IP Country Lite 2026-12 真实下载校验成功与 Workflow 日志修复
+### 本轮推进目标
+- 结束 DB-IP Country Lite 2026-12 发行文件的真实校验；将下载文件 SHA-256、大小和解压 payload 校验结果写回发行级 Manifest。
+- 对真实 Job 日志做逐步检查，不以 Workflow 总体 success 代替逐步骤审计；修复日志中发现的 shell 命令错误。
+
+### 实际 GitHub Actions 运行证据
+- Workflow：Controlled DB-IP Country Lite verification；Run `52939845840`，run_number=3，event=workflow_dispatch，branch=main，head commit=`9c5200918a6de75b68f36ac04068358f44124ac9`，结论 success。
+- Job `verify`（ID `163903057267`）六个步骤全部 completed/success：Set up job、Download official DB-IP release、Verify official checksums and calculate SHA-256、Remove downloaded database、Upload verification evidence only、Complete job。
+- 下载源固定为 DB-IP 官方 URL：`https://download.db-ip.com/free/dbip-country-lite-2026-12.mmdb.gz`；未使用第三方镜像。
+- gzip 完整性检查通过；解压后的 MMDB 大小 8,412,283 bytes，官方 MD5 实际值与预期值均为 `7e1ded689363cdb717d68a6fa678accb`；官方 SHA1 实际值与预期值均为 `4b021e5c70e810a04ef3eee0eafe85b4b232dd9c`。
+- 下载 gzip 大小 4,166,653 bytes，SHA-256=`377db6bea7629904eace4bfc84291d1bf9008bc05c71a1b24af2ffa37b10c521`。
+- 解压 MMDB SHA-256=`83d74f5ddede7aa8a842e4025318f5428e06db969593a9210b92c80b17c09c1d`。
+- Actions Artifact：`dbip-country-lite-2026-12-verification`，ID `18319441328`，ZIP 613 bytes，SHA-256=`576e4f790d6bd51c3ca3da6f7e5e26aebffed6009cc41114242a82820f898934`，保留至 2027-01-30。Artifact 仅含文本验证凭据，不含 MMDB 二进制。
+- Run URL：https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52939845840
+- Artifact URL：https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52939845840/artifacts/18319441328
+
+### 真实日志发现的附带缺陷及修复
+- 尽管官方校验步骤成功，Job 日志显示 Step Summary 中四条双引号 echo 字符串包含未转义反引号，Bash 将反引号内容当作命令替换，分别产生 SHA256 和字节数对应的 `command not found`。
+- 该错误没有使步骤失败，因为 echo 命令本身仍返回成功；因此 Workflow conclusion=success 并不能说明 Summary 文本无误。
+- 已将四条输出改为 `printf -- '...%s...\\n' "$VALUE"`，让反引号作为普通 Markdown 字符，不再触发命令替换。此代码修复已提交，仍需下一次 Workflow 执行验证 Step Summary 不再出现 command not found。
+- 这是日志呈现层问题，不影响本次 gzip、官方 MD5/SHA1 和 SHA-256 的计算结果；没有篡改或绕过完整性校验。
+
+### Manifest 更新
+- 将 `artifact.sha256` 更新为下载 gzip 文件 SHA-256：`377db6bea7629904eace4bfc84291d1bf9008bc05c71a1b24af2ffa37b10c521`。
+- 将 `artifact.size_bytes` 更新为下载 gzip 文件大小：`4166653`；`sha256_status` 更新为 collected。
+- 保持 `checksums_scope=decompressed-payload`，官方 MD5/SHA1 仍仅对应解压后的 MMDB，不与 gzip 文件摘要混淆。
+- 在 review_notes 中写入 Run、gzip 与 MMDB 的双层摘要及大小；删除 sha256-pending 标签，保留 public_distribution_allowed=false。
+- Manifest 更新提交：`9ccec8b2dac288f9df63a8338339f2183fdfa3e7`；Workflow 修复提交：`8834b5e8caf288db5ea9a2b666388b86cee949a6`。
+
+### 当前结论
+- DB-IP 2026-12 官方数据文件的真实性/完整性校验：已由真实 Actions 运行成功验证。
+- 下载文件 SHA-256 与字节数：已回填 Manifest。
+- 二进制持久化：未执行；临时文件已清理。
+- 公开分发：仍关闭，原因是 DB-IP CC BY 4.0 署名/链接义务尚未贯通到所有输出渠道。
+- Workflow Summary 修复：代码已提交，待下一次受控运行回归确认。
+
+### 后续安排
+1. 执行 Source Manifest CI，确认已更新 Manifest 通过 schema 与测试。
+2. 下一次 DB-IP 手动校验时确认 Step Summary 正常，不再出现 shell command not found。
+3. 继续 China Operator IP 上游生成链路审计：以 master 分支 README、docs/algorithm.md、justfile、operators.yaml 和 Actions build.yml 为依据，区分 RIB、RIR delegated statistics、ASN metadata 与生成程序，不将 ip-lists 数据分支误当成完整生成源码。
+4. 逐项审查底层 BGP/RIR 数据的使用和再分发条款；在许可证与来源证据闭合前，China Operator IP 仍保持 review 和禁止自动采集/公开分发。
