@@ -66,7 +66,12 @@ def parse_rir_header(lines: Iterable[str], expected_registry: str) -> dict[str, 
         if utc_offset != "0":
             hours = int(utc_offset[1:3])
             minutes = int(utc_offset[3:5])
-            if minutes > 59 or hours > 14 or (hours == 14 and minutes != 0):
+            max_hours = 12 if utc_offset[0] == "-" else 14
+            if (
+                minutes > 59
+                or hours > max_hours
+                or (hours == 14 and minutes != 0)
+            ):
                 raise ValueError("UTCoffset is outside the valid timezone range")
 
         return {
