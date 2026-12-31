@@ -40,6 +40,26 @@ class RIRASNAllocationTests(unittest.TestCase):
         self.assertEqual(result["match_status"], "conflict")
         self.assertEqual(result["country_codes"], ["CN", "US"])
 
+
+    def test_skips_and_validates_rir_summary_lines(self):
+        lines = [
+            "2|apnic|1|1|19830101|20261231|0",
+            "apnic|*|asn|*|1|summary",
+            "apnic|CN|asn|64500|1|20200101|allocated",
+        ]
+        parsed = parse_rir_asn_allocations(lines, "apnic")
+        self.assertEqual(parsed["summary_counts"], {"asn": 1})
+        self.assertEqual(parsed["data_record_count"], 1)
+
+    def test_accepts_asn_zero_reserved_range_from_rir(self):
+        lines = [
+            "2|apnic|1|1|19830101|20261231|0",
+            "apnic|*|asn|0|1|00000000|reserved",
+        ]
+        parsed = parse_rir_asn_allocations(lines, "apnic")
+        self.assertEqual(parsed["allocations"][0]["asn_start"], 0)
+        self.assertEqual(parsed["allocations"][0]["asn_end"], 0)
+
     def test_rejects_invalid_asn_query(self):
         with self.assertRaisesRegex(ValueError, "asn must be an integer"):
             match_asn_to_rir_allocations(0, [self.dataset])
