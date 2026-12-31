@@ -17,6 +17,11 @@ class Tests(unittest.TestCase):
  def test_compare(self):
   r=compare_file_sets([{"path":"a.srs","sha":"1"},{"path":"b.srs","sha":"2"}],[{"path":"a.srs","sha":"x"},{"path":"c.srs","sha":"3"}])
   self.assertEqual(r["common_path_count"],1); self.assertEqual(r["stable_only_paths"],["b.srs"]); self.assertEqual(r["unstable_only_paths"],["c.srs"]); self.assertEqual(r["same_path_different_blob_count"],1)
+ def test_build_entry_backward_compatible_three_argument_call(self):
+  s={"source_id":"geosite.test.source","repository":"example/data","commit_sha":"a"*40,"dataset_kind":"geosite","license_status":"review","license":"UNKNOWN","reason":"pending"}
+  e=build_entry(s,{"path":"data/a","sha":"b"*40,"size":1},"2026-12-31T00:00:00Z")
+  self.assertEqual(e["tags"][2],"geosite")
+  self.assertFalse(e["collection_policy"]["fetch_allowed"])
  def test_license_gate_closed(self):
   s={"source_id":"geosite.test.source","repository":"example/data","commit_sha":"a"*40,"dataset_kind":"geosite","license_status":"review","license":"UNKNOWN","reason":"pending"}
   e=build_entry(s,{"path":"data/a","sha":"b"*40,"size":1},"2026-12-31T00:00:00Z",{"scope":"geosite"})
