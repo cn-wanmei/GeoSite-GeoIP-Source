@@ -68,3 +68,15 @@ DB-IP 官方将免费 Lite 数据库授权为 CC BY 4.0；允许在满足许可�
 | RIPE NCC delegated-extended | https://www.nro.net/about/rirs/statistics/；https://ftp.ripe.net/pub/stats/ripencc/；RIPE Database Terms | RIPE Database Terms 的适用对象与 delegated-extended 文件是否相同尚未确认 | review | 暂不自动公开 |
 
 补充：RIR `cc` 表示资源持有组织的法定所在地，不是 IP 当前实际使用地；APNIC 标准明确不建议将其直接作为 IP 地理定位依据。详细审查见 `docs/POTAROO_RIR_DATA_LICENSE_AUDIT.md`。
+
+
+## 动态网络前缀 Feed 专项审查（2026-12-31）
+
+详见 `docs/LIVE_NETWORK_PREFIX_FEEDS_AUDIT.md`。本轮核对了 Cloudflare、Google、Fastly、Telegram、Tor 官方 feed 的实际语义和文档边界；没有找到足以批准第三方长期留存、衍生数据库和公开再分发的明确许可，因此维持 review / metadata-only。
+
+关键数据语义约束：
+- Cloudflare ips-v4/ips-v6 是官方文档所述 shared proxy/origin-facing ranges，不代表所有 Cloudflare 产品网络。
+- Google goog.json 与 cloud.json 必须独立保留；前者是 Google-owned ranges，后者是 Google Cloud customer resource ranges。官方对特定 Google APIs 默认域名范围的推导方法涉及集合扣除，不可粗暴合并。
+- Fastly CDN Public IP List 与 Agent Relay geofeed 是两种不同用途、不同格式的 feed，已分别登记。
+- Telegram resources/cidr.txt 是官方 CIDR 列表；help.getConfig 返回的 DC endpoints 动态变化，不能等同于静态全服务 IP 清单。
+- Tor Bulk Exit List 是出口地址 feed，不是全部 Tor relay；exporter 软件许可证不能自动推导 feed 数据许可。
