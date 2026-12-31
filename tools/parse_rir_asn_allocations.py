@@ -19,7 +19,7 @@ except ImportError:  # pragma: no cover - direct script execution
     from parse_rir_metadata import parse_rir_header, parse_date
 
 MAX_ASN = 4_294_967_295
-ATTRIBUTING_STATUSES = {"allocated", "assigned"}
+ATTRIBUTING_STATUSES = {"allocated", "assigned", "assigned-anycast"}
 
 
 def parse_rir_asn_allocations(lines: Iterable[str], expected_registry: str) -> dict[str, Any]:
@@ -107,7 +107,7 @@ def match_asn_to_rir_allocations(asn: int, allocation_sets: list[dict[str, Any]]
     matches: list[dict[str, Any]] = []
     for dataset in allocation_sets:
         for row in dataset.get("allocations", []):
-            if row["asn_start"] <= asn <= row["asn_end"] and row["status"] in ATTRIBUTING_STATUSES:
+            if row["asn_start"] <= asn <= row["asn_end"] and row["status"].lower() in ATTRIBUTING_STATUSES:
                 matches.append({
                     "registry": row["registry"],
                     "country_code": row["country_code"],
