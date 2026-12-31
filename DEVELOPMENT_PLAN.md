@@ -187,5 +187,3 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 - [x] 修复 Git blob SHA 测试中的 NUL 分隔符字面量，按 Git blob 规范计算。
 - [x] 使用 CI 对仓库实际文件重新计算的 SHA256 修正 WindowsSpyBlocker spy.txt 的两个 manifest。
 - [ ] 等待 Run 52967144825 最终通过后关闭本批验收。
-
-- [x] 修正 WindowsSpyBlocker update.txt 的 file-level 与 source-level SHA256，依据 CI Python hashlib 独立复核值。

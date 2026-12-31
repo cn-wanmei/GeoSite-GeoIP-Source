@@ -21,7 +21,7 @@
   "artifact": {
     "artifact_type": "raw-source-file",
     "file_name": "data/hosts/extra.txt",
-    "sha256": "a02a28c3e85c2dc7a0d8cb173f519805a2881e63df416b1d5020822a6a0d9a71",
+    "sha256": "332e1bfc6deaa85de9d78c882fb80f56b52caaa155dd4bd26e665a1cfdbe5ceb",
     "sha256_status": "verified",
     "size_bytes": 15517,
     "content_retention": "retain-immutable"
