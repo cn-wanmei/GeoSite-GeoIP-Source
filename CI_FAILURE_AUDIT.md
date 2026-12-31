@@ -92,7 +92,7 @@
 ## 四、当前状态与剩余风险
 
 1. 截至本次审计，Source 八个 workflow 的最新运行均为 success；Database 与 Rules 的最新运行也为 success。
-2. 外部快照专用 CI Run 52971563866 验证的 Source 代码提交为 68e6f0cbb3d6e1cb505ced1cd011ffb8cab516a2；随后仅追加审计报告、开发日志与开发计划文档。Source 最新 manifest CI Run 52973093205 的 head SHA 为 c8c4c9e886d7628e3cb9453f339aaea6cf655859；最新 GeoSite coverage CI Run 52973165702 的 head SHA 为 f28fe53f077b5faa25892785e85f4aee0c5c786a。文档报告与日志随后继续提交，因此 workflow head SHA 不等于当前 main HEAD。
+2. 外部快照专用 CI Run 52971563866 验证的 Source 代码提交为 68e6f0cbb3d6e1cb505ced1cd011ffb8cab516a2；随后仅追加审计报告、开发日志与开发计划文档。Source 最新 manifest CI Run 52975816195 的 head SHA 为 21f8dcd37411fce215503002560c2ec1c7ce83a8；最新 GeoSite coverage CI Run 52973165702 的 head SHA 为 f28fe53f077b5faa25892785e85f4aee0c5c786a；最新 immutable manifest publisher Run 52975867069 的 workflow head SHA 为 0e9b12a2b2f4abbfbeacb7c519039f4dbbcdd607。文档报告与日志随后继续提交，因此 workflow head SHA 不等于当前 main HEAD。
 3. 仍有非阻断依赖弃用警告：actions/checkout@v4、actions/setup-python@v5、actions/upload-artifact@v4 的 Node.js 20 runtime 警告，以及 Node punycode、url.parse deprecation。它们不是本轮 87 次失败的根因，但应在后续单独升级并验证。
 4. 外部 RIR/Potaroo 数据许可仍未批准；live validation 不等于允许归档、长期留存、衍生数据库或公开分发。
 5. DB-IP Lite 的真实文件完整性验证已成功，但 attribution obligation 未贯通所有客户端/网页输出前仍不得公开分发。
