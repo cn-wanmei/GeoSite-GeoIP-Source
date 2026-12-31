@@ -72,3 +72,12 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 2. 生成三份 file-level JSONL 元数据清单和 stable/unstable 差异报告。
 3. 扩展逐文件贡献来源/许可审查；放行前保持内容采集与公开分发关闭。
 4. 再评估 GeoIP 上游 file-level 清单，GeoSite 与 GeoIP 分开管理。
+
+
+## 2026-12-31：file-level Manifest dry-run CI 实际验证成功
+- 扩展 `.github/workflows/validate-manifest.yml`：安装依赖后运行单元测试、固定版本 manifest 生成，并上传 JSONL 与 dry-run 报告为 Actions artifact（保留 30 天）。
+- GitHub Actions Run `52932967064` 成功，head commit `34ad1b679ddba1d1b94ab43c7dbb143686aed7a1`。
+- 单元测试 12/12 通过；Manifest 构建成功生成 3 份逐文件 JSONL，共 5,636 条元数据记录：v2fly 1,572、sing stable 2,032、sing unstable 2,032。
+- artifact：`geosite-file-manifest-dry-run`，ID `18316691871`，大小 314,938 bytes，保留 30 天；下载入口：https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52932967064/artifacts/18316691871
+- 本次构建未下载上游文件内容、未计算 SHA-256、未归档原始文件；所有 file-level 许可策略仍关闭 fetch/retain/public distribution。
+- stable/unstable 差异统计另见 `reports/geosite-dry-run-summary.json`，以 Git blob identity 进行比较，不作语义等价判断。
