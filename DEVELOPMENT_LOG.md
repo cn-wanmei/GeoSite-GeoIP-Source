@@ -1657,3 +1657,12 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - GitHub Actions Run 52965091138 / Job 163987112445 completed/success；采集器和验证器全部成功，完成提交 push。stable/unstable 文件集合、Git blob SHA、SHA256、size、许可证副本与 attribution notice 均逐项验证。
 - 数据提交：622f8599f605f32bb583f574458c82541a8457d8。当前递归仓库 tree 5,754 项，原有 GeoIP 样本与工具链仍存在。
 - Source GeoSite 当前完成归档：v2fly 1,572 个文本规则文件 + sing stable/unstable 4,064 个 SRS 文件；MetaCubeX 及其他来源仍未采集。
+
+
+## 2026-12-31：GeoSite 许可证回归与 Source CI 最终验收
+
+- Run 52964771592 / Job 163986076183 completed/success：108/108 tests；source catalog 31 entries；GeoSite metadata dry-run 5,636 entries；GeoIP metadata dry-run 33 entries；artifact 18329462339。
+- Run 52965052437 / Job 163986983557 completed/success：108/108 tests；31-entry catalog；GeoSite 5,636 / GeoIP 33 metadata dry-run；artifact 18330021218（333,642 bytes）。v2fly MIT 与 sing-geosite GPL-3.0-or-later catalog 回归通过。
+- Run 52965091138 / Job 163987112445 completed/success：sing-geosite stable 与 unstable 各 2,032 个 SRS；采集器验证每个文件的 Git blob SHA、SHA256、size，文件集合与上游 tree 一致，LICENSE 和来源 notice 一致，随后提交成功。
+- 重要边界：MetaCubeX 的 configs/geosite.yaml 是生成配置，引用外部规则输入；本轮没有将它误标为原始 GeoSite 数据，也没有擅自将第三方依赖归属给 MetaCubeX。后续按输入源拆分后再采集。
+- 当前 GeoSite 原始归档总量：v2fly 1,572 个文件（835,107 bytes）；sing stable 2,032 个 SRS（1,150,310 bytes）；sing unstable 2,032 个 SRS（1,150,309 bytes）。合计 5,636 个文件，3,135,726 bytes。
