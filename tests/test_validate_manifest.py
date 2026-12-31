@@ -207,3 +207,80 @@ class GeositeUpstreamLicenseRegressionTests(unittest.TestCase):
         self.assertEqual(source["collection_mode"], "immutable-git-snapshot")
         self.assertTrue(any(url.endswith("/LICENSE") for url in source["evidence_urls"]))
         self.assertIn("v2fly/domain-list-community", source["required_attribution"])
+
+
+class MetaCubeXExternalGeositeSourceTests(unittest.TestCase):
+    def test_approved_meta_geosite_external_inputs_are_archived_unchanged(self):
+        import hashlib
+        import json
+
+        catalog = json.loads((ROOT / "manifests" / "upstream-sources.json").read_text(encoding="utf-8"))
+        sources = {item["source_id"]: item for item in catalog["sources"]}
+        expected = {
+            "geosite.felixonmars.dnsmasq-china-list": {
+                "commit": "cec9ce1eb38bc8feced1282cf494a82e4e8b1e5f",
+                "license": "WTFPL",
+                "files": [
+                    "accelerated-domains.china.conf",
+                    "google.china.conf",
+                    "apple.china.conf",
+                ],
+                "root": "sources/geosite/felixonmars/dnsmasq-china-list",
+            },
+            "geosite.gfwlist.gfwlist": {
+                "commit": "5655e711d6ee48678d03e12865d22b0d8c908e2f",
+                "license": "LGPL-2.1",
+                "files": ["gfwlist.txt"],
+                "root": "sources/geosite/gfwlist/gfwlist",
+            },
+            "geosite.crazy-max.windows-spy-blocker": {
+                "commit": "87266541e57a5f4332d8fd939f2a03675566e17c",
+                "license": "MIT",
+                "files": [
+                    "data/hosts/spy.txt",
+                    "data/hosts/update.txt",
+                    "data/hosts/extra.txt",
+                ],
+                "root": "sources/geosite/crazy-max/WindowsSpyBlocker",
+            },
+        }
+        for source_id, spec in expected.items():
+            with self.subTest(source_id=source_id):
+                source = sources[source_id]
+                self.assertEqual(source["commit_sha"], spec["commit"])
+                self.assertEqual(source["license"], spec["license"])
+                self.assertEqual(source["license_status"], "approved")
+                self.assertEqual(source["license_scope"], "repository")
+                manifest_path = ROOT / spec["root"] / "UPSTREAM_MANIFEST.json"
+                manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+                self.assertEqual(manifest["commit_sha"], spec["commit"])
+                self.assertEqual(manifest["license"], spec["license"])
+                self.assertEqual(manifest["file_count"], len(spec["files"]))
+                self.assertTrue((ROOT / spec["root"] / manifest["license_file"]).is_file())
+                for rel in spec["files"]:
+                    path = ROOT / spec["root"] / rel
+                    payload = path.read_bytes()
+                    git_blob = hashlib.sha1(
+                        b"blob " + str(len(payload)).encode("ascii") + b"\\0" + payload
+                    ).hexdigest()
+                    row = next(item for item in manifest["files"] if item["path"] == rel)
+                    self.assertEqual(row["git_blob_sha"], git_blob)
+                    self.assertEqual(row["sha256"], hashlib.sha256(payload).hexdigest())
+                    self.assertEqual(row["size_bytes"], len(payload))
+                    file_manifest = ROOT / "manifests" / "file-level" / (
+                        source_id + "." + rel.replace("/", "_") + ".json"
+                    )
+                    detail = json.loads(file_manifest.read_text(encoding="utf-8"))
+                    self.assertEqual(detail["dataset_kind"], "geosite")
+                    self.assertEqual(detail["license_review"]["status"], "approved")
+                    self.assertTrue(detail["collection_policy"]["public_distribution_allowed"])
+                    self.assertIn(source_id.split(".", 1)[1].split(".", 1)[0], detail["collection_policy"]["required_attribution"])
+
+    def test_unlicensed_and_aggregated_external_inputs_remain_review(self):
+        import json
+        catalog = json.loads((ROOT / "manifests" / "upstream-sources.json").read_text(encoding="utf-8"))
+        sources = {item["source_id"]: item for item in catalog["sources"]}
+        self.assertEqual(sources["geosite.xishang0128.rules"]["license_status"], "review")
+        self.assertEqual(sources["geosite.xiu2.trackers-list-collection"]["license_status"], "review")
+        self.assertIn("geosite.xishang0128.rules", sources["geosite.metacubex.meta-rules-dat-config"]["dependency_source_ids"])
+        self.assertIn("geosite.xiu2.trackers-list-collection", sources["geosite.metacubex.meta-rules-dat-config"]["dependency_source_ids"])
