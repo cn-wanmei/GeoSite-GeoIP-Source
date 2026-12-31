@@ -37,7 +37,7 @@
 - [ ] P2：GeoSite / GeoIP 首轮采集及完整性校验。
 - [ ] P3：稳定的 manifest 与下游交接。
 
-GeoSite 已完成 v2fly、sing-geosite stable/unstable，以及 MetaCubeX 三个可许可外部输入源的固定版本归档；目前共 5,643 个原始文件、7,239,718 bytes，包含逐文件 SHA256、Git blob SHA、许可证文本和来源鸣谢。GeoIP 仍处于独立采集阶段，现有 ipverse 内容仅为小样本，不代表完整 GeoIP 数据集。
+GeoSite 已完成 v2fly、sing-geosite stable/unstable，以及 MetaCubeX 三个可许可外部输入源的固定版本归档；目前共 5,646 个原始文件、7,243,170 bytes，包含逐文件 SHA256、Git blob SHA、许可证文本和来源鸣谢。GeoIP 仍处于独立采集阶段，现有 ipverse 内容仅为小样本，不代表完整 GeoIP 数据集。
 
 
 ## GeoSite 新增第三方原始来源（2026-12-31）
@@ -46,3 +46,6 @@ GeoSite 已完成 v2fly、sing-geosite stable/unstable，以及 MetaCubeX 三个
 - WindowsSpyBlocker（MIT）：3 个 hosts 文件，49,359 bytes。
 - 本轮新增 7 个原始文件，4,103,992 bytes；每个来源附许可证、项目链接、固定 commit、SHA256、Git blob SHA、逐文件 manifest 和鸣谢。
 - xishang0128/rules 因缺少许可证声明、XIU2 TrackerListCollection 因包含未逐项审查的外部输入，均未采集。
+
+
+- [x] GeoSite：MetaCubeX 自有 GPL-3.0 配置源文件独立归档（2 个 YAML 配置 + 1 个补丁文件），不与其第三方输入或生成产物混同。
