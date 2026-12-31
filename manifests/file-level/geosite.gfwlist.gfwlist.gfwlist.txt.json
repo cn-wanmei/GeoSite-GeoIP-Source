@@ -45,7 +45,7 @@
     "fetch_allowed": true,
     "retain_allowed": true,
     "public_distribution_allowed": true,
-    "required_attribution": "GFWList (gfwlist/gfwlist), LGPL-2.1; 感谢 GFWList 项目维护者及所有规则贡献者。",
+    "required_attribution": "GFWList (https://github.com/gfwlist/gfwlist), LGPL-2.1; 感谢维护者及规则贡献者。",
     "policy_notes": "保留原始内容、许可证、固定 commit 和来源鸣谢。"
   },
   "tags": [

@@ -45,7 +45,7 @@
     "fetch_allowed": true,
     "retain_allowed": true,
     "public_distribution_allowed": true,
-    "required_attribution": "WindowsSpyBlocker (crazy-max/WindowsSpyBlocker), MIT; 感谢 CrazyMax 及 WindowsSpyBlocker 项目维护者和贡献者。",
+    "required_attribution": "WindowsSpyBlocker (https://github.com/crazy-max/WindowsSpyBlocker), MIT; 感谢 CrazyMax 及项目贡献者。",
     "policy_notes": "保留原始内容、许可证、固定 commit 和来源鸣谢。"
   },
   "tags": [

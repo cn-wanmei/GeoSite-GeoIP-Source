@@ -45,7 +45,7 @@
     "fetch_allowed": true,
     "retain_allowed": true,
     "public_distribution_allowed": true,
-    "required_attribution": "dnsmasq-china-list (felixonmars/dnsmasq-china-list), WTFPL; 感谢 Felix Yan 及 dnsmasq-china-list 项目维护者和贡献者。",
+    "required_attribution": "dnsmasq-china-list (https://github.com/felixonmars/dnsmasq-china-list), WTFPL v2; 感谢 Felix Yan 及项目贡献者。",
     "policy_notes": "保留原始内容、许可证、固定 commit 和来源鸣谢。"
   },
   "tags": [
