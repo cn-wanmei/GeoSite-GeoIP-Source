@@ -93,7 +93,7 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 - [x] 审查 ipverse 四个数据产品的固定 commit、tree SHA、README、LICENSE blob 和 CC0 许可声明。
 - [x] 将 country-ip-blocks、geo-ip-blocks、as-ip-blocks、as-metadata 四个 CC0 编译数据产品登记到 source catalog，状态 approved；许可范围仅限 ipverse 发布产品。
 - [x] 明确语义隔离：RIR countryCode 作为 rir_registered_country_code；BGP prefix 是路由公告，不是分配所有权；注册国家不等于流量实际地理位置。
-- [x] 新增 docs/IPVERSE_CC0_DATASET_AUDIT.md 与 catalog 回归测试；CI 结果待回读。
+- [x] 新增 docs/IPVERSE_CC0_DATASET_AUDIT.md 与 catalog 回归测试；Run 52960779349 / Job 163972822487 success，94/94 tests；catalog 31 entries，GeoSite 5,636 / GeoIP 33 metadata dry-run。
 - [ ] 尚未下载完整数据、计算文件 SHA256 或生成 file-level manifests；下一步先做小样本采集和 parser 验证。
 - [ ] ipverse/bot-ip-blocks 虽声明 CC0，但多供应商 feed 的逐服务条款未审查，继续 review / metadata-only，不纳入本轮放行。
 - [ ] 不直接采集/镜像 Potaroo、五大 RIR、RouteViews、RIPE RIS、WHOIS 或未审查 geofeed 原始文件；优先使用已发布 CC0 编译产品。
