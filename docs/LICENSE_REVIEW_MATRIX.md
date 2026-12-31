@@ -80,3 +80,16 @@ DB-IP 官方将免费 Lite 数据库授权为 CC BY 4.0；允许在满足许可�
 - Fastly CDN Public IP List 与 Agent Relay geofeed 是两种不同用途、不同格式的 feed，已分别登记。
 - Telegram resources/cidr.txt 是官方 CIDR 列表；help.getConfig 返回的 DC endpoints 动态变化，不能等同于静态全服务 IP 清单。
 - Tor Bulk Exit List 是出口地址 feed，不是全部 Tor relay；exporter 软件许可证不能自动推导 feed 数据许可。
+
+## CC0 替代数据源：ipverse 编译数据产品（2026-12-31）
+
+| 来源 | 固定版本 | 数据集许可 | 当前状态 | 语义限制 |
+|---|---|---|---|---|
+| ipverse/country-ip-blocks | 69be18f77c1e71c7875682ed4cd3702bb324109a | CC0-1.0 | approved | RIR delegation country；只能作为 rir_registered_country_code |
+| ipverse/geo-ip-blocks | 3111af18fd633592809f0610378d726c6c9f7bc1 | CC0-1.0 | approved | network-registration country，不等于实际流量地理位置 |
+| ipverse/as-ip-blocks | 5e04faf85910a460da324ac2fae514f890fc7d22 | CC0-1.0 | approved | 最近 90 天有 BGP announcement 的聚合前缀 |
+| ipverse/as-metadata | 88e788704a02e73521e64e092fc576ba3fd24787 | CC0-1.0 | approved | RIR countryCode 为注册国；拓扑字段可能是派生/启发式 |
+
+四个仓库 README 均声明其数据以 CC0 1.0 Universal 发布，LICENSE blob SHA 均为 0e259d42c996742e9e3cba14c677129b2c1b6311。许可范围仅覆盖 ipverse 发布的编译数据产品，不扩展到底层 RIR、BGP、WHOIS、RouteViews、RIPE RIS 或运营商 geofeed 原始数据。详细证据与数据语义见 docs/IPVERSE_CC0_DATASET_AUDIT.md。
+
+不纳入本轮放行：ipverse/bot-ip-blocks 虽声明 CC0，但其数据汇集多个第三方供应商 feed；逐供应商条款尚未审核，暂列候选，不采集。
