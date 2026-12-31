@@ -23,21 +23,21 @@
   "files": [
     {
       "path": "configs/geosite.yaml",
-      "blob": "6323b1e797130401227094311e8971e9c93b43da",
-      "sha": "d9097676fe19cdf98e321dfc1486dacd950e2171038a66aed8f725b5da482853",
-      "size": 1758
+      "git_blob_sha": "6323b1e797130401227094311e8971e9c93b43da",
+      "sha256": "d9097676fe19cdf98e321dfc1486dacd950e2171038a66aed8f725b5da482853",
+      "size_bytes": 1758
     },
     {
       "path": "configs/geosite-lite.yaml",
-      "blob": "608cfba83cf1b1492d59ad5041216a7a157a5a55",
-      "sha": "028559f0caeb3aebdc6a10a63eb51da1081a564beffaf375209ef009834ec656",
-      "size": 1690
+      "git_blob_sha": "608cfba83cf1b1492d59ad5041216a7a157a5a55",
+      "sha256": "028559f0caeb3aebdc6a10a63eb51da1081a564beffaf375209ef009834ec656",
+      "size_bytes": 1690
     },
     {
       "path": "patches/cn-remove.txt",
-      "blob": "bf1a1fdefa3c7f4b0180a75a951e9574662a8bc8",
-      "sha": "f7de2947c64cb6435e15fb2bef359d1ed5f6356b2aebb7b20535e3772904e6db",
-      "size": 4
+      "git_blob_sha": "bf1a1fdefa3c7f4b0180a75a951e9574662a8bc8",
+      "sha256": "f7de2947c64cb6435e15fb2bef359d1ed5f6356b2aebb7b20535e3772904e6db",
+      "size_bytes": 4
     }
   ],
   "acknowledgement": "感谢 MetaCubeX/meta-rules-dat 项目维护者及所有贡献者。",
