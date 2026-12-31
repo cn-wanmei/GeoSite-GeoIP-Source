@@ -56,6 +56,14 @@ class RIRMetadataParserTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "outside the valid timezone range"):
             parse_rir_header(["2|apnic|1|2|19830101|20261231|+1401"], "apnic")
 
+
+    def test_accepts_unknown_startdate_sentinel(self):
+        result = parse_rir_header(
+            ["2|afrinic|1|2|00000000|20261231|0"],
+            "afrinic",
+        )
+        self.assertEqual(result["startdate"], "00000000")
+
     def test_rejects_startdate_after_enddate(self):
         with self.assertRaisesRegex(ValueError, "startdate must not be later"):
             parse_rir_header(["2|apnic|1|2|20270101|20261231|0"], "apnic")
