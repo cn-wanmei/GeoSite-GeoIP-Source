@@ -88,16 +88,19 @@ def fetch_to_path(url: str, path: Path, retries: int = 1) -> dict[str, Any]:
 
 def fetch_source_with_fallback(urls: tuple[str, ...], path: Path) -> dict[str, Any]:
     """Try the official RIR endpoint first, then an explicitly recorded mirror."""
+    attempted_urls: list[str] = []
     failures: list[str] = []
     for url in urls:
+        attempted_urls.append(url)
         try:
             evidence = fetch_to_path(url, path, retries=1)
             evidence["canonical_url"] = urls[0]
             evidence["fallback_used"] = url != urls[0]
-            evidence["attempted_urls"] = [*failures, url]
+            evidence["attempted_urls"] = attempted_urls
+            evidence["fallback_failures"] = failures
             return evidence
         except RuntimeError as exc:
-            failures.append(f"{url} ({exc})")
+            failures.append(f"{url}: {exc}")
     raise RuntimeError("all source endpoints failed: " + " ; ".join(failures))
 
 
