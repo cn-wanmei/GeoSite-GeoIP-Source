@@ -1,21 +1,22 @@
 # CI 历史失败审计报告
 
 审计日期：2026-12-31  
-审计范围：GitHub Actions API 返回的本仓库全部 234 次 workflow runs（分页 1–3）；同时复核 Database、Rules 两个关联仓库的全部当前 workflow runs。  
+审计范围：GitHub Actions API 返回的本仓库全部 238 次 workflow runs（分页 1–3）；同时复核 Database、Rules 两个关联仓库的全部当前 workflow runs。  
 审计原则：历史失败记录保持原样；只以修复提交后的新运行判断是否闭环，不重写历史结论。
 
 ## 一、Source 全量统计
 
 | Workflow | 总运行 | 成功 | 失败 | 当前最新运行 |
 |---|---:|---:|---:|---|
-| Validate source manifests | 166 | 123 | 43 | Run 52973093205，success |
+| Validate source manifests | 168 | 125 | 43 | Run 52975816195，success |
 | Live Potaroo and five-RIR ASN validation | 51 | 7 | 44 | Run 52964488352，success |
 | Controlled DB-IP Country Lite verification | 5 | 3 | 2 | Run 52964488289，success |
 | Collect sing-geosite licensed branches | 1 | 1 | 0 | success |
 | Collect licensed GeoSite upstreams | 2 | 2 | 0 | success |
 | Validate licensed external GeoSite snapshots | 4 | 1 | 3 | Run 52971563866，success |
 | Audit GeoSite label coverage | 5 | 1 | 4 | Run 52973165702，success |
-| **合计** | **234** | **138** | **96** | **各工作流最新运行均成功** |
+| Publish immutable GeoSite file-level manifests | 2 | 2 | 0 | Run 52975867069，success |
+| **合计** | **238** | **142** | **96** | **各工作流最新运行均成功** |
 
 失败数按 workflow run 的 conclusion 统计，不把同一根因的连续提交/重试折算成一个事件。历史失败保留是正常的 GitHub 审计记录，不代表当前 main 仍然失败。
 
@@ -90,7 +91,7 @@
 
 ## 四、当前状态与剩余风险
 
-1. 截至本次审计，Source 七个 workflow 的最新运行均为 success；Database 与 Rules 的最新运行也为 success。
+1. 截至本次审计，Source 八个 workflow 的最新运行均为 success；Database 与 Rules 的最新运行也为 success。
 2. 外部快照专用 CI Run 52971563866 验证的 Source 代码提交为 68e6f0cbb3d6e1cb505ced1cd011ffb8cab516a2；随后仅追加审计报告、开发日志与开发计划文档。Source 最新 manifest CI Run 52973093205 的 head SHA 为 c8c4c9e886d7628e3cb9453f339aaea6cf655859；最新 GeoSite coverage CI Run 52973165702 的 head SHA 为 f28fe53f077b5faa25892785e85f4aee0c5c786a。文档报告与日志随后继续提交，因此 workflow head SHA 不等于当前 main HEAD。
 3. 仍有非阻断依赖弃用警告：actions/checkout@v4、actions/setup-python@v5、actions/upload-artifact@v4 的 Node.js 20 runtime 警告，以及 Node punycode、url.parse deprecation。它们不是本轮 87 次失败的根因，但应在后续单独升级并验证。
 4. 外部 RIR/Potaroo 数据许可仍未批准；live validation 不等于允许归档、长期留存、衍生数据库或公开分发。
@@ -99,7 +100,7 @@
 
 ## 五、后续动作
 
-- [x] 读取 Source 全部 234 次 Actions runs 并按 workflow 统计。
+- [x] 读取 Source 全部 238 次 Actions runs 并按 workflow 统计。
 - [x] 读取关联 Database、Rules 的全部 Actions runs。
 - [x] 读取代表性失败 job logs，核对根因、修复提交和后续成功 run。
 - [x] 重新核验三个仓库 main HEAD 与各工作流最新结果。
@@ -138,3 +139,16 @@ MetaCubeX geosite.yaml 有 12 个键、geosite-lite.yaml 有 24 个键，去重�
 - 随后 Run 52973093205 的完整 manifest workflow success，120/120 测试通过，确认新增测试没有破坏 Source 原有测试。
 
 报告文件：`reports/GEOSITE_LABEL_COVERAGE.md` 和 `reports/geosite-label-coverage-summary.json`；完整标签列表及细节 JSON 在 Actions artifact。报告明确标注名称比较不等于语义等价，也不改变任何来源的许可证状态。
+
+
+
+### F. 不可变 GeoSite file-level Manifest 发布：2 次运行、全部成功
+
+新增 `.github/workflows/publish-geosite-file-manifests.yml`，在 Validate source manifests 成功后读取当前 main 的固定 Source catalog，重新构建 file-level JSONL，并按 `source_id@commit_sha.jsonl` 发布到 `manifests/generated/geosite/`。发布器对已有版本检查稳定字段（忽略仅表示生成时间的 captured_at）；若同一固定版本内容身份发生变化则失败关闭，不覆盖旧清单。
+
+- Run 52975864361 / Job 164022824089 success：首次发布 7 个不可变 JSONL，合计 5,646 条记录；v2fly 1,572、sing stable 2,032、sing unstable 2,032，其他四个已批准外部输入 10 条。
+- Run 52975867069 / Job 164023035128 success：第二次运行确认 7 个版本均 unchanged，0 个覆盖写入；验证重复运行不会因 captured_at 改变而改写固定版本。
+- 这些 JSONL 是文件级元数据，含上游 commit、source path、Git blob SHA、许可证状态和 collection policy；不包含规则文件原文，不伪造内容 SHA256。
+- Database 已通过 Raw URL 消费其中三份主干标签清单，完成 5,636 条 metadata-only 标签索引导入，详见 Database DEVELOPMENT_LOG.md 与 Run 52976238093。
+
+本轮 Source 新增 4 次 Actions runs（2 次 Validate source manifests、2 次 publisher），全部 success；Source 总量更新为 238 次，142 success、96 historical failure。当前 Source main HEAD 在文档同步前为 c6ea9d6c10ac55e71b1a3b2e2e0dbab33131f80b；后续文档提交会继续推进 HEAD，CI head SHA 与 main HEAD 不应混淆。
