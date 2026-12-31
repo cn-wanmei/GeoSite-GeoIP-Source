@@ -23,7 +23,7 @@ def select_files(tree,target):
 def build_entry(source,item,captured_at):
  repo,commit,path=source["repository"],source["commit_sha"],item["path"]
  return {"schema_version":"1.0.0","source_id":source["source_id"],"dataset_kind":source["dataset_kind"],"service_or_category":Path(path).stem,
- "upstream":{"repository":repo,"web_url":f"https://github.com/{repo}","web_file_url":f"https://github.com/{repo}/blob/{commit}/{path}","ref_type":"commit","ref_name":commit,"commit_sha":commit,"source_path":path,"upstream_default_branch":source.get("ref"),"content_format":Path(path).suffix.lstrip(".") or "text","upstream_license_file":"LICENSE"},
+ "upstream":{"repository":repo,"web_url":f"https://github.com/{repo}","web_file_url":f"https://github.com/{repo}/blob/{commit}/{path}","ref_type":"commit","ref_name":commit,"commit_sha":commit,"source_path":path,"upstream_default_branch":source.get("upstream_default_branch"),"content_format":Path(path).suffix.lstrip(".") or "text","upstream_license_file":"LICENSE"},
  "snapshot":{"immutable":True,"captured_at":captured_at,"tree_or_blob_sha":item["sha"],"etag":None,"last_modified":None},
  "artifact":{"artifact_type":"source-metadata-only","file_name":Path(path).name,"sha256":None,"sha256_status":"not-yet-collected","size_bytes":item.get("size",0),"content_retention":"metadata-only"},
  "provenance":[],"license_review":{"status":source["license_status"],"declared_license":source.get("license"),"license_scope":"repository","evidence_urls":[f"https://github.com/{repo}/blob/{commit}/LICENSE"],"obligations":[],"review_notes":source.get("reason","逐文件许可审查尚未完成。"),"reviewed_at":None},
