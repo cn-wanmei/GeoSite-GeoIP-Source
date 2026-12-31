@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "source_id": "geosite.felixonmars.dnsmasq-china-list",
-  "dataset_kind": "geosite-domain-rules",
+  "dataset_kind": "geosite",
   "upstream": {
     "repository": "felixonmars/dnsmasq-china-list",
     "web_url": "https://github.com/felixonmars/dnsmasq-china-list",
