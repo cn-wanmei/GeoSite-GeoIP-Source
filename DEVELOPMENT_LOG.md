@@ -1553,7 +1553,7 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 ### as-metadata
 - 固定 commit `88e788704a02e73521e64e092fc576ba3fd24787`，tree 未截断，`as.csv` 上游 blob SHA `164eb1c7349810b46080f55fc61430fea50e278b`，6,297,901 bytes；`as.json` 72,698,436 bytes。
 - 完整 CSV 内容读取成功并计算 SHA256 `76f3e3e551d6c13ac1589a760ad5ef3f9dfc7aa6e0f37bbcbf644f40be2e9b46`。RFC4180 状态机检查 126,882 条记录、无重复 ASN、无错误列数、无非法 country-code，覆盖 241 个代码（含 XX）。
-- 完整 CSV 通过 GitHub contents API 写入失败（h2 protocol error）；再试 Git Data blob API 仍失败。回读目标路径 404，确认无部分写入。没有把完整 CSV SHA256 写进归档 manifest。
+- 完整 CSV 通过 GitHub contents API 写入失败（h2 protocol error）；再试 Git Data blob API 仍失败。回读目标路径 404，确认无部分写入。随后将完整上游 CSV SHA256 `76f3e3e551d6c13ac1589a760ad5ef3f9dfc7aa6e0f37bbcbf644f40be2e9b46` 写入 metadata-only manifest，状态 verified；该摘要对应上游固定 commit 的完整文件，不代表原文已归档。
 - as.json 读取被连接器 oversized decoded message 限制拒绝，未归档。
 - 采用回退方案：提交 30 行上游 CSV fixture、CSV validator 和 source-metadata-only file manifest；全量文件留待分块或本地 Git 推送流程。
 
@@ -1580,3 +1580,10 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - CI 上传日志出现 Node.js 20、punycode、url.parse deprecation warnings；均非阻断，不影响本轮成功结论，后续评估 actions 版本升级。
 - 首次读取 job steps 时误将参数名写成 `repository_full_name`，工具 schema 要求 `repo_full_name`，请求在调用层被拒绝且没有任何仓库变更；改用正确字段后成功读取 job 与 logs。
 - 本轮最终验证结果只证明 geo-ip-blocks Andorra 样本和 30 行 as-metadata fixture / parser / manifest 通过；完整 as.csv、as.json 仍未归档。
+
+
+## 2026-12-31：as-metadata 上游摘要 manifest 精度修正
+- 复核完整 CSV 已从上游完整读取，UTF-8 字节数与 Git tree 文件大小均为 6,297,901 bytes；计算得到 SHA256，并用 Git blob 算法确认原始字节对应上游 blob SHA `164eb1c7349810b46080f55fc61430fea50e278b`。
+- 将 SHA256 写入 `geoip.ipverse.as-metadata.csv-source.json`，`sha256_status=verified`；保留 `artifact_type=source-metadata-only`、`content_retention=metadata-only`，明确区分“上游文件摘要已验证”与“原文已归档”。
+- 更新回归测试，锁定摘要值与 metadata-only 状态。完整 CSV 仍未写入 Source 仓库，之前的 h2 protocol error 未被误报为成功。
+- 此次 manifest / tests 变更触发新 CI；验收结果待后续记录。

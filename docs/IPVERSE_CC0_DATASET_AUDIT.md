@@ -79,7 +79,7 @@ country-ip-blocks、as-ip-blocks、as-metadata 三个仓库 README 明确声明�
 - `as.csv` 上游 Git blob SHA：`164eb1c7349810b46080f55fc61430fea50e278b`；大小 6,297,901 bytes；完整读取内容 SHA256 `76f3e3e551d6c13ac1589a760ad5ef3f9dfc7aa6e0f37bbcbf644f40be2e9b46`。
 - 对完整 CSV 执行 RFC4180 状态机扫描：126,882 条记录、0 重复 ASN、0 列数错误、0 country-code 格式错误，覆盖 241 个国家/地区代码（含 XX 未知代码）。
 - GitHub 连接层通过 contents API / git blob API 写入 6.3 MB 文件时均返回 `h2 protocol error: error reading a body from connection`；随后回读确认文件不存在。因此**没有**将完整 CSV 标记为已归档。
-- 采用安全回退：仓库只加入 30 行上游真实记录的测试 fixture；file-level manifest 使用 `source-metadata-only`、`not-yet-collected`、`metadata-only`，记录原始 blob SHA 和上游大小，但不填入采集侧 SHA256，不声称已归档。
+- 采用安全回退：仓库只加入 30 行上游真实记录的测试 fixture；file-level manifest 使用 `source-metadata-only` 与 `metadata-only`，同时记录完整上游 CSV 的 SHA256（已由完整内容计算，且 Git blob SHA / size 与上游 tree 一致）。该 SHA256 是上游固定文件摘要，不代表完整 CSV 已存入本仓库。
 - `as.json` 上游 Git tree 显示 72,698,436 bytes；当前连接器读取时返回 oversized decoded message（164,516,812 bytes），未下载、未保存、未计算 SHA256。
 - 新增 CSV 验证器：检查固定四列、ASN 范围、重复 ASN、handle/description 非空和 country-code（ISO 两字母或 XX）。完整数据的扫描结果尚未在 GitHub Actions 通过仓库内文件重跑；CI 当前只验证 30 行 fixture。
 
@@ -99,3 +99,8 @@ country-ip-blocks、as-ip-blocks、as-metadata 三个仓库 README 明确声明�
 - country / registration-country / asn 三种 JSON parser 以及 30 行 as-metadata CSV fixture 均通过。
 - GeoSite 5,636、GeoIP 33 条 metadata dry-run 成功；artifact ID `18328343050`。
 - 该 CI 不会将 as-metadata 完整 CSV / JSON 变成已归档文件；两者仍为后续采集任务。
+
+
+### 上游摘要与仓库归档状态澄清
+- `as.csv` 完整上游内容的 SHA256 已写入 `manifests/file-level/geoip.ipverse.as-metadata.csv-source.json`，状态为 `verified`；`content_retention` 仍为 `metadata-only`。
+- 因此可以用该 SHA256 校验后续下载的完整上游文件，但不得据此宣称本仓库已保存 6.3 MB 原始 CSV。

@@ -88,7 +88,8 @@ class IpverseManifestIntegrityTests(unittest.TestCase):
         manifest_path = ROOT / "manifests/file-level/geoip.ipverse.as-metadata.csv-source.json"
         manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
         self.assertEqual(manifest["artifact"]["artifact_type"], "source-metadata-only")
-        self.assertEqual(manifest["artifact"]["sha256_status"], "not-yet-collected")
+        self.assertEqual(manifest["artifact"]["sha256_status"], "verified")
+        self.assertEqual(manifest["artifact"]["sha256"], "76f3e3e551d6c13ac1589a760ad5ef3f9dfc7aa6e0f37bbcbf644f40be2e9b46")
         self.assertEqual(manifest["artifact"]["content_retention"], "metadata-only")
 
 

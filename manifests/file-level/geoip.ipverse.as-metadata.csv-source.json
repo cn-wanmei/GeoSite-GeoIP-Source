@@ -23,8 +23,8 @@
   "artifact": {
     "artifact_type": "source-metadata-only",
     "file_name": "as.csv",
-    "sha256": null,
-    "sha256_status": "not-yet-collected",
+    "sha256": "76f3e3e551d6c13ac1589a760ad5ef3f9dfc7aa6e0f37bbcbf644f40be2e9b46",
+    "sha256_status": "verified",
     "size_bytes": 6297901,
     "content_retention": "metadata-only"
   },
@@ -46,7 +46,7 @@
     "retain_allowed": true,
     "public_distribution_allowed": true,
     "required_attribution": null,
-    "policy_notes": "上游完整 CSV 已读取并执行结构扫描（126,882 records），但本仓库目前仅保留来源元数据与 30 行测试 fixture；完整 CSV 6,297,901 bytes 的提交在 GitHub 连接层返回 h2 protocol error，未归档。完整文件 SHA256 已在采集侧计算，但由于未归档，本 manifest 保持 not-yet-collected，不将采集侧摘要冒充仓库归档校验。"
+    "policy_notes": "固定版本完整 as.csv 已从上游读取；UTF-8 字节数 6,297,901，SHA256 已计算，且完整字节内容计算出的 Git blob SHA 与上游 tree 的 blob SHA 一致。当前仓库仅保留 source metadata manifest 与 30 行测试 fixture，不保留完整 CSV 原文；本 manifest 中 SHA256 指向上游固定 commit 的完整文件，不表示原始 CSV 已归档在本仓库。"
   },
   "tags": [
     "ipverse",
