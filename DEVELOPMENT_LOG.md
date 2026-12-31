@@ -767,3 +767,10 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 2. CI 通过后才将计划项勾选完成。
 3. 后续再审查 Potaroo 数据使用/再分发许可；未批准前继续 metadata-only。
 4. 设计 ASN 与 RIR delegated 数据的确定性关联模型，禁止名称尾部地区标记直接覆盖 RIR country。
+
+
+### Potaroo ASN 解析器首轮 CI 失败与根因修复
+- Run 52948107658，Job 163930689944：62 项测试中 61 项通过、1 项失败；失败用例 test_rejects_empty_description。
+- 根因：ASN_PATTERN 原先要求 AS 编号后必须紧跟空白字符，输入仅含 AS64500 的异常记录不被识别为 ASN token，因此报出 no ASN records found，而不是预期的 empty description。该错误会降低异常记录诊断准确性。
+- 修复：正则 lookahead 改为允许空白或输入末尾（(?=\\s|$)），使缺失描述的 ASN 进入后续字段校验并明确失败。修复提交 bb f72337aa26ba21d2b5772280a350ccecc14d53（完整 SHA：bbf72337aa26ba21d2b5772280a350ccecc14d53）。
+- 修复后 CI 尚待运行/完成；不得将本次修复标记通过。下一步读取修复提交对应 Run 与 Job 日志。
