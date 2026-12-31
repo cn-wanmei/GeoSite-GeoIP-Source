@@ -234,3 +234,22 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 - [ ] 将相同的快照核验模式扩展到其他明确获准的上游来源；review / metadata-only 来源不得进入此工作流。
 
 本阶段不启用自动覆盖式更新。Source 原始归档保持不可变，版本变更须通过明确的新 commit 和完整 provenance 记录推进。
+
+
+
+## GeoSite 全标签覆盖审计（2026-12-31）
+- [x] 固定并核验 v2fly、sing-geosite stable/unstable、MetaCubeX 四个上游 commit。
+- [x] 审计 v2fly 1,572 个基础标签；sing stable/unstable 各 2,032 个 SRS 文件、1,569 个基础标签和 463 个属性变体。
+- [x] 计算 v2fly 与 sing stable 标签名称差异：共同 1,569，v2fly 独有 kingdee、nfnews、xinhua，sing 独有 0。
+- [x] 统计 sing 属性变体：@cn 157、@ads 135、@telemetry 109、@!cn 62。
+- [x] 对 stable/unstable 路径与 blob identity 比较：2,032 路径完全相同，但 2,032 个 blob 全部不同，不允许互相覆盖。
+- [x] 审计 MetaCubeX 两份配置：12 + 24 个键，去重 34 个；21 个与 v2fly 同名，13 个未同名。
+- [x] 新增工具、4 项离线测试、每周/手动 GitHub Actions workflow 和报告。
+- [x] Run 52973165702 success，4/4 专项测试；Artifact 18332782259（16,313 bytes，90 天保留）。
+- [x] Source 全量 Actions 统计更新为 234 次：138 success、96 historical failure；本轮 6 次新增失败已由最终成功运行闭环。
+- [ ] 为 sing-geosite 属性建立经上游文档验证的语义字典；保留属性原值和来源证据。
+- [ ] 补齐 MetaCubeX 34 个配置键的逐键依赖矩阵，确认 community/data 与 temp-gfwlist 构建输入。
+- [ ] 设计 Database label entity 与 source mapping，保留原始标签、规范标签、属性、来源、commit、blob、内容 SHA256 和许可证状态。
+- [ ] 不把本次名称覆盖审计误判为域名规则内容语义对齐；SRS 解析、规则级去重和 Database ingestion 仍未完成。
+
+报告位置：`reports/GEOSITE_LABEL_COVERAGE.md` 与 `reports/geosite-label-coverage-summary.json`。完整机器报告及全标签数组见 Actions artifact。所有 MetaCubeX 外部输入仍按逐项许可证状态管理；xishang、XIU2 混合列表及编译产物保持 review。
