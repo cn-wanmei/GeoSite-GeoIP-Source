@@ -193,3 +193,17 @@ class IpverseCc0DatasetRegressionTests(unittest.TestCase):
         if bot is not None:
             self.assertEqual(bot["license_status"], "review")
             self.assertEqual(bot["collection_mode"], "metadata-only")
+
+
+class GeositeUpstreamLicenseRegressionTests(unittest.TestCase):
+    def test_v2fly_pinned_repository_license_is_approved_with_attribution(self):
+        import json
+        catalog = json.loads((ROOT / "manifests" / "upstream-sources.json").read_text(encoding="utf-8"))
+        source = next(x for x in catalog["sources"] if x["source_id"] == "geosite.v2fly.domain-list-community")
+        self.assertEqual(source["commit_sha"], "a54b319844636541ebe75d7b0d35cf390cd631a6")
+        self.assertEqual(source["license"], "MIT")
+        self.assertEqual(source["license_status"], "approved")
+        self.assertEqual(source["license_scope"], "repository")
+        self.assertEqual(source["collection_mode"], "immutable-git-snapshot")
+        self.assertTrue(any(url.endswith("/LICENSE") for url in source["evidence_urls"]))
+        self.assertIn("v2fly/domain-list-community", source["required_attribution"])
