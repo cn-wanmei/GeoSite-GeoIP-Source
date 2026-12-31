@@ -812,3 +812,13 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 1. 验证 CI，失败则记录具体 Job、测试、根因与修复提交。
 2. CI 通过后，再设计五大 RIR 的独立 file-level manifest 与 join report。
 3. 继续审查 RIR 数据条款和 Potaroo ASN 名称数据许可，未批准前不生成生产公开数据。
+
+
+### RIR delegated ASN allocation 离线解析器 CI 验证成功
+- 最终 Schema commit 对应 Run 52948332537 success，Job 163931464598 success。
+- Source catalog 24 entries、4 份 file-level Manifest、动态快照 Schema/许可门禁全部通过；单元测试 71/71 通过；GeoSite metadata dry-run、GeoIP metadata dry-run 和 Artifact 上传成功。
+- Artifact ID 18322233565，大小 320345 bytes。
+- Parser、合成 fixture、测试、join specification、Schema 连续提交触发的相关 Run：52948301254（parser）、52948305025（fixture）、52948309768（tests）、52948332537（Schema）；均 success。最终 Schema head 的完整 CI 为 71/71 tests。
+- DEVELOPMENT_PLAN 对应项目已标记完成；完成范围仅为离线 ASN allocation 解析和归属匹配函数，不代表五大 RIR 真实文件已经采集或国家归属数据库已经生成。
+- 许可边界不变：五大 RIR 仍为 review / metadata-only；没有下载真实 delegated 文件，没有生成生产 join report，没有公开分发。
+- 下一步：建立五大 RIR 独立 file-level manifest/metadata snapshot 流程；获取真实文件必须先完成许可审查，并逐源确认数据保留和再分发条件。然后将 Potaroo ASN 描述与 RIR allocation 关联输出 matched/conflict/not-found 报告，始终保留双来源 provenance。
