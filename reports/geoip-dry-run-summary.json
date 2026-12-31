@@ -1,0 +1,67 @@
+{
+  "report_version": "1.0.0",
+  "captured_at": "2026-12-31T09:07:05Z",
+  "source_scope": "geoip",
+  "mode": "read-only-dry-run",
+  "content_downloaded": false,
+  "content_sha256_computed": false,
+  "raw_files_retained": false,
+  "license_gate": "all selected Git sources remain review; fetch/retain/publication disabled",
+  "sources": [
+    {
+      "source_id": "geoip.v2fly.geoip",
+      "repository": "v2fly/geoip",
+      "ref": "master",
+      "commit_sha": "bd11b354751ae8b63d3d1b4f9a5d9b8a64da997f",
+      "tree_sha": "b0559c038d7ecba0853bb1686513d118435f5522",
+      "tree_truncated": false,
+      "tree_blob_count": 31,
+      "selected_file_count": 1,
+      "selected_paths": [
+        "config.json"
+      ],
+      "artifact_type": "generator-config",
+      "note": "Config references DB-IP Country Lite MMDB plus private/test inputs; it is not the database itself."
+    },
+    {
+      "source_id": "geoip.loyalsoldier.geoip",
+      "repository": "Loyalsoldier/geoip",
+      "ref": "master",
+      "commit_sha": "18316e94e87170d4888258b87d1920e05ff2b721",
+      "tree_sha": "003ff27c9fd61bbbe43a7262f9eb12349a05308b",
+      "tree_truncated": false,
+      "tree_blob_count": 95,
+      "selected_file_count": 1,
+      "selected_paths": [
+        "config.json"
+      ],
+      "artifact_type": "generator-config",
+      "note": "Config aggregates independent third-party inputs with independent licensing/provenance."
+    },
+    {
+      "source_id": "geoip.china-operator-ip",
+      "repository": "gaoyifan/china-operator-ip",
+      "ref": "ip-lists",
+      "commit_sha": "84ecef74760e3fb28e4a55a54847b0469c161b68",
+      "tree_sha": "3fcdd8e4a22e20a04169195ddebb6cecec8f1696",
+      "tree_truncated": false,
+      "tree_blob_count": 34,
+      "selected_file_count": 31,
+      "selection": "root-level *.txt including hidden files",
+      "semantic_groups": [
+        "BGP-derived china*.txt",
+        "RIR-derived china-rir*.txt",
+        "operator ASN and network lists"
+      ],
+      "note": "BGP and RIR-derived lists remain distinct; source provenance is still under review."
+    }
+  ],
+  "total_file_metadata_entries": 33,
+  "limitations": [
+    "Git blob SHA is not downloaded-content SHA-256.",
+    "Repository license does not automatically cover every third-party input.",
+    "No GeoIP raw data files were downloaded or retained.",
+    "DB-IP Lite requires monthly release pinning, actual content SHA-256 and attribution before controlled collection.",
+    "MaxMind GeoLite2 remains restricted; vendor feeds remain review."
+  ]
+}
