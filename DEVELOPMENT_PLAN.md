@@ -95,7 +95,7 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 - [x] 明确语义隔离：RIR countryCode 作为 rir_registered_country_code；BGP prefix 是路由公告，不是分配所有权；注册国家不等于流量实际地理位置。
 - [x] 新增 docs/IPVERSE_CC0_DATASET_AUDIT.md 与 catalog 回归测试；Run 52960779349 / Job 163972822487 success，94/94 tests；catalog 31 entries，GeoSite 5,636 / GeoIP 33 metadata dry-run。
 - [x] 已按固定 commit 采集 country-ip-blocks Andorra 单国家 JSON 与 as-ip-blocks AS1234 JSON 样本，生成 immutable file-level manifests 并计算 SHA256。
-- [x] 新增 tools/validate_ipverse_prefixes.py 与 5 项 parser / manifest integrity tests；CI Run 52961193051 success，101/101 tests。
+- [x] 新增 tools/validate_ipverse_prefixes.py 与 5 项 parser / manifest integrity tests；CI Run 52961193051 success，101/101 tests；后续 geo-ip-blocks license_scope 收紧后，旧测试曾在 Run 52961342702 失败，已修正测试预期；Run 52961361675 success，101/101 tests。
 - [ ] 尚未下载四个产品的全量数据；下一步继续 as-metadata 小样本及 country/as 全量采集策略评估。
 - [ ] ipverse/bot-ip-blocks 虽声明 CC0，但多供应商 feed 的逐服务条款未审查；不纳入本轮 catalog 放行或采集，待逐服务审查。
 - [ ] 不直接采集/镜像 Potaroo、五大 RIR、RouteViews、RIPE RIS、WHOIS 或未审查 geofeed 原始文件；优先使用已发布 CC0 编译产品。
