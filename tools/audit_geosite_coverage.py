@@ -54,7 +54,7 @@ def metacubex_keys(content):
    in_rules=(line.strip()=="rules:")
    continue
   if in_rules:
-   match=re.match(r"^  ([A-Za-z0-9_!.-]+):(?:\\s|$)",line)
+   match=re.match(r"^  ([A-Za-z0-9_!.-]+):(?:\s|$)",line)
    if match: keys.append(match.group(1))
  return sorted(set(keys))
 
