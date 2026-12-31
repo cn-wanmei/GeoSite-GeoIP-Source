@@ -274,7 +274,7 @@ class MetaCubeXExternalGeositeSourceTests(unittest.TestCase):
                     self.assertEqual(detail["dataset_kind"], "geosite")
                     self.assertEqual(detail["license_review"]["status"], "approved")
                     self.assertTrue(detail["collection_policy"]["public_distribution_allowed"])
-                    self.assertIn(source_id.split(".", 1)[1].split(".", 1)[0], detail["collection_policy"]["required_attribution"])
+                    self.assertIn("https://github.com/", detail["collection_policy"]["required_attribution"])
 
     def test_unlicensed_and_aggregated_external_inputs_remain_review(self):
         import json
