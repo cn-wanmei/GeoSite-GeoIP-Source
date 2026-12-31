@@ -13,7 +13,7 @@ from typing import Iterable
 
 
 REGISTRIES = {"afrinic", "apnic", "arin", "lacnic", "ripencc"}
-UTC_OFFSET = re.compile(r"^(?:0|[+-](?:[0-9]{1,2}|[0-9]{4}))$")
+UTC_OFFSET = re.compile(r"^(?:0|[+-][0-9]{4})$")
 
 
 def parse_date(value: str, field: str) -> str:
@@ -59,8 +59,15 @@ def parse_rir_header(lines: Iterable[str], expected_registry: str) -> dict[str, 
             raise ValueError("records must be a non-negative integer")
         startdate = parse_date(startdate, "startdate")
         enddate = parse_date(enddate, "enddate")
+        if startdate > enddate:
+            raise ValueError("startdate must not be later than enddate")
         if not UTC_OFFSET.fullmatch(utc_offset):
-            raise ValueError("UTCoffset must be 0 or a signed hour/HHMM offset")
+            raise ValueError("UTCoffset must be 0 or a signed HHMM offset")
+        if utc_offset != "0":
+            hours = int(utc_offset[1:3])
+            minutes = int(utc_offset[3:5])
+            if minutes > 59 or hours > 14 or (hours == 14 and minutes != 0):
+                raise ValueError("UTCoffset is outside the valid timezone range")
 
         return {
             "format_version": version,
