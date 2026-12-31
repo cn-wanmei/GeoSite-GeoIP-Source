@@ -75,3 +75,6 @@ docs/
 - sources/geosite/felixonmars/dnsmasq-china-list/：WTFPL v2，3 个 dnsmasq 配置原始文件，附 LICENSE、manifest、notice。
 - sources/geosite/gfwlist/gfwlist/：LGPL-2.1，原始 gfwlist.txt，附 COPYING.txt、manifest、notice。
 - sources/geosite/crazy-max/WindowsSpyBlocker/：MIT，3 个 hosts 原始文件，附 LICENSE、manifest、notice。
+
+
+- sources/geosite/metacubex/meta-rules-dat/：MetaCubeX 仓库自有 GPL-3.0 配置和补丁文件；附 LICENSE、UPSTREAM_MANIFEST.json、UPSTREAM_NOTICE.md。仅为 generator-config，不是最终 GeoSite 数据库。
