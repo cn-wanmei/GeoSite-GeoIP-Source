@@ -62,3 +62,6 @@
 
 - RIR ASN allocation 的 date 字段允许空字符串或 `00000000` 表示未知日期；解析结果统一为 null。真实日期仍必须通过 YYYYMMDD 日历校验。
 - AFRINIC 的 UTCoffset 原始值 `00000` 规范化为 `0`，同时保留 `utc_offset_raw`；其他有效偏移仍按 signed HHMM 范围校验。
+
+
+- 不同 RIR 的 version line 已观测到 `2` 与 `2.3` 两种格式版本号；解析器接受这两个已知版本，并将原始版本字符串保存在 header metadata 中。未识别版本仍拒绝解析。
