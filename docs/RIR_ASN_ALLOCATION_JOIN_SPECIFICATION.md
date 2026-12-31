@@ -65,3 +65,6 @@
 
 
 - 不同 RIR 的 version line 已观测到 `2` 与 `2.3` 两种格式版本号；解析器接受这两个已知版本，并将原始版本字符串保存在 header metadata 中。未识别版本仍拒绝解析。
+
+
+- RIR header 的 startdate/enddate 在真实数据中也可能为空；空值与 `00000000` 均表示未知日期，header metadata 中空值规范化为 null，`00000000` 保留原始哨兵字符串。
