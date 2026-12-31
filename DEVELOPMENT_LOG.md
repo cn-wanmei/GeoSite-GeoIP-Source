@@ -258,3 +258,12 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 ### 待完成验证
 - 三项变更均已提交；必须等待后续 GitHub Actions 真实执行，确认兼容性回归测试通过及 DB-IP 实际 checksum 差异的具体数值。
 - 在新的 DB-IP 运行成功前，Manifest 的 SHA-256 继续为 null，禁止声称已验证或更新数据库。
+
+
+## 2026-12-31：接口兼容修复 CI 验证成功
+- 修复 `build_entry` 的旧三参数调用兼容性，并新增 `test_build_entry_backward_compatible_three_argument_call` 回归测试。
+- GitHub Actions Run `52939163411` 成功，head commit `6436a7867e837b0cb174ee2952a84c79fb51ab74`。
+- Source catalog/schema 校验成功；单元测试步骤成功；GeoSite 与 GeoIP metadata dry-run 均成功；Artifact 上传成功。
+- Run URL：https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52939163411
+- DB-IP Workflow 的诊断改进已在后续提交 `1ba47084225f173a8c7fc0112a33cc06d59034e2` 写入 main：下一次手动运行将输出实际 MD5/SHA1/SHA256 和大小，并明确报告具体哪项校验失败。
+- DB-IP 官方页面复核仍确认 MMDB 官方 MD5/SHA1 为 `7e1ded689363cdb717d68a6fa678accb` / `4b021e5c70e810a04ef3eee0eafe85b4b232dd9c`；新 Workflow 尚未运行，实际摘要待下一次执行。
