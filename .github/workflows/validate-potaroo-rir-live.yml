@@ -6,7 +6,13 @@ on:
     branches: [main]
     paths:
       - "tools/validate_potaroo_rir_live.py"
+      - "tools/parse_potaroo_asnames.py"
+      - "tools/parse_rir_asn_allocations.py"
+      - "tools/parse_rir_metadata.py"
       - "tests/test_live_potaroo_rir_validation.py"
+      - "tests/test_parse_potaroo_asnames.py"
+      - "tests/test_parse_rir_asn_allocations.py"
+      - "tests/test_parse_rir_metadata.py"
       - ".github/workflows/validate-potaroo-rir-live.yml"
 
 permissions:
