@@ -1612,3 +1612,13 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 固定 commit：a54b319844636541ebe75d7b0d35cf390cd631a6；许可证 MIT，完整 LICENSE 随数据归档。
 - 采集文件：1572 个；总字节数：835107。
 - 每个文件均记录 Git blob SHA、SHA256 和大小；manifest、README、LICENSE、来源链接及鸣谢已入库。
+
+
+## 2026-12-31：v2fly GeoSite 采集成功与 Git tree 修复记录
+
+- GitHub Actions Run 52964302868（Collect licensed GeoSite upstreams）completed/success，Job 163984498974；固定 commit a54b319844636541ebe75d7b0d35cf390cd631a6 checkout、数据采集、文档补记、提交和 push 全部成功。
+- 真实归档结果：data/ 共 1572 个文件，总计 835107 bytes；逐文件记录 Git blob SHA、SHA256 和大小；完整 LICENSE、README、UPSTREAM_NOTICE.md 与 UPSTREAM_MANIFEST.json 均已提交。
+- 首次创建功能提交时误将 create_tree 的 base_tree_sha 留空，导致该中间提交树仅包含本轮新增文件；发现后立即使用原 HEAD 的 tree SHA 作为基树，将本轮新增 GeoSite 子树和变更文件合并回原仓库树，并以 fast-forward 修复提交恢复所有既有文件。修复后递归 tree 共 1662 项，既有仓库文件与新采集数据均存在；未使用 force push，未丢失原有提交历史。
+- 修复提交：ded29ba86da644286bc94f799ce874bd0a32d920。该提交以原始完整 tree 为基础保留 sources/geosite/v2fly/domain-list-community 子树和本轮文档/配置变更。
+- 当前 HEAD 必须以 GitHub main 实时回读为准；后续验证需要检查原有工具、测试、schema、GeoIP 文件与 CI workflow 均仍存在。
+- 本次工作流成功证明固定版本数据已归档；后续仍需补充自动回归校验（上游 tree 文件数与 manifest 对比、逐文件 SHA256 重算、许可证文件和来源 notice 检查）。
