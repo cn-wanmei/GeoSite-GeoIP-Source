@@ -22,7 +22,7 @@
 - 设计增量检测、失败重试和快照保留策略。
 
 ### P2：采集器与完整性验证
-- [x] 实现 BGPKIT Broker 保存响应 JSON 的离线解析器、per-collector RIB metadata 输出和错误门禁（等待本轮 CI 验证；不执行网络请求）。
+- [x] 实现 BGPKIT Broker 保存响应 JSON 的离线解析器、per-collector RIB metadata 输出和错误门禁（Run 52945841761，51/51 tests；不执行网络请求）。
 - [x] 实现本地 RIR delegated 文件 version/header 行解析器；校验 registry、serial、records、日期顺序及 UTCoffset 合法范围；Run 52945555928，41/41 tests。
 - 按固定 commit 或可解析版本采集。
 - 计算 SHA256，记录文件大小、时间和来源。
