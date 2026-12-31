@@ -31,7 +31,9 @@
       "md5": "7e1ded689363cdb717d68a6fa678accb",
       "sha1": "4b021e5c70e810a04ef3eee0eafe85b4b232dd9c"
     },
-    "content_retention": "retain-immutable"
+    "content_retention": "retain-immutable",
+    "checksums_scope": "decompressed-payload",
+    "size_bytes": null
   },
   "provenance": [],
   "license_review": {
@@ -46,7 +48,7 @@
       "在分发或使用数据时明确署名 DB-IP.com，并保留许可证及来源链接。",
       "Web 应用在展示或使用数据库结果的页面提供指向 https://db-ip.com 的链接。"
     ],
-    "review_notes": "DB-IP 官方 Country Lite 页面确认 2026-12 月度发行、CC BY 4.0、MMDB 格式及官方 MD5/SHA1。SHA-256 尚未由本项目下载计算；付费 DB-IP 产品不在此记录范围内。",
+    "review_notes": "DB-IP 官方 Country Lite 页面确认 2026-12 月度发行、CC BY 4.0、MMDB 格式及官方 MD5/SHA1。官方页面列示的 8.0 MB 与 MD5/SHA1 对应解压后的 MMDB payload，而官方下载 URL 返回 gzip 压缩传输文件；因此 checksums_scope=decompressed-payload。项目 SHA-256 尚待在同一次受控运行中分别计算 gzip 下载文件与解压 MMDB payload；付费 DB-IP 产品不在此记录范围。",
     "reviewed_at": "2026-12-31"
   },
   "collection_policy": {
@@ -55,7 +57,7 @@
     "public_distribution_allowed": false,
     "retention_days": null,
     "required_attribution": "IP Geolocation by DB-IP — https://db-ip.com",
-    "policy_notes": "允许受控下载与保留；在 Raw 分发、客户端输出和任何网页展示中落实 DB-IP 署名/链接之前，禁止公开分发。官方 MD5/SHA1 仅用于辅助核验，必须另算 SHA-256。"
+    "policy_notes": "允许受控下载与保留；artifact.sha256/size_bytes 对应下载的 .mmdb.gz 文件，官方 MD5/SHA1 的 checksums_scope 为 decompressed-payload（解压后的 .mmdb）。在 Raw 分发、客户端输出和任何网页展示中落实 DB-IP 署名/链接之前，禁止公开分发。"
   },
   "tags": [
     "geoip",
