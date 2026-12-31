@@ -113,3 +113,11 @@ DB-IP 官方将免费 Lite 数据库授权为 CC BY 4.0；允许在满足许可�
 | XIU2/TrackersListCollection | GPL-3.0，但 README 列出多个外部数据输入 | review | 等待逐输入许可核验，不采集 |
 
 MetaCubeX/meta-rules-dat 本身 GPL-3.0 不自动覆盖其配置引用的第三方输入或编译产物。
+
+
+## MetaCubeX 自身配置与生成产物边界（2026-12-31）
+
+| 对象 | 许可证/来源 | 状态 | 处理 |
+|---|---|---|---|
+| MetaCubeX configs/geosite.yaml、geosite-lite.yaml、patches/cn-remove.txt | 仓库 GPL-3.0，固定 commit 1c2632157e3aa3e80c66d0ac74a9bc620a61e18d | approved（仅仓库自有配置文件） | 已归档并附完整 LICENSE、manifest、notice |
+| MetaCubeX geosite.dat / geosite.db / geosite-lite 等生成产物 | 包含 v2fly、dnsmasq、GFWList、WindowsSpyBlocker、xishang、Tracker 等不同输入 | review | 不因仓库 GPL-3.0 自动放行；待全部依赖许可和生成链路确认 |
