@@ -1,0 +1,44 @@
+name: Audit GeoSite label coverage
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/audit_geosite_coverage.py'
+      - 'tests/test_geosite_coverage_audit.py'
+      - '.github/workflows/audit-geosite-coverage.yml'
+  schedule:
+    - cron: '43 4 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: geosite-label-coverage-audit
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    env:
+      GITHUB_TOKEN: \${{ github.token }}
+    steps:
+      - name: Checkout Source repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run offline parser contract tests
+        run: python -m unittest discover -s tests -p 'test_geosite_coverage_audit.py' -v
+      - name: Fetch pinned upstream trees and generate coverage reports
+        run: python tools/audit_geosite_coverage.py
+      - name: Upload GeoSite label coverage reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: geosite-label-coverage-audit
+          path: |
+            reports/geosite-label-coverage.json
+            reports/GEOSITE_LABEL_COVERAGE.md
+          retention-days: 90
