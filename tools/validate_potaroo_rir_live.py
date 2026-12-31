@@ -176,9 +176,9 @@ def run_live_validation() -> dict[str, Any]:
 
         rir_datasets: list[dict[str, Any]] = []
         rir_evidence: dict[str, Any] = {}
-        for registry, url in RIR_URLS.items():
+        for registry, urls in RIR_URLS.items():
             path = work / f"delegated-{registry}-extended-latest"
-            evidence = fetch_to_path(url, path)
+            evidence = fetch_source_with_fallback(urls, path)
             print(f"[live-validation] parsing {registry} ASN allocation records", file=sys.stderr, flush=True)
             with path.open("r", encoding="utf-8-sig", errors="strict") as stream:
                 dataset = parse_rir_asn_allocations(stream, registry)
