@@ -21,8 +21,6 @@ concurrency:
 jobs:
   audit:
     runs-on: ubuntu-latest
-    env:
-      GITHUB_TOKEN: \${{ github.token }}
     steps:
       - name: Checkout Source repository
         uses: actions/checkout@v4
