@@ -48,6 +48,10 @@ class RIRMetadataParserTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "outside the valid timezone range"):
             parse_rir_header(["2|apnic|1|2|19830101|20261231|+1060"], "apnic")
 
+    def test_rejects_negative_timezone_beyond_utc_minus_12(self):
+        with self.assertRaisesRegex(ValueError, "outside the valid timezone range"):
+            parse_rir_header(["2|apnic|1|2|19830101|20261231|-1300"], "apnic")
+
     def test_rejects_nonzero_minutes_at_14_hour_boundary(self):
         with self.assertRaisesRegex(ValueError, "outside the valid timezone range"):
             parse_rir_header(["2|apnic|1|2|19830101|20261231|+1401"], "apnic")
