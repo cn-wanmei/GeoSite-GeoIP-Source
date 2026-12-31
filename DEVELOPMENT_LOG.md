@@ -914,3 +914,12 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 修复提交：parser `5047871e80e768889343b101bd6c289ae37c2ae4`；测试 `e565a9c02b03fa06d1cc3359b882a2e77d28d4c5`；规格文档 `a6c8fce40df62327ba15fbd282cbf84939d738d1`。
 - AFRINIC 的 4,350 条 ASN allocation records 是真实解析结果；APNIC 自身文件目前只确认下载成功，尚未确认解析成功。
 - 最新 live run 将继续验证 APNIC、ARIN、LACNIC、RIPE NCC，并生成聚合关联统计；当前仍不得标记五大 RIR 关联完成。
+
+
+### APNIC ASN 记录的空 country_code 兼容与质量统计（2026-12-31）
+- Run **52952953249**：Potaroo 真实解析通过（123,827 unique ASN）；AFRINIC 镜像真实解析通过（4,350 ASN allocation records）；APNIC 文件下载通过（9,348,928 bytes），解析至第 192,281 行发现一条 allocated/assigned ASN 记录 country_code 为空。
+- 根因：旧逻辑将所有 allocated/assigned 记录的 country_code 缺失视为硬错误；但实际 APNIC 文件存在无 country code 的指派记录。不能自行填充国家，也不能把它当成没有 ASN allocation。
+- 修复：允许任意状态的 RIR ASN 记录 country_code 为空并保存为 null；ASN 命中仍按 allocation range 判定。国家冲突只比较非 null country_code；新增聚合指标 `country_attribution_unavailable_match_count` 和 `rir_attributing_records_without_country_count`，显式暴露缺失归属信息。
+- 新增 parser/live join 测试，验证 unknown country 不制造 false conflict，并统计 country attribution unavailable。
+- 相关提交：parser `2849c66d8312333fe6895132a7ad22abf7297088`；live join `c9bdbb320e0e73c095eab9b21005ef1f763afeec`；parser tests `cec0f1a8fade5f3da93b389653572405fee9929b`；live tests `2b84083faec9ebc6f02b1e95dc2e2a13cdcfc676`、`d9769fbb4117a1179773c87d111fcdb747f8521c`；spec `702f2d0a5e9c9edc3e4678dc08a515318ec0051a`。
+- Run **52952953249** 失败仅因 country_code 空值校验；AFRINIC 和 Potaroo 两项真实解析已成功，APNIC 真实文件已下载但解析中止。最新代码将重试全部流程并继续三个剩余 RIR。
