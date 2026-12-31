@@ -1737,3 +1737,16 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - MetaCubeX 配置文件三份 manifest 全部通过 schema；完整 GPL-3.0 LICENSE、固定 commit、SHA256、Git blob SHA、大小和 attribution 均已校验。
 - 当前 GeoSite 原始归档总量 5,646 文件、7,243,170 bytes：v2fly 1,572；sing stable/unstable 4,064；dnsmasq/GFWList/WindowsSpyBlocker 7；MetaCubeX 自有配置/补丁 3。
 - MetaCubeX release 编译产物仍为 review；xishang0128/rules 无许可声明、XIU2 TrackerListCollection 含未逐项审查的外部输入，仍不采集。
+
+
+## 2026-12-31：三仓库 CI 全量历史失败审计与当前绿灯复核
+
+- 新增根目录 `CI_FAILURE_AUDIT.md`，按 GitHub Actions 全量分页结果复核 Source 218 次运行：131 success、87 failure。按 workflow 分组：manifest 159 次（118 success / 41 failure）；Potaroo + 五大 RIR live ASN 51 次（7 success / 44 failure）；DB-IP 受控校验 5 次（3 success / 2 failure）；两个 GeoSite collection workflow 合计 3 次，全部成功。
+- 关联仓库复核：Database 1/1 success（Run 52958429164）；Rules 2 次运行，首次 Run 52959052498 失败，修复后 Run 52959293437 成功。
+- 已读取代表性失败 Job 日志，不只依据 Actions 列表状态：manifest 失败涵盖 schema 枚举/commit SHA 长度、Git blob NUL 分隔符、SHA256 登记差异、attribution URL 缺失、TARGETS exact_paths 不同步；ASN 失败涵盖 Potaroo HTML 记录边界、RIR 空字段/未知日期/format 2.3/UTC offset、assigned-anycast 和 country_code null 语义；DB-IP 失败涵盖 gzip 与解压 payload checksum scope 及 manifest/schema 状态窗口；Rules 失败是 synthetic fixture 漏登记 Web target。
+- 对照最终修复后运行：Source manifest Run 52968627510 / Job 163998845848 success，113/113 tests，catalog 38 entries，GeoSite 5,646、GeoIP 33 metadata entries，artifact 18331251832；Source live ASN Run 52964488352 / Job 163985121808 success，7/7 tests，123,827 unique ASN、118,112 RIR ASN records、123,813 matched、14 not-found、0 country conflicts；DB-IP Run 52964488289 / Job 163985121941 success，官方摘要针对解压 MMDB payload 校验；Database 10/10 tests；Rules 7/7 tests。
+- 当前三个仓库 main HEAD 重新核验：Source `8cf54a0913858bde1edde9fa29ca5b53752761bf`；Database `6b86537055bb3fb89c980a19fc7c6ab671fd11fd`；Rules `8c5d9a7a0c039bd20f8f6c95590711217b115da5`。各工作流最新运行均为 success。Source 最新 manifest CI head SHA 为 eadcbe3bffe8815f82a325cae1163ab56b3aeb34，之后是文档更新；明确区分 CI 测试 commit 与当前 main HEAD。
+- 历史 87 次失败保持 GitHub 原始结论，不删除、不改写；已确认属于历史修复过程，不是当前最新工作流仍失败。具体 run、job、根因、修复和许可边界见 `CI_FAILURE_AUDIT.md` 与本日志此前各专项复盘章节。
+- 非阻断警告：GitHub Actions 当前仍提示 checkout@v4 / setup-python@v5 / upload-artifact@v4 的 Node.js 20 runtime 弃用，以及 punycode、url.parse deprecation；列为后续依赖升级，不与功能失败混淆。
+- 许可边界继续有效：Potaroo/RIR 真实解析成功不等于获得再分发授权；六项来源仍 review / metadata-only。DB-IP 数据完整性校验成功不代表所有客户端 attribution 已履行，公开分发继续关闭。Rules 通过仅覆盖合成 sidecar，不代表客户端适配器、Egern 或 Raw 发布完成。
+- 本轮 CI 审计结论：**当前三仓库可见 workflow 最新运行全部成功；历史失败已分类并由后续成功运行闭环。** 进入下一阶段时继续优先完成新增 GeoSite 来源自动化和上游许可审查，不得跳过许可门禁。
