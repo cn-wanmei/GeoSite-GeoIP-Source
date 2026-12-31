@@ -67,7 +67,7 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 ## P0：Potaroo 与五大 RIR 数据许可审查（2026-12-31）
 - [x] 完成六个来源官方数据说明、格式文档、公开访问方式与许可证据缺口的首轮专项审查；详见 `docs/POTAROO_RIR_DATA_LICENSE_AUDIT.md`。
 - [x] 更新 source catalog 六项证据 URL 和 review notes；全部继续保持 `review` / `metadata-only`，未批准长期 retain 或 public distribution。
-- [x] 已向 Potaroo 维护者及五个 RIR 分别发送首轮许可询证（2026-12-31）；发送回执和收件渠道见 `docs/LICENSE_INQUIRY_REGISTER.md`。等待六个独立答复，尚未取得许可。
+- [x] 已向 Potaroo 维护者及五个 RIR 分别发送首轮许可询证（2026-12-31）；发送回执和收件渠道见 `docs/LICENSE_INQUIRY_REGISTER.md`。RIPE NCC 已回执并创建工单 #1167775；其余五家尚未检索到回信。当前没有任何实质许可答复，六项仍保持 review / metadata-only。
 - [ ] 按来源分别更新许可证结论；不得用 RIR format standard 或公开下载可用性代替再分发许可。
 - [ ] 许可证证据批准前，禁止将这些来源的原始数据和逐 ASN 关联明细进入公开 Database / Rules。
 
