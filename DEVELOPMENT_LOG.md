@@ -437,3 +437,12 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 2. 为动态输入设计 immutable snapshot Manifest，记录 URL、collector/registry、captured_at、响应头、字节数、SHA-256、原始上游摘要和生成器 commit。
 3. 为五个 RIR feed 解析 serial/date/header，避免把 `latest` URL 当作 immutable release。
 4. 为 BGP RIB 输入记录 BGPKit Broker 的实际响应与最终下载 URL，区分 RIS 与 RouteViews 来源。
+
+
+### 依赖许可闭包门禁增强
+- 在依赖图引用和环检测之外，增加许可证严格度检查：派生 source 的 license_status 不得比任何直接依赖更宽松。
+- 严格度顺序：approved < approved-with-obligations < review < restricted < blocked。若输入仍为 review，聚合结果不能被标成 approved；若输入 restricted，派生结果不能只标 review。
+- 新增回归测试，验证 parent=approved、dependency=review 时校验器拒绝。
+- Validator 提交：`4cc746a1a9b7c890613f9f538fc656dc767771b4`；测试提交：`d044a480c0df9f02cfe368bf5c779d9d16fe84bc`。
+- 这项规则用于阻止未来有人只依据聚合仓库 MIT 声明，把外部输入依赖的许可证状态错误升级。
+- 新增门禁的 CI 结果待 GitHub Actions 实际执行。
