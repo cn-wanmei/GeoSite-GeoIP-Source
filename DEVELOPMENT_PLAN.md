@@ -88,3 +88,12 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 ## 动态网络前缀 Feed 回归保护
 - [x] 新增 `tests/test_validate_manifest.py` 回归用例，锁定 Google goog/cloud 独立 feed、Fastly CDN/Agent Relay 独立 feed、Cloudflare/Telegram/Tor 来源 URL，以及所有相关条目 review / metadata-only 的安全门禁。
 - [x] 回归测试提交 `f9a2a5e4d8ed9e33d51ba94eb9f6a5b1c82ce889` 对应 CI Run `52957405734` success；93/93 tests、27-entry catalog、GeoSite 5,636 / GeoIP 33 metadata dry-run 全部通过。Artifact ID `18327081064`。
+
+## P0：优先采用明确 CC0 的 GeoIP / ASN 替代源（2026-12-31）
+- [x] 审查 ipverse 四个数据产品的固定 commit、tree SHA、README、LICENSE blob 和 CC0 许可声明。
+- [x] 将 country-ip-blocks、geo-ip-blocks、as-ip-blocks、as-metadata 四个 CC0 编译数据产品登记到 source catalog，状态 approved；许可范围仅限 ipverse 发布产品。
+- [x] 明确语义隔离：RIR countryCode 作为 rir_registered_country_code；BGP prefix 是路由公告，不是分配所有权；注册国家不等于流量实际地理位置。
+- [x] 新增 docs/IPVERSE_CC0_DATASET_AUDIT.md 与 catalog 回归测试；CI 结果待回读。
+- [ ] 尚未下载完整数据、计算文件 SHA256 或生成 file-level manifests；下一步先做小样本采集和 parser 验证。
+- [ ] ipverse/bot-ip-blocks 虽声明 CC0，但多供应商 feed 的逐服务条款未审查，继续 review / metadata-only，不纳入本轮放行。
+- [ ] 不直接采集/镜像 Potaroo、五大 RIR、RouteViews、RIPE RIS、WHOIS 或未审查 geofeed 原始文件；优先使用已发布 CC0 编译产品。
