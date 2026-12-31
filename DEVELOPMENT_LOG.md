@@ -1703,3 +1703,9 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - Run 52967584189 / Job 163995379717：110 tests 中 1 个失败，WindowsSpyBlocker `data/hosts/extra.txt` 的 manifest SHA256 与 CI 对归档文件使用 Python hashlib 重算值不一致；Git blob SHA 和文件大小此前已通过。
 - 使用 CI 独立重算值 `332e1bfc6deaa85de9d78c882fb80f56b52caaa155dd4bd26e665a1cfdbe5ceb` 同步修正 file-level 与 source-level manifest；原始文件不变。
 - 修复提交：ef5c2c6c6166fb3cffca6408014328bb13d3428e；等待最终 CI。
+
+
+### CI 第六轮失败与 dry-run 目标注册修复
+- Run 52967911813 / Job 163996462879：112 tests 中 1 个错误。根因是扩展 `GEOsite_IDS` 和新增回归测试时，向 TARGETS 字典插入三条新来源规则的文本替换没有命中，导致测试读取 TARGETS 时 KeyError；catalog 和文件归档均未损坏。
+- 已将 dnsmasq-china-list、GFWList、WindowsSpyBlocker 三个精确路径选择器正式加入 TARGETS，修复提交：ee8071a1e8c16e806d28189c626096725540f3af。
+- 后续 CI 将同时验证三来源的 dry-run 文件元数据是否纳入总数。
