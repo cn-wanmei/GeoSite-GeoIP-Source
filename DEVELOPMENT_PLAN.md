@@ -124,3 +124,10 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 - [ ] 等待工作流运行并核验全量文件数、逐文件 SHA256、LICENSE/NOTICE 和最终提交；完成前不标记数据归档成功。
 - [ ] 按相同规则采集 sing-geosite stable/unstable，附 GPL-3.0-or-later 完整许可文本。
 - [ ] MetaCubeX 配置引用外部规则源，需拆分 provenance 后再采集。
+
+
+## 2026-12-31：v2fly GeoSite MIT 数据直接采集
+- 上游：v2fly/domain-list-community；项目名 Domain List Community。
+- 固定 commit：a54b319844636541ebe75d7b0d35cf390cd631a6；许可证 MIT，完整 LICENSE 随数据归档。
+- 采集文件：1572 个；总字节数：835107。
+- 每个文件均记录 Git blob SHA、SHA256 和大小；manifest、README、LICENSE、来源链接及鸣谢已入库。

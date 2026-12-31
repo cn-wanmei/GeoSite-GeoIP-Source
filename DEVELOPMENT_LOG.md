@@ -1605,3 +1605,10 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - sing-geosite main 分支 LICENSE 已核验为 GPL-3.0-or-later（blob SHA 3e3e29e359d205307555aa41f19fb2a8415de885）；规则分支无 LICENSE 文件，后续需附带主分支许可文本并记录版本证据。
 - MetaCubeX/meta-rules-dat GPL-3.0 LICENSE 已核验，但 configs/geosite.yaml 引用外部规则输入，暂不把配置误当成完整原始 GeoSite 数据。
 - 本次只建立自动采集能力；实际文件数、SHA256、采集提交和 CI 结果以 Actions 运行结果为准，尚未宣称原始数据已归档。
+
+
+## 2026-12-31：v2fly GeoSite MIT 数据直接采集
+- 上游：v2fly/domain-list-community；项目名 Domain List Community。
+- 固定 commit：a54b319844636541ebe75d7b0d35cf390cd631a6；许可证 MIT，完整 LICENSE 随数据归档。
+- 采集文件：1572 个；总字节数：835107。
+- 每个文件均记录 Git blob SHA、SHA256 和大小；manifest、README、LICENSE、来源链接及鸣谢已入库。
