@@ -379,3 +379,12 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 3. 继续审查 BGPKit/RIPE RIS/RouteViews、五个 RIR delegated statistics、Potaroo autnums 的官方数据条款。
 4. 建立动态输入级 snapshot manifest，将每轮 RIB、RIR、ASN metadata 的 URL、captured_at、响应头、大小、SHA-256 与生成器 commit 绑定。
 5. 逐个扩展 China Operator file-level Manifest；不在许可证证据闭合前采集/保留/公开数据。
+
+
+### DB-IP Manifest 更新后的第二次 CI 失败与回归测试修正
+- Manifest 将状态枚举修正为 `verified` 后，Run `52940747117` 的 schema/manifest 校验步骤通过，但单元测试失败。
+- 失败 Job：`validate`，ID `163906053877`；19 项测试中 18 项通过、1 项失败。
+- 失败测试：`test_dbip_public_distribution_waits_for_attribution_pipeline`。测试仍断言 SHA-256 状态为 `not-yet-collected`，与本次已真实计算并回填的状态 `verified` 冲突。
+- 根因：测试固化了历史待采集状态，没有随着真实数据校验完成同步更新。不是校验器或新 SHA-256 错误。
+- 修复：更新 `tests/test_dbip_manifest.py`，断言状态为 `verified`、SHA-256 为 64 位小写十六进制，并断言 gzip 下载文件大小为 4,166,653 bytes；继续保留 public distribution=false 的原有断言。
+- 测试修复提交：`bdc0916caea937d7d398d86120b662a4bb597596`。该提交触发的 CI 待实际运行确认。
