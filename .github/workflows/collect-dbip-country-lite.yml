@@ -2,6 +2,10 @@ name: Controlled DB-IP Country Lite verification
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/collect-dbip-country-lite.yml"
 
 permissions:
   contents: read
