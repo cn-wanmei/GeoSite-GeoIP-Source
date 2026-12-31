@@ -80,3 +80,12 @@
 - 聚合 join：matched 123,813、not-found 14（14 条均只命中非归属状态）、conflict 0；国家归属未知匹配 1。
 - 原始文件在 GitHub runner TemporaryDirectory 中处理后清理；没有 artifact、逐 ASN 关联表或原始数据留存。
 - 完整快照 SHA256 和统计报告见 `docs/POTAROO_RIR_LIVE_VALIDATION_2026-12-31.md`。
+
+
+## RIR country_code 的语义边界（2026-12-31 许可证审查补充）
+
+- APNIC RIR Statistics Exchange Format 明确说明，`cc` 表示资源分配/指派给的组织法定所在地，不是 IP 地址当前实际使用地，也不能可靠地单独用于 IP 地理定位。
+- 因此本项目中的 RIR 国家字段应解释为 `rir_registered_country_code`（注册/登记归属代码），不得在 Database/Rules 中直接命名为 `geo_country` 或宣称为用户流量的物理地理位置。
+- APNIC 格式文件列出 AP、EU、UK 等两位特殊代码变体；解析器保留原始两位代码，不将其自动转换为 ISO 3166 国家。
+- 空 country_code 继续保留 null；不从 Potaroo ASN description、ASN 名称、BGP 路由或其他来源静默补齐。
+- RIR 格式标准公开和文件 world-readable 不等于授予第三方历史保留、衍生数据库和公开再分发权。六个来源许可状态保持 review / metadata-only。
