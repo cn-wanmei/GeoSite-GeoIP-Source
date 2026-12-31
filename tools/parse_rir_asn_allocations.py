@@ -24,12 +24,28 @@ def parse_rir_asn_allocations(lines: Iterable[str], expected_registry: str) -> d
     header = parse_rir_header(iterator, expected_registry)
     allocations: list[dict[str, Any]] = []
     ignored_non_asn = 0
+    data_record_count = 0
+    summary_counts: dict[str, int] = {}
 
     for line_number, raw in enumerate(iterator, start=2):
         line = raw.strip().lstrip("\ufeff")
         if not line or line.startswith("#"):
             continue
         fields = [part.strip() for part in line.split("|")]
+        if (
+            len(fields) == 6
+            and fields[0] == expected_registry
+            and fields[1] == "*"
+            and fields[3] == "*"
+            and fields[5] == "summary"
+        ):
+            resource_type = fields[2]
+            if resource_type in summary_counts:
+                raise ValueError(f"line {line_number}: duplicate {resource_type} summary line")
+            if not fields[4].isdigit():
+                raise ValueError(f"line {line_number}: summary count must be a non-negative integer")
+            summary_counts[resource_type] = int(fields[4])
+            continue
         if len(fields) < 7:
             raise ValueError(f"line {line_number}: delegated record must contain at least 7 fields")
         registry, country, resource_type, start_text, count_text, date, status = fields[:7]
@@ -37,6 +53,7 @@ def parse_rir_asn_allocations(lines: Iterable[str], expected_registry: str) -> d
             raise ValueError(
                 f"line {line_number}: registry mismatch: expected {expected_registry}, found {registry}"
             )
+        data_record_count += 1
         if resource_type != "asn":
             ignored_non_asn += 1
             continue
@@ -45,7 +62,7 @@ def parse_rir_asn_allocations(lines: Iterable[str], expected_registry: str) -> d
         if not start_text.isdigit() or not count_text.isdigit():
             raise ValueError(f"line {line_number}: ASN range start/count must be non-negative integers")
         start, count = int(start_text), int(count_text)
-        if start < 1 or count < 1 or start > MAX_ASN or start + count - 1 > MAX_ASN:
+        if start < 0 or count < 1 or start > MAX_ASN or start + count - 1 > MAX_ASN:
             raise ValueError(f"line {line_number}: ASN range is outside the valid 32-bit public range")
         if date != "00000000":
             parse_date(date, f"line {line_number} date")
@@ -62,9 +79,19 @@ def parse_rir_asn_allocations(lines: Iterable[str], expected_registry: str) -> d
         })
 
     allocations.sort(key=lambda item: (item["asn_start"], item["asn_end"], item["country_code"]))
+    if "asn" in summary_counts and summary_counts["asn"] != len(allocations):
+        raise ValueError(
+            f"ASN summary count mismatch: header says {summary_counts['asn']}, parsed {len(allocations)}"
+        )
+    if data_record_count != header["records"]:
+        raise ValueError(
+            f"record count mismatch: header says {header['records']}, parsed {data_record_count}"
+        )
     return {
         "registry": expected_registry,
         "header": header,
+        "summary_counts": summary_counts,
+        "data_record_count": data_record_count,
         "allocation_record_count": len(allocations),
         "ignored_non_asn_record_count": ignored_non_asn,
         "allocations": allocations,
