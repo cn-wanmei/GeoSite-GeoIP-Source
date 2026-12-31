@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "source_id": "geoip.ipverse.as-metadata",
+  "dataset_kind": "metadata",
+  "service_or_category": null,
+  "upstream": {
+    "repository": "ipverse/as-metadata",
+    "web_url": "https://github.com/ipverse/as-metadata",
+    "web_file_url": "https://github.com/ipverse/as-metadata/blob/88e788704a02e73521e64e092fc576ba3fd24787/as.csv",
+    "ref_type": "commit",
+    "ref_name": "88e788704a02e73521e64e092fc576ba3fd24787",
+    "commit_sha": "88e788704a02e73521e64e092fc576ba3fd24787",
+    "source_path": "as.csv",
+    "upstream_default_branch": "master",
+    "content_format": "csv",
+    "upstream_license_file": "LICENSE"
+  },
+  "snapshot": {
+    "immutable": true,
+    "captured_at": "2026-12-31T12:14:37.518Z",
+    "tree_or_blob_sha": "164eb1c7349810b46080f55fc61430fea50e278b"
+  },
+  "artifact": {
+    "artifact_type": "source-metadata-only",
+    "file_name": "as.csv",
+    "sha256": null,
+    "sha256_status": "not-yet-collected",
+    "size_bytes": 6297901,
+    "content_retention": "metadata-only"
+  },
+  "provenance": [],
+  "license_review": {
+    "status": "approved",
+    "declared_license": "CC0-1.0",
+    "license_scope": "dataset",
+    "evidence_urls": [
+      "https://github.com/ipverse/as-metadata/blob/88e788704a02e73521e64e092fc576ba3fd24787/README.md",
+      "https://github.com/ipverse/as-metadata/blob/88e788704a02e73521e64e092fc576ba3fd24787/LICENSE"
+    ],
+    "obligations": [],
+    "review_notes": "固定版本 README 明确声明数据集 CC0 1.0 Universal。许可仅覆盖 ipverse 编译数据产品，不扩展至其底层 RIR/WHOIS/BGP/geofeed 原始输入。",
+    "reviewed_at": "2026-12-31"
+  },
+  "collection_policy": {
+    "fetch_allowed": true,
+    "retain_allowed": true,
+    "public_distribution_allowed": true,
+    "required_attribution": null,
+    "policy_notes": "上游完整 CSV 已读取并执行结构扫描（126,882 records），但本仓库目前仅保留来源元数据与 30 行测试 fixture；完整 CSV 6,297,901 bytes 的提交在 GitHub 连接层返回 h2 protocol error，未归档。完整文件 SHA256 已在采集侧计算，但由于未归档，本 manifest 保持 not-yet-collected，不将采集侧摘要冒充仓库归档校验。"
+  },
+  "tags": [
+    "ipverse",
+    "cc0",
+    "asn-metadata",
+    "metadata-only",
+    "full-capture-deferred"
+  ]
+}

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate ipverse country-prefix and per-ASN JSON datasets."""
+"""Validate pinned ipverse country-registration and per-ASN JSON datasets."""
 
 from __future__ import annotations
 
@@ -35,7 +35,7 @@ def validate_prefix_arrays(prefixes: Any) -> list[str]:
     return errors
 
 
-def validate_country_dataset(data: Any) -> list[str]:
+def _validate_country_common(data: Any) -> list[str]:
     if not isinstance(data, dict):
         return ["country dataset must be a JSON object"]
     errors: list[str] = []
@@ -44,13 +44,24 @@ def validate_country_dataset(data: Any) -> list[str]:
         errors.append("countryCode must be a two-letter uppercase alphabetic code")
     if not isinstance(data.get("country"), str) or not data["country"].strip():
         errors.append("country must be a non-empty string")
-    statuses = data.get("delegationStatus")
-    if not isinstance(statuses, list) or not statuses or any(item not in {"allocated", "assigned"} for item in statuses):
-        errors.append("delegationStatus must contain allocated and/or assigned")
     if data.get("exportMode") != "aggregated":
         errors.append("exportMode must be aggregated")
     errors.extend(validate_prefix_arrays(data.get("prefixes")))
     return errors
+
+
+def validate_country_dataset(data: Any) -> list[str]:
+    errors = _validate_country_common(data)
+    if isinstance(data, dict):
+        statuses = data.get("delegationStatus")
+        if not isinstance(statuses, list) or not statuses or any(item not in {"allocated", "assigned"} for item in statuses):
+            errors.append("delegationStatus must contain allocated and/or assigned")
+    return errors
+
+
+def validate_registration_country_dataset(data: Any) -> list[str]:
+    """geo-ip-blocks schema: country registration records, without delegationStatus."""
+    return _validate_country_common(data)
 
 
 def validate_asn_dataset(data: Any) -> list[str]:
@@ -74,7 +85,7 @@ def validate_asn_dataset(data: Any) -> list[str]:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--kind", choices=("country", "asn"), required=True)
+    parser.add_argument("--kind", choices=("country", "registration-country", "asn"), required=True)
     parser.add_argument("input", type=Path)
     args = parser.parse_args()
     try:
@@ -82,7 +93,12 @@ def main() -> int:
     except (OSError, json.JSONDecodeError) as exc:
         print(f"ERROR: cannot read JSON input: {exc}", file=sys.stderr)
         return 2
-    errors = validate_country_dataset(data) if args.kind == "country" else validate_asn_dataset(data)
+    if args.kind == "country":
+        errors = validate_country_dataset(data)
+    elif args.kind == "registration-country":
+        errors = validate_registration_country_dataset(data)
+    else:
+        errors = validate_asn_dataset(data)
     if errors:
         for error in errors:
             print(f"ERROR: {error}")

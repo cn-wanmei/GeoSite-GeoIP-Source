@@ -53,3 +53,7 @@ docs/
 - 属性变体保留原始标签和属性，不为每个属性变体创建品牌目录。
 - `metadata/` 保存来源、版本、校验和与快照清单。
 - `reports/` 保存审查与采集报告。
+
+- `sources/geoip/ipverse/geo-ip-blocks/country/{countryCode}/{countryCode}.json`：网络注册数据口径的国家 IP 前缀，和 RIR delegation 口径分开。
+- `sources/geoip/ipverse/as-metadata/`：ASN 注册机构元数据；完整 CSV 归档尚待解决连接器大文件写入限制。
+- `tests/fixtures/ipverse-as-metadata-sample.csv`：来自固定上游 commit 的 30 行 CSV 验证 fixture，不是全量源文件。

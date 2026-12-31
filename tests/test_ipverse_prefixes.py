@@ -9,6 +9,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 from validate_ipverse_prefixes import (  # noqa: E402
     validate_asn_dataset,
     validate_country_dataset,
+    validate_registration_country_dataset,
 )
 
 
@@ -18,10 +19,20 @@ class IpversePrefixDatasetTests(unittest.TestCase):
         data = json.loads(path.read_text(encoding="utf-8"))
         self.assertEqual(validate_country_dataset(data), [])
 
-    def test_pinned_asn_sample_is_valid(self):
-        path = ROOT / "sources/geoip/ipverse/as-ip-blocks/as/1234/aggregated.json"
+    def test_pinned_geo_ip_blocks_sample_is_valid(self):
+        path = ROOT / "sources/geoip/ipverse/geo-ip-blocks/country/ad/ad.json"
         data = json.loads(path.read_text(encoding="utf-8"))
-        self.assertEqual(validate_asn_dataset(data), [])
+        self.assertEqual(validate_registration_country_dataset(data), [])
+
+    def test_geo_ip_blocks_does_not_require_delegation_status(self):
+        data = {
+            "country": "Andorra",
+            "countryCode": "AD",
+            "exportMode": "aggregated",
+            "prefixes": {"ipv4": [], "ipv6": []},
+        }
+        self.assertEqual(validate_registration_country_dataset(data), [])
+        self.assertTrue(any("delegationStatus" in item for item in validate_country_dataset(data)))
 
     def test_country_rejects_wrong_family_prefix(self):
         data = {
@@ -62,13 +73,24 @@ class IpverseManifestIntegrityTests(unittest.TestCase):
         self.assertEqual(len(data), manifest["artifact"]["size_bytes"])
         self.assertEqual(manifest["snapshot"]["tree_or_blob_sha"], "ba8396311b91d61ccad14f54fa2e7006f62038b8")
 
-    def test_asn_sample_sha256_and_size_match_file_manifest(self):
+    def test_geo_ip_blocks_sample_sha256_and_size_match_file_manifest(self):
         import hashlib
 
-        data_path = ROOT / "sources/geoip/ipverse/as-ip-blocks/as/1234/aggregated.json"
-        manifest_path = ROOT / "manifests/file-level/geoip.ipverse.as-ip-blocks.as1234-sample.json"
+        data_path = ROOT / "sources/geoip/ipverse/geo-ip-blocks/country/ad/ad.json"
+        manifest_path = ROOT / "manifests/file-level/geoip.ipverse.geo-ip-blocks.ad-sample.json"
         data = data_path.read_bytes()
         manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
         self.assertEqual(hashlib.sha256(data).hexdigest(), manifest["artifact"]["sha256"])
         self.assertEqual(len(data), manifest["artifact"]["size_bytes"])
-        self.assertEqual(manifest["snapshot"]["tree_or_blob_sha"], "1d6816b716270b9e179e29dd3c976bdcf02a5a54")
+        self.assertEqual(manifest["snapshot"]["tree_or_blob_sha"], "dfa1c9e790964701a445405c3a1c8c726a5b9b37")
+
+    def test_as_metadata_full_csv_remains_metadata_only(self):
+        manifest_path = ROOT / "manifests/file-level/geoip.ipverse.as-metadata.csv-source.json"
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        self.assertEqual(manifest["artifact"]["artifact_type"], "source-metadata-only")
+        self.assertEqual(manifest["artifact"]["sha256_status"], "not-yet-collected")
+        self.assertEqual(manifest["artifact"]["content_retention"], "metadata-only")
+
+
+if __name__ == "__main__":
+    unittest.main()

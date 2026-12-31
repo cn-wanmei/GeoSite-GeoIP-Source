@@ -63,3 +63,32 @@ country-ip-blocks、as-ip-blocks、as-metadata 三个仓库 README 明确声明�
 - ipverse/as-ip-blocks LICENSE: https://github.com/ipverse/as-ip-blocks/blob/5e04faf85910a460da324ac2fae514f890fc7d22/LICENSE
 - ipverse/as-metadata README: https://github.com/ipverse/as-metadata/blob/88e788704a02e73521e64e092fc576ba3fd24787/README.md
 - ipverse/as-metadata LICENSE: https://github.com/ipverse/as-metadata/blob/88e788704a02e73521e64e092fc576ba3fd24787/LICENSE
+
+
+## 2026-12-31：geo-ip-blocks 与 as-metadata 文件级试点
+
+### geo-ip-blocks
+- 固定 commit：`3111af18fd633592809f0610378d726c6c9f7bc1`；完整 Git tree 1,016 项，未截断。
+- Andorra 文件路径为 `country/ad/ad.json`（不是 country-ip-blocks 的 `country/ad/aggregated.json`）；上游 Git blob SHA `dfa1c9e790964701a445405c3a1c8c726a5b9b37`。
+- 实际归档 `sources/geoip/ipverse/geo-ip-blocks/country/ad/ad.json`，3,084 bytes，SHA256 `c342a892ee6b72e3c8ebd38d2e01a00e7c60484c49228031e00cf6c503921da1`。
+- 新增独立 `registration-country` parser kind。该数据没有 `delegationStatus` 字段；不能套用 country-ip-blocks parser。两者仍分别保留不同来源与字段语义。
+- 许可证范围继续按 repository-level CC0 记录；仅覆盖固定版本仓库发布的编译数据。
+
+### as-metadata
+- 固定 commit：`88e788704a02e73521e64e092fc576ba3fd24787`；tree 未截断，包含 `as.csv` 与 `as.json`。
+- `as.csv` 上游 Git blob SHA：`164eb1c7349810b46080f55fc61430fea50e278b`；大小 6,297,901 bytes；完整读取内容 SHA256 `76f3e3e551d6c13ac1589a760ad5ef3f9dfc7aa6e0f37bbcbf644f40be2e9b46`。
+- 对完整 CSV 执行 RFC4180 状态机扫描：126,882 条记录、0 重复 ASN、0 列数错误、0 country-code 格式错误，覆盖 241 个国家/地区代码（含 XX 未知代码）。
+- GitHub 连接层通过 contents API / git blob API 写入 6.3 MB 文件时均返回 `h2 protocol error: error reading a body from connection`；随后回读确认文件不存在。因此**没有**将完整 CSV 标记为已归档。
+- 采用安全回退：仓库只加入 30 行上游真实记录的测试 fixture；file-level manifest 使用 `source-metadata-only`、`not-yet-collected`、`metadata-only`，记录原始 blob SHA 和上游大小，但不填入采集侧 SHA256，不声称已归档。
+- `as.json` 上游 Git tree 显示 72,698,436 bytes；当前连接器读取时返回 oversized decoded message（164,516,812 bytes），未下载、未保存、未计算 SHA256。
+- 新增 CSV 验证器：检查固定四列、ASN 范围、重复 ASN、handle/description 非空和 country-code（ISO 两字母或 XX）。完整数据的扫描结果尚未在 GitHub Actions 通过仓库内文件重跑；CI 当前只验证 30 行 fixture。
+
+### 本轮失败与修复/回退
+- 失败：尝试通过 GitHub contents API 创建完整 CSV，连接返回 h2 protocol error；再尝试 Git Data blob API 仍出现相同连接层错误。
+- 核验：回读目标路径为 404，确认失败操作未留下半成品文件。
+- 回退：不重试大 payload、不伪造归档状态；改为提交小型测试 fixture + source metadata manifest，并把完整归档列为后续待办。
+
+### 当前边界
+- geo-ip-blocks Andorra JSON：已实际归档并有 SHA256 / Git blob / file-level manifest。
+- as-metadata：许可证与完整 CSV 内容结构已审查；完整 CSV 未进入仓库，JSON 未读取成功；当前仅 source metadata + test fixture。
+- 全量 country / ASN 文件仍未全部采集。

@@ -1536,3 +1536,36 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 修复：更新 tests/test_validate_manifest.py，按 source_id 对 geo-ip-blocks 单独期望 repository，其余三个期望 dataset；修复提交 1026772cf15e7631a5208d1104d9f0e43f143f95。
 - 修复后 Run 52961361675 / Job 163974733821 completed / success；source catalog 31 entries，101/101 tests；两个 ipverse sample parser 均 OK；两个 file-level manifests 均通过 schema 校验；GeoSite 5,636 / GeoIP 33 metadata dry-run 成功。
 - 首次失败 run 保留，未删除或覆盖。最终以 Run 52961361675 为许可 scope 回归修复后的验收依据。
+
+
+## 2026-12-31：ipverse geo-ip-blocks / as-metadata 文件级推进
+
+### 上游复核
+- 三个目标仓库重新读取 branch main：Source HEAD 起始为 `eec5f636857adab9a0b1d5488b321d2f9c543ecf`，Database `6b86537055bb3fb89c980a19fc7c6ab671fd11fd`，Rules `8c5d9a7a0c039bd20f8f6c95590711217b115da5`。本轮仅修改 Source。
+- Source 最近已知 CI Run `52961361675` success，101/101 tests；失败 Run `52961342702` 的测试预期修正已由后续 run 验证。
+- 首次尝试 GitHub API `/commits/main` 返回 422（把分支名误放入 commit SHA 路径）；立即改用 branches/main 和 commits?per_page=1 查询，未产生仓库变更。
+
+### geo-ip-blocks
+- 固定 commit `3111af18fd633592809f0610378d726c6c9f7bc1` 的 tree 未截断，1,016 项。
+- 正确文件路径是 `country/ad/ad.json`，不是 `country/ad/aggregated.json`。文件完整归档，3,084 bytes；Git blob SHA `dfa1c9e790964701a445405c3a1c8c726a5b9b37` 与上游 tree 一致；SHA256 `c342a892ee6b72e3c8ebd38d2e01a00e7c60484c49228031e00cf6c503921da1`。
+- 首次只提交数据文件，commit `710e132d690230038bc041e0b09eaa52015a2b0f`；回读文件 SHA 与长度均一致。
+
+### as-metadata
+- 固定 commit `88e788704a02e73521e64e092fc576ba3fd24787`，tree 未截断，`as.csv` 上游 blob SHA `164eb1c7349810b46080f55fc61430fea50e278b`，6,297,901 bytes；`as.json` 72,698,436 bytes。
+- 完整 CSV 内容读取成功并计算 SHA256 `76f3e3e551d6c13ac1589a760ad5ef3f9dfc7aa6e0f37bbcbf644f40be2e9b46`。RFC4180 状态机检查 126,882 条记录、无重复 ASN、无错误列数、无非法 country-code，覆盖 241 个代码（含 XX）。
+- 完整 CSV 通过 GitHub contents API 写入失败（h2 protocol error）；再试 Git Data blob API 仍失败。回读目标路径 404，确认无部分写入。没有把完整 CSV SHA256 写进归档 manifest。
+- as.json 读取被连接器 oversized decoded message 限制拒绝，未归档。
+- 采用回退方案：提交 30 行上游 CSV fixture、CSV validator 和 source-metadata-only file manifest；全量文件留待分块或本地 Git 推送流程。
+
+### 新增/修改文件
+- 新增 `sources/geoip/ipverse/geo-ip-blocks/country/ad/ad.json`（上一提交已落地）。
+- 新增 `manifests/file-level/geoip.ipverse.geo-ip-blocks.ad-sample.json`。
+- 新增 `manifests/file-level/geoip.ipverse.as-metadata.csv-source.json`（明确 metadata-only）。
+- 新增 `tests/fixtures/ipverse-as-metadata-sample.csv`、`tools/validate_ipverse_as_metadata.py`、`tests/test_ipverse_as_metadata.py`。
+- 修改 `tools/validate_ipverse_prefixes.py`、`tests/test_ipverse_prefixes.py`、`.github/workflows/validate-manifest.yml`、`docs/IPVERSE_CC0_DATASET_AUDIT.md`、`docs/DIRECTORY_STRUCTURE.md`、`DEVELOPMENT_PLAN.md`。
+- 本提交将把所有新增解析器/测试/manifest/文档作为一个原子 Git tree commit，CI 结果在下一条日志补记。
+
+### 本轮当前状态
+- geo-ip-blocks Andorra JSON：已归档，待本轮 CI。
+- as-metadata：完整 CSV 许可与结构已审查；仅 30 行 fixture + metadata manifest 在库，完整 CSV / JSON 未归档。
+- 代码与工作流变更提交后需检查 Actions；若失败，读取 job logs、定位根因、修复并复验。

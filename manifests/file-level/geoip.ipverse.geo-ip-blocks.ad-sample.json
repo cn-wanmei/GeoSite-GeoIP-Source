@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "source_id": "geoip.ipverse.geo-ip-blocks",
+  "dataset_kind": "ip-prefix",
+  "service_or_category": null,
+  "upstream": {
+    "repository": "ipverse/geo-ip-blocks",
+    "web_url": "https://github.com/ipverse/geo-ip-blocks",
+    "web_file_url": "https://github.com/ipverse/geo-ip-blocks/blob/3111af18fd633592809f0610378d726c6c9f7bc1/country/ad/ad.json",
+    "ref_type": "commit",
+    "ref_name": "3111af18fd633592809f0610378d726c6c9f7bc1",
+    "commit_sha": "3111af18fd633592809f0610378d726c6c9f7bc1",
+    "source_path": "country/ad/ad.json",
+    "upstream_default_branch": "master",
+    "content_format": "json",
+    "upstream_license_file": "LICENSE"
+  },
+  "snapshot": {
+    "immutable": true,
+    "captured_at": "2026-12-31T12:14:37.518Z",
+    "tree_or_blob_sha": "dfa1c9e790964701a445405c3a1c8c726a5b9b37"
+  },
+  "artifact": {
+    "artifact_type": "raw-source-file",
+    "file_name": "country/ad/ad.json",
+    "sha256": "c342a892ee6b72e3c8ebd38d2e01a00e7c60484c49228031e00cf6c503921da1",
+    "sha256_status": "verified",
+    "size_bytes": 3084,
+    "content_retention": "retain-immutable"
+  },
+  "provenance": [],
+  "license_review": {
+    "status": "approved",
+    "declared_license": "CC0-1.0",
+    "license_scope": "repository",
+    "evidence_urls": [
+      "https://github.com/ipverse/geo-ip-blocks/blob/3111af18fd633592809f0610378d726c6c9f7bc1/README.md",
+      "https://github.com/ipverse/geo-ip-blocks/blob/3111af18fd633592809f0610378d726c6c9f7bc1/LICENSE"
+    ],
+    "obligations": [],
+    "review_notes": "许可范围按 repository-level 记录：GitHub 仓库元数据标记 CC0-1.0，固定版本根 LICENSE 为 CC0 1.0 Universal；README 未重复许可声明。仅覆盖该固定版本仓库发布的编译数据，不扩展至底层 WHOIS/geofeed 原始输入。",
+    "reviewed_at": "2026-12-31"
+  },
+  "collection_policy": {
+    "fetch_allowed": true,
+    "retain_allowed": true,
+    "public_distribution_allowed": true,
+    "required_attribution": null,
+    "policy_notes": "固定 commit 的安道尔 country/ad/ad.json 小样本已归档。该数据是 network registration country，不是实际流量地理位置；不得与 country-ip-blocks 的 RIR delegation 语义合并。"
+  },
+  "tags": [
+    "ipverse",
+    "cc0",
+    "geo-ip-blocks",
+    "registration-country",
+    "pilot-sample"
+  ]
+}
