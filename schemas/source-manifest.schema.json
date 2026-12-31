@@ -55,7 +55,7 @@
       "properties": {
         "repository": {
           "type": "string",
-          "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$"
+          "minLength": 1
         },
         "web_url": {
           "type": "string",
@@ -73,7 +73,9 @@
             "branch",
             "tag",
             "commit",
-            "release"
+            "release",
+            "live-feed",
+            "url"
           ]
         },
         "ref_name": {
@@ -81,7 +83,10 @@
           "minLength": 1
         },
         "commit_sha": {
-          "type": "string",
+          "type": [
+            "string",
+            "null"
+          ],
           "pattern": "^[0-9a-f]{40}$"
         },
         "source_path": {
@@ -125,7 +130,10 @@
           "format": "date-time"
         },
         "tree_or_blob_sha": {
-          "type": "string",
+          "type": [
+            "string",
+            "null"
+          ],
           "pattern": "^[0-9a-f]{40}$"
         },
         "etag": {
