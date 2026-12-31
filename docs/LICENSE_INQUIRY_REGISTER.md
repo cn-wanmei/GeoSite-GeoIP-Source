@@ -3,20 +3,21 @@
 - 登记日期：2026-12-31
 - 项目：cn-wanmei/GeoSite-GeoIP-Source
 - 询证方式：通过项目维护者授权的 Gmail 账户逐封发送
-- 发送状态：六封邮件均由邮件服务返回成功结果
+- 发件身份：`admin@cnli.top`（已从发送邮件头回读核验）
+- 发送状态：六封邮件均已从 Gmail 回读核验，均带 `SENT` 标签
 - 许可结论：尚未收到答复；六项仍为 `license_status=review`、`collection_mode=metadata-only`
 - 重要边界：发送询证不构成权利方授权；不得据此开启长期采集、永久留存、公开镜像或分发。
 
 ## 1. 发送记录
 
-| 数据产品 | 收件地址 | 官方联系渠道依据 | Gmail message ID | 状态 |
+| 数据产品 | 收件地址 | 官方联系渠道依据 | Gmail message ID | Gmail UTC 时间 | 状态 |
 |---|---|---|---|---|
-| Potaroo autnums.html | gih@apnic.net | APNIC 官方公开资料中列出的 Geoff Huston 联系地址；Potaroo 页面维护者/作者关系需由收件方确认 | `1a2cbd9c7777860c` | sent |
-| AFRINIC delegated-extended | membership@afrinic.net | AFRINIC 官方 Contact Us 页面列为 Registry Queries | `1a2cbd9cd7350cee` | sent |
-| APNIC delegated-extended | info@apnic.net | APNIC 官方公开资料中的通用联系地址 | `1a2cbd9d4422f76e` | sent |
-| ARIN delegated-extended | info@arin.net | ARIN 官方 Contact Us 页面列为 general questions | `1a2cbd9da97b38fe` | sent |
-| LACNIC delegated-extended | sugerencias@lacnic.net | LACNIC 官方页面列为 suggestions and concerns 联系地址 | `1a2cbd9e2370049c` | sent |
-| RIPE NCC delegated-extended | ncc@ripe.net | RIPE NCC 官方法律/隐私联系页面公布的联系地址；请其转交负责 delegated statistics 的团队 | `1a2cbd9ebc35574d` | sent |
+| Potaroo autnums.html | gih@apnic.net | APNIC 官方公开资料中列出的 Geoff Huston 联系地址；Potaroo 页面维护者/作者关系需由收件方确认 | `1a2cbd9c7777860c` | 2026-12-31 11:26:16Z | sent |
+| AFRINIC delegated-extended | membership@afrinic.net | AFRINIC 官方 Contact Us 页面列为 Registry Queries | `1a2cbd9cd7350cee` | 2026-12-31 11:26:18Z | sent |
+| APNIC delegated-extended | info@apnic.net | APNIC 官方公开资料中的通用联系地址 | `1a2cbd9d4422f76e` | 2026-12-31 11:26:20Z | sent |
+| ARIN delegated-extended | info@arin.net | ARIN 官方 Contact Us 页面列为 general questions | `1a2cbd9da97b38fe` | 2026-12-31 11:26:22Z | sent |
+| LACNIC delegated-extended | sugerencias@lacnic.net | LACNIC 官方页面列为 suggestions and concerns 联系地址 | `1a2cbd9e2370049c` | 2026-12-31 11:26:24Z | sent |
+| RIPE NCC delegated-extended | ncc@ripe.net | RIPE NCC 官方法律/隐私联系页面公布的联系地址；请其转交负责 delegated statistics 的团队 | `1a2cbd9ebc35574d` | 2026-12-31 11:26:26Z | sent |
 
 邮件服务返回的 Gmail message/thread ID 如上。由于发送工具没有返回 RFC3339 date 字段，本登记只记录发送日期，不伪造精确发送时间。邮件详情链接由 Gmail 账户生成，见本次项目推进对话中的发送回执。
 
