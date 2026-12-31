@@ -1,0 +1,104 @@
+{
+  "report_version": "1.0.0",
+  "generated_at": "2026-12-31T13:28:46Z",
+  "workflow_run_id": 52973165702,
+  "artifact_id": 18332782259,
+  "upstreams": {
+    "v2fly": {
+      "repository": "v2fly/domain-list-community",
+      "branch": "master",
+      "commit": "a54b319844636541ebe75d7b0d35cf390cd631a6",
+      "license": "MIT"
+    },
+    "sing_stable": {
+      "repository": "SagerNet/sing-geosite",
+      "branch": "rule-set",
+      "commit": "5bc9041258ec02e28d4a92d26524bdb3cbb3097f",
+      "license": "GPL-3.0-or-later"
+    },
+    "sing_unstable": {
+      "repository": "SagerNet/sing-geosite",
+      "branch": "rule-set-unstable",
+      "commit": "8faf00604aab4e74f42767c5d8a221d75e1c47c6",
+      "license": "GPL-3.0-or-later"
+    },
+    "metacubex": {
+      "repository": "MetaCubeX/meta-rules-dat",
+      "branch": "master",
+      "commit": "1c2632157e3aa3e80c66d0ac74a9bc620a61e18d",
+      "license": "GPL-3.0; archived config/patch scope only"
+    }
+  },
+  "v2fly": {
+    "label_count": 1572
+  },
+  "sing_geosite": {
+    "stable": {
+      "files": 2032,
+      "base_labels": 1569,
+      "attribute_variants": 463,
+      "attributes": {
+        "cn": 157,
+        "ads": 135,
+        "telemetry": 109,
+        "!cn": 62
+      }
+    },
+    "unstable": {
+      "files": 2032,
+      "base_labels": 1569,
+      "attribute_variants": 463,
+      "attributes": {
+        "cn": 157,
+        "ads": 135,
+        "telemetry": 109,
+        "!cn": 62
+      }
+    },
+    "stable_vs_unstable": {
+      "common_paths": 2032,
+      "same_blob": 0,
+      "different_blob": 2032
+    }
+  },
+  "v2fly_vs_sing_stable": {
+    "common_base_labels": 1569,
+    "v2fly_only": [
+      "kingdee",
+      "nfnews",
+      "xinhua"
+    ],
+    "sing_only": []
+  },
+  "metacubex": {
+    "geosite_yaml_keys": 12,
+    "geosite_lite_yaml_keys": 24,
+    "unique_keys": 34,
+    "overlap_keys": [
+      "biliintl",
+      "cn"
+    ],
+    "matching_v2fly_name_count": 21,
+    "not_matching_v2fly_name_count": 13,
+    "not_matching_v2fly_names": [
+      "apple-cn",
+      "applemusic",
+      "biliintl",
+      "gfw",
+      "google-cn",
+      "httpdns",
+      "proxy",
+      "proxymedia",
+      "sharepoint",
+      "tracker",
+      "win-extra",
+      "win-spy",
+      "win-update"
+    ]
+  },
+  "license_gates": {
+    "xishang0128_rules": "review",
+    "XIU2_TrackersListCollection": "review",
+    "metacubex_compiled_artifacts": "review"
+  }
+}
