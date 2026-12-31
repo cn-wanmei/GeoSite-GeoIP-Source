@@ -785,3 +785,30 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - DEVELOPMENT_PLAN 中 Potaroo 离线解析器项目现标记完成。该完成仅指离线解析器、测试和 Schema，不代表实时采集、许可证批准或生产快照完成。
 - 仍保持 source catalog 中 Potaroo license_status=review、collection_mode=metadata-only；未下载完整页面、未创建生产 Snapshot、未公开分发。
 - 下一步：审查 Potaroo 与 RIPE AS Names 等候选 ASN 名称来源的授权边界；并实现 ASN 名称与 RIR delegated ASN allocation 的独立关联模型，country code 必须保留来源字段和语义，不得由名称后缀推断。
+
+
+## 2026-12-31：RIR delegated ASN allocation 离线解析与归属关联
+### 设计目的
+- Potaroo 提供 ASN 名称/组织描述，但不作为注册国家权威来源。新增 RIR delegated ASN allocation 解析，将 ASN 与 RIR 明确提供的 cc 字段关联，避免从 Potaroo 描述末尾的 US/GB/EU 等字符串推断国家。
+### 实现内容
+- 新增 tools/parse_rir_asn_allocations.py：复用 parse_rir_metadata.py 的 header 校验，只读取本地 delegated-extended 文件，不联网。
+- 按 registry|cc|type|start|value|date|status 解析 type=asn 记录；value 解释为 ASN 数量，结束值为 start + value - 1；不展开范围，保留起止值与原始数量。
+- 校验 registry 一致、国家代码两位大写、ASN 起点/数量/结束值处于 1..4294967295、日期有效、状态非空；非 ASN 类型只计数忽略。
+- 国家关联仅接受 allocated/assigned 状态；reserved/available 不用于归属。跨 RIR 数据集出现多个国家时返回 conflict；无匹配返回 not-found；唯一国家返回 matched。
+- 新增 tests/fixtures/rir_asn_allocations_sample.txt（合成数据，不是真实 RIR 快照）、tests/test_parse_rir_asn_allocations.py，覆盖范围计算、非 ASN 忽略、国家匹配、保留状态排除、冲突、无效 ASN、registry、范围、日期和 country code 校验。
+- 新增 docs/RIR_ASN_ALLOCATION_JOIN_SPECIFICATION.md；扩展 dynamic-input-snapshot.schema.json 的 RIR metadata，定义 ASN allocation ranges 结构。
+### 提交与 CI
+- Parser：bc1a14096eaf63b7eb9d1cea39001719ef0a9ed1。
+- Fixture：1231f934bb2ae1058a45ae9ab611a5a9733e78bc。
+- Tests：d1f6684a59395321856b2542bb549dbc7718c3bc。
+- Join specification：119f93532923c45dc945c603fe33754d1e92bd9e。
+- Schema：aa3314fe011e7e3c1f0bc887ce7933c276714796。
+- 本节写入时上述提交触发的 CI 尚未全部完成，需以最终 Schema commit 对应 Run 的完整 Job 日志验收；当前计划项保持未完成。
+### 安全与数据边界
+- 本轮未下载五大 RIR 真实文件；fixture 是合成测试数据。
+- 所有 RIR source catalog 仍为 review / metadata-only；解析器不改变许可门禁。
+- RIR country_code 代表 delegated allocation 文件中记录的国家/地区字段，不等于 ASN 实际路由覆盖国家，也不自动覆盖 Potaroo 描述或运营商人工标签。
+### 后续
+1. 验证 CI，失败则记录具体 Job、测试、根因与修复提交。
+2. CI 通过后，再设计五大 RIR 的独立 file-level manifest 与 join report。
+3. 继续审查 RIR 数据条款和 Potaroo ASN 名称数据许可，未批准前不生成生产公开数据。
