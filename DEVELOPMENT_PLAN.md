@@ -265,3 +265,11 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 - [ ] MetaCubeX 34 个配置键逐键依赖图仍需补齐；review 来源不得进入自动归档。
 
 交接仅完成 Schema 契约，不代表 Source 数据已进入 Database；Database 的规则内容解析、语义去重与生产快照仍未完成。
+
+
+
+## Database Source GeoSite importer 状态（2026-12-31）
+- [x] Database 已建立 v2fly / sing-geosite file-level JSONL 标签导入器初版。
+- [x] Database 专项 Run 52975217829 success，26/26 tests；2 条合成标签记录导入成功，review-only xishang 输入明确跳过。
+- [ ] Source 建立稳定的全量 file-level JSONL 交接方式，Database 验证 artifact/run/commit provenance 后再执行真实批量导入。
+- [ ] 全量导入完成前，不得宣称 Database 已接收全部 1,572 个 v2fly 标签或 4,064 个 sing-geosite 文件。
