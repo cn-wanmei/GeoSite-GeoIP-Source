@@ -402,6 +402,81 @@
       "collection_mode": "metadata-and-controlled-review"
     },
     {
+      "source_id": "geosite.cokebar.gfwlist2dnsmasq",
+      "dataset_kind": "implementation-reference",
+      "repository": "cokebar/gfwlist2dnsmasq",
+      "ref": "master",
+      "commit_sha": "202e52fb5ea2260abc9f162b3a78e58ec9187005",
+      "path": "gfwlist2dnsmasq.sh",
+      "license": "GPL-3.0",
+      "license_status": "approved",
+      "license_scope": "repository",
+      "reason": "This is a transformation tool reference only, not an upstream rule dataset. Its GPL-3.0 license does not replace or broaden the LGPL-2.1 license of the raw GFWList input.",
+      "collection_mode": "tool-reference-only",
+      "evidence_urls": [
+        "https://github.com/cokebar/gfwlist2dnsmasq/blob/202e52fb5ea2260abc9f162b3a78e58ec9187005/LICENSE",
+        "https://github.com/cokebar/gfwlist2dnsmasq/blob/202e52fb5ea2260abc9f162b3a78e58ec9187005/gfwlist2dnsmasq.sh"
+      ],
+      "required_attribution": "gfwlist2dnsmasq by cokebar (https://github.com/cokebar/gfwlist2dnsmasq), GPL-3.0; transformation tool reference only."
+    },
+    {
+      "source_id": "geosite.crazy-max.windows-spy-blocker",
+      "dataset_kind": "geosite",
+      "repository": "crazy-max/WindowsSpyBlocker",
+      "ref": "master",
+      "commit_sha": "87266541e57a5f4332d8fd939f2a03675566e17c",
+      "path": "data/hosts/spy.txt;data/hosts/update.txt;data/hosts/extra.txt",
+      "observed_file_count": 3,
+      "license": "MIT",
+      "license_status": "approved",
+      "license_scope": "repository",
+      "reason": "README declares MIT and each selected hosts file includes an MIT license header; exact fixed-version files and complete LICENSE are archived.",
+      "collection_mode": "immutable-git-snapshot",
+      "evidence_urls": [
+        "https://github.com/crazy-max/WindowsSpyBlocker/blob/87266541e57a5f4332d8fd939f2a03675566e17c/LICENSE",
+        "https://github.com/crazy-max/WindowsSpyBlocker/blob/87266541e57a5f4332d8fd939f2a03675566e17c/data/hosts/spy.txt"
+      ],
+      "required_attribution": "WindowsSpyBlocker by CrazyMax (https://github.com/crazy-max/WindowsSpyBlocker), MIT License; preserve copyright and permission notice."
+    },
+    {
+      "source_id": "geosite.felixonmars.dnsmasq-china-list",
+      "dataset_kind": "geosite",
+      "repository": "felixonmars/dnsmasq-china-list",
+      "ref": "master",
+      "commit_sha": "cec9ce1eb38bc8feced1282cf494a82e4e8b1e5f",
+      "path": "accelerated-domains.china.conf;google.china.conf;apple.china.conf",
+      "observed_file_count": 3,
+      "license": "WTFPL",
+      "license_status": "approved",
+      "license_scope": "repository",
+      "reason": "README explicitly states the project data is released under WTFPL v2; complete LICENSE, fixed commit, three source files and attribution are archived.",
+      "collection_mode": "immutable-git-snapshot",
+      "evidence_urls": [
+        "https://github.com/felixonmars/dnsmasq-china-list/blob/cec9ce1eb38bc8feced1282cf494a82e4e8b1e5f/LICENSE",
+        "https://github.com/felixonmars/dnsmasq-china-list/blob/cec9ce1eb38bc8feced1282cf494a82e4e8b1e5f/README.md"
+      ],
+      "required_attribution": "dnsmasq-china-list by Felix Yan (https://github.com/felixonmars/dnsmasq-china-list), WTFPL v2. Thanks to Felix Yan and contributors."
+    },
+    {
+      "source_id": "geosite.gfwlist.gfwlist",
+      "dataset_kind": "geosite",
+      "repository": "gfwlist/gfwlist",
+      "ref": "master",
+      "commit_sha": "5655e711d6ee48678d03e12865d22b0d8c908e2f",
+      "path": "gfwlist.txt",
+      "observed_file_count": 1,
+      "license": "LGPL-2.1",
+      "license_status": "approved",
+      "license_scope": "repository",
+      "reason": "Repository metadata declares LGPL-2.1 and the fixed snapshot contains COPYING.txt with the complete LGPL-2.1 license; raw gfwlist.txt is archived without running the GPL-3.0 converter.",
+      "collection_mode": "immutable-git-snapshot",
+      "evidence_urls": [
+        "https://github.com/gfwlist/gfwlist/blob/5655e711d6ee48678d03e12865d22b0d8c908e2f/COPYING.txt",
+        "https://github.com/gfwlist/gfwlist/blob/5655e711d6ee48678d03e12865d22b0d8c908e2f/gfwlist.txt"
+      ],
+      "required_attribution": "GFWList (https://github.com/gfwlist/gfwlist), LGPL-2.1; preserve COPYING.txt and upstream attribution."
+    },
+    {
       "source_id": "geosite.metacubex.meta-rules-dat-config",
       "dataset_kind": "generator-config",
       "repository": "MetaCubeX/meta-rules-dat",
@@ -419,6 +494,15 @@
         "crazy-max/WindowsSpyBlocker",
         "xishang0128/rules",
         "XIU2/TrackersListCollection"
+      ],
+      "dependency_source_ids": [
+        "geosite.v2fly.domain-list-community",
+        "geosite.felixonmars.dnsmasq-china-list",
+        "geosite.gfwlist.gfwlist",
+        "geosite.cokebar.gfwlist2dnsmasq",
+        "geosite.crazy-max.windows-spy-blocker",
+        "geosite.xishang0128.rules",
+        "geosite.xiu2.trackers-list-collection"
       ]
     },
     {
@@ -432,7 +516,16 @@
       "license": "GPL-3.0 repository license; generated data scope unresolved",
       "license_status": "review",
       "reason": "Release tree contains compiled GeoSite/GeoIP, MMDB and bundle outputs. Inputs and artifact rights must be traced; GeoLite2 files appear in release tree.",
-      "collection_mode": "metadata-only-until-inputs-reviewed"
+      "collection_mode": "metadata-only-until-inputs-reviewed",
+      "dependency_source_ids": [
+        "geosite.metacubex.meta-rules-dat-config",
+        "geosite.v2fly.domain-list-community",
+        "geosite.felixonmars.dnsmasq-china-list",
+        "geosite.gfwlist.gfwlist",
+        "geosite.crazy-max.windows-spy-blocker",
+        "geosite.xishang0128.rules",
+        "geosite.xiu2.trackers-list-collection"
+      ]
     },
     {
       "source_id": "geosite.sagernet.sing-geosite-stable",
@@ -491,6 +584,39 @@
         "https://github.com/v2fly/domain-list-community/blob/a54b319844636541ebe75d7b0d35cf390cd631a6/README.md"
       ],
       "required_attribution": "Source: v2fly/domain-list-community (https://github.com/v2fly/domain-list-community), MIT License; pinned commit a54b319844636541ebe75d7b0d35cf390cd631a6. Preserve upstream LICENSE and copyright notice."
+    },
+    {
+      "source_id": "geosite.xishang0128.rules",
+      "dataset_kind": "geosite",
+      "repository": "xishang0128/rules",
+      "ref": "main",
+      "commit_sha": "8b05b32709735c98c6b2f0d3a00e8ed1fcbc7800",
+      "path": "biliintl.list;sharepoint.list",
+      "license": null,
+      "license_status": "review",
+      "reason": "The inspected repository tree and root do not provide a LICENSE file or repository license metadata. Do not collect or redistribute until an explicit license is found.",
+      "collection_mode": "metadata-only",
+      "evidence_urls": [
+        "https://github.com/xishang0128/rules/tree/8b05b32709735c98c6b2f0d3a00e8ed1fcbc7800"
+      ],
+      "required_attribution": null
+    },
+    {
+      "source_id": "geosite.xiu2.trackers-list-collection",
+      "dataset_kind": "geosite",
+      "repository": "XIU2/TrackersListCollection",
+      "ref": "master",
+      "commit_sha": "81436be0ff74a024dc7823f589a52122fef78eaa",
+      "path": "all.txt",
+      "license": "GPL-3.0",
+      "license_status": "review",
+      "reason": "Repository declares GPL-3.0, but README explicitly says the list aggregates six external tracker sources. Their independent licenses and redistribution permissions have not been established; repository GPL alone is insufficient to approve all included third-party content.",
+      "collection_mode": "metadata-only",
+      "evidence_urls": [
+        "https://github.com/XIU2/TrackersListCollection/blob/81436be0ff74a024dc7823f589a52122fef78eaa/LICENSE",
+        "https://github.com/XIU2/TrackersListCollection/blob/81436be0ff74a024dc7823f589a52122fef78eaa/README.md"
+      ],
+      "required_attribution": null
     }
   ]
 }
