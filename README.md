@@ -33,11 +33,11 @@
 - [x] P1：source catalog 扩展至 31 条，其中新增 4 个明确 CC0 的 ipverse 编译数据产品；CI Run 52960779349 success，94/94 tests。
 - [x] P1：country-ip-blocks 与 as-ip-blocks 已完成两份固定版本样本、file-level manifests、SHA256 与 parser 校验（Run 52961193051 success，101/101 tests）。
 - [x] GeoSite：v2fly MIT 固定版本 1,572 个原始数据文件已归档；sing-geosite GPL-3.0-or-later stable/unstable 各 2,032 个 SRS 文件已归档。
-- [ ] GeoSite：MetaCubeX 及其他来源继续按仓库许可证和外部依赖边界逐项采集。
+- [x] GeoSite：MetaCubeX 外部输入已拆分；dnsmasq-china-list、GFWList、WindowsSpyBlocker 已按各自许可证归档；无许可证的 xishang 和含未审查外部输入的 TrackerList 保持 review。
 - [ ] P2：GeoSite / GeoIP 首轮采集及完整性校验。
 - [ ] P3：稳定的 manifest 与下游交接。
 
-GeoSite 已完成 v2fly 与 sing-geosite 三个固定版本数据树的首轮完整归档，包含逐文件 SHA256、Git blob SHA、许可证文本和来源鸣谢。GeoIP 仍处于独立采集阶段，现有 ipverse 内容仅为小样本，不代表完整 GeoIP 数据集。
+GeoSite 已完成 v2fly、sing-geosite stable/unstable，以及 MetaCubeX 三个可许可外部输入源的固定版本归档；目前共 5,643 个原始文件、7,239,718 bytes，包含逐文件 SHA256、Git blob SHA、许可证文本和来源鸣谢。GeoIP 仍处于独立采集阶段，现有 ipverse 内容仅为小样本，不代表完整 GeoIP 数据集。
 
 
 ## GeoSite 新增第三方原始来源（2026-12-31）
