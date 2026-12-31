@@ -533,3 +533,73 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - OK: manifest manifests/file-level/geoip.china-operator-ip.rir-china-rir46.json
 - OK: manifest manifests/file-level/geoip.dbip-country-lite.2026-12.json
 - Ran 23 tests in 0.016s
+
+
+## 2026-12-31：六次失败 CI 全量复盘与日志完整性审计
+
+### 审计范围与结论
+- 直接读取 Source 仓库最近 40 次 GitHub Actions runs，筛出全部 6 次 conclusion=failure 的运行，并逐一读取对应 Job 原始日志。
+- 六次失败均已定位根因，相关代码、Schema 或测试修复均已提交；后续有对应成功 CI 验证。六次失败涉及五类问题，其中两次 DB-IP checksum 失败属于同一根因。
+- 此前 DEVELOPMENT_LOG 已详细记录其中五次失败，但遗漏 DB-IP 第二次受控运行 Run 52939330204。本节补齐该运行的独立编号和原始证据。
+- 仍有一项验证未闭环：Workflow Summary 的 printf 修复已提交，但尚无修复后的新 workflow_dispatch 运行来确认 Summary 日志干净。
+
+### 六次失败逐项复盘
+
+#### 1. Run 52936685254 / Job 163892473369
+- Workflow：Validate source manifests；失败步骤：Run unit tests。
+- 13 项测试中 2 项 ERROR：test_generated_entry_matches_manifest_schema、test_license_gate_closed。
+- 两处测试以旧三参数调用 build_entry(source,item,captured_at)，实际函数要求第四个 target 参数，抛出 TypeError: build_entry() missing 1 required positional argument: 'target'。
+- 根因：函数接口演进时没有保留旧调用兼容性。
+- 修复：build_entry 的 target 改为可选参数；缺省时依据 dataset_kind 构造 metadata-only 默认 target，保留 review 许可门禁；新增三参数兼容回归测试。
+- 修复提交：实现 959bef1c16f6922083bd69c11c34c21ad7a139f1；测试 6436a7867e837b0cb174ee2952a84c79fb51ab74。
+- 后续验证：Run 52939163411 成功。
+
+#### 2. Run 52938725761 / Job 163899281382
+- Workflow：Controlled DB-IP Country Lite verification；失败步骤：Verify official checksums and calculate SHA-256。
+- 当时直接对下载的 .mmdb.gz 计算 MD5/SHA1，并与 DB-IP 官方页面公布的解压 MMDB 摘要比较。
+- 该次日志未打印实际摘要，因此单独看该次日志只能确认校验步骤失败，不能独立判断具体哪一个摘要先不匹配。
+- 根因由 Run 52939330204 的诊断输出进一步证实：比较对象层级错误，而非下载源不可用或 gzip 下载不完整。
+
+#### 3. Run 52939330204 / Job 163901295497（此前日志遗漏，本节补记）
+- Workflow：Controlled DB-IP Country Lite verification；失败步骤：Verify official checksums and calculate SHA-256。
+- 日志确认下载成功，gzip 文件大小为 4,166,653 bytes；gzip 实际 MD5 为 64014be7cd0f9cd9a8fae867f6fee97e，官方预期 MD5 为 7e1ded689363cdb717d68a6fa678accb；gzip 实际 SHA1 为 efa0301878d88978444569ba449b194240ab9c2a，官方预期 SHA1 为 4b021e5c70e810a04ef3eee0eafe85b4b232dd9c；gzip SHA256 为 377db6bea7629904eace4bfc84291d1bf9008bc05c71a1b24af2ffa37b10c521。
+- 失败版本的 FILE 明确指向 /tmp/dbip-country-lite-2026-12.mmdb.gz，证明把官方解压 MMDB 的 MD5/SHA1 错用于 gzip 压缩文件。
+- 根因：校验对象错误；不是官方摘要错误、文件损坏或下载失败。
+- 修复：先执行 gzip --test，再 gzip -dc 解压到临时 .mmdb；官方 MD5/SHA1 只对解压 payload 计算；gzip 与 MMDB 分别计算 SHA-256 和大小；证据文件分别记录；清理步骤同时删除两个临时二进制文件。
+- Workflow 修复提交：9b19680b0ade52fe16ed389db58a87289668df4c。后续真实运行 Run 52939845840 成功，解压 payload 的官方 MD5/SHA1 均匹配。
+
+#### 4. Run 52939557576 / Job 163902058989
+- Workflow：Validate source manifests；失败步骤：Validate source catalog and schema。
+- 原始错误：Additional properties are not allowed ('checksums_scope' was unexpected)。
+- 根因：DB-IP Manifest 先提交 checksums_scope，Schema 更新尚未进入该提交触发的 CI，形成提交顺序窗口。
+- 修复：Schema 增加可选 artifact.checksums_scope，枚举限定为 downloaded-file / decompressed-payload；Manifest 明确设置 decompressed-payload；新增真实 Manifest Schema 契约测试。
+- 后续 Run 52939636194 成功，19/19 测试通过；结构化 decompressed_payload 后续由 Run 52941350505 成功验证。
+
+#### 5. Run 52940443473 / Job 163905040734
+- Workflow：Validate source manifests；失败步骤：Validate source catalog and schema。
+- 原始错误：DB-IP Manifest 的 artifact.sha256_status 写成 collected，但 Schema 只允许 not-yet-collected、verified、not-applicable、prohibited-to-retain。
+- 根因：Manifest 回填时写入 Schema 不支持的状态值。
+- 修复：改为 verified，保留真实 SHA-256 与大小，不放宽 Schema。
+- 修复提交：a832a3c9169f41bd8c5458306e207650dff0b43d。
+
+#### 6. Run 52940747117 / Job 163906053877
+- Workflow：Validate source manifests；Schema 校验已经通过，失败步骤为 Run unit tests。
+- 原始错误：test_dbip_public_distribution_waits_for_attribution_pipeline 仍断言 sha256_status=not-yet-collected，而真实 Manifest 已是 verified。
+- 根因：测试固化了历史待采集状态，没有随真实校验完成后的 Manifest 状态更新。
+- 修复：测试改为断言 verified、SHA-256 为 64 位小写十六进制、gzip 大小为 4,166,653 bytes，同时保留 public_distribution_allowed=false。
+- 修复提交：bdc0916caea937d7d398d86120b662a4bb597596。后续 Run 52940871141 成功，19/19 测试通过。
+
+### 六次失败后的验证链
+- Run 52939163411：build_entry 三参数兼容修复通过。
+- Run 52939636194：checksums_scope Schema 与契约测试通过。
+- Run 52939845840：DB-IP 官方真实 checksum 校验成功；gzip 完整性通过；官方 MD5/SHA1 对解压 MMDB 匹配；文本证据 Artifact 上传成功。
+- Run 52940871141：DB-IP Manifest 状态枚举及测试修复通过。
+- Run 52941070926、52941136819、52941350505、52941437262：后续依赖图、许可证严格度门禁、结构化摘要字段和来源证据字段 CI 均成功。
+- 最新已核验 Source main HEAD：77b5dfbaf7503c70088f4212e0fef0d15415d372。
+- 六次失败的根因均已定位，相关修复均已提交；不能把后续 Manifest CI 成功误说成 DB-IP Summary 的运行时回归验证。
+
+### 尚未闭环的验证项
+1. 当前 .github/workflows/collect-dbip-country-lite.yml 已使用 printf 输出含反引号的 Markdown Summary，避免 Bash command substitution。
+2. printf 修复提交 8834b5e8caf288db5ea9a2b666388b86cee949a6 已从 main 回读确认。
+3. 尚无该修复之后的新 DB-IP workflow_dispatch 运行，因此 Summary 不再出现 command not found 仍属于代码已修复、运行时待验证。
+4. 当前 GitHub 连接没有 workflow_dispatch 触发动作；需在 GitHub Actions 页面手动运行后读取 Job 日志完成闭环。
