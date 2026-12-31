@@ -189,3 +189,11 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 - [ ] 等待 Run 52967144825 最终通过后关闭本批验收。
 
 - [x] 修正 WindowsSpyBlocker extra.txt 的 file-level 与 source-level SHA256，依据 CI Python hashlib 独立复核值。
+
+
+## MetaCubeX 外部输入采集里程碑验收
+- [x] 3 个可许可上游源完成直接归档：dnsmasq-china-list 3 文件、GFWList 1 文件、WindowsSpyBlocker 3 文件。
+- [x] 7 个 file-level manifests、许可证原文、项目链接和鸣谢通过 schema 校验。
+- [x] dry-run 工具纳入 3 个新来源的精确路径；Run 52967997062 / Job 163996745834 success，112/112 tests，GeoSite 5,643 / GeoIP 33 metadata entries，artifact 18331237018。
+- [x] xishang0128/rules 与 XIU2 TrackerListCollection 明确保持 review，不下载、不公开分发。
+- [ ] 下一步：归档 MetaCubeX 自身 GPL-3.0 配置文件作为独立 generator-config 来源，并继续审查其他上游。
