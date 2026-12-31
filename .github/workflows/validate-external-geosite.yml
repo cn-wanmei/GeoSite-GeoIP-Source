@@ -1,0 +1,42 @@
+name: Validate licensed external GeoSite snapshots
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/validate_external_geosite_snapshots.py'
+      - 'tests/test_external_geosite_snapshots.py'
+      - 'manifests/upstream-sources.json'
+      - 'manifests/file-level/**'
+      - 'sources/geosite/felixonmars/**'
+      - 'sources/geosite/gfwlist/**'
+      - 'sources/geosite/crazy-max/**'
+      - 'sources/geosite/metacubex/**'
+      - '.github/workflows/validate-external-geosite.yml'
+  schedule:
+    - cron: '17 4 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-external-geosite-main
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Source repository
+        uses: actions/checkout@v5
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Install validator dependency
+        run: python -m pip install -r requirements.txt
+      - name: Run offline contract tests
+        run: python -m unittest discover -s tests -p 'test_external_geosite_snapshots.py' -v
+      - name: Fetch pinned approved upstreams and verify immutable archives
+        run: python tools/validate_external_geosite_snapshots.py --upstream-root /tmp/external-geosite-upstreams --check-updates
