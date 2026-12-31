@@ -126,3 +126,39 @@ class ManifestValidationTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class LivePrefixFeedCatalogRegressionTests(unittest.TestCase):
+    def test_google_and_fastly_feeds_are_separate_and_review_only(self):
+        import json
+
+        catalog = json.loads((ROOT / "manifests" / "upstream-sources.json").read_text(encoding="utf-8"))
+        sources = {item["source_id"]: item for item in catalog["sources"]}
+
+        self.assertEqual(
+            set(sources["geoip.google-prefixes"]["dependency_source_ids"]),
+            {"geoip.google-prefixes.goog", "geoip.google-prefixes.cloud"},
+        )
+        self.assertEqual(sources["geoip.google-prefixes.goog"]["path"], "https://www.gstatic.com/ipranges/goog.json")
+        self.assertEqual(sources["geoip.google-prefixes.cloud"]["path"], "https://www.gstatic.com/ipranges/cloud.json")
+        self.assertEqual(sources["geoip.fastly-prefixes"]["path"], "https://api.fastly.com/public-ip-list")
+        self.assertEqual(sources["geoip.fastly-agent-relay-prefixes"]["path"], "https://ip-geolocation.fastly.com/agent-relay")
+
+        protected_ids = {
+            "geoip.google-prefixes",
+            "geoip.google-prefixes.goog",
+            "geoip.google-prefixes.cloud",
+            "geoip.fastly-prefixes",
+            "geoip.fastly-agent-relay-prefixes",
+            "geoip.cloudflare-prefixes",
+            "geoip.telegram-prefixes",
+            "geoip.tor-exit-list",
+        }
+        for source_id in protected_ids:
+            with self.subTest(source_id=source_id):
+                self.assertEqual(sources[source_id]["license_status"], "review")
+                self.assertEqual(sources[source_id]["collection_mode"], "metadata-only")
+
+        self.assertEqual(sources["geoip.cloudflare-prefixes"]["path"], "https://www.cloudflare.com/ips-v4 and https://www.cloudflare.com/ips-v6")
+        self.assertEqual(sources["geoip.telegram-prefixes"]["path"], "https://core.telegram.org/resources/cidr.txt")
+        self.assertEqual(sources["geoip.tor-exit-list"]["path"], "https://check.torproject.org/torbulkexitlist")
