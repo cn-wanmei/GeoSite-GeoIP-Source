@@ -775,3 +775,13 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 修复：正则 lookahead 改为允许空白或输入末尾（(?=\\s|$)），使缺失描述的 ASN 进入后续字段校验并明确失败。修复提交 bb f72337aa26ba21d2b5772280a350ccecc14d53（完整 SHA：bbf72337aa26ba21d2b5772280a350ccecc14d53）。
 - 修复后 CI 尚待运行/完成；不得将本次修复标记通过。下一步读取修复提交对应 Run 与 Job 日志。
 - 补充核验：最终 Schema 提交对应 Run 52948117388 / Job 163930722920 也因同一测试失败而失败（62 tests，1 failure），并非第二个独立根因；日志合并归类为同一正则边界问题。
+
+
+### Potaroo ASN 解析器修复后 CI 验证成功
+- 修复提交 bb f72337aa26ba21d2b5772280a350ccecc14d53（完整 SHA：bbf72337aa26ba21d2b5772280a350ccecc14d53）将 ASN token 正则调整为允许空白或输入末尾，准确捕获无描述记录并输出专门错误。
+- 修复提交对应 Run 52948166099，Job 163930889832，结论 success；Source catalog 24 项通过，4 份 file-level Manifest 通过，动态快照 Schema/许可门禁通过，单元测试 62/62 通过，metadata dry-run 和 artifact 上传成功。
+- Artifact ID 18322867738，大小 320349 bytes。
+- 两次失败 Run 52948107658（测试提交）和 52948117388（Schema 提交）均由同一个正则边界根因触发，已在前文归并记录；没有发现第二个独立失败原因。修复后完整 CI 成功。
+- DEVELOPMENT_PLAN 中 Potaroo 离线解析器项目现标记完成。该完成仅指离线解析器、测试和 Schema，不代表实时采集、许可证批准或生产快照完成。
+- 仍保持 source catalog 中 Potaroo license_status=review、collection_mode=metadata-only；未下载完整页面、未创建生产 Snapshot、未公开分发。
+- 下一步：审查 Potaroo 与 RIPE AS Names 等候选 ASN 名称来源的授权边界；并实现 ASN 名称与 RIR delegated ASN allocation 的独立关联模型，country code 必须保留来源字段和语义，不得由名称后缀推断。
