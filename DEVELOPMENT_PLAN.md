@@ -59,9 +59,10 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 ## P0：Potaroo 与五大 RIR 数据许可审查（2026-12-31）
 - [x] 完成六个来源官方数据说明、格式文档、公开访问方式与许可证据缺口的首轮专项审查；详见 `docs/POTAROO_RIR_DATA_LICENSE_AUDIT.md`。
 - [x] 更新 source catalog 六项证据 URL 和 review notes；全部继续保持 `review` / `metadata-only`，未批准长期 retain 或 public distribution。
-- [ ] 获取 Potaroo 维护者及五个 RIR 对批量复制、历史保留、衍生数据库、公开镜像/再分发的明确条款或书面答复。
+- [x] 已向 Potaroo 维护者及五个 RIR 分别发送首轮许可询证（2026-12-31）；发送回执和收件渠道见 `docs/LICENSE_INQUIRY_REGISTER.md`。等待六个独立答复，尚未取得许可。
 - [ ] 按来源分别更新许可证结论；不得用 RIR format standard 或公开下载可用性代替再分发许可。
 - [ ] 许可证证据批准前，禁止将这些来源的原始数据和逐 ASN 关联明细进入公开 Database / Rules。
 
 - [x] 六个 source catalog 许可说明更新通过 CI：Run `52955444407` success，92/92 tests、GeoSite 5,636 / GeoIP 33 metadata dry-run 成功；六项仍为 review / metadata-only。
-- [x] 建立逐源许可询证模板 `docs/POTAROO_RIR_PERMISSION_REQUEST_TEMPLATE.md`；模板尚未发送，尚未取得外部许可答复。
+- [x] 建立逐源许可询证模板 `docs/POTAROO_RIR_PERMISSION_REQUEST_TEMPLATE.md`。
+- [x] 首轮六封独立询证邮件发送成功；更新询证登记、审查文档和开发日志。邮件送达/收件方确认及书面许可答复仍待核验；六个 source 继续保持 review / metadata-only。
