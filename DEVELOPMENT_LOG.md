@@ -81,3 +81,11 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - artifact：`geosite-file-manifest-dry-run`，ID `18316691871`，大小 314,938 bytes，保留 30 天；下载入口：https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52932967064/artifacts/18316691871
 - 本次构建未下载上游文件内容、未计算 SHA-256、未归档原始文件；所有 file-level 许可策略仍关闭 fetch/retain/public distribution。
 - stable/unstable 差异统计另见 `reports/geosite-dry-run-summary.json`，以 Git blob identity 进行比较，不作语义等价判断。
+
+
+## 2026-12-31：Manifest schema 逐文件验证与 CI 二次确认
+- 修正 file-level 记录的 `upstream_default_branch`：不再错误地把当前数据分支名填作仓库默认分支；没有权威默认分支信息时保持 null。
+- 新增生成记录对 `source-manifest.schema.json` 的 Draft 2020-12 schema 校验测试。
+- GitHub Actions Run `52933122646` 成功，head commit `4da51a8176e120aefe52dc2d3b05772cd873f389`；单元测试 13/13 通过，三个来源的 5,636 条 file-level metadata 再次生成成功并上传 artifact。
+- stable/unstable 逐文件比较结果：路径集合完全一致（2,032 个共同路径，无单侧新增/删除）；但 2,032 个共同路径的 Git blob SHA 全部不同，0 个相同。说明两个分支的 SRS 编译文件不能互相覆盖或视为相同快照；该差异是对象级证据，不是内容语义差异解释。
+- 生成清单仍是 metadata-only；没有内容下载、SHA-256 计算、长期保留或公开发布。
