@@ -1666,3 +1666,16 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - Run 52965091138 / Job 163987112445 completed/success：sing-geosite stable 与 unstable 各 2,032 个 SRS；采集器验证每个文件的 Git blob SHA、SHA256、size，文件集合与上游 tree 一致，LICENSE 和来源 notice 一致，随后提交成功。
 - 重要边界：MetaCubeX 的 configs/geosite.yaml 是生成配置，引用外部规则输入；本轮没有将它误标为原始 GeoSite 数据，也没有擅自将第三方依赖归属给 MetaCubeX。后续按输入源拆分后再采集。
 - 当前 GeoSite 原始归档总量：v2fly 1,572 个文件（835,107 bytes）；sing stable 2,032 个 SRS（1,150,310 bytes）；sing unstable 2,032 个 SRS（1,150,309 bytes）。合计 5,636 个文件，3,135,726 bytes。
+
+
+## 2026-12-31：MetaCubeX GeoSite 外部输入拆分与三来源直接归档
+
+- 复核 MetaCubeX/meta-rules-dat 固定配置：configs/geosite.yaml 引用 v2fly 基础数据、felixonmars dnsmasq-china-list、GFWList（经 gfwlist2dnsmasq 工具转换）、WindowsSpyBlocker、xishang0128/rules、XIU2/TrackersListCollection；geosite-lite.yaml 也引用 v2fly 与 xishang 规则。
+- MetaCubeX 仓库 GPL-3.0 仅用于该仓库自身配置/代码；不能覆盖配置引用的外部输入。本轮逐个审查输入仓库 LICENSE/README 和实际路径。
+- 已批准并直接采集三个来源：felixonmars/dnsmasq-china-list（WTFPL v2，commit cec9ce1eb38bc8feced1282cf494a82e4e8b1e5f，3 文件，3,952,294 bytes）；gfwlist/gfwlist（LGPL-2.1，commit 5655e711d6ee48678d03e12865d22b0d8c908e2f，gfwlist.txt 1 文件，102,339 bytes）；crazy-max/WindowsSpyBlocker（MIT，commit 87266541e57a5f4332d8fd939f2a03675566e17c，3 文件，49,359 bytes）。
+- 三来源共新增 7 个原始文件，4,103,992 bytes；每个文件均保留上游 Git blob SHA、SHA256、大小和独立 file-level manifest；每个来源目录附完整 LICENSE/COPYING、UPSTREAM_MANIFEST.json、UPSTREAM_NOTICE.md、项目链接及鸣谢。
+- gfwlist2dnsmasq（GPL-3.0）登记为转换工具引用，不将工具许可证误当作 GFWList 数据许可证；本轮只采集原始 gfwlist.txt，不采集转换产物。
+- xishang0128/rules 未发现 LICENSE 文件或仓库 license metadata，保持 review/metadata-only，不采集。
+- XIU2/TrackersListCollection 虽声明 GPL-3.0，但 README 明确列出多个外部 tracker 输入源，未完成各输入许可核查前保持 review/metadata-only，不采集。
+- 首次 CI Run 52966588270 失败：7 个 file-level manifests 使用了 schema 不支持的 dataset_kind=geosite-domain-rules。已修正为 schema 允许的 geosite；失败原因仅为枚举值不匹配，不涉及原始数据或 SHA 校验。
+- 后续 CI Run 52966815093 已由 catalog 更新触发，等待完成；需以最终 workflow 结果验收。
