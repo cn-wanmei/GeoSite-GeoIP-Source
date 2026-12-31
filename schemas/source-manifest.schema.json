@@ -202,6 +202,20 @@
             "temporary-processing-only",
             "reference-only"
           ]
+        },
+        "checksums": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "md5": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{32}$"
+            },
+            "sha1": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{40}$"
+            }
+          }
         }
       }
     },
