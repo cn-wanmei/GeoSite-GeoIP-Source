@@ -160,3 +160,38 @@ APNIC 格式标准明确指出，`cc` 表示资源最初分配/指派给的组�
 - Potaroo autnums：`https://bgp.potaroo.net/cidr/autnums.html`
 - Potaroo papers copyright notice：`https://www.potaroo.net/papers.html`
 - APNIC article on CIDR Report：`https://blog.apnic.net/2026/03/24/the-why-and-what-of-the-cidr-report/`
+
+
+## 7. 2026-12-31：六个数据产品首轮许可询证已发送
+
+### 7.1 发送结果
+已根据项目负责人明确授权，分别向六个来源的官方联系渠道发送独立邮件。邮件服务对六封邮件均返回成功结果：
+- Potaroo autnums.html → `gih@apnic.net`，Gmail message ID `1a2cbd9c7777860c`。
+- AFRINIC delegated-extended → `membership@afrinic.net`，Gmail message ID `1a2cbd9cd7350cee`。
+- APNIC delegated-extended → `info@apnic.net`，Gmail message ID `1a2cbd9d4422f76e`。
+- ARIN delegated-extended → `info@arin.net`，Gmail message ID `1a2cbd9da97b38fe`。
+- LACNIC delegated-extended → `sugerencias@lacnic.net`，Gmail message ID `1a2cbd9e2370049c`。
+- RIPE NCC delegated-extended → `ncc@ripe.net`，Gmail message ID `1a2cbd9ebc35574d`。
+
+逐源收件渠道依据、邮件主题、message ID 和询证问题范围详见 `docs/LICENSE_INQUIRY_REGISTER.md`。RIPE NCC 的 ncc@ripe.net 是其公开联系/法律隐私页面列出的联系地址，邮件已请求转交负责 delegated statistics 的团队。Potaroo 邮件使用 APNIC 公开资料中列出的 Geoff Huston 联系地址；收件方是否为 autnums 数据的最终权利方，仍待对方确认。
+
+### 7.2 邮件内容范围
+六封邮件分别针对一个数据产品，询问自动化批量下载、临时缓存与历史快照、结构化解析、跨来源衍生数据库、公开再分发、商业用途、署名与下游许可、删除/保留义务，以及是否需要协议、账号或费用。邮件明确说明公开可访问不等于再分发许可，并声明本项目在收到明确答复前保持 metadata-only / review；本次询证不构成接受付费服务或额外合同义务。
+
+### 7.3 执行错误与处理
+- 邮件账户身份读取接口首次调用返回内部错误；该读取步骤未发送邮件，后续逐封发送接口均返回成功 message ID。
+- 首次创建询证登记文档的本地执行脚本因模板字符串中的反引号未转义而发生语法错误；该次错误发生在 GitHub 写入调用之前，没有产生仓库变更。随后改用普通字符串构造内容，重新执行创建成功，登记文档提交为 `c562b16ef53671647bbe7e83822ceeb4542c44a2`。
+- 上述错误均未导致重复发送或半写入；六封邮件各仅获得一条成功发送回执。
+
+### 7.4 当前许可状态与边界
+- 六个来源仍全部为 `license_status=review`、`collection_mode=metadata-only`。
+- 本次仅发送询证，不代表已获许可，不启动常规自动下载、历史归档、公开镜像、逐 ASN 明细发布或商业分发。
+- 邮件发送工具没有返回 RFC3339 发送时间字段，因此登记仅记录发送日期，不推测精确时间。
+- 本次为文档和邮件操作，没有修改采集器、解析器、Schema 或 workflow；本轮没有触发 CI。不得把此前 CI 成功误记为本轮 CI 验证。
+
+### 7.5 后续安排
+1. 监控六个邮件线程的退信、自动回复、转介与正式答复。
+2. 将每个答复按数据产品独立归档，记录答复人、时间、适用条款和行为许可矩阵。
+3. 若退信或被转介，使用对应机构官方联系表单/法律或数据团队渠道继续询证，并记录失败原因和替代路径。
+4. 仅在书面条款明确覆盖相应行为后，逐项调整 fetch / temporary process / retain / derive / public distribution / commercial use 门禁。
+5. 在答复明确之前保持六个来源 review / metadata-only。
