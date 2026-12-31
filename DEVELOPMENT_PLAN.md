@@ -61,7 +61,7 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 - [x] GitHub Actions Run `52939845840` / Job `163903057267` 成功；gzip integrity passed，解压 MMDB 的 MD5/SHA1 均与官方值完全一致。
 - [x] 记录 gzip SHA-256 `377db6bea7629904eace4bfc84291d1bf9008bc05c71a1b24af2ffa37b10c521`（4,166,653 bytes）及解压 MMDB SHA-256 `83d74f5ddede7aa8a842e4025318f5428e06db969593a9210b92c80b17c09c1d`（8,412,283 bytes）；临时二进制已删除，artifact 仅保存验证证据。
 - [x] 修复 Step Summary 中 Shell 反引号命令替换问题，当前 workflow 使用 `printf` 输出反引号格式（修复提交 `8834b5e8caf288db5ea9a2b666388b86cee949a6`）。
-- [x] Step Summary 反引号命令替换已修复为 printf（提交 8834b5e8caf288db5ea9a2b666388b86cee949a6a）；通过仅监听 workflow 文件自身变更的 push 触发器执行复验，Run 52959641752 / Job 163969069116 success，logs 无 command not found。
+- [x] Step Summary 反引号命令替换已修复为 printf（提交 8834b5e8caf288db5ea9a2b666388b86cee949a6）；通过仅监听 workflow 文件自身变更的 push 触发器执行复验，Run 52959641752 / Job 163969069116 success，logs 无 command not found。
 - 说明：本次校验成功不改变 DB-IP CC BY 4.0 署名义务；公开分发仍关闭，须等全部输出格式接入 attribution。
 
 ## P0：Potaroo 与五大 RIR 数据许可审查（2026-12-31）
