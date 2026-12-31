@@ -61,3 +61,14 @@ MetaCubeX/meta-rules-dat 的仓库许可证为 GPL-3.0，但其 configs/geosite.
 暂不采集：
 - xishang0128/rules：未发现仓库 LICENSE 文件或 license metadata。
 - XIU2/TrackersListCollection：仓库为 GPL-3.0，但 README 明确汇集多个外部 tracker 列表；逐个上游来源许可未核实。
+
+
+## MetaCubeX 自有配置文件归档（2026-12-31）
+
+- 项目：MetaCubeX/meta-rules-dat（https://github.com/MetaCubeX/meta-rules-dat）
+- 固定 commit：1c2632157e3aa3e80c66d0ac74a9bc620a61e18d
+- 许可证：GPL-3.0，完整 LICENSE 随目录保存。
+- 采集文件：configs/geosite.yaml、configs/geosite-lite.yaml、patches/cn-remove.txt。
+- 目录：sources/geosite/metacubex/meta-rules-dat/。
+- 鸣谢：感谢 MetaCubeX 项目维护者及所有贡献者。
+- 限定：此批准仅覆盖 MetaCubeX 仓库自身的配置/补丁文件，不覆盖其引用的第三方数据输入，也不代表 geosite.dat、geosite.db、MRS/SRS release artifacts 已获批准。生成产物继续保持 review。
