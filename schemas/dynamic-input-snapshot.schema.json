@@ -127,6 +127,25 @@
                   "enddate": {"type": ["string", "null"]},
                   "utc_offset": {"type": ["string", "null"]},
                   "status_counts": {"type": "object", "additionalProperties": {"type": "integer", "minimum": 0}},
+                  "asn_allocation_record_count": {"type": "integer", "minimum": 0},
+                  "ignored_non_asn_record_count": {"type": "integer", "minimum": 0},
+                  "asn_allocations": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "required": ["registry", "country_code", "asn_start", "asn_end", "asn_count", "date", "status"],
+                      "properties": {
+                        "registry": {"enum": ["afrinic", "apnic", "arin", "lacnic", "ripencc"]},
+                        "country_code": {"type": "string", "pattern": "^[A-Z]{2}$"},
+                        "asn_start": {"type": "integer", "minimum": 1, "maximum": 4294967295},
+                        "asn_end": {"type": "integer", "minimum": 1, "maximum": 4294967295},
+                        "asn_count": {"type": "integer", "minimum": 1},
+                        "date": {"type": "string", "pattern": "^(?:[0-9]{8})$"},
+                        "status": {"type": "string", "minLength": 1}
+                      }
+                    }
+                  },
                   "upstream_md5": {"type": ["string", "null"], "pattern": "^[0-9a-f]{32}$"},
                   "signature_url": {"type": ["string", "null"], "format": "uri"},
                   "signature_status": {"type": ["string", "null"]}
