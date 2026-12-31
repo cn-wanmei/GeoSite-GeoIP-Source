@@ -179,10 +179,10 @@
       "repository": "Cloudflare official IP ranges",
       "ref": "live-feed",
       "commit_sha": null,
-      "path": "https://www.cloudflare.com/ips-v4 and /ips-v6",
+      "path": "https://www.cloudflare.com/ips-v4 and https://www.cloudflare.com/ips-v6",
       "license": null,
       "license_status": "review",
-      "reason": "Official endpoint identified; redistribution terms require review.",
+      "reason": "Cloudflare official current IP list is scoped to shared proxy/origin-facing ranges; Cloudflare documentation explicitly notes other product ranges may not make origin connections. The list is operational guidance, not a redistribution grant; license and downstream reuse terms remain unconfirmed.",
       "collection_mode": "metadata-only"
     },
     {
@@ -198,6 +198,18 @@
       "collection_mode": "controlled-fetch-with-attribution"
     },
     {
+      "source_id": "geoip.fastly-agent-relay-prefixes",
+      "dataset_kind": "ip-prefix",
+      "repository": "Fastly Agent Relay geofeed",
+      "ref": "live-feed",
+      "commit_sha": null,
+      "path": "https://ip-geolocation.fastly.com/agent-relay",
+      "license": null,
+      "license_status": "review",
+      "reason": "Separate Fastly geofeed for privacy proxy and AI-agent relay prefixes, not part of Fastly CDN Public IP List. Contains prefix and geolocation fields; redistribution terms not confirmed.",
+      "collection_mode": "metadata-only"
+    },
+    {
       "source_id": "geoip.fastly-prefixes",
       "dataset_kind": "ip-prefix",
       "repository": "Fastly public IP list",
@@ -206,7 +218,7 @@
       "path": "https://api.fastly.com/public-ip-list",
       "license": null,
       "license_status": "review",
-      "reason": "Official feed identified; redistribution terms require review.",
+      "reason": "Fastly Public IP List API returns CDN/public Fastly network ranges in addresses and ipv6_addresses. Fastly documents a separate Agent Relay geofeed; do not merge it into CDN prefixes. Public documentation establishes operational purpose and feed schema, not a general third-party redistribution grant.",
       "collection_mode": "metadata-only"
     },
     {
@@ -218,7 +230,35 @@
       "path": "https://www.gstatic.com/ipranges/goog.json and cloud.json",
       "license": null,
       "license_status": "review",
-      "reason": "Official feed identified; redistribution terms require review.",
+      "reason": "Composite source descriptor only: goog.json lists Google-owned ranges; cloud.json lists global/regional external ranges for Google Cloud customers. Keep the two upstream feeds, syncToken/creationTime, service and scope fields distinct; do not infer Google API ranges by treating cloud.json as a subset without applying Google's documented subtraction method. Redistribution terms remain unconfirmed.",
+      "collection_mode": "metadata-only",
+      "dependency_source_ids": [
+        "geoip.google-prefixes.goog",
+        "geoip.google-prefixes.cloud"
+      ]
+    },
+    {
+      "source_id": "geoip.google-prefixes.cloud",
+      "dataset_kind": "ip-prefix",
+      "repository": "Google Cloud published IP ranges - cloud.json",
+      "ref": "live-feed",
+      "commit_sha": null,
+      "path": "https://www.gstatic.com/ipranges/cloud.json",
+      "license": null,
+      "license_status": "review",
+      "reason": "Official global/regional external IP ranges available for Google Cloud customer resources. Preserve service and scope attributes and syncToken/creationTime; not interchangeable with goog.json. Redistribution terms not confirmed.",
+      "collection_mode": "metadata-only"
+    },
+    {
+      "source_id": "geoip.google-prefixes.goog",
+      "dataset_kind": "ip-prefix",
+      "repository": "Google published IP ranges - goog.json",
+      "ref": "live-feed",
+      "commit_sha": null,
+      "path": "https://www.gstatic.com/ipranges/goog.json",
+      "license": null,
+      "license_status": "review",
+      "reason": "Official Google-owned IP ranges feed. Preserve syncToken and creationTime; do not conflate with cloud.json customer resource ranges. Redistribution terms not confirmed.",
       "collection_mode": "metadata-only"
     },
     {
@@ -254,7 +294,7 @@
       "path": "https://core.telegram.org/resources/cidr.txt",
       "license": null,
       "license_status": "review",
-      "reason": "Official feed identified; redistribution terms require review.",
+      "reason": "The official core.telegram.org/resources/cidr.txt endpoint currently publishes a static CIDR list. Telegram API documentation separately describes help.getConfig returning dynamic DC access points that may change by load/location; do not treat either as a complete, stable inventory of all Telegram service IPs. Redistribution terms remain unconfirmed.",
       "collection_mode": "metadata-only"
     },
     {
@@ -266,7 +306,7 @@
       "path": "https://check.torproject.org/torbulkexitlist",
       "license": null,
       "license_status": "review",
-      "reason": "Official feed identified; general third-party redistribution grant not confirmed.",
+      "reason": "Official Tor Bulk Exit List endpoint returns current exit addresses for the service's port-80-oriented export use case; it is not a complete list of all Tor relays or all exits for every port. The page links the exporter software as Free Software, but that code license does not by itself establish a license for the generated live address feed or historical CollecTor data.",
       "collection_mode": "metadata-only"
     },
     {
