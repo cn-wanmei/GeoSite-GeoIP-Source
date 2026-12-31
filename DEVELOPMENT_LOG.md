@@ -27,36 +27,26 @@
 - schema 与 catalog 已从 GitHub 回读，均为合法 JSON；catalog 是 source-level 登记，不是 file-level manifest，不包含伪造的文件 SHA256。
 
 ## 2026-12-31：Manifest 校验器与 CI 实现
-### 本次目标
-实现 Source manifest 基础校验、来源目录唯一性/许可门禁检查和 GitHub Actions 自动测试。
+- 新增 `tools/validate_manifest.py`、`tests/test_validate_manifest.py`、`requirements.txt` 和 `.github/workflows/validate-manifest.yml`。
+- 校验器检查 Draft 2020-12 schema、文件级许可门禁、重复 provenance、source_id 唯一性、commit SHA 和 restricted metadata-only 策略。
+- Workflow Run 52930377467 成功：16 项 source catalog 校验通过，6 项测试通过。
+
+## 2026-12-31：非 Git 官方 Feed 契约修正
+### 修正原因
+初版 schema 将所有上游都要求为 Git commit/tree SHA，不适用于 Cloudflare、Tor、AWS、Google 等官方 HTTP Feed。不能为非 Git 来源伪造 commit SHA。
 
 ### 实际变更
-- 新增 `tools/validate_manifest.py`：校验 Draft 2020-12 schema、file-level manifest 许可门禁、重复 provenance，以及 source catalog 唯一 source_id、许可状态、commit SHA 和 restricted 元数据策略。
-- 新增 `tests/test_validate_manifest.py`：覆盖 review/restricted 禁止公开、approved-with-obligations 必须记录义务、catalog 重复 ID、restricted 仅 metadata-only 等场景。
-- 新增 `requirements.txt`：声明 jsonschema 依赖。
-- 新增 `.github/workflows/validate-manifest.yml`：在相关文件 push/PR 和手动触发时运行校验与单元测试。
+- 扩展 `ref_type`，支持 `live-feed` 与 `url`。
+- `commit_sha` 和 `tree_or_blob_sha` 允许为 null；非 Git 来源通过 captured_at、ETag、Last-Modified、下载内容 SHA256 建立快照证据。
+- 新增 `tests/test_schema_contract.py`，覆盖非 Git Feed 不使用伪造 commit SHA 的场景。
+- Workflow Run 52930595879 成功：16 项 catalog 校验通过，8 项单元测试全部通过。
+- 运行链接：https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52930595879
 
-### CI 验证
-- Workflow Run：52930377467
-- 结果：`success`
-- Source catalog：16 entries 校验通过。
-- JSON Schema：Draft 2020-12 schema 自身检查通过。
-- 单元测试：6 项全部通过（6 tests, OK）。
-- GitHub Actions 日志确认依赖安装、catalog/schema 校验和 unittest 均成功。
-- 运行链接：https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52930377467
-
-### 成功项
-Manifest validator 和首个 CI 门禁已真实运行成功。当前仓库具备基础的来源目录结构检查和许可证发布限制检查。
-
-### 限制与未完成
-- 尚未对真实 file-level manifest 执行批量校验；目前 catalog 是 source-level 登记。
-- 尚未下载完整 GeoSite/SRS 文件集合或计算文件 SHA256。
-- 尚未实现采集器、内容差异检测、自动 manifest 生成器。
-- GeoSite/GeoIP 的完整许可证与来源权利链审查仍未完成。
-- Actions 日志有 GitHub runner 对 actions/checkout@v4、setup-python@v5 的 Node 20 弃用提示；当前运行成功，后续应跟踪官方兼容版本。
+### 当前状态
+Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过 Actions。仍然只有 source-level catalog，尚无批量 file-level manifest，也没有下载上游规则文件。
 
 ### 下一步
-1. 扩展 source catalog 的结构校验和外部依赖关系检查。
-2. 实现 file-level manifest 生成器及 SHA256 计算。
-3. 对 v2fly、sing SRS 做可重复的固定 commit 批量采集 dry-run。
-4. 在 dry-run 通过且许可状态放行后，再决定是否提交原始文件。
+1. 扩展外部依赖图和配置解析，固定每个外部 Git 输入的 commit。
+2. 实现 file-level manifest 生成器与 SHA256 计算。
+3. 对 v2fly 和 sing-geosite 做固定 commit 的只读 dry-run。
+4. 完成许可证审核后再决定是否实际归档规则内容。
