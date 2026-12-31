@@ -29,7 +29,7 @@ USER_AGENT = "cn-wanmei-GeoSite-GeoIP-Source/1.0 (authorized provenance validati
 MAX_DOWNLOAD_BYTES = 256 * 1024 * 1024
 POTAROO_URL = "https://bgp.potaroo.net/cidr/autnums.html"
 RIR_URLS = {
-    "afrinic": "https://ftp.afrinic.net/pub/stats/afrinic/delegated-afrinic-extended-latest",
+    "afrinic": "https://ftp.afrinic.net/stats/afrinic/delegated-afrinic-extended-latest",
     "apnic": "https://ftp.apnic.net/stats/apnic/delegated-apnic-extended-latest",
     "arin": "https://ftp.arin.net/pub/stats/arin/delegated-arin-extended-latest",
     "lacnic": "https://ftp.lacnic.net/pub/stats/lacnic/delegated-lacnic-extended-latest",
@@ -38,16 +38,17 @@ RIR_URLS = {
 ATTRIBUTING_STATUSES = {"allocated", "assigned"}
 
 
-def fetch_to_path(url: str, path: Path, retries: int = 3) -> dict[str, Any]:
+def fetch_to_path(url: str, path: Path, retries: int = 2) -> dict[str, Any]:
     """Download one source with bounded size, retry, and streaming SHA-256."""
     last_error: Exception | None = None
     for attempt in range(1, retries + 1):
+        print(f"[live-validation] fetching {url} (attempt {attempt}/{retries})", file=sys.stderr, flush=True)
         digest = hashlib.sha256()
         size = 0
         headers: dict[str, str] = {}
         try:
             request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-            with urllib.request.urlopen(request, timeout=90) as response, path.open("wb") as output:
+            with urllib.request.urlopen(request, timeout=45) as response, path.open("wb") as output:
                 headers = {
                     "etag": response.headers.get("ETag", ""),
                     "last_modified": response.headers.get("Last-Modified", ""),
@@ -64,6 +65,7 @@ def fetch_to_path(url: str, path: Path, retries: int = 3) -> dict[str, Any]:
                     output.write(chunk)
             if size == 0:
                 raise ValueError(f"empty response from {url}")
+            print(f"[live-validation] fetched {url}: {size} bytes", file=sys.stderr, flush=True)
             return {
                 "url": url,
                 "sha256": digest.hexdigest(),
@@ -150,15 +152,19 @@ def run_live_validation() -> dict[str, Any]:
         work = Path(temp_dir)
         potaroo_path = work / "autnums.html"
         potaroo_evidence = fetch_to_path(POTAROO_URL, potaroo_path)
+        print("[live-validation] parsing Potaroo ASN names", file=sys.stderr, flush=True)
         potaroo = parse_potaroo_asnames(potaroo_path.read_bytes())
+        print(f"[live-validation] parsed {potaroo['parsed_record_count']} unique Potaroo ASNs", file=sys.stderr, flush=True)
 
         rir_datasets: list[dict[str, Any]] = []
         rir_evidence: dict[str, Any] = {}
         for registry, url in RIR_URLS.items():
             path = work / f"delegated-{registry}-extended-latest"
             evidence = fetch_to_path(url, path)
+            print(f"[live-validation] parsing {registry} ASN allocation records", file=sys.stderr, flush=True)
             with path.open("r", encoding="utf-8-sig", errors="strict") as stream:
                 dataset = parse_rir_asn_allocations(stream, registry)
+            print(f"[live-validation] parsed {registry}: {dataset['allocation_record_count']} ASN allocation records", file=sys.stderr, flush=True)
             rir_evidence[registry] = {
                 **evidence,
                 "header": dataset["header"],
