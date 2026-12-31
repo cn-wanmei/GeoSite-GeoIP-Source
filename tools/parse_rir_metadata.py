@@ -13,6 +13,7 @@ from typing import Iterable
 
 
 REGISTRIES = {"afrinic", "apnic", "arin", "lacnic", "ripencc"}
+SUPPORTED_FORMAT_VERSIONS = {"2", "2.3"}
 UTC_OFFSET = re.compile(r"^(?:|0|00000|[+-][0-9]{4})$")
 
 
@@ -43,7 +44,7 @@ def parse_rir_header(lines: Iterable[str], expected_registry: str) -> dict[str, 
             raise ValueError("RIR version line must contain exactly 7 pipe-delimited fields")
 
         version, registry, serial, records_text, startdate, enddate, utc_offset = fields
-        if version != "2":
+        if version not in SUPPORTED_FORMAT_VERSIONS:
             raise ValueError(f"unsupported RIR statistics format version: {version}")
         if registry not in REGISTRIES:
             raise ValueError(f"unsupported registry in header: {registry}")
