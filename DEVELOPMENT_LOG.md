@@ -1679,3 +1679,9 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - XIU2/TrackersListCollection 虽声明 GPL-3.0，但 README 明确列出多个外部 tracker 输入源，未完成各输入许可核查前保持 review/metadata-only，不采集。
 - 首次 CI Run 52966588270 失败：7 个 file-level manifests 使用了 schema 不支持的 dataset_kind=geosite-domain-rules。已修正为 schema 允许的 geosite；失败原因仅为枚举值不匹配，不涉及原始数据或 SHA 校验。
 - 后续 CI Run 52966815093 已由 catalog 更新触发，等待完成；需以最终 workflow 结果验收。
+
+
+### CI 失败修复补记：Git blob SHA 测试计算
+- Run 52966936953 / Job 163993242158：110 tests 中 3 个新测试失败。根因不是归档文件损坏，而是新增测试的 Python bytes 字面量误写为 `b"\\0"`，实际哈希输入包含反斜杠和字符 0，没有使用 Git blob 规范要求的单字节 NUL 分隔符。
+- 已修复为 `b"\0"`，使测试计算与 Git blob 规范 `blob <size>\0<content>` 一致。原始文件在 GitHub API 中的 blob SHA 与上游固定版本相同，未修改数据内容。
+- 修复测试提交：3bb331d0044c560df1ad3455c9be5a019db7cb84；等待后续 CI 复验。
