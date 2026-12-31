@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch live Potaroo/RIR inputs temporarily and emit aggregate-only validation evidence.
+"""Fetch live Potaroo/RIR inputs temporarily and emit aggregate-only validation evidence.\n\nThe workflow also reruns whenever a parser contract or parser regression test changes.
 
 Raw inputs and per-ASN join details are never written to the repository or artifacts.
 All downloaded bytes live inside a TemporaryDirectory and are deleted on exit.
