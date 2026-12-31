@@ -60,6 +60,15 @@ class LiveAggregateJoinTests(unittest.TestCase):
         self.assertEqual(result["join_status_counts"]["not-found"], 1)
         self.assertEqual(result["status_excluded_match_count"], 1)
 
+
+    def test_assigned_anycast_status_is_an_attributing_assignment(self) -> None:
+        potaroo = {"asn_records": [{"asn": 100}]}
+        datasets = [
+            dataset("afrinic", [row("afrinic", "ZA", 100, 100, "ASSIGNED-ANYCAST")]),
+        ]
+        result = aggregate_join(potaroo, datasets)
+        self.assertEqual(result["join_status_counts"]["matched"], 1)
+
     def test_overlapping_ranges_in_one_registry_are_rejected(self) -> None:
         data = dataset("apnic", [
             row("apnic", "CN", 100, 200),
