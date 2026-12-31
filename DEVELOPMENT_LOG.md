@@ -1639,3 +1639,9 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 修复方式：以原始完整 sources tree 为基树，只追加当前 sources/geosite 子树，再以原始完整仓库 tree 为基树合并本轮新增/修改文件；修复提交 4beb1a3458eadf085685535f60418205c8b6f780。回读递归 tree 1677 项，GeoIP country 样本、geo-ip-blocks 样本、原有 manifest validator 和新 GeoSite validator 均存在。
 - 新增 tests/test_validate_manifest.py 中 GeoSite MIT 许可和 attribution 回归测试，提交 0832f3881f2be65b7df996271d5cadecdf193133；触发 Run 52964771592，等待最终结论。
 - 失败 Run 52964488304 和修复后的新 CI 均保留；不得把失败隐藏或覆盖。Node.js 20 / punycode 弃用警告仍为非阻断项。
+
+
+## 2026-12-31：sing-geosite GPL-3.0-or-later 数据直接采集
+- rule-set：2032 个 SRS 文件，1150310 bytes；数据 commit 5bc9041258ec02e28d4a92d26524bdb3cbb3097f；GPL LICENSE commit dd64ae0ebf2ee69166c0510042b3e96c085f27df。
+- rule-set-unstable：2032 个 SRS 文件，1150309 bytes；数据 commit 8faf00604aab4e74f42767c5d8a221d75e1c47c6；GPL LICENSE commit dd64ae0ebf2ee69166c0510042b3e96c085f27df。
+- stable 与 unstable 独立归档；逐文件 Git blob SHA、SHA256、大小、完整 GPL LICENSE、项目来源和鸣谢均已核验。

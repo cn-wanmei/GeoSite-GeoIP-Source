@@ -146,3 +146,9 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 - [x] Run 52964619539 / Job 163985563915 成功，输出 VALIDATED 1572 files，835107 bytes，SHA256 与 Git blob SHA 全量复核通过。
 - [x] 修复 Git tree 合并时误覆盖 sources/geoip 子树的问题；当前递归 tree 已回读确认原 GeoIP 样本和工具链恢复。
 - [ ] 等待 Run 52964771592 对完整 Source catalog、GeoIP 样本、manifest、测试及 GeoSite 许可回归执行最终验收。
+
+
+## 2026-12-31：sing-geosite GPL-3.0-or-later 数据直接采集
+- rule-set：2032 个 SRS 文件，1150310 bytes；数据 commit 5bc9041258ec02e28d4a92d26524bdb3cbb3097f；GPL LICENSE commit dd64ae0ebf2ee69166c0510042b3e96c085f27df。
+- rule-set-unstable：2032 个 SRS 文件，1150309 bytes；数据 commit 8faf00604aab4e74f42767c5d8a221d75e1c47c6；GPL LICENSE commit dd64ae0ebf2ee69166c0510042b3e96c085f27df。
+- stable 与 unstable 独立归档；逐文件 Git blob SHA、SHA256、大小、完整 GPL LICENSE、项目来源和鸣谢均已核验。
