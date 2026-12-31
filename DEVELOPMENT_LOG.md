@@ -967,3 +967,128 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - P0 上游许可证审查仍进行中；Potaroo 和各 RIR 的数据再分发权尚未批准。
 - 后续先完成逐源 license review、数据保留与再分发边界审查；审批前不将原始数据或逐 ASN 关联结果导入公开分发链路。
 - 后续可在授权与许可范围明确后建立定期 snapshot diff、变化审计和 ASN allocation 历史追踪；不自动把当前聚合结果扩展为公开 country GeoIP 数据。
+
+
+## 2026-12-31：Potaroo / 五大 RIR 推进期间 CI 失败全量复盘与闭环审计
+
+### 一、审计范围与结论
+- 审计对象：GitHub Actions API 返回的最近 100 次 Source 仓库 workflow runs（截至本次审计）。
+- 统计：**100 次运行中 51 次 failure、49 次 success**。失败包含 Live Potaroo/RIR validation 与 Validate source manifests 两类 workflow。
+- 逐一读取 51 个失败 Run 的 Job 日志，按根因归并；不是只根据 run conclusion 推测原因。
+- 结论：**51 次失败均已归入可解释的根因类别，相关代码/测试修复已进入最终通过的 main 代码；当前已由最终 live workflow 和普通 Source CI 双重验证。** 但旧失败 Run 的历史 conclusion 仍保留为 failure，这是 GitHub 历史记录，不会也不应被改写为 success。
+- 重要纠正：此前 DEVELOPMENT_LOG 只记录了部分失败 Run ID 与阶段性根因，没有完整覆盖本轮全部 51 个失败记录。因此此前“错误都已记录”的说法不准确；本节补齐完整失败清单和修复闭环。
+
+### 二、51 个失败 Run 的完整清单与根因分类
+
+#### A. Python import 路径与补丁语法错误（8 次）
+- Run IDs：`52950401750`、`52950429587`、`52950530087`、`52950553823`、`52950569109`、`52950605759`、`52950658977`、`52950658978`。
+- 现象：测试模块无法导入 `parse_rir_metadata` / `parse_potaroo_asnames`；另有一次自动文本替换将字面量 `\n` 写进 Python 源码，触发 SyntaxError。
+- 根因：测试以 unittest discover 方式运行时 tools 目录未在 import path；一次脚本补丁未写入真实换行。
+- 修复：统一测试入口的 tools 路径和 parser package/CLI import 兼容；将错误的字面量转义改成真实 Python 多行代码。最终普通 CI 的 92 项测试通过，live 专项 7 项测试通过。
+
+#### B. RIR ASN=0 保留区测试 fixture 国家代码错误（4 次）
+- Run IDs：`52950508697`、`52950519278`、`52950530155`、`52950568950`。
+- 现象：`test_accepts_asn_zero_reserved_range_from_rir` 抛出 `invalid country code '*'`。
+- 根因：合成测试 fixture 将 RIR summary/特殊保留记录中的通配符 `*` 错放入实际 ASN allocation 记录的 country_code 字段；parser 正确拒绝非两位大写国家代码。
+- 修复：修正合成 fixture，使用格式合法的两位国家代码；保留对真实数据国家代码格式的严格校验。最终普通 CI 92 项测试通过。
+
+#### C. Potaroo HTML 解析器的真实页面与 fixture 边界（7 次）
+- Run IDs：`52950673758`、`52950760414`、`52950775753`、`52950870494`、`52950876603`、`52950902012`、`52950982673`。
+- 现象与根因：
+  - AS23 的 anchor 文本和描述前缀重复，导致空描述或错误重复记录。
+  - AS60 的同一 ASN 在链接标签与组织描述中重复出现，被误判为冲突 duplicate。
+  - AS6981 的组织描述包含其他 ASN token，旧的跨页面正则将描述内容误识别为新的 ASN 行。
+  - 初版 HTML/plain-text 混合解析未正确限定行边界，5 项 parser regression tests 失败（anchor/plain-text、重复链接、冲突 duplicate、空文档等）。
+- 修复：重写为按 HTML 行/记录边界解析；只从记录开头提取 ASN；处理 anchor 标签与可见文本重复；描述内部的 ASN 字符串不再作为新记录；相同记录去重、真正冲突重复仍拒绝。
+- 相关修复提交：parser `674b7c844d2c776fa46ede23c8fe81d3c33e3197`、`1cf21765e32ac10d1973dd3e6114d0f59fc1f2fa`；测试提交 `33279bdfcd04a1ec8a2e66d00c951c4d19b19565`、`6f56f31a4e2c959b0aa6c65189700a39d372eb4d`、`bbbd26d86ba85d056fb3b7efd1e640f25626dd7d`。
+- 最终普通 CI 与真实 Potaroo 下载解析均通过。
+
+#### D. assigned-anycast 状态漏列为有效指派状态（2 次）
+- Run IDs：`52951518835`、`52951518840`。
+- 现象：`test_assigned_anycast_status_is_an_attributing_assignment` 预期 matched=1，实际为 0。
+- 根因：ASN 关联逻辑的 attributing status 集合缺少 `assigned-anycast`。
+- 修复：将 `assigned-anycast` 纳入有效指派状态，并保留状态原文；增加 parser 与 live aggregate regression tests。最终 live 专项测试中的 `test_assigned_anycast_status_is_an_attributing_assignment` 通过。
+
+#### E. AFRINIC 主站 TLS、路径与 mirror fallback（6 次）
+- Run IDs：`52950982778`、`52951016263`、`52951025489`、`52951282122`、`52951499511`、`52951593596`。
+- 现象：AFRINIC 主站出现 SSL unexpected EOF / TLS handshake timeout；旧路径 `/pub/stats/` 无法访问；随后一次 fallback 实现把 URL tuple 作为单个 URL 传给 urllib，产生 `unknown url type: ('https...`。
+- 根因：官方 endpoint 路径修正之前使用了错误路径；主站 TLS 在 runner 上不稳定；fallback 参数类型错误。
+- 修复：使用 AFRINIC 官方 stats endpoint 作为 canonical URL；在主站失败时尝试 APNIC mirror 的 AFRINIC 数据目录；修正 fallback URL 列表迭代与失败证据记录。报告分别记录 canonical URL、实际下载 URL、fallback_used 与 fallback_failures。
+- 最终 live run 实际通过 APNIC mirror 获取 AFRINIC 数据，记录了实际来源和 SHA256；回归测试 `test_uses_and_records_mirror_after_primary_endpoint_failure` 通过。
+
+#### F. RIR header startdate 的 00000000 未知日期哨兵（6 次）
+- Run IDs：`52951543981`、`52951615208`、`52951637240`、`52951650877`、`52951753739`、`52951978664`。
+- 现象：真实 AFRINIC header 的 startdate 为 `00000000`，旧 parser 将其送入日历日期校验，报 invalid calendar date。
+- 根因：未把 NRO/RIR 的零日期哨兵表达为 unknown date。
+- 修复：header 日期 parser 对 `00000000` 保留未知日期哨兵语义，不把它当作实际公历日期；真实日期仍严格执行日历校验。后续另增加空日期兼容（见 H）。
+- 相关修复在提交 `03ca6fdd854dab0439722a077565760eac01e635`、`2373295a6d2042cca96c1aa282843ace897db0cb` 及后续 parser commits 中完成。
+
+#### G. AFRINIC UTCoffset 五位全零表示（6 次）
+- Run IDs：`52951802100`、`52951806765`、`52951830988`、`52951836508`、`52951983829`、`52952174430`。
+- 现象：真实 header 的 UTCoffset 是 `00000`，旧 parser 只接受空值、`0` 或 signed HHMM。
+- 根因：未兼容 AFRINIC 使用的五位全零原始表达。
+- 修复：将 `00000` 规范化为 `0`，同时新增 `utc_offset_raw` 保留原始 header 值；新增 regression test。修复提交包括 metadata parser `4de0366af650a0035f2d8b7db6a503bade681b44`、测试 `2e63330c3f5d5863bb5c7ac3181acb7482848901`，以及后续 Schema/测试提交。
+
+#### H. RIR ASN allocation record 的空日期（4 次）
+- Run IDs：`52952406468`、`52952451155`、`52952474662`、`52952481920`。
+- 现象：AFRINIC available ASN 行 date 为空，旧 parser 报 `line 44 date must use YYYYMMDD format`。
+- 根因：只兼容 `00000000`，未兼容空字符串代表未知日期。
+- 修复：空 date 与 `00000000` 均规范化为 null；真实日期继续严格校验；Schema date 类型同步允许 null；新增空日期测试。
+
+#### I. RIR Statistics format version 2.3（2 次）
+- Run IDs：`52952642044`、`52952648486`。
+- 现象：APNIC 真实 header 使用 format version `2.3`，旧 parser 仅接受 `2`。
+- 根因：将 format version 误当作单一固定字符串。
+- 修复：明确支持已核实的 `2` 和 `2.3`，保留原始版本值；未知版本仍拒绝解析。修复提交：parser `9d5e0703399eaa5ce89624d94f6cbfb5f3819941`，测试 `ed822a7062d305f5f0f1a5aea8ae3f4b0236ead5`。
+
+#### J. APNIC RIR header startdate/enddate 为空（2 次）
+- Run IDs：`52952793671`、`52952799683`。
+- 现象：APNIC header 的 startdate 为空，旧 parser 要求 YYYYMMDD。
+- 根因：真实 APNIC header 的日期边界可留空。
+- 修复：空 header date 规范化为 null；`00000000` 仍作为未知日期哨兵保留；真实日期继续校验。新增空 header date regression test。修复提交：parser `5047871e80e768889343b101bd6c289ae37c2ae4`，测试 `e565a9c02b03fa06d1cc3359b882a2e77d28d4c5`。
+
+#### K. APNIC 已指派 ASN 记录 country_code 为空（2 次）
+- Run IDs：`52952947264`、`52952953249`。
+- 现象：APNIC 真实文件第 192,281 行出现 allocated/assigned ASN 记录 country_code 为空，旧 parser 抛出 requires a country code。
+- 根因：将缺失国家代码错误视为 ASN allocation 无效；实际数据必须保留 unknown，而不能推断国家。
+- 修复：ASN allocation 的 country_code 可为 null；ASN 区间仍可匹配；null 不参与国家冲突比较；增加 `country_attribution_unavailable_match_count` 与 `rir_attributing_records_without_country_count` 两个质量计数器。同步更新过时的 parser test expectation。修复提交包括 parser `2849c66d8312333fe6895132a7ad22abf7297088`、live join `c9bdbb320e0e73c095eab9b21005ef1f763afeec`、后续测试提交 `cec0f1a8fade5f3da93b389653572405fee9929b`、`2b84083faec9ebc6f02b1e95dc2e2a13cdcfc676`、`d9769fbb4117a1179773c87d111fcdb747f8521c`。
+
+#### L. 代码已允许 unknown country，但旧单元测试仍断言必须抛错（2 次）
+- Run IDs：`52953144042`、`52953151503`。
+- 现象：`test_requires_country_code_for_assigned_asn_record` 断言 ValueError，但 parser 已按真实 APNIC 数据证据允许 country_code=null。
+- 根因：实现逻辑和测试期望未在同一提交窗口同步更新；这是测试回归问题，不能用 live workflow 专项测试通过来代替完整普通 CI。
+- 修复：将旧测试改为验证 assigned ASN 在 country_code 缺失时保留 null；增加 unknown-country 不产生 false conflict 的 aggregate regression test。最终 Source CI Run `52953219899` 的 92 项测试全部通过。
+
+### 三、最终成功验证（修复后的当前代码）
+
+#### Live 数据工作流
+- Run：`52953219870`，结论 success；Job `163947706946`。
+- 7 个步骤全部 completed/success：Checkout、Python setup、依赖安装、离线回归测试、Potaroo+五大 RIR 真实下载解析关联、临时输入清理策略确认、Complete job。
+- Live 专项测试：7/7 passed。
+- 最终真实关联：Potaroo 123,827 unique ASN；五大 RIR 118,112 ASN allocation records；matched 123,813、not-found 14（全部是非归属状态命中）、conflict 0。
+- 原始文件未保留，逐 ASN 明细未输出。
+
+#### 普通 Source CI
+- Run：`52953219899`，结论 success；Job `163947707751`。
+- 单元测试：**92/92 passed**。
+- GeoSite metadata dry-run：5,636 条成功。
+- GeoIP metadata dry-run：33 条成功。
+- Artifact 上传成功，Artifact ID `18324222978`，大小 320,341 bytes。
+- 该 Source CI 验证了 catalog、schema、file-level manifests、parser、license gates 和 metadata dry-run。
+
+#### 代码与当前 main 的关系
+- 两个最终成功 Run 的共同代码 head：`d9769fbb4117a1179773c87d111fcdb747f8521c`。
+- 随后仅提交了验证报告、开发规划和开发日志文档更新；当前 main HEAD 为 `e70e9023bb8384a5cc2d25456e5f40ee86c7b28c`。workflow 的 push path filter 不包含 docs，因此文档提交没有触发新 CI；代码与 Schema 未在这两次成功运行之后继续变化。
+- 最终成功 Run URL：
+  - Live：`https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52953219870`
+  - Source CI：`https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52953219899`
+
+### 四、仍存在但不阻断的 CI warnings
+- Source CI 日志出现 GitHub Actions 对 Node.js 20 action runtime 的迁移/弃用提示，以及 upload-artifact 依赖中的 Node `url.parse()` DeprecationWarning。
+- 这些是 warning，不是失败；本次没有把它们写成 parser/数据错误，也没有为了消除 warning 擅自升级 action major version。后续单独评估 actions/checkout、setup-python、upload-artifact 的兼容升级。
+
+### 五、审计结论与后续安排
+- 最近 100 次 workflow runs 中的 51 次失败均已按上面 A-L 类别逐项登记；每个失败 Run ID 都在本节出现。
+- 当前代码的相关失败根因已由 92/92 普通测试、7/7 live regression tests、五大 RIR 真实数据关联成功共同验证修复。
+- 历史失败记录仍显示 failure 是正常且不可改写的；验收依据是失败根因有修复提交、修复后的代码通过新 CI，而不是删除失败历史。
+- 本轮日志审计补齐后，下一阶段恢复 P0：逐源审查 Potaroo、AFRINIC、APNIC、ARIN、LACNIC、RIPE NCC 的数据许可、使用条款、缓存/保留和再分发边界；在证据不足时维持 review / metadata-only，不进入公开分发链路。
