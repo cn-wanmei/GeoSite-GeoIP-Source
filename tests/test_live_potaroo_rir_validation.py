@@ -1,8 +1,10 @@
 from __future__ import annotations
 
 import unittest
+from pathlib import Path
+from unittest.mock import patch
 
-from tools.validate_potaroo_rir_live import aggregate_join, build_interval_index
+from tools.validate_potaroo_rir_live import aggregate_join, build_interval_index, fetch_source_with_fallback
 
 
 def dataset(registry: str, allocations: list[dict]) -> dict:
@@ -68,6 +70,25 @@ class LiveAggregateJoinTests(unittest.TestCase):
         ]
         result = aggregate_join(potaroo, datasets)
         self.assertEqual(result["join_status_counts"]["matched"], 1)
+
+
+    def test_uses_and_records_mirror_after_primary_endpoint_failure(self) -> None:
+        primary = "https://primary.example/delegated-latest"
+        mirror = "https://mirror.example/delegated-latest"
+        with patch(
+            "tools.validate_potaroo_rir_live.fetch_to_path",
+            side_effect=[
+                RuntimeError("primary TLS failure"),
+                {"url": mirror, "sha256": "a" * 64, "content_length": 123},
+            ],
+        ) as fetch:
+            evidence = fetch_source_with_fallback((primary, mirror), Path("/tmp/unused"))
+        self.assertEqual(evidence["canonical_url"], primary)
+        self.assertEqual(evidence["url"], mirror)
+        self.assertTrue(evidence["fallback_used"])
+        self.assertEqual(evidence["attempted_urls"], [primary, mirror])
+        self.assertEqual(len(evidence["fallback_failures"]), 1)
+        self.assertEqual(fetch.call_count, 2)
 
     def test_overlapping_ranges_in_one_registry_are_rejected(self) -> None:
         data = dataset("apnic", [
