@@ -398,3 +398,14 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 新增上述条款定位、适用边界和未决问题至 `docs/CHINA_OPERATOR_IP_GENERATION_AUDIT.md`，没有擅自把任何 review 状态改为 approved。
 - 官方证据链接已写入审计文档：RIPE RIS commercial use / RIPE Database Terms / RouteViews archive/API / APNIC RIR statistics format / AFRINIC IP resources management / ARIN extended delegation statistics / Potaroo CIDR Report。
 - 文档更新提交：`dfae556d3187b823bb44888a07fea6a7aae5b205`。
+
+
+### DB-IP Manifest 与完整 Source CI 最终通过
+- 在修正 DB-IP Manifest 状态枚举和回归测试后，GitHub Actions Run `52940871141` 最终完成，结论 success，head commit=`bdc0916caea937d7d398d86120b662a4bb597596`。
+- 所有关键步骤通过：Source catalog/schema/四份 file-level Manifest 校验、单元测试、GeoSite metadata dry-run、GeoIP metadata dry-run、Artifact 上传。
+- 单元测试 19/19 通过。
+- GeoSite metadata dry-run 5,636 条、GeoIP metadata dry-run 33 条成功。
+- Artifact `source-file-manifest-dry-run`，ID `18320535421`，320,342 bytes，SHA-256=`3014ad083cb12977637f03ebff8983fa563a07d0ad4a5acd7362d17a2c9b0b36`，保留至 2027-01-30。
+- Run URL：https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52940871141
+- Artifact URL：https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52940871141/artifacts/18320535421
+- 本次 CI 是 metadata/schema/测试流水线，不下载 China Operator IP 内容，也不改变其 review 门禁；DB-IP 的真实数据校验由 Run `52939845840` 独立完成。
