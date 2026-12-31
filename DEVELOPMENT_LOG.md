@@ -897,3 +897,11 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 修复提交：ASN parser `6e07ceb579fe15ba1c6371a0eba7524bee8a0774`；tests `7ddf8bc453b80ee6d3e731194e964631b6962427`；Schema `0b5cfdb1c018127de55df70c30f0abc9b13ae62e`；RIR spec `01619138311250848c777b67785dbc4c6dc290e3`。
 - 最新 live Run **52952648486**（head commit `7ddf8bc453b80ee6d3e731194e964631b6962427`）在本节写入时仍运行中；离线回归测试步骤已成功，真实数据阶段尚待结果。
 - 当前仍未完成五大 RIR 全部解析和最终 ASN 关联；本节修复仅解决 AFRINIC 已观测到的字段格式差异。
+
+
+### APNIC RIR format version 2.3 兼容（2026-12-31）
+- Run **52952642044** 的 Potaroo 与 AFRINIC 解析通过，随后下载 APNIC 官方统计文件成功（9,348,928 bytes），解析 APNIC header 时发现 format version 为 `2.3`，旧 parser 仅接受 `2`。
+- 根因：NRO Extended Statistics Format v2.3 文档和真实 APNIC 文件使用 `2.3`，其他 RIR 镜像文件可使用 `2`；不能把 version field 固定成单一字符串。
+- 修复：明确支持 `2` 与 `2.3` 两种已知格式版本，保留原始 format_version；未知版本仍 fail closed。新增 version 2.3 单元测试。
+- 修复提交：parser `9d5e0703399eaa5ce89624d94f6cbfb5f3819941`；测试 `ed822a7062d305f5f0f1a5aea8ae3f4b0236ead5`；规格文档 `6ffde93e61a67d6844c518acd0465ab741e377ae`。
+- Run **52952642044** 失败已定位为版本号兼容，不是文件下载或数据记录损坏。最新 live run 将重新验证 AFRINIC 与 APNIC，并继续后续三个 RIR。
