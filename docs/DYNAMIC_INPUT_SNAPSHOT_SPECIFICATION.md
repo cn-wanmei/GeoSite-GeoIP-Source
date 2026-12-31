@@ -45,7 +45,8 @@
 - `collector_operator`：RIPE NCC RIS 或 University of Oregon RouteViews。
 - `broker_name`、`broker_version`：当前通过 BGPKit Broker 发现 RIB。
 - `broker_query_at`：执行 latest 查询的 UTC 时间。
-- `broker_response_sha256`：broker 返回的元数据响应摘要（若响应可保存）。
+- `broker_response_sha256`：broker 返回的元数据响应原始字节摘要（若响应可保存）。
+- `rib_items`：每个 collector 独立的 RIB 时间、URL、rough_size/exact_size；不能把多个 collector 的不同时间压成单一时间值。
 - `rib_type`：RIB/bview，不得将 UPDATE 文件误标为 RIB。
 - `rib_timestamp`：实际 RIB dump 时间。
 - `resolved_url`、`content_length`、`sha256`：最终下载文件的身份。
@@ -109,7 +110,7 @@ Potaroo 的再分发许可尚未确认前，保持 metadata-only，不将其内�
 
 1. **M1：** 建立 source-level dependency graph（已完成初版）。
 2. **M2：** 通用 snapshot JSON Schema、source catalog 关联校验、许可证 metadata-only 门禁和确定性 snapshot_id validator 已实现并通过 CI（Run 52943968414）。
-3. **M3：** 实现 BGPKit Broker metadata-only discovery，先只记录 collector、时间和候选 URL，不下载 RIB。
+3. **M3：** 已实现保存响应 JSON 的离线解析器与 fixture；尚未执行真实 Broker metadata discovery。下一步在许可证及访问边界确认后，才可查询元数据；不下载 RIB。
 4. **M4：** 五个 RIR 通用 version/header 本地解析器已实现并通过 CI（Run 52945555928，41 项测试）；支持 registry 匹配、serial/records 非负整数、真实日期与日期顺序、UTCoffset -12:00 至 +14:00 范围验证，并在 version line 后立即停止读取；尚未对五个实时上游执行网络采集。许可证通过后才考虑下载并校验内容。
 5. **M5：** 实现 Potaroo ASN metadata parser；许可证通过后再下载。
 6. **M6：** 将输入快照与生成输出 SHA-256、generator commit、CI run 绑定。
