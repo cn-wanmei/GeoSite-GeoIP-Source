@@ -15,6 +15,7 @@ GEOsite_IDS = [
  "geosite.felixonmars.dnsmasq-china-list",
  "geosite.gfwlist.gfwlist",
  "geosite.crazy-max.windows-spy-blocker",
+ "geosite.metacubex.meta-rules-dat-config-files",
 ]
 GEOIP_IDS = [
  "geoip.v2fly.geoip",
@@ -28,6 +29,7 @@ TARGETS = {
  "geosite.felixonmars.dnsmasq-china-list": {"repo":"felixonmars/dnsmasq-china-list","exact_paths":["accelerated-domains.china.conf","google.china.conf","apple.china.conf"],"scope":"geosite","artifact_type":"raw-source-file"},
  "geosite.gfwlist.gfwlist": {"repo":"gfwlist/gfwlist","exact_paths":["gfwlist.txt"],"scope":"geosite","artifact_type":"raw-source-file"},
  "geosite.crazy-max.windows-spy-blocker": {"repo":"crazy-max/WindowsSpyBlocker","exact_paths":["data/hosts/spy.txt","data/hosts/update.txt","data/hosts/extra.txt"],"scope":"geosite","artifact_type":"raw-source-file"},
+ "geosite.metacubex.meta-rules-dat-config-files": {"repo":"MetaCubeX/meta-rules-dat","exact_paths":["configs/geosite.yaml","configs/geosite-lite.yaml","patches/cn-remove.txt"],"scope":"geosite","artifact_type":"generator-config"},
  "geoip.v2fly.geoip": {"repo":"v2fly/geoip","exact_paths":["config.json"],"scope":"geoip","artifact_type":"generator-config"},
  "geoip.loyalsoldier.geoip": {"repo":"Loyalsoldier/geoip","exact_paths":["config.json"],"scope":"geoip","artifact_type":"generator-config"},
  "geoip.china-operator-ip": {"repo":"gaoyifan/china-operator-ip","prefix":"","suffix":".txt","root_only":True,"scope":"geoip","artifact_type":"raw-source-file"},

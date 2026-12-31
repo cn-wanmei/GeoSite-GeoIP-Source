@@ -33,10 +33,13 @@ class Tests(unittest.TestCase):
   self.assertEqual(list(Draft202012Validator(schema,format_checker=FormatChecker()).iter_errors(e)),[])
 
  def test_geosite_scope_includes_approved_external_meta_inputs(self):
-  expected={"geosite.felixonmars.dnsmasq-china-list","geosite.gfwlist.gfwlist","geosite.crazy-max.windows-spy-blocker"}
+  expected={"geosite.felixonmars.dnsmasq-china-list","geosite.gfwlist.gfwlist","geosite.crazy-max.windows-spy-blocker","geosite.metacubex.meta-rules-dat-config-files"}
   self.assertTrue(expected.issubset(set(GEOsite_IDS)))
   for source_id in expected:
    self.assertIn("exact_paths",TARGETS[source_id])
+ def test_metacubex_generator_config_is_separate_from_generated_data(self):
+  self.assertIn("geosite.metacubex.meta-rules-dat-config-files", GEOsite_IDS)
+  self.assertEqual(TARGETS["geosite.metacubex.meta-rules-dat-config-files"]["artifact_type"], "generator-config")
  def test_approved_source_entry_reflects_license_and_attribution(self):
   s={"source_id":"geosite.test.approved","repository":"example/data","commit_sha":"a"*40,"dataset_kind":"geosite","license_status":"approved","license":"MIT","license_scope":"repository","license_file":"LICENSE","evidence_urls":["https://github.com/example/data/blob/main/LICENSE"],"required_attribution":"Example Data (https://github.com/example/data), MIT"}
   e=build_entry(s,{"path":"rules.txt","sha":"b"*40,"size":5},"2026-12-31T00:00:00Z",{"scope":"geosite"})

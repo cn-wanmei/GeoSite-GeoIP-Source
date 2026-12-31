@@ -509,6 +509,26 @@
       ]
     },
     {
+      "source_id": "geosite.metacubex.meta-rules-dat-config-files",
+      "dataset_kind": "generator-config",
+      "repository": "MetaCubeX/meta-rules-dat",
+      "ref": "master",
+      "commit_sha": "1c2632157e3aa3e80c66d0ac74a9bc620a61e18",
+      "path": "configs/geosite.yaml;configs/geosite-lite.yaml;patches/cn-remove.txt",
+      "observed_file_count": 3,
+      "license": "GPL-3.0",
+      "license_status": "approved",
+      "license_scope": "repository",
+      "license_file": "LICENSE",
+      "reason": "The exact upstream repository-owned configuration and patch files are covered by the repository GPL-3.0 license. This approval does not extend to third-party inputs referenced by the configs or generated release artifacts.",
+      "collection_mode": "immutable-git-snapshot",
+      "evidence_urls": [
+        "https://github.com/MetaCubeX/meta-rules-dat/blob/1c2632157e3aa3e80c66d0ac74a9bc620a61e18/LICENSE",
+        "https://github.com/MetaCubeX/meta-rules-dat/blob/1c2632157e3aa3e80c66d0ac74a9bc620a61e18/configs/geosite.yaml"
+      ],
+      "required_attribution": "MetaCubeX/meta-rules-dat (https://github.com/MetaCubeX/meta-rules-dat), GPL-3.0; 感谢 MetaCubeX 项目维护者及所有贡献者。"
+    },
+    {
       "source_id": "geosite.metacubex.meta-rules-dat-release",
       "dataset_kind": "generated-artifact",
       "repository": "MetaCubeX/meta-rules-dat",
