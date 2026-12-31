@@ -56,6 +56,14 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 - [ ] 非阻断 warning：评估 GitHub Actions Node runtime 与 `url.parse()` deprecation warning 的 action 依赖升级；不影响本轮功能验收。
 
 
+## P2：DB-IP Country Lite 2026-12 完整性核验（2026-12-31）
+- [x] 修复官方 MD5/SHA1 校验对象错误：对 gzip 解压后的 MMDB payload 执行官方 MD5/SHA1 比对。
+- [x] GitHub Actions Run `52939845840` / Job `163903057267` 成功；gzip integrity passed，解压 MMDB 的 MD5/SHA1 均与官方值完全一致。
+- [x] 记录 gzip SHA-256 `377db6bea7629904eace4bfc84291d1bf9008bc05c71a1b24af2ffa37b10c521`（4,166,653 bytes）及解压 MMDB SHA-256 `83d74f5ddede7aa8a842e4025318f5428e06db969593a9210b92c80b17c09c1d`（8,412,283 bytes）；临时二进制已删除，artifact 仅保存验证证据。
+- [x] 修复 Step Summary 中 Shell 反引号命令替换问题，当前 workflow 使用 `printf` 输出反引号格式（修复提交 `8834b5e8caf288db5ea9a2b666388b86cee949a6`）。
+- [ ] 在修复提交之后重新 dispatch workflow，验证 Step Summary 输出无 shell 错误；当前连接没有 workflow_dispatch 写入操作，尚不能在本次执行环境重新触发。
+- 说明：本次校验成功不改变 DB-IP CC BY 4.0 署名义务；公开分发仍关闭，须等全部输出格式接入 attribution。
+
 ## P0：Potaroo 与五大 RIR 数据许可审查（2026-12-31）
 - [x] 完成六个来源官方数据说明、格式文档、公开访问方式与许可证据缺口的首轮专项审查；详见 `docs/POTAROO_RIR_DATA_LICENSE_AUDIT.md`。
 - [x] 更新 source catalog 六项证据 URL 和 review notes；全部继续保持 `review` / `metadata-only`，未批准长期 retain 或 public distribution。
