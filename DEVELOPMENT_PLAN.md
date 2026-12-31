@@ -83,3 +83,8 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 - [x] 收紧 Cloudflare、Telegram、Tor、Fastly 的 source catalog 语义说明。
 - [ ] 六类动态 feed 的具体批量下载、历史保留、衍生数据库和公开分发授权仍待确认；所有相关 source 继续 review / metadata-only。
 - [ ] 后续逐源询证或寻找适用的明确官方再分发许可；不得以文档提供下载/API 即视为授权。
+
+
+## 动态网络前缀 Feed 回归保护
+- [x] 新增 `tests/test_validate_manifest.py` 回归用例，锁定 Google goog/cloud 独立 feed、Fastly CDN/Agent Relay 独立 feed、Cloudflare/Telegram/Tor 来源 URL，以及所有相关条目 review / metadata-only 的安全门禁。
+- [ ] 回归测试提交 `f9a2a5e4d8ed9e33d51ba94eb9f6a5b1c82ce889` 对应 CI Run `52957405734` 正在运行；完成后读取完整 Job logs 并更新结果。
