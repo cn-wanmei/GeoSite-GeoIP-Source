@@ -139,6 +139,7 @@ def aggregate_join(potaroo: dict[str, Any], rir_datasets: list[dict[str, Any]]) 
     status_counts = {"matched": 0, "conflict": 0, "not-found": 0}
     multi_registry_match_count = 0
     country_conflict_count = 0
+    country_attribution_unavailable_match_count = 0
     status_excluded_match_count = 0
     for record in potaroo["asn_records"]:
         hits: list[dict[str, Any]] = []
@@ -158,6 +159,8 @@ def aggregate_join(potaroo: dict[str, Any], rir_datasets: list[dict[str, Any]]) 
             continue
         if len({row["registry"] for row in hits}) > 1:
             multi_registry_match_count += 1
+        if not any(row["country_code"] is not None for row in hits):
+            country_attribution_unavailable_match_count += 1
         if len({row["country_code"] for row in hits if row["country_code"] is not None}) > 1:
             status_counts["conflict"] += 1
             country_conflict_count += 1
@@ -170,6 +173,12 @@ def aggregate_join(potaroo: dict[str, Any], rir_datasets: list[dict[str, Any]]) 
         "join_status_counts": status_counts,
         "multi_registry_match_count": multi_registry_match_count,
         "country_conflict_count": country_conflict_count,
+        "country_attribution_unavailable_match_count": country_attribution_unavailable_match_count,
+        "rir_attributing_records_without_country_count": sum(
+            1 for dataset in rir_datasets
+            for row in dataset["allocations"]
+            if row["status"].lower() in ATTRIBUTING_STATUSES and row["country_code"] is None
+        ),
         "status_excluded_match_count": status_excluded_match_count,
     }
 
