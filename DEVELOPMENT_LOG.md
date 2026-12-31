@@ -176,3 +176,27 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 2. 成功后将计算出的 SHA-256 和实际字节数回填 DB-IP file-level Manifest，并记录 Workflow Run 作为采集证据。
 3. 继续拆分 Loyalsoldier GeoIP 配置中的独立外部输入，尤其区分 restricted GeoLite2 与 review 状态的服务商 Feed。
 4. China Operator IP 的 BGP 与 RIR 数据继续按独立语义和 provenance 审查。
+
+
+## 2026-12-31：Loyalsoldier GeoIP 配置外部依赖图拆解
+### 固定版本与核验
+- 通过 GitHub API 核验 `Loyalsoldier/geoip` master 固定 commit：`18316e94e87170d4888258b87d1920e05ff2b721`。
+- 读取该 commit 的 `config.json`，确认输入包含 GeoLite2 Country/ASN、China Operator IP、Tor、Cloudflare、Telegram、Google、Fastly、AWS CloudFront、静态 ASN allowlist 与 private 输入。
+- 核验 China Operator IP 固定 ip-lists commit `84ecef74760e3fb28e4a55a54847b0469c161b68` 对应 tree `3fcdd8e4a22e20a04169195ddebb6cecec8f1696`，tree 未截断。
+### 关键发现
+- GeoLite2 Country CSV 与 ASN CSV 是两条独立输入链，但都受 MaxMind GeoLite2 restricted 策略约束。
+- 配置的 `cn` 使用 `china46.txt`；`cn-without-bgp` 使用 `china-rir46.txt`，必须分开保留 BGP 与 RIR 语义。
+- Cloudflare IPv4/IPv6、Google goog.json/cloud.json 分别来自独立 URL；AWS 只筛选 CLOUDFRONT 和 CLOUDFRONT_ORIGIN_FACING，不是完整 AWS 前缀。
+- cloudflare/facebook/fastly/google/netflix/telegram/twitter ASN 编号属于静态筛选参数，不等同于服务商官方前缀 Feed。
+- 输出含 V2Ray DAT、MMDB、sing-box SRS、mihomo MRS、文本、Nginx、Clash 与 Surge；任一输出依赖闭包含 restricted/review 来源时，不得仅因构建成功就公开分发。
+### 文档变更
+- 新增 `docs/LOYALSOILDER_GEOIP_DEPENDENCY_GRAPH.md`，逐项列出输入 URL/文件、过滤路径、输出依赖、许可状态与后续门禁。
+- 本次仅新增依赖图审查文档，没有下载 GeoLite2、厂商 Feed 或 China Operator IP 文件，也没有变更许可状态。
+### 工具异常与修复
+- 初次使用 GitHub Contents API 路径读取接口请求非默认分支/固定 commit 时返回 404；改用 GitHub API 精确 contents URL（带 ref）和 Git Trees API 固定 tree SHA 读取，成功取得配置和完整文件树。
+- 该 404 属于接口路由/参数兼容问题，不代表上游文件不存在；后续固定版本文件审查优先使用 GitHub API contents URL 或 blob SHA。
+### 后续安排
+1. 将 China Operator IP 的 BGP、RIR、operator ASN 文件筛选从单一 source 逻辑中拆分，保持 blob SHA provenance。
+2. 将静态 ASN allowlist 作为独立可审计输入版本化。
+3. 逐个审查 Tor/Cloudflare/Telegram/Google/Fastly/AWS Feed 的官方条款，未获明确许可前保持 review。
+4. 继续推进 DB-IP 手动校验 Workflow；只有 Actions 真实成功后才能回填 SHA-256。
