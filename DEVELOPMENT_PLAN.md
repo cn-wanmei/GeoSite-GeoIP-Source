@@ -139,3 +139,10 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 - 固定 commit：a54b319844636541ebe75d7b0d35cf390cd631a6；许可证 MIT，完整 LICENSE 随数据归档。
 - 采集文件：1572 个；总字节数：835107。
 - 每个文件均记录 Git blob SHA、SHA256 和大小；manifest、README、LICENSE、来源链接及鸣谢已入库。
+
+
+## GeoSite 采集质量门禁补强（2026-12-31）
+- [x] 新增逐文件 Git blob SHA-1、SHA256、size 与上游 Git tree / manifest 文件集合核验器。
+- [x] Run 52964619539 / Job 163985563915 成功，输出 VALIDATED 1572 files，835107 bytes，SHA256 与 Git blob SHA 全量复核通过。
+- [x] 修复 Git tree 合并时误覆盖 sources/geoip 子树的问题；当前递归 tree 已回读确认原 GeoIP 样本和工具链恢复。
+- [ ] 等待 Run 52964771592 对完整 Source catalog、GeoIP 样本、manifest、测试及 GeoSite 许可回归执行最终验收。
