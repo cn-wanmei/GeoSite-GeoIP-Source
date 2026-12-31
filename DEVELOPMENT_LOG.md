@@ -1396,3 +1396,16 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 1. 回读 Run `52957405734` 的最终 conclusion、Job logs 和测试数；若失败，读取完整错误并修复，再重新验证。
 2. CI 成功后更新本日志和开发计划，记录准确的测试总数、artifact ID 和 digest。
 3. 继续保持动态 feed source 的 review / metadata-only，不将当前公开 feed 响应保存为正式快照或公开分发。
+
+
+### 2026-12-31 补充：前缀 Feed Catalog 回归测试 CI 最终结果
+
+- Run `52957405734` 最终 completed / success，head SHA `f9a2a5e4d8ed9e33d51ba94eb9f6a5b1c82ce889`。
+- Job `163961658727` completed / success。
+- 测试结果：93/93 passed（新增 1 项 catalog 语义回归测试）。
+- Catalog：`OK: source catalog (27 entries)`。
+- GeoSite metadata dry-run：5,636 条成功；GeoIP metadata dry-run：33 条成功。
+- Artifact：`source-file-manifest-dry-run` ID `18327081064`，320,344 bytes，SHA256 `acedf51792be888898c5c9ef008f312f2a4df41fab18a56297e5dc3a2314e84d`。
+- Job logs 未发现 ERROR、FAIL、Traceback 或 command-not-found。Node.js 20、punycode、url.parse deprecation warnings 仍存在，非阻断。
+- 本次回归测试明确验证 Google goog/cloud、Fastly CDN/Agent Relay 分离及八个动态 Feed source 的 review / metadata-only 状态，防止后续无许可误开放。
+- 测试 commit 后的 docs-only 更新不在 workflow push path filter 范围内；本次 CI 验证覆盖 catalog 与测试代码，不宣称验证随后所有文档提交。
