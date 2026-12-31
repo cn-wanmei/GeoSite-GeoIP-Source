@@ -273,3 +273,16 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 - [x] Database 专项 Run 52975217829 success，26/26 tests；2 条合成标签记录导入成功，review-only xishang 输入明确跳过。
 - [ ] Source 建立稳定的全量 file-level JSONL 交接方式，Database 验证 artifact/run/commit provenance 后再执行真实批量导入。
 - [ ] 全量导入完成前，不得宣称 Database 已接收全部 1,572 个 v2fly 标签或 4,064 个 sing-geosite 文件。
+
+
+
+## Source 不可变 Manifest 发布与 Database 全量标签索引交接（2026-12-31）
+- [x] 新增 Source commit-scoped file-level JSONL publisher，发布 7 个不可变版本文件，5,646 条元数据。
+- [x] 新增 publisher 幂等测试与 workflow；Run 52975864361 / 52975867069 均 success，第二次运行 7/7 unchanged、0 覆盖写入。
+- [x] Database 从 Raw 导入 v2fly 1,572、sing stable 2,032、sing unstable 2,032，共 5,636 条 metadata-only 标签记录。
+- [x] Database Run 52976238093 success，26/26 tests，artifact 18333947250；base-label 4,710、attribute-variant 926。
+- [ ] 继续 MetaCubeX generator-config-key 34 项及逐键输入依赖/许可映射。
+- [ ] 开始规则内容采集与解析前，先完成内容 SHA256、原始文件保留策略和许可义务验证。
+- [ ] 规则级语义映射、内容去重、冲突队列、生产 Database snapshot 与 Rules handoff 尚未完成。
+
+当前已完成文件级元数据的稳定交接和全量标签索引，不代表域名规则内容已经导入或允许公开发布。
