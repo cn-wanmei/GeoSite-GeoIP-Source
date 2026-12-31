@@ -114,3 +114,13 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 1. 执行 GeoIP scope CI，确认新增测试和清单生成成功。
 2. 将 DB-IP Lite 官方月度数据独立登记为非 Git release feed，核验官方下载 URL、版本、许可和署名要求。
 3. 逐项拆解 Loyalsoldier config 中的外部 feed 与第三方列表，建立依赖图，不把聚合仓库许可证继承给输入。
+
+
+## 2026-12-31：GeoIP file-level Manifest dry-run CI 验证成功
+- GitHub Actions Run `52936699434` 成功，head commit `c28427709927da6e3967a4ab3d93f760ab9c479d`。
+- Source catalog / schema 校验成功，单元测试 15/15 通过；GeoSite 5,636 条、GeoIP 33 条逐文件元数据均生成成功。
+- GeoIP 逐文件构成：v2fly/geoip `config.json` 1 条（generator-config）；Loyalsoldier/geoip `config.json` 1 条（generator-config）；gaoyifan/china-operator-ip 根目录 `*.txt` 31 条（包含隐藏文件）。
+- 三个 GeoIP 上游 tree 均未截断；固定 commit 与 tree identity 校验通过。
+- Actions artifact：`source-file-manifest-dry-run`，ID `18318530318`，大小 320,345 bytes，保留 30 天；下载入口：https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52936699434/artifacts/18318530318
+- 新增持久化摘要 `reports/geoip-dry-run-summary.json`，记录上游 commit/tree SHA、文件筛选范围和限制。
+- 本轮仍未下载原始 IP 数据、未计算内容 SHA-256、未保留二进制或公开分发；三个 Git 来源均保持 review 门禁。
