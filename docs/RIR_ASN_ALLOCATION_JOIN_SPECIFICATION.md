@@ -52,3 +52,9 @@
 - 真实采集入口以官方端点优先；AFRINIC 官方 HTTPS 主机在 GitHub runner 上出现 TLS 握手问题，已加入 APNIC 的 AFRINIC 镜像作为显式 fallback，并记录 canonical_url、实际下载 URL、fallback_used、SHA256 和字节数。ARIN/LACNIC 同样配置 APNIC mirror fallback。
 - 当前 live workflow 仅输出来源元数据、文件摘要、记录数量和聚合匹配统计；不上传原始文件、逐 ASN 关联明细或 artifact。原始文件仅位于 runner TemporaryDirectory，流程退出后清理。
 - Potaroo 与 RIR 的再分发许可仍未批准；该实时验证不改变 source catalog 的 review / metadata-only 状态。
+
+
+### AFRINIC 真实 header 与 available 记录兼容性
+- 真实 AFRINIC 文件的 UTCoffset 字段观测值为 `00000`。解析器将其规范化为 `0`，同时在 metadata 中保留 `utc_offset_raw=00000`，不丢失原始 header 证据。
+- RIR 格式规范允许 available 记录的 cc 为 `ZZ` 或空值；因此非归属状态记录的 country_code 可为 null。allocated / assigned / assigned-anycast 仍必须提供有效的两位大写 country code。
+- Schema 同步允许 ASN allocation 的 country_code 为 string 或 null；null 仅用于没有归属国家语义的记录，不参与 matched/conflict 计算。
