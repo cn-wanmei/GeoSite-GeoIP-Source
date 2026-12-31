@@ -12,6 +12,9 @@ GEOsite_IDS = [
  "geosite.v2fly.domain-list-community",
  "geosite.sagernet.sing-geosite-stable",
  "geosite.sagernet.sing-geosite-unstable",
+ "geosite.felixonmars.dnsmasq-china-list",
+ "geosite.gfwlist.gfwlist",
+ "geosite.crazy-max.windows-spy-blocker",
 ]
 GEOIP_IDS = [
  "geoip.v2fly.geoip",
@@ -54,13 +57,19 @@ def build_entry(source,item,captured_at,target=None):
  if target is None:
   target={"scope":source.get("dataset_kind","unknown"),"artifact_type":"source-metadata-only"}
  repo,commit,path=source["repository"],source["commit_sha"],item["path"]
+ status=source.get("license_status","review")
+ fetch_allowed=source.get("fetch_allowed",status in {"approved","approved-with-obligations"})
+ retain_allowed=source.get("retain_allowed",status in {"approved","approved-with-obligations"})
+ public_allowed=source.get("public_distribution_allowed",status=="approved")
+ license_file=source.get("license_file","LICENSE")
+ evidence=source.get("evidence_urls") or [f"https://github.com/{repo}/blob/{commit}/{license_file}"]
  return {"schema_version":"1.0.0","source_id":source["source_id"],"dataset_kind":source["dataset_kind"],"service_or_category":Path(path).stem,
- "upstream":{"repository":repo,"web_url":f"https://github.com/{repo}","web_file_url":f"https://github.com/{repo}/blob/{commit}/{path}","ref_type":"commit","ref_name":commit,"commit_sha":commit,"source_path":path,"upstream_default_branch":None,"content_format":Path(path).suffix.lstrip(".") or "text","upstream_license_file":"LICENSE"},
+ "upstream":{"repository":repo,"web_url":f"https://github.com/{repo}","web_file_url":f"https://github.com/{repo}/blob/{commit}/{path}","ref_type":"commit","ref_name":commit,"commit_sha":commit,"source_path":path,"upstream_default_branch":source.get("ref"),"content_format":Path(path).suffix.lstrip(".") or "text","upstream_license_file":license_file},
  "snapshot":{"immutable":True,"captured_at":captured_at,"tree_or_blob_sha":item["sha"],"etag":None,"last_modified":None},
  "artifact":{"artifact_type":target.get("artifact_type","source-metadata-only"),"file_name":Path(path).name,"sha256":None,"sha256_status":"not-yet-collected","size_bytes":item.get("size",0),"content_retention":"metadata-only"},
- "provenance":[],"license_review":{"status":source["license_status"],"declared_license":source.get("license"),"license_scope":"repository","evidence_urls":[f"https://github.com/{repo}/blob/{commit}/LICENSE"],"obligations":[],"review_notes":source.get("reason","逐文件许可审查尚未完成。"),"reviewed_at":None},
- "collection_policy":{"fetch_allowed":False,"retain_allowed":False,"public_distribution_allowed":False,"retention_days":None,"required_attribution":None,"policy_notes":"仅登记 Git tree 元数据；许可证未放行，禁止下载内容、长期保留和公开分发。"},
- "tags":["metadata-only","dry-run",target["scope"],"license-review-pending"]}
+ "provenance":[],"license_review":{"status":status,"declared_license":source.get("license"),"license_scope":source.get("license_scope","repository"),"evidence_urls":evidence,"obligations":source.get("license_obligations",[]),"review_notes":source.get("reason","逐文件许可审查尚未完成。"),"reviewed_at":None},
+ "collection_policy":{"fetch_allowed":fetch_allowed,"retain_allowed":retain_allowed,"public_distribution_allowed":public_allowed,"retention_days":None,"required_attribution":source.get("required_attribution"),"policy_notes":"仅生成 Git tree 元数据 dry-run，不下载或保留内容；权限字段反映 catalog 的许可决策。"},
+ "tags":["metadata-only","dry-run",target["scope"],f"license-{status}"]}
 
 def compare_file_sets(stable,unstable):
  a={x["path"]:x["sha"] for x in stable}; b={x["path"]:x["sha"] for x in unstable}; common=set(a)&set(b)
@@ -84,9 +93,9 @@ def run_scope(scope,catalog,args,validator,captured):
     stream.write(json.dumps(entry,ensure_ascii=False,sort_keys=True)+"\n")
   print(f"{sid}: {len(files)} metadata entries -> {out}")
  report={"report_version":"1.0.0","source_scope":scope,"captured_at":captured,"mode":"read-only-dry-run","content_downloaded":False,"content_sha256_computed":False,"raw_files_retained":False,
- "license_gate":"all selected Git sources remain review; fetch/retain/publication disabled",
+ "license_gate":"Per-source catalog license states are reflected; this execution remains metadata-only and downloads no content",
  "sources":{sid:{"repository":TARGETS[sid]["repo"],"commit_sha":sources[sid]["commit_sha"],"tree_sha":trees[sid]["sha"],"tree_truncated":trees[sid].get("truncated",False),"selected_file_count":len(selected[sid]),"first_path":selected[sid][0]["path"],"last_path":selected[sid][-1]["path"]} for sid in ids},
- "limitations":["Git blob SHA is not downloaded-content SHA-256.","Repository license does not prove rights for every contributed dataset.","Generator configs describe build inputs; they are not themselves the generated GeoIP database.","China Operator IP BGP-derived and RIR-derived lists retain distinct semantics."]}
+ "limitations":["Git blob SHA is not downloaded-content SHA-256.","Repository license approval is limited to the exact paths and immutable commits recorded in the source catalog.","Generator configs describe build inputs; they are not themselves the generated GeoIP database.","China Operator IP BGP-derived and RIR-derived lists retain distinct semantics."]}
  if scope=="geosite":
   report["sing_stable_vs_unstable"]=compare_file_sets(selected["geosite.sagernet.sing-geosite-stable"],selected["geosite.sagernet.sing-geosite-unstable"])
  args.report.parent.mkdir(parents=True,exist_ok=True)
