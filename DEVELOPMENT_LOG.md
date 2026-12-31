@@ -1838,3 +1838,32 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - Database Run 52975217829 success，26/26 tests；CLI 从合成 JSONL 导入 2 条受支持标签记录，明确跳过 1 条 xishang review-only 输入。
 - importer 不解析规则内容，不伪造内容 SHA256；未支持的来源输出 SKIP，approved-with-obligations 缺少稳定 obligation IDs 时失败关闭。
 - Source 的真实全量 file-level JSONL artifact 尚未建立自动交接，Database 尚未导入实际 1,572 个 v2fly 标签或 4,064 个 sing-geosite 文件。后续需建立可验证的 artifact/Raw manifest 交接。
+
+
+
+## 2026-12-31：不可变 GeoSite file-level JSONL 发布与 Database 全量导入
+
+### Source 发布器
+- 新增 `tools/publish_geosite_file_manifests.py`：从 Source catalog 与 `reports/file-manifests/*.jsonl` 读取固定版本元数据，发布至 `manifests/generated/geosite/<source_id>@<commit_sha>.jsonl`。
+- 新增 `tests/test_publish_geosite_file_manifests.py`：验证版本化路径、相同 commit 重复运行不覆盖、忽略 captured_at 时间差、同版本 blob 改变时失败关闭、commit 与 catalog 不匹配时失败、缺失输入时失败。
+- 新增 `.github/workflows/publish-geosite-file-manifests.yml`：在 Validate source manifests 成功后、每周定时或手动触发；只发布新 commit 版本，不修改旧版本。
+- Run 52975864361 / Job 164022824089 success：首次发布 7 个 JSONL，合计 5,646 条记录。v2fly 1,572、sing stable 2,032、sing unstable 2,032、dnsmasq/GFWList/WindowsSpyBlocker/MetaCubeX 配置共 10。
+- Run 52975867069 / Job 164023035128 success：再次运行 7 个版本全部 UNCHANGED，0 个覆盖写入，验证幂等。
+- 公开 Raw 目录：`manifests/generated/geosite/`。每个文件名包含 source_id 和完整上游 commit SHA；内容是 metadata-only file-level manifest，不是原始规则文件。
+
+### Database 真实导入闭环
+- Database 已通过三份 Source Raw JSONL 下载 v2fly、sing stable、sing unstable 文件清单。
+- Database Run 52976238093 / Job 164024082988 success：真实导入 5,636 条标签元数据；v2fly 1,572、sing stable 2,032、sing unstable 2,032。
+- record_kind：base-label 4,710；attribute-variant 926。
+- 全部 content_state=not-collected、content_sha256=null、mapping.status=unmapped、public_export_allowed=false；无规则内容下载或公开分发。
+- Database artifact 18333947250，287,645 bytes，保留至 2027-03-31；完整运行见 https://github.com/cn-wanmei/GeoSite-GeoIP-Database/actions/runs/52976238093。
+
+### 当前边界
+- Source 已发布 5,646 条文件级元数据，Database 导入其中 5,636 条主干 GeoSite 标签元数据；另外 10 条外部源文件清单保持独立，不当作 v2fly/sing 标签。
+- 尚未下载 v2fly 域名规则文件内容、尚未解析 sing SRS 二进制；没有内容 SHA256、语义去重或生产规则数据库。
+- MetaCubeX 配置键依赖图仍需独立导入；xishang / XIU2 混合输入保持 review。
+
+### CI 总量
+- Source Actions 全量复核 238 次：142 success、96 historical failure；本轮 publisher 新增 2 次 success，Source manifest validation 新增 2 次 success。
+- Database Actions 全量 17 次：15 success、2 historical failure；最新全量导入 Run 52976238093 success，26/26 tests。
+- 完整分类见 Source 根目录 `CI_FAILURE_AUDIT.md`。
