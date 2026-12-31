@@ -294,3 +294,11 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 根因已明确，代码和 Manifest 已修正；尚未以新的 GitHub Actions 实际运行证明官方摘要匹配，不能标记 DB-IP 校验完成。
 - 等待本轮 CI 验证 schema/tests；随后手动触发 Controlled DB-IP Country Lite verification，检查 MD5/SHA1（针对解压 payload）与 gzip SHA-256 / MMDB SHA-256。
 - 若解压 payload 仍与官方摘要不符，再调查官方 URL 返回内容/发行文件变更；不更换第三方镜像、不放宽校验、不修改官方预期摘要。
+
+
+### 根因修复后的 CI 验证补充
+- 将 Schema 扩展与 DB-IP Manifest 分步提交时，先行 Manifest 提交触发一次短暂 CI 失败（Run `52939557576`）：当时 schema 还未包含 `checksums_scope`，错误为 additionalProperties unexpected。随后 schema 提交已加入允许字段，非最终状态。
+- 在 `tests/test_schema_contract.py` 增加回归测试，读取真实 DB-IP Manifest，断言 `checksums_scope=decompressed-payload` 并执行 Draft 2020-12 验证。
+- 最终整合提交 CI Run `52939636194` 成功，head commit `67efdddaa0edecc1167fda413daa0332798b4a47`；Source catalog/schema 通过，单元测试 19/19 通过，GeoSite 5,636 条、GeoIP 33 条 metadata dry-run 通过，Artifact 上传成功。
+- Run URL：https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52939636194
+- 本次成功仅证明 schema、manifest 与 metadata CI 正常；并未运行 DB-IP 下载校验 Workflow，不能据此声称 DB-IP MD5/SHA1 已匹配。
