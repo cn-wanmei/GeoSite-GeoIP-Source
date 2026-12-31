@@ -1219,8 +1219,9 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 | LACNIC delegated-extended | sugerencias@lacnic.net | `1a2cbd9e2370049c` | success |
 | RIPE NCC delegated-extended | ncc@ripe.net | `1a2cbd9ebc35574d` | success |
 
-- 六封邮件均取得独立 message/thread ID；这证明邮件服务接受并提交发送，不等于收件服务器最终投递、收件人已读或已获得许可。
-- 发送工具未返回 RFC3339 date 字段，故只记录日期，不虚构精确发送时间。
+- 六封邮件均取得独立 message/thread ID；随后逐封回读邮件，确认均带 Gmail `SENT` 标签，收件地址和主题与预期一致。
+- 发件身份回读为 `admin@cnli.top`。Gmail 邮件记录时间依次为 2026-12-31 11:26:16Z、11:26:18Z、11:26:20Z、11:26:22Z、11:26:24Z、11:26:26Z。
+- `SENT` 标签只证明邮件已由发件账户提交并记录在已发送邮件中，不等于收件服务器最终投递、收件人已读或已获得许可。
 - 逐源登记文件：`docs/LICENSE_INQUIRY_REGISTER.md`。
 
 ### 3. 文件变更
