@@ -222,6 +222,24 @@
               "pattern": "^[0-9a-f]{40}$"
             }
           }
+        },
+        "decompressed_payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "sha256",
+            "size_bytes"
+          ],
+          "properties": {
+            "sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "size_bytes": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
         }
       }
     },
