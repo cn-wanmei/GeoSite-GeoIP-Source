@@ -1,0 +1,40 @@
+# Potaroo ASN 名称数据格式审计
+
+## 上游身份与版本
+
+- 来源：Potaroo CIDR Report / AS Names。
+- 数据入口：`https://bgp.potaroo.net/cidr/autnums.html`。
+- 上游仓库实现参照：`gaoyifan/china-operator-ip` 的 `justfile`。
+- 本轮核验上游 commit：`0b3040f232618790058cfe2df3094768cd8d2dbe`（2026-12-30）。
+- 上游采集逻辑：下载 autnums.html，再以 `awk -F'[<>]' '{print $3,$5}'` 提取 ASN 与对应名称文本，过滤以 AS 开头的行，写入 asnames.txt。
+
+## 字段解释与限制
+
+- ASN：ASplain 十进制编号，输出规范化为 `AS<number>`。
+- description：Potaroo 页面提供的名称/组织描述原文，完整保留，不拆分组织名称。
+- 页面文本行可能带有尾部地区/国家缩写，但该字段不是单独、稳定、经 schema 约束的注册国家字段；本解析器不从描述中推断或生成 country_code。
+- ASN 名称/组织描述不能单独证明 ASN 当前注册地、运营实体所在地或路由实际覆盖国家。
+- 中国 ASN 分类必须与五大 RIR delegated 数据、BGP 可见性证据和现有人工规则交叉验证，不可仅按名称字符串自动认定。
+
+## 本仓库离线解析器
+
+新增 `tools/parse_potaroo_asnames.py`：
+- 仅读取本地保存的 HTML，不联网、不下载。
+- 提取可见文本，忽略 script/style/noscript。
+- 兼容锚点形式与无链接纯文本形式的 AS 编号记录。
+- 校验 UTF-8、ASN 范围（1 至 4294967295）、非空描述。
+- 相同 ASN 相同描述去重；相同 ASN 不同描述直接失败。
+- 输出稳定排序的 ASN 记录、原始输入 SHA256、解析器版本、来源 URL 和记录数。
+- country_code_source 明确标记为该解析器不单独提供国家代码。
+
+## 许可门禁
+
+- 当前 source catalog 中 `geoip.china-operator-ip.asn.potaroo` 状态仍为 `review`，collection_mode 仍为 `metadata-only`。
+- 本轮仅以公开页面的可见文本和上游项目脚本核对结构，没有将 Potaroo 页面内容纳入可公开分发的数据产物。
+- 本仓库测试 fixture 为少量格式样例，不是完整上游快照，也不是生产数据。
+
+## 后续
+
+1. 对真实保存的页面响应执行离线解析，核对实际记录数、重复项和异常行；不得把本地测试 fixture 冒充真实响应。
+2. 单独审查 Potaroo 页面/数据的再分发条款，未批准前保持 metadata-only。
+3. 与 RIR ASN delegated records 建立独立关联键和 provenance，country code 只取自明确来源。
