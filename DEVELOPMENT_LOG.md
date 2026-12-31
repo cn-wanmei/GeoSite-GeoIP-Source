@@ -200,3 +200,24 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 2. 将静态 ASN allowlist 作为独立可审计输入版本化。
 3. 逐个审查 Tor/Cloudflare/Telegram/Google/Fastly/AWS Feed 的官方条款，未获明确许可前保持 review。
 4. 继续推进 DB-IP 手动校验 Workflow；只有 Actions 真实成功后才能回填 SHA-256。
+
+
+## 2026-12-31：China Operator IP BGP / RIR / ASN 文件级拆分
+### 上游核验
+- 重新读取 `gaoyifan/china-operator-ip` 固定 commit `84ecef74760e3fb28e4a55a54847b0469c161b68` 的 Git tree，tree SHA `3fcdd8e4a22e20a04169195ddebb6cecec8f1696`，共 34 项且未截断。
+- 读取同一 commit 的 LICENSE，确认仓库声明 MIT，版权为 Copyright (c) 2017 Yifan Gao；该声明不自动解决列表底层 BGP/RIR/运营商数据的来源与再分发授权。
+- 读取 `stat` 文件并对照 Loyalsoldier 固定版本 config：`china46.txt` 是 BGP 口径合并 IPv4/IPv6 列表，`china-rir46.txt` 是 RIR 注册口径合并 IPv4/IPv6 列表；config 分别将其映射到 `cn` 和 `cn-without-bgp`。
+### 新增文件级登记
+- 新增 `manifests/file-level/geoip.china-operator-ip.bgp-china46.json`：blob `650566656153a74ddbba22e3f230c470428baa24`，86,933 bytes。
+- 新增 `manifests/file-level/geoip.china-operator-ip.rir-china-rir46.json`：blob `398d78455adb4432007d32984621917e8b86936a`，154,185 bytes。
+- 新增 `manifests/file-level/geoip.china-operator-ip.operator-asns.json`：blob `c8b2ba16b1c3461ea3c0b1811c4bf97dab227754`，33,364 bytes。
+- 三份记录使用独立 source_id，保留固定 commit、文件路径、Git blob SHA、字节数及来源关系。未把 Git blob SHA 冒充 SHA-256。
+- 新增 `docs/CHINA_OPERATOR_IP_SOURCE_TAXONOMY.md`，列出 tree 文件的初步语义分组、关键输入与后续核验约束。
+### 许可与安全门禁
+- 三份新 Manifest 均保持 `license_review.status=review`，`fetch_allowed=false`、`retain_allowed=false`、`public_distribution_allowed=false`。
+- 本轮只读取 Git tree、LICENSE 和统计文件，不下载 IP 列表内容，不做内容归档或公开分发。
+### 后续安排
+1. 检查上游生成脚本和 CI，确定 BGP/RIR 列表生成算法及时间语义。
+2. 继续为 china IPv4/IPv6 单独文件、运营商分组、教育科研网络和 googlecn 建立分类映射。
+3. 完成底层数据来源与许可复核后，才考虑受控下载和内容 SHA-256。
+4. 检查本次新增 file-level Manifest 是否通过现有 schema/CI；如失败，依据真实 Actions 日志修复。
