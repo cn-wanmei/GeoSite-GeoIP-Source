@@ -14,7 +14,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from typing import Any
 
-PARSER_VERSION = "1.0.0"
+PARSER_VERSION = "1.1.0"
 SOURCE_ID = "geoip.china-operator-ip.asn.potaroo"
 SOURCE_URL = "https://bgp.potaroo.net/cidr/autnums.html"
 ASN_PATTERN = re.compile(r"(?<![A-Za-z0-9-])AS([0-9]{1,10})(?=\s|$)", re.IGNORECASE)
