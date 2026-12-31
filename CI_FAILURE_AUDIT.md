@@ -1,19 +1,20 @@
 # CI 历史失败审计报告
 
 审计日期：2026-12-31  
-审计范围：GitHub Actions API 返回的本仓库全部 218 次 workflow runs（分页 1–3）；同时复核 Database、Rules 两个关联仓库的全部当前 workflow runs。  
+审计范围：GitHub Actions API 返回的本仓库全部 224 次 workflow runs（分页 1–3）；同时复核 Database、Rules 两个关联仓库的全部当前 workflow runs。  
 审计原则：历史失败记录保持原样；只以修复提交后的新运行判断是否闭环，不重写历史结论。
 
 ## 一、Source 全量统计
 
 | Workflow | 总运行 | 成功 | 失败 | 当前最新运行 |
 |---|---:|---:|---:|---|
-| Validate source manifests | 159 | 118 | 41 | Run 52968627510，success |
+| Validate source manifests | 161 | 120 | 41 | Run 52971259620，success |
 | Live Potaroo and five-RIR ASN validation | 51 | 7 | 44 | Run 52964488352，success |
 | Controlled DB-IP Country Lite verification | 5 | 3 | 2 | Run 52964488289，success |
 | Collect sing-geosite licensed branches | 1 | 1 | 0 | success |
 | Collect licensed GeoSite upstreams | 2 | 2 | 0 | success |
-| **合计** | **218** | **131** | **87** | **各工作流最新运行均成功** |
+| Validate licensed external GeoSite snapshots | 4 | 1 | 3 | Run 52971563866，success |
+| **合计** | **224** | **134** | **90** | **各工作流最新运行均成功** |
 
 失败数按 workflow run 的 conclusion 统计，不把同一根因的连续提交/重试折算成一个事件。历史失败保留是正常的 GitHub 审计记录，不代表当前 main 仍然失败。
 
@@ -88,8 +89,8 @@
 
 ## 四、当前状态与剩余风险
 
-1. 截至本次审计，Source 五个 workflow 的最新运行均为 success；Database 与 Rules 的最新运行也为 success。
-2. Source 当前 main HEAD：8cf54a0913858bde1edde9fa29ca5b53752761bf。Source 最新 manifest CI 的 head SHA 为 eadcbe3bffe8815f82a325cae1163ab56b3aeb34；其后 main 的相关提交为文档更新。不得混淆 workflow head SHA 与当前 main HEAD。
+1. 截至本次审计，Source 六个 workflow 的最新运行均为 success；Database 与 Rules 的最新运行也为 success。
+2. Source 当前 main HEAD：68e6f0cbb3d6e1cb505ced1cd011ffb8cab516a2。Source 最新 manifest CI 的 head SHA 为 00dcda358a46f3ae55d17cda85dfa5f9e478e67e；外部快照专用 CI Run 52971563866 直接验证当前 HEAD。不得混淆 workflow head SHA 与当前 main HEAD。
 3. 仍有非阻断依赖弃用警告：actions/checkout@v4、actions/setup-python@v5、actions/upload-artifact@v4 的 Node.js 20 runtime 警告，以及 Node punycode、url.parse deprecation。它们不是本轮 87 次失败的根因，但应在后续单独升级并验证。
 4. 外部 RIR/Potaroo 数据许可仍未批准；live validation 不等于允许归档、长期留存、衍生数据库或公开分发。
 5. DB-IP Lite 的真实文件完整性验证已成功，但 attribution obligation 未贯通所有客户端/网页输出前仍不得公开分发。
@@ -104,3 +105,16 @@
 - [ ] 单独规划并升级 Node.js 24 兼容的 GitHub Actions 依赖，消除弃用警告。
 - [ ] 继续 Source 上游许可审查与新增来源的可复现采集自动化；未批准来源继续保持 review / metadata-only。
 - [ ] Database 真实 Source manifest ingestion 尚未实现；Rules 客户端适配器、Egern 语法测试和 Raw 分发尚未实现。
+
+### D. 新增外部 GeoSite 快照完整性与更新检测：3 次历史失败、1 次成功
+
+新增 workflow：Validate licensed external GeoSite snapshots，按周运行，并支持手动触发及相关文件变更触发。它不自动改写或升级固定快照，而是从 catalog 读取已批准 source 的固定 commit，重新取回上游文件，逐字节核验归档文件、Git blob SHA、SHA256、size、LICENSE 原文、许可证摘要、file-level manifests 与 notice；另检查上游分支 HEAD 是否出现新 commit。发现更新时只输出 UPDATE REVIEW REQUIRED，不自动采集或批准新版本。
+
+覆盖四个已批准来源，共 10 个原始文件：dnsmasq-china-list 3、GFWList 1、WindowsSpyBlocker 3、MetaCubeX 自有 GPL-3.0 配置/补丁 3。
+
+失败与修复：
+- Run 52971265579（run 1）、52971294269（run 2）、52971401927（run 3）均失败于 WindowsSpyBlocker LICENSE 的 SHA256 元数据不匹配。前两次尝试的摘要从文本渲染结果计算，未保留文件原始字节的精确换行/编码；第三次仍沿用不正确的文本摘要。上游 LICENSE 与仓库归档字节一致，Git blob SHA 和 size 正常，问题仅在 source-level UPSTREAM_MANIFEST.license_sha256。
+- 使用 GitHub Contents API 的 base64 原始字节读取文件，解码后独立计算 SHA256，得到精确值 2f39b073aeaa8761f239f5b598d8b08acb3188153b2a8c7aa8b10f03a4d74bc3；更新 WindowsSpyBlocker UPSTREAM_MANIFEST。另将 MetaCubeX UPSTREAM_MANIFEST 的文件行字段从历史别名 blob/sha/size 统一为 git_blob_sha/sha256/size_bytes，便于统一校验。
+- Run 52971563866 / Job 164008555417：completed / success；3/3 contract tests；4 个来源全部通过；10 个文件、四份 LICENSE、file-level manifests 和 attribution notice 均通过逐字节/摘要校验。四个上游 master 分支 HEAD 均仍等于当前固定 commit，没有发现待人工审查的新版本。
+
+当前工作流只负责固定快照的可复现性验证与上游变更提示，不代表自动更新已启用。新 commit 必须先重新审查许可和数据路径，再人工更新 catalog、source snapshot 和 file-level manifests。
