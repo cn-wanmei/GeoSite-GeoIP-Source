@@ -74,3 +74,12 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 - [x] 六个 source catalog 许可说明更新通过 CI：Run `52955444407` success，92/92 tests、GeoSite 5,636 / GeoIP 33 metadata dry-run 成功；六项仍为 review / metadata-only。
 - [x] 建立逐源许可询证模板 `docs/POTAROO_RIR_PERMISSION_REQUEST_TEMPLATE.md`。
 - [x] 首轮六封独立询证邮件发送成功；更新询证登记、审查文档和开发日志。邮件送达/收件方确认及书面许可答复仍待核验；六个 source 继续保持 review / metadata-only。
+
+
+## P0：动态网络前缀 Feed 审查（2026-12-31）
+- [x] 核对 Cloudflare、Google、Fastly、Telegram、Tor 官方文档与当前 feed 格式/语义，形成 `docs/LIVE_NETWORK_PREFIX_FEEDS_AUDIT.md`。
+- [x] 将 Google goog.json / cloud.json 拆为独立 source entries，并保留原 composite descriptor 的依赖关系。
+- [x] 将 Fastly Agent Relay geofeed 作为独立 source entry，避免与 CDN Public IP List 混淆。
+- [x] 收紧 Cloudflare、Telegram、Tor、Fastly 的 source catalog 语义说明。
+- [ ] 六类动态 feed 的具体批量下载、历史保留、衍生数据库和公开分发授权仍待确认；所有相关 source 继续 review / metadata-only。
+- [ ] 后续逐源询证或寻找适用的明确官方再分发许可；不得以文档提供下载/API 即视为授权。
