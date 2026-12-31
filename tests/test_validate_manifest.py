@@ -162,3 +162,33 @@ class LivePrefixFeedCatalogRegressionTests(unittest.TestCase):
         self.assertEqual(sources["geoip.cloudflare-prefixes"]["path"], "https://www.cloudflare.com/ips-v4 and https://www.cloudflare.com/ips-v6")
         self.assertEqual(sources["geoip.telegram-prefixes"]["path"], "https://core.telegram.org/resources/cidr.txt")
         self.assertEqual(sources["geoip.tor-exit-list"]["path"], "https://check.torproject.org/torbulkexitlist")
+
+
+
+class IpverseCc0DatasetRegressionTests(unittest.TestCase):
+    def test_ipverse_cc0_datasets_are_pinned_and_scope_limited(self):
+        import json
+
+        catalog = json.loads((ROOT / "manifests" / "upstream-sources.json").read_text(encoding="utf-8"))
+        sources = {item["source_id"]: item for item in catalog["sources"]}
+        expected = {
+            "geoip.ipverse.country-ip-blocks": "69be18f77c1e71c7875682ed4cd3702bb324109a",
+            "geoip.ipverse.geo-ip-blocks": "3111af18fd633592809f0610378d726c6c9f7bc1",
+            "geoip.ipverse.as-ip-blocks": "5e04faf85910a460da324ac2fae514f890fc7d22",
+            "geoip.ipverse.as-metadata": "88e788704a02e73521e64e092fc576ba3fd24787",
+        }
+        for source_id, commit_sha in expected.items():
+            with self.subTest(source_id=source_id):
+                source = sources[source_id]
+                self.assertEqual(source["commit_sha"], commit_sha)
+                self.assertEqual(source["license_status"], "approved")
+                self.assertIn("CC0-1.0", source["license"])
+                self.assertEqual(source["license_scope"], "dataset")
+                self.assertEqual(source["collection_mode"], "cc0-dataset-snapshot")
+                self.assertEqual(len(source["evidence_urls"]), 2)
+                self.assertTrue(all(commit_sha in url for url in source["evidence_urls"]))
+
+        bot = sources.get("geoip.ipverse.bot-ip-blocks")
+        if bot is not None:
+            self.assertEqual(bot["license_status"], "review")
+            self.assertEqual(bot["collection_mode"], "metadata-only")
