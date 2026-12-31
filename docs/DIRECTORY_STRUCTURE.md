@@ -13,6 +13,11 @@ sources/
     country/
     asn/
     providers/
+    ipverse/
+      country-ip-blocks/
+      geo-ip-blocks/
+      as-ip-blocks/
+      as-metadata/
     other/
   registry/
     sources.yaml
@@ -42,7 +47,7 @@ docs/
 
 ## 组织约定
 
-- `sources/` 保存按来源隔离的原始输入。
+- `sources/` 保存按来源隔离的原始输入；当前已实际建立 `sources/geoip/ipverse/`，其中 country-ip-blocks 与 as-ip-blocks 含两份固定 commit 的试点样本。
 - `geosite/` 与 `geoip/` 提供可检索的采集结果视图或索引，不得破坏原始来源路径。
 - `_categories/` 管理分类标签；`services/` 按服务或品牌动态组织；无法可靠归类的进入 `_unclassified/`。
 - 属性变体保留原始标签和属性，不为每个属性变体创建品牌目录。
