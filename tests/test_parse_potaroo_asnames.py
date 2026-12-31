@@ -63,6 +63,14 @@ class PotarooASNParserTests(unittest.TestCase):
         self.assertEqual(result["parsed_record_count"], 1)
         self.assertEqual(result["asn_records"][0]["description"], "AINET-AS60 - American Information Network, US")
 
+
+    def test_keeps_asn_tokens_inside_description_as_plain_text(self):
+        html = b"<body><tr><td>AS6981</td><td>AS11456 - Windstream Communications LLC, US</td></tr></body>"
+        result = parse_potaroo_asnames(html)
+        self.assertEqual(result["parsed_record_count"], 1)
+        self.assertEqual(result["asn_records"][0]["asn"], 6981)
+        self.assertEqual(result["asn_records"][0]["description"], "AS11456 - Windstream Communications LLC, US")
+
     def test_rejects_empty_document(self):
         with self.assertRaisesRegex(ValueError, "no ASN records found"):
             parse_potaroo_asnames(b"<html><body>No records</body></html>")
