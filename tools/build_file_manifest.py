@@ -49,7 +49,10 @@ def select_files(tree,target):
   selected.append(item)
  return sorted(selected,key=lambda x:x["path"])
 
-def build_entry(source,item,captured_at,target):
+def build_entry(source,item,captured_at,target=None):
+ # Backward-compatible default for callers using the original three-argument API.
+ if target is None:
+  target={"scope":source.get("dataset_kind","unknown"),"artifact_type":"source-metadata-only"}
  repo,commit,path=source["repository"],source["commit_sha"],item["path"]
  return {"schema_version":"1.0.0","source_id":source["source_id"],"dataset_kind":source["dataset_kind"],"service_or_category":Path(path).stem,
  "upstream":{"repository":repo,"web_url":f"https://github.com/{repo}","web_file_url":f"https://github.com/{repo}/blob/{commit}/{path}","ref_type":"commit","ref_name":commit,"commit_sha":commit,"source_path":path,"upstream_default_branch":None,"content_format":Path(path).suffix.lstrip(".") or "text","upstream_license_file":"LICENSE"},
