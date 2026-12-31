@@ -22,7 +22,7 @@
 - 设计增量检测、失败重试和快照保留策略。
 
 ### P2：采集器与完整性验证
-- [ ] 实现 RIR delegated ASN allocation 离线解析、范围匹配和 country provenance（代码、测试、Schema 已提交；等待 CI；不执行网络采集）。
+- [x] 实现 RIR delegated ASN allocation 离线解析、范围匹配和 country provenance（Run 52948332537，71/71 tests；仅离线解析，不执行网络采集）。
 - [x] 实现 Potaroo ASN HTML 离线解析器及结构化 metadata（Run 52948166099，62/62 tests；仅离线解析，不执行实时下载）。
 - [x] 实现 BGPKIT Broker 保存响应 JSON 的离线解析器、per-collector RIB metadata 输出和错误门禁（Run 52945841761，51/51 tests；不执行网络请求）。
 - [x] 实现本地 RIR delegated 文件 version/header 行解析器；校验 registry、serial、records、日期顺序及 UTCoffset 合法范围；Run 52945555928，41/41 tests。
