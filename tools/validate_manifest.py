@@ -71,6 +71,7 @@ def validate_catalog(catalog: dict[str, Any]) -> list[str]:
         return ["catalog.sources must be an array"]
 
     seen: set[str] = set()
+    source_by_id: dict[str, dict[str, Any]] = {}
     for index, source in enumerate(sources):
         prefix = f"sources[{index}]"
         if not isinstance(source, dict):
@@ -105,6 +106,50 @@ def validate_catalog(catalog: dict[str, Any]) -> list[str]:
 
         if state == "approved-with-obligations" and not source.get("reason"):
             errors.append(f"{prefix} must document obligations/conditions in reason")
+
+        if isinstance(source_id, str) and source_id:
+            source_by_id[source_id] = source
+
+        dependencies = source.get("dependency_source_ids", [])
+        if not isinstance(dependencies, list):
+            errors.append(f"{prefix}.dependency_source_ids must be an array")
+        else:
+            dependency_seen: set[str] = set()
+            for dependency in dependencies:
+                if not isinstance(dependency, str) or not dependency:
+                    errors.append(f"{prefix}.dependency_source_ids entries must be non-empty strings")
+                    continue
+                if dependency in dependency_seen:
+                    errors.append(f"{prefix} has duplicate dependency_source_id: {dependency}")
+                dependency_seen.add(dependency)
+                if dependency == source_id:
+                    errors.append(f"{prefix} cannot depend on itself")
+                if dependency not in {item.get("source_id") for item in sources if isinstance(item, dict)}:
+                    errors.append(f"{prefix} has unknown dependency_source_id: {dependency}")
+
+    graph = {
+        source_id: source.get("dependency_source_ids", [])
+        for source_id, source in source_by_id.items()
+        if isinstance(source.get("dependency_source_ids", []), list)
+    }
+    visiting: set[str] = set()
+    visited: set[str] = set()
+
+    def visit(source_id: str) -> None:
+        if source_id in visited:
+            return
+        if source_id in visiting:
+            errors.append(f"dependency cycle detected at source_id: {source_id}")
+            return
+        visiting.add(source_id)
+        for dependency in graph.get(source_id, []):
+            if isinstance(dependency, str) and dependency in graph:
+                visit(dependency)
+        visiting.remove(source_id)
+        visited.add(source_id)
+
+    for source_id in graph:
+        visit(source_id)
 
     return errors
 
