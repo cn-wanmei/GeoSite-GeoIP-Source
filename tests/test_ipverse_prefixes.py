@@ -48,3 +48,27 @@ class IpversePrefixDatasetTests(unittest.TestCase):
             "prefixes": {"ipv4": ["192.0.2.1/24"], "ipv6": []},
         }
         self.assertTrue(any("canonical CIDR" in item for item in validate_asn_dataset(data)))
+
+
+class IpverseManifestIntegrityTests(unittest.TestCase):
+    def test_country_sample_sha256_and_size_match_file_manifest(self):
+        import hashlib
+
+        data_path = ROOT / "sources/geoip/ipverse/country-ip-blocks/country/ad/aggregated.json"
+        manifest_path = ROOT / "manifests/file-level/geoip.ipverse.country-ip-blocks.ad-sample.json"
+        data = data_path.read_bytes()
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        self.assertEqual(hashlib.sha256(data).hexdigest(), manifest["artifact"]["sha256"])
+        self.assertEqual(len(data), manifest["artifact"]["size_bytes"])
+        self.assertEqual(manifest["snapshot"]["tree_or_blob_sha"], "ba8396311b91d61ccad14f54fa2e7006f62038b8")
+
+    def test_asn_sample_sha256_and_size_match_file_manifest(self):
+        import hashlib
+
+        data_path = ROOT / "sources/geoip/ipverse/as-ip-blocks/as/1234/aggregated.json"
+        manifest_path = ROOT / "manifests/file-level/geoip.ipverse.as-ip-blocks.as1234-sample.json"
+        data = data_path.read_bytes()
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        self.assertEqual(hashlib.sha256(data).hexdigest(), manifest["artifact"]["sha256"])
+        self.assertEqual(len(data), manifest["artifact"]["size_bytes"])
+        self.assertEqual(manifest["snapshot"]["tree_or_blob_sha"], "1d6816b716270b9e179e29dd3c976bdcf02a5a54")
