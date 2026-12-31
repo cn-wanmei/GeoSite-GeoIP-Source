@@ -56,6 +56,13 @@ class PotarooASNParserTests(unittest.TestCase):
             "National Aeronautics and Space Administration, US",
         )
 
+
+    def test_does_not_treat_asn_suffix_inside_handle_as_a_second_record(self):
+        html = b"<body><a>AS60</a> AINET-AS60 - American Information Network, US</body>"
+        result = parse_potaroo_asnames(html)
+        self.assertEqual(result["parsed_record_count"], 1)
+        self.assertEqual(result["asn_records"][0]["description"], "AINET-AS60 - American Information Network, US")
+
     def test_rejects_empty_document(self):
         with self.assertRaisesRegex(ValueError, "no ASN records found"):
             parse_potaroo_asnames(b"<html><body>No records</body></html>")
