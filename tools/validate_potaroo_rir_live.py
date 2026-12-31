@@ -158,7 +158,7 @@ def aggregate_join(potaroo: dict[str, Any], rir_datasets: list[dict[str, Any]]) 
             continue
         if len({row["registry"] for row in hits}) > 1:
             multi_registry_match_count += 1
-        if len({row["country_code"] for row in hits}) > 1:
+        if len({row["country_code"] for row in hits if row["country_code"] is not None}) > 1:
             status_counts["conflict"] += 1
             country_conflict_count += 1
         else:
