@@ -62,8 +62,6 @@ def parse_rir_asn_allocations(lines: Iterable[str], expected_registry: str) -> d
             continue
         if country and not re.fullmatch(r"[A-Z]{2}", country):
             raise ValueError(f"line {line_number}: invalid country code {country!r}")
-        if status.lower() in ATTRIBUTING_STATUSES and not country:
-            raise ValueError(f"line {line_number}: allocated/assigned ASN record requires a country code")
         if not start_text.isdigit() or not count_text.isdigit():
             raise ValueError(f"line {line_number}: ASN range start/count must be non-negative integers")
         start, count = int(start_text), int(count_text)
