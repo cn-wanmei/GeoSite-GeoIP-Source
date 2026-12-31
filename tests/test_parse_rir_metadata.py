@@ -40,6 +40,22 @@ class RIRMetadataParserTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "not a valid calendar date"):
             parse_rir_header(["2|apnic|1|2|20260230|20261231|0"], "apnic")
 
+    def test_rejects_timezone_hour_out_of_range(self):
+        with self.assertRaisesRegex(ValueError, "outside the valid timezone range"):
+            parse_rir_header(["2|apnic|1|2|19830101|20261231|+1500"], "apnic")
+
+    def test_rejects_timezone_minute_out_of_range(self):
+        with self.assertRaisesRegex(ValueError, "outside the valid timezone range"):
+            parse_rir_header(["2|apnic|1|2|19830101|20261231|+1060"], "apnic")
+
+    def test_rejects_nonzero_minutes_at_14_hour_boundary(self):
+        with self.assertRaisesRegex(ValueError, "outside the valid timezone range"):
+            parse_rir_header(["2|apnic|1|2|19830101|20261231|+1401"], "apnic")
+
+    def test_rejects_startdate_after_enddate(self):
+        with self.assertRaisesRegex(ValueError, "startdate must not be later"):
+            parse_rir_header(["2|apnic|1|2|20270101|20261231|0"], "apnic")
+
     def test_stops_reading_after_version_line(self):
         def source_lines():
             yield "2|apnic|1|2|19830101|20261231|0"
