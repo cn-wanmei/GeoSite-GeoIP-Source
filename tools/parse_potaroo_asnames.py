@@ -73,8 +73,14 @@ def parse_potaroo_asnames(raw: bytes) -> dict[str, Any]:
         asn = int(match.group(1))
         if asn < 1 or asn > MAX_ASN:
             raise ValueError(f"ASN is outside the valid 32-bit public range: AS{asn}")
+        if index + 1 < len(matches) and int(matches[index + 1].group(1)) == asn:
+            between = text[match.end():matches[index + 1].start()]
+            if not between.strip(" \t\r\n-–—:"):
+                # Potaroo can repeat an ASN as a link label and as the first
+                # visible token of its own description; use the latter token.
+                continue
         end = matches[index + 1].start() if index + 1 < len(matches) else len(text)
-        description = re.sub(r"\s+", " ", text[match.end():end]).strip(" \t\r\n-")
+        description = re.sub(r"\s+", " ", text[match.end():end]).strip(" \t\r\n-–—:")
         if not description:
             raise ValueError(f"AS{asn} has an empty description")
         previous = seen.get(asn)
