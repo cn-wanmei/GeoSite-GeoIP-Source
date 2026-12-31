@@ -1822,3 +1822,11 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 2. 建立 MetaCubeX 34 个配置键到输入 source_id、路径、固定 commit、许可证状态的逐键依赖矩阵；补查 community/data 与 temp-gfwlist 的真实构建来源。
 3. 以本次标签差异为基础设计 Database label entity：source_label、normalized_label、attribute、source_id、commit、path、blob SHA、内容 SHA256、license_status。
 4. 在 Database 接入前保持 Source 只读原始归档，不把标签名覆盖、SRS 内容解码或跨来源语义合并标记为已完成。
+
+
+
+## 2026-12-31：GeoSite 标签审计结果交接至 Database
+- Source 完成 1,572 个 v2fly 基础标签、sing-geosite stable/unstable 各 1,569 个基础标签与 463 个属性变体的名称覆盖审计；v2fly 独有 kingdee、nfnews、xinhua。
+- Database 已据此建立 metadata-only GeoSite label index Schema 1.0.0、validator、三类 fixture 和独立 CI；专项 Run 52974349884 success，18/18 tests；完整 manifest workflow Run 52974349791 success，18/18 tests。
+- Database 仅建立 3 条代表性测试记录，尚未批量导入 Source 的 1,572 个基础标签或 4,064 个 sing SRS 文件；没有域名规则解析或公开发布。
+- Source 侧后续配合提供稳定 file-level manifest 引用和来源级许可状态，不能将 Git blob SHA 当作内容 SHA256，也不能把 MetaCubeX generator-config-key 当作原始域名规则。
