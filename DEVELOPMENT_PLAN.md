@@ -187,5 +187,3 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 - [x] 修复 Git blob SHA 测试中的 NUL 分隔符字面量，按 Git blob 规范计算。
 - [x] 使用 CI 对仓库实际文件重新计算的 SHA256 修正 WindowsSpyBlocker spy.txt 的两个 manifest。
 - [ ] 等待 Run 52967144825 最终通过后关闭本批验收。
-
-- [x] 修复 7 个 file-level manifests 的 required_attribution，统一包含完整 GitHub URL、项目名、许可证和鸣谢；修复提交 0dfd42a446dffb6549a0271b2cbddbf8490de4df。

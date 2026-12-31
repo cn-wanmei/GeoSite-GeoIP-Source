@@ -21,7 +21,7 @@
   "artifact": {
     "artifact_type": "raw-source-file",
     "file_name": "data/hosts/update.txt",
-    "sha256": "6b4312da5336c2df24ba578e019a43275789c5df3b1702c698b0823dc3a0a731",
+    "sha256": "43bdc46e7f93d05a9779751cdf52284d63b203ec5d6877eda25220519ad4eed3",
     "sha256_status": "verified",
     "size_bytes": 21459,
     "content_retention": "retain-immutable"
