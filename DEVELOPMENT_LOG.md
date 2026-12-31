@@ -1709,3 +1709,14 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - Run 52967911813 / Job 163996462879：112 tests 中 1 个错误。根因是扩展 `GEOsite_IDS` 和新增回归测试时，向 TARGETS 字典插入三条新来源规则的文本替换没有命中，导致测试读取 TARGETS 时 KeyError；catalog 和文件归档均未损坏。
 - 已将 dnsmasq-china-list、GFWList、WindowsSpyBlocker 三个精确路径选择器正式加入 TARGETS，修复提交：ee8071a1e8c16e806d28189c626096725540f3af。
 - 后续 CI 将同时验证三来源的 dry-run 文件元数据是否纳入总数。
+
+
+## 2026-12-31：MetaCubeX 外部 GeoSite 输入最终 CI 验收
+
+- Source catalog 新增 3 个可分发数据源和 3 个外部引用/工具记录，catalog 总计 37 条；7 个 file-level manifests 均通过 JSON Schema 验证。
+- 扩展 `tools/build_file_manifest.py` 的 GeoSite dry-run 目标集合，加入 dnsmasq-china-list、GFWList、WindowsSpyBlocker 的精确文件路径；dry-run 反映各自 catalog 许可状态，但仍不下载内容。
+- Run 52967997062 / Job 163996745834 completed/success：112/112 tests；catalog 37 entries；GeoSite dry-run 5,643 metadata entries；GeoIP dry-run 33 entries；artifact 18331237018（359,375 bytes）。
+- 三个新增来源分别输出 3、1、3 个 metadata entries；7 个 file-level manifests 全部通过 schema 校验。
+- 之前的失败记录：Run 52967901085 因 TARGETS 尚未包含新来源而报 KeyError；Run 52967907328 / 52967911813 因三个新 source target 尚未在完整提交序列中同步到 TARGETS，测试出现 KeyError。已在 builder 最终修复提交 ee8071a1e8c16e806d28189c626096725540f3af 中加入三个 exact_paths 目标，最终 Run 52967997062 全部通过。
+- 许可证边界：dnsmasq-china-list WTFPL v2、GFWList LGPL-2.1、WindowsSpyBlocker MIT；仅采集各自固定 commit 的明确文件。gfwlist2dnsmasq GPL-3.0 仅登记转换工具；xishang0128/rules 因缺少许可声明、XIU2 TrackerListCollection 因聚合外部数据许可未逐项确认，继续 review，不进入公开分发。
+- 当前 GeoSite 归档：v2fly 1,572 + sing stable/unstable 4,064 + 本轮新增 7 = 5,643 个原始文件；总计 7,239,718 bytes。该数量为 Source 原始归档，不代表规则已完成统一语义合并。
