@@ -236,3 +236,25 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 1. 继续审查 China Operator IP 上游生成链路；固定 ip-lists tree 仅包含数据文件、LICENSE、stat 与展示页面，未在该快照中发现生成脚本或 README，不能凭文件名推断底层来源细节。
 2. DB-IP 专用 Workflow 仍待手动 workflow_dispatch；该任务与本次 manifest CI 是两个不同工作流，不能混淆。
 3. 取得 DB-IP Actions 实际校验凭据后，再回填真实 SHA-256、文件大小和运行记录。
+
+
+## 2026-12-31：修复 Manifest 生成器测试接口兼容性并增强 DB-IP 校验诊断
+### 故障复盘
+- 用户提供的 Actions Run `52936685254` / Job `163892473369`：source catalog 校验成功，但单元测试 13 项中 2 项 ERROR。日志明确显示两处测试以三参数调用 `build_entry(source,item,captured_at)`，而当时函数要求第四个 `target` 参数。
+- 对应修复：将 `build_entry(..., target=None)` 恢复为兼容旧三参数调用；缺省 target 根据 source.dataset_kind 构造 metadata-only 默认项，保留 review 门禁。新增三参数兼容回归测试，既覆盖旧调用又不改变现有显式 target 路径。
+- 用户提供的 DB-IP Run `52938725761` / Job `163899281382`：官方下载步骤成功，校验步骤失败，临时数据库清理步骤成功，Artifact 上传被跳过。原 workflow 在 checksum 比较前没有输出实际 MD5/SHA1，导致日志无法区分具体是哪项校验不匹配。
+### DB-IP 官方证据复核
+- 重新读取 DB-IP 官方 Country Lite 下载页面：https://db-ip.com/db/download/ip-to-country-lite
+- 官方页面当前仍列出 December 2026 MMDB，711,243 records、8.0 MB，MD5 `7e1ded689363cdb717d68a6fa678accb`，SHA1 `4b021e5c70e810a04ef3eee0eafe85b4b232dd9c`。官方页面的 MMDB 值与现有 Manifest 一致。
+- 因失败日志没有输出实际计算值，不能仅凭退出码断言是哪个 checksum mismatch；本次不更改官方预期值，不绕过校验。
+### Workflow 诊断改进
+- 修改 `.github/workflows/collect-dbip-country-lite.yml`：在校验前输出文件字节数、实际/预期 MD5、实际/预期 SHA1 和计算出的 SHA256。
+- 将静默 `test` 替换为显式比较，失败时输出带 expected/actual 的 GitHub Actions error annotation，分别指出 MD5 或 SHA1 mismatch。
+- 保留下载失败即停止、checksum 不符即停止、gzip 校验、临时文件清理、仅上传文本证据、不保留二进制等安全行为。
+### 本轮提交
+- `tools/build_file_manifest.py`：commit `959bef1c16f6922083bd69c11c34c21ad7a139f1`。
+- `tests/test_build_file_manifest.py`：commit `6436a7867e837b0cb174ee2952a84c79fb51ab74`。
+- `.github/workflows/collect-dbip-country-lite.yml`：commit `1ba47084225f173a8c7fc0112a33cc06d59034e2`。
+### 待完成验证
+- 三项变更均已提交；必须等待后续 GitHub Actions 真实执行，确认兼容性回归测试通过及 DB-IP 实际 checksum 差异的具体数值。
+- 在新的 DB-IP 运行成功前，Manifest 的 SHA-256 继续为 null，禁止声称已验证或更新数据库。
