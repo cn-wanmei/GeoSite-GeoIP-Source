@@ -1,0 +1,58 @@
+name: Collect sing-geosite licensed branches
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/collect_sing_geosite.py'
+      - 'tools/validate_sing_geosite.py'
+      - '.github/workflows/collect-sing-geosite.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect-sing-geosite-main
+  cancel-in-progress: false
+
+jobs:
+  collect-sing:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Source repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Fetch pinned sing-geosite data and license commits
+        run: |
+          git clone --filter=blob:none --no-checkout https://github.com/SagerNet/sing-geosite.git /tmp/sing-geosite
+          git -C /tmp/sing-geosite fetch --depth=1 origin 5bc9041258ec02e28d4a92d26524bdb3cbb3097f
+          git -C /tmp/sing-geosite fetch --depth=1 origin 8faf00604aab4e74f42767c5d8a221d75e1c47c6
+          git -C /tmp/sing-geosite fetch --depth=1 origin dd64ae0ebf2ee69166c0510042b3e96c085f27df
+      - name: Collect stable and unstable original SRS files
+        run: python tools/collect_sing_geosite.py --upstream-dir /tmp/sing-geosite --target-dir sources/geosite/sagernet/sing-geosite
+      - name: Verify all SRS files, checksums and GPL notices
+        run: python tools/validate_sing_geosite.py --upstream-dir /tmp/sing-geosite --target-dir sources/geosite/sagernet/sing-geosite
+      - name: Record collection result
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          root=Path('sources/geosite/sagernet/sing-geosite')
+          lines=['','', '## 2026-12-31：sing-geosite GPL-3.0-or-later 数据直接采集']
+          for branch in ('rule-set','rule-set-unstable'):
+              m=json.loads((root/branch/'UPSTREAM_MANIFEST.json').read_text())
+              lines.append('- '+branch+'：'+str(m['file_count'])+' 个 SRS 文件，'+str(sum(x['size_bytes'] for x in m['files']))+' bytes；数据 commit '+m['commit_sha']+'；GPL LICENSE commit '+m['license_commit_sha']+'。')
+          lines.append('- stable 与 unstable 独立归档；逐文件 Git blob SHA、SHA256、大小、完整 GPL LICENSE、项目来源和鸣谢均已核验。')
+          s='\n'.join(lines)+'\n'
+          for name in ('DEVELOPMENT_LOG.md','DEVELOPMENT_PLAN.md'):
+              p=Path(name); p.write_text(p.read_text(encoding='utf-8')+s,encoding='utf-8')
+          PY
+      - name: Commit collected snapshots
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add sources/geosite/sagernet/sing-geosite DEVELOPMENT_LOG.md DEVELOPMENT_PLAN.md
+          git commit -m 'data(geosite): collect pinned sing-geosite stable and unstable rules'
+          git push origin HEAD:main
