@@ -15,7 +15,7 @@ UPSTREAMS = {
  "metacubex": {"repository":"MetaCubeX/meta-rules-dat","commit":"1c2632157e3aa3e80c66d0ac74a9bc620a61e18d","branch":"master"},
 }
 YAML_FILES=("configs/geosite.yaml","configs/geosite-lite.yaml")
-YAML_KEY_RE=re.compile(r"^  ([A-Za-z0-9_!.-]+):(?:\s|$)",re.MULTILINE)
+YAML_KEY_RE=re.compile(r"^ {2}(?! )([A-Za-z0-9_!.-]+):(?:\s|$)",re.MULTILINE)
 
 def request(url, raw=False):
  headers={"User-Agent":"GeoSite-GeoIP-Source"}
