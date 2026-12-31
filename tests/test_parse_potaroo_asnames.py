@@ -43,6 +43,19 @@ class PotarooASNParserTests(unittest.TestCase):
         result = parse_potaroo_asnames(html)
         self.assertEqual([item["asn"] for item in result["asn_records"]], [64500, 64501])
 
+
+    def test_handles_asn_repeated_as_anchor_and_description_prefix(self):
+        html = (
+            b"<body><a>AS23</a> AS23 - National Aeronautics and Space Administration, US"
+            b"<br><a>AS24</a> AS24 - National Aeronautics and Space Administration, US</body>"
+        )
+        result = parse_potaroo_asnames(html)
+        self.assertEqual([item["asn"] for item in result["asn_records"]], [23, 24])
+        self.assertEqual(
+            result["asn_records"][0]["description"],
+            "National Aeronautics and Space Administration, US",
+        )
+
     def test_rejects_empty_document(self):
         with self.assertRaisesRegex(ValueError, "no ASN records found"):
             parse_potaroo_asnames(b"<html><body>No records</body></html>")
