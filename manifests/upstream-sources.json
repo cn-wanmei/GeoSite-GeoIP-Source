@@ -49,7 +49,7 @@
       "license_status": "review",
       "reason": "ASN name and country metadata used by operators.yaml pattern matching and country-aware BGP classification; no clear redistribution license identified in this audit.",
       "collection_mode": "metadata-only",
-      "license_evidence_urls": [
+      "evidence_urls": [
         "https://bgp.potaroo.net/cidr/"
       ]
     },
@@ -64,7 +64,7 @@
       "license_status": "review",
       "reason": "Dynamic MRT RIB inputs. Commercial derivatives have explicit attribution requirements; the project's exact redistribution scope remains under review.",
       "collection_mode": "metadata-only",
-      "license_evidence_urls": [
+      "evidence_urls": [
         "https://www.ripe.net/analyse/internet-measurements/routing-information-service-ris/",
         "https://www.ripe.net/analyse/internet-measurements/routing-information-service-ris/commercial-use/"
       ]
@@ -80,7 +80,7 @@
       "license_status": "review",
       "reason": "Dynamic RouteViews MRT RIB input. Official materials request source acknowledgement for products/services, but the applicable general redistribution grant has not yet been established.",
       "collection_mode": "metadata-only",
-      "license_evidence_urls": [
+      "evidence_urls": [
         "https://archive.routeviews.org/",
         "https://api.routeviews.org/",
         "https://assets.routeviews.org/presos/RV-AfPIF2025.pdf"
@@ -97,7 +97,7 @@
       "license_status": "review",
       "reason": "Daily RIR allocation/assignment snapshot used for CN registry fallback; source availability and format are confirmed, redistribution rights remain under review.",
       "collection_mode": "metadata-only",
-      "license_evidence_urls": [
+      "evidence_urls": [
         "https://www.afrinic.net/ip-resources-management"
       ]
     },
@@ -112,7 +112,7 @@
       "license_status": "review",
       "reason": "Daily RIR allocation/assignment snapshot used for CN registry fallback; APNIC exchange format is documented, but this does not itself establish redistribution permission.",
       "collection_mode": "metadata-only",
-      "license_evidence_urls": [
+      "evidence_urls": [
         "https://www.apnic.net/about-apnic/corporate-documents/documents/resource-guidelines/rir-statistics-exchange-format/"
       ]
     },
@@ -127,7 +127,7 @@
       "license_status": "review",
       "reason": "Daily RIR allocation/assignment snapshot used for CN registry fallback; official statistics endpoint confirmed, redistribution terms remain under review.",
       "collection_mode": "metadata-only",
-      "license_evidence_urls": [
+      "evidence_urls": [
         "https://www.arin.net/reference/research/statistics/nro_stats/"
       ]
     },
@@ -154,7 +154,7 @@
       "license_status": "review",
       "reason": "Daily RIR allocation/assignment snapshot used for CN registry fallback; distinguish this registry statistics feed from RIPE RIS MRT and RIPE Database records. Redistribution terms remain under review.",
       "collection_mode": "metadata-only",
-      "license_evidence_urls": [
+      "evidence_urls": [
         "https://www.apnic.net/about-apnic/corporate-documents/documents/resource-guidelines/rir-statistics-exchange-format/"
       ]
     },
