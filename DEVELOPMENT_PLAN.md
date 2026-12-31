@@ -221,3 +221,16 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 - [ ] 继续 GeoSite 标签覆盖审计，并将已批准输入交给 Database 设计只读导入映射。
 
 审计后当前边界：最新 workflow 全部成功不等于生产数据流水线已完成。Source 的部分新增来源尚无自动更新采集器；Database 尚无真实 Source manifest ingestion / parser / normalizer / snapshot builder；Rules 尚无 Egern 等客户端适配器、格式测试和 GitHub Raw 发布产物。
+
+
+## 已许可外部 GeoSite 快照核验与更新检测（2026-12-31）
+- [x] 新增固定版本外部 GeoSite 快照验证器，核对上游 commit、原始文件字节、Git blob SHA、SHA256、size、LICENSE、来源级 manifest、file-level manifests 和 attribution notice。
+- [x] 覆盖 dnsmasq-china-list、GFWList、WindowsSpyBlocker、MetaCubeX 自有配置/补丁，共 4 个已批准来源、10 个文件。
+- [x] 新增 3 项离线 contract tests 和每周/手动 GitHub Actions workflow。
+- [x] 新增上游分支 HEAD 检测；新 commit 只产生人工审查提示，不自动升级或覆盖归档。
+- [x] 修复 WindowsSpyBlocker LICENSE SHA256 元数据错误，并将 MetaCubeX source-level manifest 文件字段统一为 git_blob_sha/sha256/size_bytes。
+- [x] Run 52971563866 / Job 164008555417 success；3/3 tests；4 个来源、10 个文件及许可证原文全部核验通过。
+- [ ] 后续根据 UPDATE REVIEW REQUIRED 提示人工开展版本更新许可审查；只有确认新版本仍可分发后才更新快照。
+- [ ] 将相同的快照核验模式扩展到其他明确获准的上游来源；review / metadata-only 来源不得进入此工作流。
+
+本阶段不启用自动覆盖式更新。Source 原始归档保持不可变，版本变更须通过明确的新 commit 和完整 provenance 记录推进。
