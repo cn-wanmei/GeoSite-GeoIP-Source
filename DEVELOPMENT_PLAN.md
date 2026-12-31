@@ -16,14 +16,13 @@
 - 对无法确认再分发权限的数据实施隔离。
 
 ### P1：采集规范与来源注册表
-- [x] 实现动态输入快照 JSON Schema、source catalog 许可门禁和确定性 snapshot_id 校验器（metadata-only 阶段，CI 已通过）。
-- [x] 实现动态输入快照 JSON Schema、source catalog 许可门禁和确定性 snapshot_id 校验器（metadata-only 阶段）。
+- [x] 实现动态输入快照 JSON Schema、source catalog 许可门禁和确定性 snapshot_id 校验器（metadata-only 阶段；Run 52943968414，29/29 tests）。
 - 定义 source manifest、snapshot manifest 和统一元数据字段。
 - 明确原始文件路径与来源映射规则。
 - 设计增量检测、失败重试和快照保留策略。
 
 ### P2：采集器与完整性验证
-- [x] 实现本地 RIR delegated 文件 version/header 行解析器；仅读取头部，不触发网络请求或下载。
+- [x] 实现本地 RIR delegated 文件 version/header 行解析器；校验 registry、serial、records、日期顺序及 UTCoffset 合法范围；Run 52945555928，41/41 tests。
 - 按固定 commit 或可解析版本采集。
 - 计算 SHA256，记录文件大小、时间和来源。
 - 校验标签数量、文件清单和异常变化。
