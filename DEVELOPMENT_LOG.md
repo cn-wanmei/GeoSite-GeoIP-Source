@@ -1720,3 +1720,13 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 之前的失败记录：Run 52967901085 因 TARGETS 尚未包含新来源而报 KeyError；Run 52967907328 / 52967911813 因三个新 source target 尚未在完整提交序列中同步到 TARGETS，测试出现 KeyError。已在 builder 最终修复提交 ee8071a1e8c16e806d28189c626096725540f3af 中加入三个 exact_paths 目标，最终 Run 52967997062 全部通过。
 - 许可证边界：dnsmasq-china-list WTFPL v2、GFWList LGPL-2.1、WindowsSpyBlocker MIT；仅采集各自固定 commit 的明确文件。gfwlist2dnsmasq GPL-3.0 仅登记转换工具；xishang0128/rules 因缺少许可声明、XIU2 TrackerListCollection 因聚合外部数据许可未逐项确认，继续 review，不进入公开分发。
 - 当前 GeoSite 归档：v2fly 1,572 + sing stable/unstable 4,064 + 本轮新增 7 = 5,643 个原始文件；总计 7,239,718 bytes。该数量为 Source 原始归档，不代表规则已完成统一语义合并。
+
+
+## 2026-12-31：MetaCubeX 自身 GPL-3.0 配置文件独立归档
+
+- 将 MetaCubeX 仓库自身配置与其引用的第三方规则输入拆分为不同 Source ID，新增 `geosite.metacubex.meta-rules-dat-config-files`，不再把第三方输入许可证与配置文件许可混为一体。
+- 固定上游 commit：`1c2632157e3aa3e80c66d0ac74a9bc620a61e18d`；仓库 LICENSE 为 GPL-3.0，LICENSE blob `f288702d2fa16d3cdf0035b15a9fcbc552cd88e7`。
+- 已归档 `configs/geosite.yaml`、`configs/geosite-lite.yaml`、`patches/cn-remove.txt` 共 3 个配置/补丁文件；逐文件 Git blob SHA、SHA256、size、file-level manifest、完整 LICENSE、UPSTREAM_MANIFEST、UPSTREAM_NOTICE 和鸣谢均已建立。
+- 此项只批准 MetaCubeX 仓库自身配置文件。配置引用的外部输入仍各自按上游许可判断；`meta-rules-dat` release 编译产物仍 review，不允许用该配置许可证替代第三方输入许可。
+- 首次 CI Run 52968501723 失败：新配置文件 manifests 和 catalog 使用了 39 字符缩写 commit SHA，schema 要求完整 40 字符 SHA。已核对上游完整 commit 为 `1c2632157e3aa3e80c66d0ac74a9bc620a61e18d`。
+- 修复时发现对 catalog 全文执行前缀替换，把既有 MetaCubeX config entry 的正确 SHA 误追加了一个 `d`，形成 41 字符；随后逐项将 config 与 config-files 两个 source entry 的 commit_sha 和 evidence URLs 规范为同一个完整 40 字符 SHA。修复提交 `eadcbe3bffe8815f82a325cae1163ab56b3aeb34`；等待最终 CI。
