@@ -42,3 +42,22 @@ GeoSite 上游仓库的开源许可证明确允许复制、修改或再分发时
 - unstable 数据分支：rule-set-unstable，commit：8faf00604aab4e74f42767c5d8a221d75e1c47c6，2,032 个 SRS 文件。
 - 两个数据分支均不含 LICENSE 文件；归档时从固定 main commit 复制完整 GPL-3.0-or-later LICENSE，并在各自 manifest 中单独记录 license_commit_sha。
 - stable 与 unstable 必须分开保存，不能按标签名覆盖。鸣谢 SagerNet/sing-geosite 项目维护者及所有贡献者。
+
+
+## MetaCubeX 外部输入拆分与直接采集（2026-12-31）
+
+MetaCubeX/meta-rules-dat 的仓库许可证为 GPL-3.0，但其 configs/geosite.yaml 引用多个外部输入。以下三项已按各自上游仓库许可单独归档，不以 MetaCubeX GPL 许可证覆盖其原始数据：
+
+| 项目 | 上游链接 | 固定 commit | 许可证 | 本次采集范围 | 鸣谢 |
+|---|---|---|---|---|---|
+| dnsmasq-china-list | https://github.com/felixonmars/dnsmasq-china-list | cec9ce1eb38bc8feced1282cf494a82e4e8b1e5f | WTFPL v2 | accelerated-domains.china.conf、google.china.conf、apple.china.conf | Felix Yan 与项目贡献者 |
+| GFWList | https://github.com/gfwlist/gfwlist | 5655e711d6ee48678d03e12865d22b0d8c908e2f | LGPL-2.1 | gfwlist.txt | GFWList 维护者与规则贡献者 |
+| WindowsSpyBlocker | https://github.com/crazy-max/WindowsSpyBlocker | 87266541e57a5f4332d8fd939f2a03675566e17c | MIT | data/hosts/spy.txt、update.txt、extra.txt | CrazyMax 与项目贡献者 |
+
+每个来源均保留完整 LICENSE/COPYING、固定 commit、逐文件 Git blob SHA、SHA256、大小、file-level manifest、UPSTREAM_NOTICE.md 和鸣谢。数据目录分别位于 sources/geosite/felixonmars/dnsmasq-china-list、sources/geosite/gfwlist/gfwlist、sources/geosite/crazy-max/WindowsSpyBlocker。
+
+转换工具 cokebar/gfwlist2dnsmasq 单独登记为 GPL-3.0 实现引用，不改变 GFWList 原始输入的 LGPL-2.1 许可；本轮仅归档原始 GFWList，不保存其转换结果。
+
+暂不采集：
+- xishang0128/rules：未发现仓库 LICENSE 文件或 license metadata。
+- XIU2/TrackersListCollection：仓库为 GPL-3.0，但 README 明确汇集多个外部 tracker 列表；逐个上游来源许可未核实。
