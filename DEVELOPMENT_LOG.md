@@ -1685,3 +1685,9 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - Run 52966936953 / Job 163993242158：110 tests 中 3 个新测试失败。根因不是归档文件损坏，而是新增测试的 Python bytes 字面量误写为 `b"\\0"`，实际哈希输入包含反斜杠和字符 0，没有使用 Git blob 规范要求的单字节 NUL 分隔符。
 - 已修复为 `b"\0"`，使测试计算与 Git blob 规范 `blob <size>\0<content>` 一致。原始文件在 GitHub API 中的 blob SHA 与上游固定版本相同，未修改数据内容。
 - 修复测试提交：3bb331d0044c560df1ad3455c9be5a019db7cb84；等待后续 CI 复验。
+
+
+### CI 第二轮失败与 SHA256 修正
+- Run 52967037941 / Job 163993569432：110 tests 中 1 个失败，WindowsSpyBlocker `data/hosts/spy.txt` 的 file-level manifest SHA256 与 CI 使用 Python hashlib 重算值不一致；Git blob SHA 和文件大小均已通过，说明原始文件内容完整，问题限定在本轮初始 manifest 的摘要录入。
+- 以 CI 对仓库实际文件计算的 SHA256 `709c00d24f5a50dab46ce18d8b1cd175db4593dc7f65623ed89070075a85a3a0` 修正该文件的 file-level manifest 和来源级 UPSTREAM_MANIFEST.json。未修改原始 hosts 文件。
+- 修复提交：file-level `6224bdeabc1aba70f54dc8ce67cd202c2b010bb1`；source manifest `1f371b164b80ed89f15165e271616472bd84b5ad`。Run 52967144825 已触发，等待验收。
