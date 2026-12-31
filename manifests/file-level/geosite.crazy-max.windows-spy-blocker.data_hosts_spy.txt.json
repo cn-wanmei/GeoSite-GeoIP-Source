@@ -21,7 +21,7 @@
   "artifact": {
     "artifact_type": "raw-source-file",
     "file_name": "data/hosts/spy.txt",
-    "sha256": "4db26d96c19e624b17b0875776d8452ffcff979da55ad1184cd5a8398e43e4d8",
+    "sha256": "709c00d24f5a50dab46ce18d8b1cd175db4593dc7f65623ed89070075a85a3a0",
     "sha256_status": "verified",
     "size_bytes": 12383,
     "content_retention": "retain-immutable"
