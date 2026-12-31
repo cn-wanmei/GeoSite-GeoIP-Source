@@ -86,5 +86,33 @@ class ManifestValidationTests(unittest.TestCase):
         self.assertTrue(any("metadata-only" in item for item in errors))
 
 
+    def test_catalog_accepts_resolved_dependency_source_ids(self):
+        catalog = {
+            "sources": [
+                {"source_id": "parent", "license_status": "review", "collection_mode": "metadata-only", "dependency_source_ids": ["input"]},
+                {"source_id": "input", "license_status": "review", "collection_mode": "metadata-only"},
+            ]
+        }
+        self.assertEqual(validate_catalog(catalog), [])
+
+    def test_catalog_rejects_unknown_dependency_source_id(self):
+        catalog = {
+            "sources": [
+                {"source_id": "parent", "license_status": "review", "collection_mode": "metadata-only", "dependency_source_ids": ["missing"]}
+            ]
+        }
+        errors = validate_catalog(catalog)
+        self.assertTrue(any("unknown dependency_source_id" in item for item in errors))
+
+    def test_catalog_rejects_dependency_cycles(self):
+        catalog = {
+            "sources": [
+                {"source_id": "a", "license_status": "review", "collection_mode": "metadata-only", "dependency_source_ids": ["b"]},
+                {"source_id": "b", "license_status": "review", "collection_mode": "metadata-only", "dependency_source_ids": ["a"]},
+            ]
+        }
+        errors = validate_catalog(catalog)
+        self.assertTrue(any("dependency cycle" in item for item in errors))
+
 if __name__ == "__main__":
     unittest.main()
