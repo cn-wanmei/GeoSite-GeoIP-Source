@@ -1092,3 +1092,73 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 当前代码的相关失败根因已由 92/92 普通测试、7/7 live regression tests、五大 RIR 真实数据关联成功共同验证修复。
 - 历史失败记录仍显示 failure 是正常且不可改写的；验收依据是失败根因有修复提交、修复后的代码通过新 CI，而不是删除失败历史。
 - 本轮日志审计补齐后，下一阶段恢复 P0：逐源审查 Potaroo、AFRINIC、APNIC、ARIN、LACNIC、RIPE NCC 的数据许可、使用条款、缓存/保留和再分发边界；在证据不足时维持 review / metadata-only，不进入公开分发链路。
+
+
+## 2026-12-31：CI 失败审计完成后恢复 P0——Potaroo 与五大 RIR 数据许可专项复核
+
+### 1. 执行依据与审查范围
+- 先完成上一节最近 100 次 Actions / 51 次失败的审计，并把完整失败清单补入本日志；最终代码验证为 Source CI 92/92、Live tests 7/7、真实五大 RIR join success。
+- 随后按 DEVELOPMENT_PLAN 恢复 P0，审查六个输入：Potaroo autnums、AFRINIC、APNIC、ARIN、LACNIC、RIPE NCC delegated-extended。
+- 本轮只读取公开官方政策、数据说明、格式文档、目录 README 和公开数据页面；没有新增下载任何原始 ASN/RIR 文件，没有长期保留或发布数据。
+
+### 2. 逐源审查结果
+
+#### Potaroo autnums
+- 数据页面：`https://bgp.potaroo.net/cidr/autnums.html`，可公开读取 ASN、组织描述及文本后缀。
+- APNIC 2026-03 的文章说明 Geoff Huston 长期维护 CIDR Report；Potaroo papers 页面另有 Geoff Huston 的文章版权声明。
+- 未找到 autnums.html 数据文件本身明确许可证、数据集授权或再分发条款。不能把其他论文的版权声明自动套用到 autnums，也不能把公开可访问当作开放数据授权。
+- 结论：review；需要数据权利方对 bulk copy、历史保留、衍生数据库和再分发给出明确答复。
+
+#### AFRINIC
+- 官方 IP Resources Management 页面说明 extended statistics 每日发布，覆盖 available/reserved/allocated/assigned 资源状态；普通 delegated 只显示 allocated/assigned。
+- 官方页面提供统计文件位置，但本轮未找到允许第三方长期历史归档、衍生数据库和公开再分发的明确许可。
+- 结论：review。APNIC mirror 只是传输镜像，不改变 AFRINIC 数据 provenance 和许可主体。
+
+#### APNIC
+- APNIC RIR Statistics Exchange Format 规定每日生成、公开可访问、字段格式、校验和/签名及文件命名。
+- 标准明确：`cc` 表示资源被分配/指派时组织的法定所在地，不是 IP 当前实际使用地，也不能可靠地单独用于 IP 地理定位；AP/EU/UK 等两位特殊值也需保留。
+- 标准说明 RIR 无义务在新文件发布后继续保留旧文件。公开可访问和格式规范都不自动授予第三方长期保留/公开再分发权。
+- 结论：review；国家字段必须标记为 RIR registered country，不得作为 GeoIP 实际位置。
+
+#### ARIN
+- 官方 Extended Delegation Statistics 页面确认按 NRO 标准发布每日 IPv4/IPv6/ASN 文件。
+- 本轮未找到明确覆盖该 delegated-extended 数据产品的第三方历史归档和公开再分发许可。
+- ARIN Whois Bulk AUP 与 Routing Registry AUP 属于不同数据产品，不能直接套用到 delegated-extended，也不能作为其开放授权证明。
+- 结论：review。
+
+#### LACNIC
+- 官方 stats README 说明目录包含每日分配/指派摘要，包含 IPv4、IPv6 和 ASN。
+- 官方目录提供统计文件、MD5 和签名；README 与 exchange format 文件未声明足以批准第三方长期保存、衍生和公开再分发的许可证。
+- 结论：review。
+
+#### RIPE NCC
+- NRO statistics 页面确认 delegated-extended 是每日更新的全球 IPv4/IPv6/ASN 资源分配报告。
+- RIPE Database Terms 对 RIPE Database 数据的实质性重新打包、下载、编译、再分发和再利用有限制；但该条款的明确对象是 RIPE Database，不能未经确认就推断它自动适用于独立的 RIPE delegated-extended 文件，也不能推断后者必然豁免。
+- 结论：review；需向 RIPE NCC 确认 delegated-extended 数据产品本身的授权边界。
+
+### 3. 文档和 Source Catalog 变更
+- 新增 `docs/POTAROO_RIR_DATA_LICENSE_AUDIT.md`，逐源记录官方数据说明、许可证据缺口、RIPE Database Terms 的适用边界、RIR country code 语义、当前门禁和待确认事项。
+- 更新 `manifests/upstream-sources.json` 六个 source entries：补充官方证据 URL 和更精确的许可说明；六项 `license_status` 全部保持 `review`，`collection_mode` 全部保持 `metadata-only`，没有放宽 fetch/retain/public distribution。
+- 更新 `docs/RIR_ASN_ALLOCATION_JOIN_SPECIFICATION.md`：将 RIR cc 定义为资源持有组织法定所在地/登记归属代码，不作为当前 IP 实际使用地；特殊代码和 null 需保留。
+- 更新 `docs/POTAROO_ASN_SOURCE_AUDIT.md`：链接专项许可审查结果。
+- 更新 `docs/LICENSE_REVIEW_MATRIX.md`：增加 Potaroo 与五大 RIR 专项矩阵。
+- 主要提交：
+  - 专项许可审查：`99b3de7c7c8b65f5a27f5fd9426b6db8670114eb`
+  - Source catalog evidence/notes：`23808d0da15babe85b99a20edc2e4c8547aeb0db`
+  - RIR join semantics：`722c1e18487f7a9a212dae5047f1a75fa0bd1c5d`
+  - Potaroo audit：`c0f150d1f31a88f70629928b23ebd1e19cfddab6`
+  - License matrix：`bb20a1c4ada57e659ed95984b604fbfc56519a56`
+
+### 4. 当前许可证判定
+- 六个来源：全部 review。
+- 长期原始数据保留：未批准。
+- 逐 ASN 关联明细公开：未批准。
+- 公开衍生数据库：未批准。
+- 此前用户明确授权的一次性临时下载/解析/关联/测试只覆盖该次 workflow，不自动构成未来定时采集、历史归档、镜像或公开分发许可。
+- 本轮 live aggregate report 仅作为来源、摘要、记录数和聚合结果的审计证据，不代表原始数据再分发许可。
+
+### 5. 下一步
+1. 对 Potaroo 维护者与五个 RIR 分别确认：非商业/商业使用、第三方批量复制、缓存、历史归档、衍生数据库、公开镜像和再分发权限。
+2. 将书面答复或官方条款 URL、版本、日期、适用数据产品和限制写入 source catalog。
+3. 只有证据充分时才将单个 source 从 review 调整为 approved 或 approved-with-obligations；不能用一份 RIR 格式标准批准五个 RIR。
+4. 在获得明确授权前继续保持 metadata-only，不将 Potaroo/RIR 数据导入公开 Database / Rules 构建链路。
