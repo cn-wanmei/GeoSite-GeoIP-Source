@@ -126,6 +126,7 @@
                   "startdate": {"type": ["string", "null"]},
                   "enddate": {"type": ["string", "null"]},
                   "utc_offset": {"type": ["string", "null"]},
+                  "utc_offset_raw": {"type": ["string", "null"]},
                   "status_counts": {"type": "object", "additionalProperties": {"type": "integer", "minimum": 0}},
                   "asn_allocation_record_count": {"type": "integer", "minimum": 0},
                   "ignored_non_asn_record_count": {"type": "integer", "minimum": 0},
@@ -137,7 +138,7 @@
                       "required": ["registry", "country_code", "asn_start", "asn_end", "asn_count", "date", "status"],
                       "properties": {
                         "registry": {"enum": ["afrinic", "apnic", "arin", "lacnic", "ripencc"]},
-                        "country_code": {"type": "string", "pattern": "^[A-Z]{2}$"},
+                        "country_code": {"type": ["string", "null"], "pattern": "^[A-Z]{2}$"},
                         "asn_start": {"type": "integer", "minimum": 0, "maximum": 4294967295},
                         "asn_end": {"type": "integer", "minimum": 0, "maximum": 4294967295},
                         "asn_count": {"type": "integer", "minimum": 1},
