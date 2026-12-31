@@ -886,3 +886,14 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - Run **52952174430** 的失败根因已明确为 UTCoffset `00000`，不是网络下载失败，也不是 ASN 数据本身异常；此前诊断日志将原始值记录为 `'00000'`。
 - 最新 live workflow Run **52952481920**（head commit `db6cb7047556b48740194a756084de49110b0cd0`）在本节写入时仍执行中；需读取其完整日志确认新 parser 是否通过 AFRINIC header 和 ASN rows。
 - 当前仍未完成五大 RIR 全部解析和 Potaroo/RIR 全量 ASN join；不得把已取得的 Potaroo 123,827 条解析结果或 AFRINIC 文件下载成功写成五大 RIR 关联成功。
+
+
+### AFRINIC available ASN 的空日期与空国家代码处理（2026-12-31）
+- Run **52952481920** 的 Potaroo 与 AFRINIC 镜像下载成功，Potaroo 解析 123,827 unique ASN；AFRINIC parser 已通过 header（包括 startdate=00000000、UTCoffset=00000）后，在第 44 行发现 date 字段为空，旧 parser 仍将空日期当作非法 YYYYMMDD。
+- 根因：RIR v2.3 格式明确允许 available 资源的 country code 为 `ZZ` 或空值；date 可为 `00000000` 或空值。ASN parser 之前仅兼容 `00000000`，未兼容空日期。
+- 修复：空 date 与 `00000000` 均表示未知日期，解析输出统一为 null；真实日期仍严格校验。非归属状态允许 country_code 为空并输出 null；allocated / assigned / assigned-anycast 仍要求两位大写 country code。
+- Schema 同步允许 ASN allocation 的 country_code/date 为 string 或 null；UTCoffset metadata 新增 utc_offset_raw，保留 AFRINIC 原始 `00000`，规范化字段为 `0`。
+- 新增测试：available ASN 空 country code、空 date、assigned ASN 缺少 country code 必须失败、五位全零 UTCoffset 正规化并保留 raw。
+- 修复提交：ASN parser `6e07ceb579fe15ba1c6371a0eba7524bee8a0774`；tests `7ddf8bc453b80ee6d3e731194e964631b6962427`；Schema `0b5cfdb1c018127de55df70c30f0abc9b13ae62e`；RIR spec `01619138311250848c777b67785dbc4c6dc290e3`。
+- 最新 live Run **52952648486**（head commit `7ddf8bc453b80ee6d3e731194e964631b6962427`）在本节写入时仍运行中；离线回归测试步骤已成功，真实数据阶段尚待结果。
+- 当前仍未完成五大 RIR 全部解析和最终 ASN 关联；本节修复仅解决 AFRINIC 已观测到的字段格式差异。
