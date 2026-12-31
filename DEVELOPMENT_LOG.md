@@ -152,3 +152,27 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 当前 DB-IP Manifest 保持：官方 MD5/SHA1 已记录、项目 SHA-256 为 null、公开分发关闭。受控下载权限仅在许可证义务范围内开放。
 - 修复/继续方案：在具备正常 DNS/出站网络的受控 GitHub Actions runner 上，使用固定 2026-12 官方 URL 下载；先核验官方 MD5/SHA1，再计算 SHA-256，记录实际字节数；下载成功后才更新 Manifest。若官方校验不匹配，立即中止并保留旧元数据，不尝试自动替换来源。
 - 本轮没有把二进制内容写入仓库，避免在无法完成完整性校验时归档不可信文件。
+
+
+## 2026-12-31：DB-IP Country Lite 受控校验 Workflow 建立
+### 实施内容
+- 新增 `.github/workflows/collect-dbip-country-lite.yml`，仅允许 `workflow_dispatch` 手动触发，不会随普通 push 自动下载数据库。
+- Workflow 固定使用 DB-IP 官方 2026-12 Country Lite 下载 URL，不接受外部输入 URL，避免来源漂移。
+- 下载后严格核对官方 MD5 `7e1ded689363cdb717d68a6fa678accb` 和 SHA1 `4b021e5c70e810a04ef3eee0eafe85b4b232dd9c`；任一不匹配即失败。
+- 校验通过后计算 SHA-256、记录实际字节数，并执行 `gzip --test` 完整性检查。
+- 数据库只存放在 runner 临时目录；无论成功或失败均执行删除。Workflow 仅上传文本校验凭据，不上传 MMDB 二进制，不提交数据库到 Git。
+- Artifact 保留 30 天；公开分发状态不受本 Workflow 改变，仍为 false。署名要求继续记录为 DB-IP.com 与来源链接。
+### 当前验证状态
+- Workflow 文件已成功提交，commit：`7a7b58ae71bad511928501477e9eac92128334e9`。
+- 本轮尚未触发 GitHub Actions，因此没有声称官方下载、校验、SHA-256 计算或 gzip 检查已经成功。
+- 当前执行环境此前出现 DNS 解析失败；新 Workflow 使用 GitHub-hosted runner 的网络环境进行受控验证，实际结果待手动运行确认。
+### 失败处理
+- 官方 URL 无法访问：Workflow 失败，不切换第三方镜像。
+- MD5/SHA1 不匹配：立即失败，不写入 Manifest，不保留数据库。
+- gzip 检查失败：立即失败，不接受损坏文件。
+- 成功后只保留文本证据；若未来决定持久化原始数据库，必须先单独评估仓库体积、版本策略及长期归档方式，不在本 Workflow 中自动执行。
+### 后续安排
+1. 手动运行该 Workflow，核验 Actions 真实结果。
+2. 成功后将计算出的 SHA-256 和实际字节数回填 DB-IP file-level Manifest，并记录 Workflow Run 作为采集证据。
+3. 继续拆分 Loyalsoldier GeoIP 配置中的独立外部输入，尤其区分 restricted GeoLite2 与 review 状态的服务商 Feed。
+4. China Operator IP 的 BGP 与 RIR 数据继续按独立语义和 provenance 审查。
