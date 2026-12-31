@@ -7,7 +7,7 @@
 | 来源 | 仓库声明/证据 | 数据来源或特殊条件 | 当前状态 | 自动公开策略 |
 |---|---|---|---|---|
 | v2fly/domain-list-community | 固定 commit a54b319844636541ebe75d7b0d35cf390cd631a6 的仓库 LICENSE 为 MIT；README 明确 data/ 是 GeoSite 域名规则数据 | 按用户确认的上游仓库许可政策，允许随原始 LICENSE 一并采集、保留和再分发；不扩展到仓库外部第三方输入 | approved（repository-level） | 直接采集；每份快照附完整 LICENSE、项目名、仓库链接、固定 commit 与鸣谢 |
-| SagerNet/sing-geosite | GPL-3.0-or-later LICENSE | SRS 生成数据是否全部受该许可覆盖需分析；标签 provenance 待核验 | review | 暂不自动放行 |
+| SagerNet/sing-geosite（stable / unstable） | 仓库 main 固定 commit dd64ae0ebf2ee69166c0510042b3e96c085f27df 的 LICENSE 为 GPL-3.0-or-later；rule-set 与 rule-set-unstable 各自固定 commit | 按用户确认的上游仓库许可政策，分别采集两分支 SRS；每份快照附完整 GPL LICENSE、分支 commit、项目链接与鸣谢 | approved（repository-level） | 直接采集；stable/unstable 独立目录，不互相覆盖 |
 | MetaCubeX/meta-rules-dat | GPL-3.0 LICENSE | 配置引用多个外部数据源；release 是生成产物 | review | 先追踪输入源 |
 | MetaCubeX/geo | GPL-3.0 LICENSE | 当前核验主要是 Go 实现代码，不是独立规则数据集 | review | 仅作实现参考 |
 | v2fly/geoip | CC-BY-SA-4.0 LICENSE | README 指明 DB-IP Lite 数据 CC-BY-4.0；当前 config 输入 DB-IP Country MMDB | review | 按数据集分别署名/遵守许可 |
