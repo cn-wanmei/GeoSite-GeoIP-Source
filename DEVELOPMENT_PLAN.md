@@ -253,3 +253,15 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 - [ ] 不把本次名称覆盖审计误判为域名规则内容语义对齐；SRS 解析、规则级去重和 Database ingestion 仍未完成。
 
 报告位置：`reports/GEOSITE_LABEL_COVERAGE.md` 与 `reports/geosite-label-coverage-summary.json`。完整机器报告及全标签数组见 Actions artifact。所有 MetaCubeX 外部输入仍按逐项许可证状态管理；xishang、XIU2 混合列表及编译产物保持 review。
+
+
+
+## Database GeoSite 标签索引交接状态（2026-12-31）
+- [x] Source 完成 v2fly / sing-geosite / MetaCubeX 标签名称覆盖审计并输出固定版本报告。
+- [x] 将标签记录建模要求交接至 Database：保留原始标签、基础标签、属性、source_id、commit、路径、Git blob SHA、内容 SHA256 状态和许可状态。
+- [x] Database 已建立 metadata-only label index Schema / validator / fixtures / CI；Run 52974349884 与 Run 52974349791 均 success，18/18 tests。
+- [ ] Source 与 Database 实现真实 file-level manifest 到 label index 的只读映射器；导入前逐条验证 source_id、commit、path、blob SHA 和 license_status。
+- [ ] 完成 v2fly 1,572 标签及 sing stable/unstable 共 4,064 文件的完整 metadata-only 索引导入。
+- [ ] MetaCubeX 34 个配置键逐键依赖图仍需补齐；review 来源不得进入自动归档。
+
+交接仅完成 Schema 契约，不代表 Source 数据已进入 Database；Database 的规则内容解析、语义去重与生产快照仍未完成。
