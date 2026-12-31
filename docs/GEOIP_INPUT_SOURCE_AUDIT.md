@@ -71,3 +71,15 @@
 3. 对 China Operator IP 获取 BGP/RIR 输入快照与生成过程版本。
 4. 对官方厂商 Feed 逐项检查网站/API Terms、robots/API usage、明确许可或书面授权。
 5. 将状态和约束固化到 manifest schema 与 CI 发布门禁。
+
+
+## 7. DB-IP Country Lite 2026-12 官方发行复核（2026-12-31）
+
+- 官方下载页：https://db-ip.com/db/download/ip-to-country-lite
+- 官方直接下载地址：https://download.db-ip.com/free/dbip-country-lite-2026-12.mmdb.gz
+- 发行版本：2026-12；格式：MMDB gzip；官方页面显示 711,243 条记录，8.0 MB。
+- 官方 MD5：`7e1ded689363cdb717d68a6fa678accb`；官方 SHA1：`4b021e5c70e810a04ef3eee0eafe85b4b232dd9c`。
+- 许可证：CC BY 4.0。官方要求署名 DB-IP.com；Web 应用在展示或使用查询结果的页面提供 DB-IP 链接。
+- 当前处理：建立独立 file-level Manifest，登记直接 URL、月度版本、官方 MD5/SHA1、署名义务。项目 SHA-256 尚未下载计算，不能将官方 MD5/SHA1 误记为 SHA-256。
+- 采集门禁：允许受控下载和保留；在 Raw、客户端适配输出及网页端署名链路落实前，公开分发保持关闭。
+- 范围限制：只适用于 DB-IP Lite Country 2026-12，不适用于 DB-IP 付费数据库、City Lite 或 ASN Lite。
