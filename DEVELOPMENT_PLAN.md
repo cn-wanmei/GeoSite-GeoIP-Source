@@ -26,7 +26,7 @@
 - [x] 实现 Potaroo ASN HTML 离线解析器及结构化 metadata（Run 52948166099，62/62 tests；仅离线解析，不执行实时下载）。
 - [x] 实现 BGPKIT Broker 保存响应 JSON 的离线解析器、per-collector RIB metadata 输出和错误门禁（Run 52945841761，51/51 tests；不执行网络请求）。
 - [x] 实现本地 RIR delegated 文件 version/header 行解析器；校验 registry、serial、records、日期顺序及 UTCoffset 合法范围；Run 52945555928，41/41 tests。
-- [ ] 完成 Potaroo ASN 与五大 RIR ASN 真实数据关联验证（已获临时下载/解析授权；live workflow、临时目录清理、聚合报告与镜像 fallback 已实现；真实运行目前已解析 Potaroo 123,827 个 ASN，但 AFRINIC header UTCoffset 格式仍在诊断，不能标记完成）。
+- [x] 完成 Potaroo ASN 与五大 RIR ASN 真实数据关联验证（Run 52953219870 success；Potaroo 123,827 unique ASN；五大 RIR 118,112 ASN allocation records；matched 123,813 / not-found 14 / conflict 0；原始文件与逐 ASN 明细未保留；聚合报告见 `docs/POTAROO_RIR_LIVE_VALIDATION_2026-12-31.md`。许可证仍为 review / metadata-only，不代表允许公开分发）。
 - 按固定 commit 或可解析版本采集。
 - 计算 SHA256，记录文件大小、时间和来源。
 - 校验标签数量、文件清单和异常变化。
