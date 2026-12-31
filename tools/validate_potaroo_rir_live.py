@@ -83,7 +83,7 @@ def fetch_to_path(url: str, path: Path, retries: int = 3) -> dict[str, Any]:
 
 def build_interval_index(dataset: dict[str, Any]) -> tuple[list[int], list[dict[str, Any]]]:
     rows = dataset["allocations"]
-    previous_end = 0
+    previous_end = -1
     for row in rows:
         if row["asn_start"] <= previous_end:
             raise ValueError(
