@@ -1491,3 +1491,39 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 新增 4 个 CC0 数据产品登记为 approved，许可范围仅限 ipverse 编译数据产品。
 - 尚未下载四个数据产品的实际文件，尚未计算数据文件 SHA256，尚未生成对应 file-level manifests 或 parser。
 - 下一步进入小样本采集与解析验证，建议 country-ip-blocks 单国家 JSON、as-ip-blocks 单 ASN JSON；再决定是否采集全量数据。
+
+
+## 2026-12-31：ipverse CC0 小样本采集与解析验证
+
+### 1. 固定版本样本
+- country-ip-blocks：固定 commit 69be18f77c1e71c7875682ed4cd3702bb324109a，文件 country/ad/aggregated.json，Git blob SHA ba8396311b91d61ccad14f54fa2e7006f62038b8。
+- as-ip-blocks：固定 commit 5e04faf85910a460da324ac2fae514f890fc7d22，文件 as/1234/aggregated.json，Git blob SHA 1d6816b716270b9e179e29dd3c976bdcf02a5a54。
+- 已将原始 JSON 样本分别保存到 sources/geoip/ipverse/country-ip-blocks/ 与 sources/geoip/ipverse/as-ip-blocks/。
+- 两份样本均以 GitHub API 按固定 commit 读取，不使用浮动 master/latest 作为内容版本。
+
+### 2. File-level manifest 与校验和
+- country sample manifest：manifests/file-level/geoip.ipverse.country-ip-blocks.ad-sample.json；SHA256 a345ba591a613694c63db9187ec48a4e55ff144ed7735c1da643e62c322eb52a；732 bytes；blob SHA ba8396311b91d61ccad14f54fa2e7006f62038b8。
+- ASN sample manifest：manifests/file-level/geoip.ipverse.as-ip-blocks.as1234-sample.json；SHA256 aee2ad2a9a75fc52aef266ac14fd7416bd6c0d5f10f91c1e1a071061efd4298d；332 bytes；blob SHA 1d6816b716270b9e179e29dd3c976bdcf02a5a54。
+- 两份 manifest 均记录 immutable=true、captured_at、commit、源路径、Git blob SHA、SHA256、大小、CC0 dataset-level 许可证据和公开分发许可状态。
+- 后续 CI 使用 Python hashlib 对实际仓库文件重新计算 SHA256 和大小，并与 manifest 对比，防止错误校验和写入。
+
+### 3. Parser 与自动化
+- 新增 tools/validate_ipverse_prefixes.py：使用 Python 标准库 ipaddress/json 校验国家数据与 ASN 数据。
+- Country 校验：国家码、delegationStatus、aggregated 模式、IPv4/IPv6 CIDR 格式及地址族。
+- ASN 校验：ASN 范围、metadata.handle/description、IPv4/IPv6 CIDR 格式及地址族。
+- 重复 CIDR、非规范 CIDR、地址族错置均报错。
+- 新增 tests/test_ipverse_prefixes.py，覆盖真实固定版本样本、错误地址族、重复 CIDR、非规范 CIDR、manifest SHA256/size 完整性。
+- 更新 validate-manifest.yml，在单元测试前显式校验两个样本。
+
+### 4. CI 最终结果
+- Run 52961071302 / Job 163973773975：success，两个样本 parser 命令通过，99/99 tests。
+- 后续增加 SHA256 与 size 交叉验证测试后，Run 52961193051 / Job 163974176427：completed / success。
+- 最终日志：country parser OK；ASN parser OK；101/101 tests；GeoSite metadata dry-run 5,636；现有 GeoIP metadata dry-run 33；两个新增 file-level manifests 均通过 schema 校验。
+- Artifact 上传步骤成功。Node.js 20 与 url.parse() deprecation warnings 为非阻断告警。
+- 中间由逐文件提交触发的多个 CI runs 均通过；最终验收以 Run 52961193051 为准。
+
+### 5. 许可与采集边界修正
+- 复核发现 geo-ip-blocks README 未重复 CC0 声明；其 GitHub repository license metadata 与 root LICENSE 标记 CC0-1.0。已将该条目的 license_scope 从 dataset 调整为 repository，避免把 README 未明确写出的许可范围说成 dataset-level。
+- 另外三个来源 README 明确声明数据以 CC0 1.0 Universal 发布。
+- ipverse/bot-ip-blocks 虽有 CC0 仓库许可，但其输入来自多个第三方供应商 feed；本轮不纳入 catalog 放行，不采集，待逐供应商核查。
+- 本轮仅采集两个小样本，不是全量 country / ASN 数据库，也没有生成最终 GeoIP 数据库。
