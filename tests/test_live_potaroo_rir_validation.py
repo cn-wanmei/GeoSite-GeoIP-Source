@@ -101,6 +101,17 @@ class LiveAggregateJoinTests(unittest.TestCase):
         self.assertEqual(result["join_status_counts"]["matched"], 1)
         self.assertEqual(result["join_status_counts"]["conflict"], 0)
 
+
+    def test_counts_matches_without_any_country_attribution(self) -> None:
+        potaroo = {"asn_records": [{"asn": 100}]}
+        datasets = [
+            dataset("apnic", [row("apnic", None, 100, 100)]),
+        ]
+        result = aggregate_join(potaroo, datasets)
+        self.assertEqual(result["join_status_counts"]["matched"], 1)
+        self.assertEqual(result["country_attribution_unavailable_match_count"], 1)
+        self.assertEqual(result["rir_attributing_records_without_country_count"], 1)
+
     def test_overlapping_ranges_in_one_registry_are_rejected(self) -> None:
         data = dataset("apnic", [
             row("apnic", "CN", 100, 200),
