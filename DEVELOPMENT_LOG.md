@@ -1477,3 +1477,17 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 ### 下一步
 - 按固定 commit 选取小样本：单国家 JSON、单 ASN JSON、as.json/CSV 小样本，验证 schema、CIDR、重复、IPv4/IPv6 分离和字段语义。
 - 通过后再实施全量 snapshot；若发现 CC0 发布者未持有具体底层权利或第三方提出限制，立即将相关 source 回退 review 并隔离。
+
+### 6. CI 最终结果与复核
+- Catalog-only commit Run 52960765469 / Job 163972779206：completed / success；source catalog 31 entries，93/93 tests，GeoSite metadata dry-run 5,636，GeoIP metadata dry-run 33，artifact 上传成功。
+- Regression test commit Run 52960779349 / Job 163972822487：completed / success；source catalog 31 entries，94/94 tests，GeoSite metadata dry-run 5,636，GeoIP metadata dry-run 33，artifact ID 18328765508 上传成功。
+- 两次运行均通过 source manifest schema、dynamic snapshot schema、catalog validation、单元测试和现有 file-level manifest 校验。
+- 94 项测试中包含新增的 IpverseCc0DatasetRegressionTests，锁定四个 CC0 source 的固定 commit、dataset license scope、approved 状态和 commit-pinned README/LICENSE 证据 URL。
+- 当前 CI 的 GeoIP dry-run 仍为现有 33 个文件级 metadata entries；本轮新增四个 ipverse 来源尚未生成 file-level manifests，也未被计入该 33 项。不得把 catalog 注册描述为已完成文件采集。
+- CI 日志出现 GitHub Actions Node.js 20 deprecation、url.parse() deprecation warning，均非阻断；无测试失败、Traceback 或 catalog/schema 错误。
+
+### 7. 最终当前状态
+- Source catalog：31 entries（原 27 + 本轮 4）。
+- 新增 4 个 CC0 数据产品登记为 approved，许可范围仅限 ipverse 编译数据产品。
+- 尚未下载四个数据产品的实际文件，尚未计算数据文件 SHA256，尚未生成对应 file-level manifests 或 parser。
+- 下一步进入小样本采集与解析验证，建议 country-ip-blocks 单国家 JSON、as-ip-blocks 单 ASN JSON；再决定是否采集全量数据。
