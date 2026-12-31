@@ -26,7 +26,7 @@
     "artifact_type": "raw-source-file",
     "file_name": "dbip-country-lite-2026-12.mmdb.gz",
     "sha256": "377db6bea7629904eace4bfc84291d1bf9008bc05c71a1b24af2ffa37b10c521",
-    "sha256_status": "collected",
+    "sha256_status": "verified",
     "checksums": {
       "md5": "7e1ded689363cdb717d68a6fa678accb",
       "sha1": "4b021e5c70e810a04ef3eee0eafe85b4b232dd9c"
