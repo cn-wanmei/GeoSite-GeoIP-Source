@@ -29,16 +29,19 @@ USER_AGENT = "cn-wanmei-GeoSite-GeoIP-Source/1.0 (authorized provenance validati
 MAX_DOWNLOAD_BYTES = 256 * 1024 * 1024
 POTAROO_URL = "https://bgp.potaroo.net/cidr/autnums.html"
 RIR_URLS = {
-    "afrinic": "https://ftp.afrinic.net/stats/afrinic/delegated-afrinic-extended-latest",
-    "apnic": "https://ftp.apnic.net/stats/apnic/delegated-apnic-extended-latest",
-    "arin": "https://ftp.arin.net/pub/stats/arin/delegated-arin-extended-latest",
-    "lacnic": "https://ftp.lacnic.net/pub/stats/lacnic/delegated-lacnic-extended-latest",
-    "ripencc": "https://ftp.ripe.net/pub/stats/ripencc/delegated-ripencc-extended-latest",
+    "afrinic": (
+        "https://ftp.afrinic.net/stats/afrinic/delegated-afrinic-extended-latest",
+        "https://ftp.apnic.net/stats/afrinic/delegated-afrinic-extended-latest",
+    ),
+    "apnic": ("https://ftp.apnic.net/stats/apnic/delegated-apnic-extended-latest",),
+    "arin": ("https://ftp.arin.net/pub/stats/arin/delegated-arin-extended-latest",),
+    "lacnic": ("https://ftp.lacnic.net/pub/stats/lacnic/delegated-lacnic-extended-latest",),
+    "ripencc": ("https://ftp.ripe.net/pub/stats/ripencc/delegated-ripencc-extended-latest",),
 }
 ATTRIBUTING_STATUSES = {"allocated", "assigned", "assigned-anycast"}
 
 
-def fetch_to_path(url: str, path: Path, retries: int = 2) -> dict[str, Any]:
+def fetch_to_path(url: str, path: Path, retries: int = 1) -> dict[str, Any]:
     """Download one source with bounded size, retry, and streaming SHA-256."""
     last_error: Exception | None = None
     for attempt in range(1, retries + 1):
@@ -48,7 +51,7 @@ def fetch_to_path(url: str, path: Path, retries: int = 2) -> dict[str, Any]:
         headers: dict[str, str] = {}
         try:
             request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-            with urllib.request.urlopen(request, timeout=45) as response, path.open("wb") as output:
+            with urllib.request.urlopen(request, timeout=25) as response, path.open("wb") as output:
                 headers = {
                     "etag": response.headers.get("ETag", ""),
                     "last_modified": response.headers.get("Last-Modified", ""),
@@ -81,6 +84,21 @@ def fetch_to_path(url: str, path: Path, retries: int = 2) -> dict[str, Any]:
             if attempt < retries:
                 time.sleep(attempt * 2)
     raise RuntimeError(f"failed to fetch {url} after {retries} attempts: {last_error}") from last_error
+
+
+def fetch_source_with_fallback(urls: tuple[str, ...], path: Path) -> dict[str, Any]:
+    """Try the official RIR endpoint first, then an explicitly recorded mirror."""
+    failures: list[str] = []
+    for url in urls:
+        try:
+            evidence = fetch_to_path(url, path, retries=1)
+            evidence["canonical_url"] = urls[0]
+            evidence["fallback_used"] = url != urls[0]
+            evidence["attempted_urls"] = [*failures, url]
+            return evidence
+        except RuntimeError as exc:
+            failures.append(f"{url} ({exc})")
+    raise RuntimeError("all source endpoints failed: " + " ; ".join(failures))
 
 
 def build_interval_index(dataset: dict[str, Any]) -> tuple[list[int], list[dict[str, Any]]]:
