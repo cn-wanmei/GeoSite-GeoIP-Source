@@ -179,7 +179,7 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 - [x] 直接采集 WindowsSpyBlocker MIT hosts：3 文件，49,359 bytes。
 - [x] 为 7 个原始文件建立 SHA256、Git blob SHA、大小和 file-level manifests。
 - [x] xishang0128/rules 无 LICENSE，保持 review；XIU2 TrackerListCollection 的 GPL-3.0 聚合数据包含外部第三方来源，保持 review。
-- [ ] 通过 Source CI 完成 schema、catalog、逐文件 manifest 与 SHA 完整验收。
+- [ ] 通过 Source CI 完成 schema、catalog、逐文件 manifest 与 SHA 完整验收（当前摘要修复均已进入 main，等待完整 HEAD 回归）。
 
 
 ## GeoSite 外部来源校验修复跟踪
