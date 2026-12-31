@@ -603,3 +603,27 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 2. printf 修复提交 8834b5e8caf288db5ea9a2b666388b86cee949a6 已从 main 回读确认。
 3. 尚无该修复之后的新 DB-IP workflow_dispatch 运行，因此 Summary 不再出现 command not found 仍属于代码已修复、运行时待验证。
 4. 当前 GitHub 连接没有 workflow_dispatch 触发动作；需在 GitHub Actions 页面手动运行后读取 Job 日志完成闭环。
+
+
+## 2026-12-31：动态输入快照 M2 首版实现（metadata-only）
+### 目标
+- 将此前仅有设计文档的动态输入快照规范落实为可执行 Schema、Validator 和 CI 检查。
+- 不下载 BGP RIB、RIR delegated statistics 或 Potaroo 数据；所有当前 review 来源继续 metadata-only。
+### 实现内容
+- 新增 schemas/dynamic-input-snapshot.schema.json：定义 build/generator/input 身份、发现 URL 与 resolved URL、上游快照时间、HTTP validators、内容大小与 SHA-256 状态、采集时许可证状态、采集模式、依赖 source_id，以及 BGP RIB、RIR、ASN 三类专属 metadata 字段。
+- 新增 tools/validate_dynamic_snapshot.py：执行 Draft 2020-12 Schema 校验、source_id 与 source catalog 关联校验、重复输入检查、依赖 source_id 检查、review/restricted/blocked 来源 metadata-only 门禁，以及 canonical JSON 计算和复核 snapshot_id。
+- snapshot_id 仅纳入 generator commit、config SHA-256 和按 source_id 排序后的 resolved URL、upstream snapshot time、content SHA-256；排除运行时展示字段，保证同一输入身份可复现。
+- 新增 tests/test_dynamic_snapshot.py：覆盖有效 RIR metadata-only 快照、未知 source_id、review 来源禁止 controlled-fetch、metadata-only 禁止伪造内容 SHA-256、snapshot_id 不匹配、重复 source_id。
+- 更新 validate-manifest.yml，在单元测试前加入动态快照 Schema/source catalog 检查。
+- 更新 DEVELOPMENT_PLAN.md 和动态快照规范，明确 M2 首版实现状态。
+### 安全边界
+- 本次没有创建真实上游 snapshot 记录，没有请求 latest URL，没有下载 RIB/RIR/ASN 内容，没有计算任何外部输入内容 SHA-256。
+- 当前八个 China Operator IP 动态依赖仍为 review；Validator 拒绝其使用 controlled-fetch 或 retained。
+- snapshot_id 是本项目对输入身份字段的确定性摘要，不替代上游签名、TLS 来源认证或数据许可证。
+### 本轮验证状态
+- 文件与代码已准备进入同一 Git commit；CI 运行结果尚未产生，不能提前标记实现验收成功。
+- 若 CI 失败，必须读取失败 Job 日志、修复根因并更新本开发日志。
+### 后续安排
+1. 通过 CI 验证 Schema、Validator 与六项回归测试。
+2. 在许可证仍为 review 的情况下，只实现不访问上游的解析器单元测试和静态格式 fixture；真实网络 metadata discovery 需在合规边界明确后再启用。
+3. 后续分别实现 BGPKit Broker metadata-only discovery、RIR 文件头 parser 和 Potaroo metadata parser；每项都必须绑定实际响应证据，不伪造快照时间或 URL。

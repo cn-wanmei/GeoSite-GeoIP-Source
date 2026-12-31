@@ -16,6 +16,7 @@
 - 对无法确认再分发权限的数据实施隔离。
 
 ### P1：采集规范与来源注册表
+- [x] 实现动态输入快照 JSON Schema、source catalog 许可门禁和确定性 snapshot_id 校验器（metadata-only 阶段）。
 - 定义 source manifest、snapshot manifest 和统一元数据字段。
 - 明确原始文件路径与来源映射规则。
 - 设计增量检测、失败重试和快照保留策略。

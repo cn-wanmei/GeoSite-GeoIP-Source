@@ -1,6 +1,6 @@
 # 动态上游输入快照规范
 
-**状态：** 设计基线（2026-12-31）  
+**状态：** 设计基线 + M2 首版实现（2026-12-31）；当前仅支持 metadata-only 快照验证，不代表动态上游已完成实时采集。  
 **适用范围：** GeoIP 动态 BGP RIB、RIR delegated statistics、ASN 名称/国家元数据及其派生结果  
 **目的：** 解决只固定生成器 commit、却没有固定动态输入版本，导致无法复现历史 IP 列表的问题。
 
@@ -108,7 +108,7 @@ Potaroo 的再分发许可尚未确认前，保持 metadata-only，不将其内�
 ## 9. 实施阶段
 
 1. **M1：** 建立 source-level dependency graph（已完成初版）。
-2. **M2：** 实现通用 snapshot JSON Schema 与 validator。
+2. **M2：** 通用 snapshot JSON Schema、source catalog 关联校验、许可证 metadata-only 门禁和确定性 snapshot_id validator 已实现首版；需由 CI 继续验证。
 3. **M3：** 实现 BGPKit Broker metadata-only discovery，先只记录 collector、时间和候选 URL，不下载 RIB。
 4. **M4：** 实现五个 RIR latest 文件头 metadata parser；许可证通过后再下载并校验内容。
 5. **M5：** 实现 Potaroo ASN metadata parser；许可证通过后再下载。
