@@ -345,3 +345,37 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 2. 下一次 DB-IP 手动校验时确认 Step Summary 正常，不再出现 shell command not found。
 3. 继续 China Operator IP 上游生成链路审计：以 master 分支 README、docs/algorithm.md、justfile、operators.yaml 和 Actions build.yml 为依据，区分 RIB、RIR delegated statistics、ASN metadata 与生成程序，不将 ip-lists 数据分支误当成完整生成源码。
 4. 逐项审查底层 BGP/RIR 数据的使用和再分发条款；在许可证与来源证据闭合前，China Operator IP 仍保持 review 和禁止自动采集/公开分发。
+
+
+## 2026-12-31：DB-IP Manifest 状态枚举 CI 失败与修复；China Operator IP 完整生成链路审计
+### DB-IP Manifest CI 失败复盘
+- Manifest SHA-256 回填后触发 Validate source manifests Run `52940443473`，Job `validate` ID `163905040734` 失败。
+- 失败步骤为 `Validate source catalog and schema`，其余测试和 metadata dry-run 步骤被跳过。
+- 完整错误：`manifests/file-level/geoip.dbip-country-lite.2026-12.json: 'collected' is not one of ['not-yet-collected', 'verified', 'not-applicable', 'prohibited-to-retain']`。
+- 根因：本次回填时错误地把 `sha256_status` 设为 `collected`；Schema 的合法枚举使用 `verified`，不是 `collected`。这是我在写入前未核对 Schema 枚举导致的错误。
+- 修复：将 DB-IP Manifest 的 `artifact.sha256_status` 改为 `verified`，SHA-256 与 size_bytes 保留真实 Actions 计算值；不改 Schema、不放宽 validator、不删校验。
+- 修复提交：`a832a3c9169f41bd8c5458306e207650dff0b43d`。该提交触发的新 CI 结果待后续真实查询，不能提前标记通过。
+### Workflow Summary shell quoting 修复
+- DB-IP Run `52939845840` 的校验和、gzip 完整性、临时文件清理、Artifact 上传均成功；但日志中的 Step Summary 双引号 echo 把反引号当作命令替换，出现四条 `command not found`。
+- 已将四条摘要输出改为单引号格式的 `printf`，将反引号保留为 Markdown 普通字符；Workflow 文件提交 `8834b5e8caf288db5ea9a2b666388b86cee949a6`。
+- 此修复只解决摘要展示，不影响官方摘要校验。需要下一次 workflow_dispatch 才能验证运行日志干净。
+### China Operator IP 上游生成链路审计
+- 之前只检查 `ip-lists` 结果分支，导致未在该分支看到生成器代码。本轮纠正检查范围，读取上游默认分支 `master`，当前核验 HEAD `0b3040f232618790058cfe2df3094768cd8d2dbe`。
+- 找到并审查 `README.md`、`docs/algorithm.md`、`justfile`、`operators.yaml`、`src/` 和 `.github/workflows/build.yml`。
+- 确认动态构建输入有三大类：BGPKit Broker 选择的 rrc00/rrc21/rrc12/route-views6 RIB；Potaroo autnums ASN 名称/国家表；AFRINIC/APNIC/ARIN/LACNIC/RIPE NCC 五个 RIR delegated extended statistics。
+- 确认 `china` 为 origin-only BGP 分类；`china-rir` 是 BGP 分类加未观测公告的 CN RIR 注册前缀 fallback，公式为 classified ∪ (registered − announced)，不是纯 RIR 数据集。
+- 确认运营商集合按 `operators.yaml` ASN pattern 选择，并使用共同 AS_PATH 后缀及 operator ASN 边界归属；同一前缀多 origin 可能造成集合重叠。README 将 drpeng、googlecn 标记为实验列表，googlecn 对应 AS24424。
+- 确认 master Workflow 每日 UTC 02:45 构建；运行 Rust/Ruby 测试、数据构建和 guard；定时构建或手动选择更新时才将结果推送至 ip-lists 分支。
+- 识别关键 provenance 缺口：ip-lists 结果 commit 没有记录本轮实际 RIB URL/版本、RIR 文件版本、Potaroo 页面快照及内容 SHA-256。固定生成器 commit 并不足以复现动态数据结果。
+- 新增 `docs/CHINA_OPERATOR_IP_GENERATION_AUDIT.md`，完整记录源码结构、动态输入、分类算法、发布机制、provenance 缺口和许可证待审查项；扩展 `docs/CHINA_OPERATOR_IP_SOURCE_TAXONOMY.md`，区分结果分支和生成源码分支。
+- MIT LICENSE 当前只能作为上游代码许可证证据，不能自动覆盖外部 RIB、RIR statistics、ASN metadata 或衍生数据；China Operator IP 三份 Manifest 仍为 review，fetch/retain/public distribution 继续关闭。
+### 本轮提交
+- DB-IP Manifest 状态修复：`a832a3c9169f41bd8c5458306e207650dff0b43d`。
+- China Operator taxonomy 更新：`bd383fd6688c9f0eb7b0421c770f57b24ce965e1`。
+- China Operator 生成链路审计文档：`9e745c78dfbbe8f0f55ad3fd13537de018df23f0`。
+### 当前状态与后续
+1. 查询 Manifest 修复提交触发的 CI，若仍失败必须按日志继续修复。
+2. 检查 DB-IP Workflow printf 修复提交后的 YAML 内容；下一次手动运行验证 Step Summary。
+3. 继续审查 BGPKit/RIPE RIS/RouteViews、五个 RIR delegated statistics、Potaroo autnums 的官方数据条款。
+4. 建立动态输入级 snapshot manifest，将每轮 RIB、RIR、ASN metadata 的 URL、captured_at、响应头、大小、SHA-256 与生成器 commit 绑定。
+5. 逐个扩展 China Operator file-level Manifest；不在许可证证据闭合前采集/保留/公开数据。
