@@ -10,19 +10,35 @@
 | SagerNet/sing-geosite | GPL-3.0-or-later LICENSE | SRS 生成数据是否全部受该许可覆盖需分析；标签 provenance 待核验 | review | 暂不自动放行 |
 | MetaCubeX/meta-rules-dat | GPL-3.0 LICENSE | 配置引用多个外部数据源；release 是生成产物 | review | 先追踪输入源 |
 | MetaCubeX/geo | GPL-3.0 LICENSE | 当前核验主要是 Go 实现代码，不是独立规则数据集 | review | 仅作实现参考 |
-| v2fly/geoip | CC-BY-SA-4.0 LICENSE | README 指明 DB-IP 数据 CC-BY-4.0；config 还含 private/test 输入 | review | 按数据集分别署名/遵守许可 |
+| v2fly/geoip | CC-BY-SA-4.0 LICENSE | README 指明 DB-IP Lite 数据 CC-BY-4.0；当前 config 输入 DB-IP Country MMDB | review | 按数据集分别署名/遵守许可 |
 | Loyalsoldier/geoip | CC-BY-SA-4.0 LICENSE；另有 LICENSE-GPL | GeoLite2、China Operator IP、Tor、Cloudflare、Google、AWS、Fastly、Telegram 等混合输入 | review | 每个输入源独立审查 |
-| P3TERX/GeoLite.mmdb | GitHub API 未声明仓库 license；README 链接 MaxMind GeoLite2 EULA 与 CC BY-SA 4.0 | MaxMind 数据版权；共享时须遵守 EULA 的署名、下游义务、数据更新及旧版本销毁等条款 | review | 不得视作无条件镜像许可 |
+| P3TERX/GeoLite.mmdb | GitHub API 未声明仓库 license；README 链接 MaxMind GeoLite2 EULA 与 CC BY-SA 4.0 | MaxMind 数据版权；共享需遵守 EULA 的下游义务、更新与旧版本销毁要求 | restricted | 不得进入永久快照/默认公开 Raw |
+| DB-IP Lite | 官方许可页面 CC BY 4.0 | 免费 Lite 数据可再分发，但必须署名；Web 展示/使用结果需按要求回链 | approved-with-obligations | 仅 Lite 数据、附署名与版本哈希 |
+| gaoyifan/china-operator-ip | 仓库元数据 MIT；ip-lists 分支 | 数据来自 BGP/ASN 与 RIR delegated statistics，需保存输入 provenance | review | 待完成来源链审查 |
+| Tor Exit List | 官方出口节点 Feed | 本轮未确认通用第三方再分发许可 | review | 暂不自动公开 |
+| Cloudflare IP ranges | 官方 IP 范围页面/API | 本轮未确认通用第三方再分发许可 | review | 暂不自动公开 |
+| Google IP ranges | 官方 JSON Feed | 本轮未确认通用第三方再分发许可 | review | 暂不自动公开 |
+| AWS IP ranges | 官方 JSON Feed | 本轮未确认通用第三方再分发许可 | review | 暂不自动公开 |
+| Fastly IP ranges | 官方 JSON Feed | 本轮未确认通用第三方再分发许可 | review | 暂不自动公开 |
+| Telegram CIDR | 官方 CIDR Feed | 本轮未确认通用第三方再分发许可 | review | 暂不自动公开 |
 
 ## MaxMind GeoLite2 特别限制
 
-MaxMind 官方 GeoLite EULA 页面标注更新于 2026-02-12。官方说明：使用 GeoLite 数据者受 EULA 约束；共享数据库/数据时，需使接收者承担相同或实质相似的合同义务，并遵守旧版本删除要求；公开产品/应用需按要求署名。若将 GeoLite 数据作为产品提供给客户，可能需要 Commercial Redistribution License。项目不得将 GeoLite 文件无条件放入公开下载目录。
+MaxMind 官方 GeoLite EULA 页面标注更新于 2026-02-12。EULA 将 CC BY-SA 4.0 纳入相关条款，并要求署名；向第三方披露/共享数据时，须符合披露限制，并使接收方承担相同或实质相似的合同义务。发布更新后的 GeoLite 数据库后，旧版本须在 30 天内停止使用并销毁；还禁止用于识别特定家庭、个人或街道地址，并包含 FCRA 用途限制。由于 Source 项目要求保留 immutable 历史快照，GeoLite2 不能直接进入永久二进制归档；在解决冲突前标记为 restricted。
 
 官方资料：
 - GeoLite EULA：https://www.maxmind.com/en/geolite/eula
 - EULA 适用对象与共享义务：https://support.maxmind.com/knowledge-base/articles/who-is-covered-by-the-geolite-end-user-license-agreement
 - 销售/展示 GeoLite 数据：https://support.maxmind.com/knowledge-base/articles/sell-or-display-data-from-geolite-databases-and-web-services
 - GeoLite 商业再分发许可：https://support.maxmind.com/knowledge-base/articles/commercial-license-for-geolite
+
+## DB-IP Lite 特别说明
+
+DB-IP 官方将免费 Lite 数据库授权为 CC BY 4.0；允许在满足许可条件时使用和再分发，并要求署名。DB-IP 付费数据库适用不同条款，不得混用。当前只将 DB-IP Lite 标记为带义务可用，不自动批准 DB-IP 商业版。
+
+官方资料：
+- Lite 下载与许可：https://db-ip.com/db/lite.php
+- FAQ（免费数据库再分发）：https://db-ip.com/faq.php
 
 ## 工程强制规则
 
