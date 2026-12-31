@@ -457,3 +457,11 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - Run URL：https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52941070926
 - Artifact URL：https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52941070926/artifacts/18319352661
 - 本次 CI 仅验证 source catalog、依赖图结构、Manifest schema、单元测试和 metadata dry-run；未下载任何 China Operator IP 输入数据，也未改变 review 门禁。
+
+
+### 动态输入不可变快照规范建立
+- 新增 `docs/DYNAMIC_INPUT_SNAPSHOT_SPECIFICATION.md`，定义 BGP RIB、五个 RIR delegated statistics、Potaroo ASN metadata 的通用快照字段、专属字段、生成器绑定、snapshot_id 计算建议和失败门禁。
+- 明确 latest 只作为发现入口；最终身份必须使用实际 resolved URL、上游快照时间、输入内容 SHA-256、generator commit 和配置摘要。
+- 明确 china-rir 依赖闭包包含 BGP RIB 与五个 RIR 输入；china 依赖闭包包含 BGP RIB 与 ASN metadata。
+- 当前为设计规范，不代表 snapshot parser/collector 已实现；M2-M7 仍未完成。
+- 文档提交：`7214624a341824d51467498c0728b70d52829b10`。
