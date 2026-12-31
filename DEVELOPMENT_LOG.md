@@ -516,3 +516,20 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 因此 `china-rir` 的命名/描述必须限定为“登记国家代码 CN 的 RIR fallback”，不能宣称等同于中国境内实际使用 IP。
 - 将该语义限制补入 `docs/CHINA_OPERATOR_IP_GENERATION_AUDIT.md`；Source Catalog 中动态源的链接字段统一命名为 `evidence_urls`，避免把格式/入口资料误称为许可证授权证据。
 - 审计文档更新提交：`30cb8629302e7aa765b91952fc9afed50bc64c84`。Source Catalog 的证据链接字段已完成语义澄清。
+
+
+### China Operator 上游证据字段更名 CI 最终验证成功
+- GitHub Actions Run `52941437262` 完成，结论 success，head commit=`7a3f2cea2eca59316d226384b23dbcc47f082b8f`。
+- Source catalog 24 项校验通过；四份 file-level Manifest 校验通过；23 项单元测试通过；GeoSite 5,636 条与 GeoIP 33 条 metadata dry-run 均通过；Artifact 上传成功。
+- 将动态源的 `license_evidence_urls` 统一更名为 `evidence_urls`，避免把数据格式说明/来源入口误表述为许可证授权证据；所有八个动态输入仍为 review + metadata-only。
+- Artifact `source-file-manifest-dry-run`，ID `18320470515`，大小 `320343` bytes，SHA-256=`sha256:8495ad19366d93be77b6477c128a4017f2afd2c39cdadb408a15463d01dff450`，保留至 2027-01-30。
+- Run URL：https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52941437262
+- Artifact URL：https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52941437262/artifacts/18320470515
+- 本次仅验证来源目录、schema、测试和 metadata dry-run；没有下载外部 RIB/RIR/ASN 数据，也未放宽许可门禁。
+- 实际日志摘要：
+- OK: source catalog (24 entries)
+- OK: manifest manifests/file-level/geoip.china-operator-ip.bgp-china46.json
+- OK: manifest manifests/file-level/geoip.china-operator-ip.operator-asns.json
+- OK: manifest manifests/file-level/geoip.china-operator-ip.rir-china-rir46.json
+- OK: manifest manifests/file-level/geoip.dbip-country-lite.2026-12.json
+- Ran 23 tests in 0.016s
