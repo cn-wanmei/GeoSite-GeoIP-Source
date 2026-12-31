@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "source_id": "geosite.felixonmars.dnsmasq-china-list",
+  "project_name": "dnsmasq-china-list",
+  "upstream_repository": "felixonmars/dnsmasq-china-list",
+  "upstream_url": "https://github.com/felixonmars/dnsmasq-china-list",
+  "source_branch": "master",
+  "source_paths": [
+    "accelerated-domains.china.conf",
+    "google.china.conf",
+    "apple.china.conf"
+  ],
+  "commit_sha": "cec9ce1eb38bc8feced1282cf494a82e4e8b1e5f",
+  "license": "WTFPL",
+  "license_scope": "repository",
+  "license_file": "LICENSE",
+  "license_blob_sha": "e1d98509456e841f4cd793b21f14aac2c370f9e9",
+  "license_sha256": "f9e00539c44942d94e3c6d20f0c90e63e810ea181b10f16a252c93e4ea5cefd7",
+  "license_size_bytes": 736,
+  "captured_at": "2026-12-31T00:00:00Z",
+  "file_count": 3,
+  "total_bytes": 3952294,
+  "files": [
+    {
+      "path": "accelerated-domains.china.conf",
+      "git_blob_sha": "d9b13003bd45a6c225fc5de43189bc34b10e81d6",
+      "sha256": "480cb73504d5de7fd02d697e7b861a2de1e566f098666d1b23f40e88fa9dc300",
+      "size_bytes": 3939020
+    },
+    {
+      "path": "google.china.conf",
+      "git_blob_sha": "7d0ccfef6ec78db50b0a7e612e18d6a4f59270d2",
+      "sha256": "ac6d5a7f6c034694bcb81dde0350bbed940e47d03a87da0a318afc99780bb7c6",
+      "size_bytes": 5219
+    },
+    {
+      "path": "apple.china.conf",
+      "git_blob_sha": "21c50b97989caf0a2d74c4966d5aec3b7b4a07d0",
+      "sha256": "5b85e3febd8067233d86483299f257806428b5d520c65e3da3c0ce9465568f64",
+      "size_bytes": 8055
+    }
+  ],
+  "acknowledgement": "感谢 Felix Yan 及 dnsmasq-china-list 项目维护者和贡献者。",
+  "notice": "按上游仓库声明的开源许可证归档；仅覆盖本仓库固定版本中的列明文件，不扩张到仓库外部输入。"
+}

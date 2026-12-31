@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "source_id": "geosite.gfwlist.gfwlist",
+  "project_name": "GFWList",
+  "upstream_repository": "gfwlist/gfwlist",
+  "upstream_url": "https://github.com/gfwlist/gfwlist",
+  "source_branch": "master",
+  "source_paths": [
+    "gfwlist.txt"
+  ],
+  "commit_sha": "5655e711d6ee48678d03e12865d22b0d8c908e2f",
+  "license": "LGPL-2.1",
+  "license_scope": "repository",
+  "license_file": "COPYING.txt",
+  "license_blob_sha": "4362b49151d7b34ef83b3067a8f9c9f877d72a0e",
+  "license_sha256": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551",
+  "license_size_bytes": 26530,
+  "captured_at": "2026-12-31T00:00:00Z",
+  "file_count": 1,
+  "total_bytes": 102339,
+  "files": [
+    {
+      "path": "gfwlist.txt",
+      "git_blob_sha": "21f0155f8a04c776393a8af1a3ed48cc8010343c",
+      "sha256": "d3702118672a2e19181d9342c75b48c10dda1f6b0c94ffa41ffbb9af71132950",
+      "size_bytes": 102339
+    }
+  ],
+  "acknowledgement": "感谢 GFWList 项目维护者及所有规则贡献者。",
+  "notice": "按上游仓库声明的开源许可证归档；仅覆盖本仓库固定版本中的列明文件，不扩张到仓库外部输入。"
+}

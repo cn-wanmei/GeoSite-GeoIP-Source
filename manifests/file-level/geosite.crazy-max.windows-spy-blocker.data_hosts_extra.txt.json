@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "source_id": "geosite.crazy-max.windows-spy-blocker",
+  "dataset_kind": "geosite-domain-rules",
+  "upstream": {
+    "repository": "crazy-max/WindowsSpyBlocker",
+    "web_url": "https://github.com/crazy-max/WindowsSpyBlocker",
+    "web_file_url": "https://github.com/crazy-max/WindowsSpyBlocker/blob/87266541e57a5f4332d8fd939f2a03675566e17c/data/hosts/extra.txt",
+    "ref_type": "commit",
+    "ref_name": "87266541e57a5f4332d8fd939f2a03675566e17c",
+    "commit_sha": "87266541e57a5f4332d8fd939f2a03675566e17c",
+    "source_path": "data/hosts/extra.txt",
+    "content_format": "text",
+    "upstream_license_file": "LICENSE"
+  },
+  "snapshot": {
+    "immutable": true,
+    "captured_at": "2026-12-31T00:00:00Z",
+    "tree_or_blob_sha": "455ece88686950a6cd3eb0ac2083aaee5aeca464"
+  },
+  "artifact": {
+    "artifact_type": "raw-source-file",
+    "file_name": "data/hosts/extra.txt",
+    "sha256": "a02a28c3e85c2dc7a0d8cb173f519805a2881e63df416b1d5020822a6a0d9a71",
+    "sha256_status": "verified",
+    "size_bytes": 15517,
+    "content_retention": "retain-immutable"
+  },
+  "provenance": [],
+  "license_review": {
+    "status": "approved",
+    "declared_license": "MIT",
+    "license_scope": "repository",
+    "evidence_urls": [
+      "https://github.com/crazy-max/WindowsSpyBlocker/blob/87266541e57a5f4332d8fd939f2a03675566e17c/LICENSE",
+      "https://github.com/crazy-max/WindowsSpyBlocker"
+    ],
+    "obligations": [
+      "保留完整版权声明与许可文本"
+    ],
+    "review_notes": "上游仓库许可证、README 声明和具体数据路径已核验；此结论仅覆盖列明固定版本文件。",
+    "reviewed_at": "2026-12-31"
+  },
+  "collection_policy": {
+    "fetch_allowed": true,
+    "retain_allowed": true,
+    "public_distribution_allowed": true,
+    "required_attribution": "WindowsSpyBlocker (crazy-max/WindowsSpyBlocker), MIT; 感谢 CrazyMax 及 WindowsSpyBlocker 项目维护者和贡献者。",
+    "policy_notes": "保留原始内容、许可证、固定 commit 和来源鸣谢。"
+  },
+  "tags": [
+    "geosite",
+    "third-party-upstream",
+    "mit"
+  ]
+}

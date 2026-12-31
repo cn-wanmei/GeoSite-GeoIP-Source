@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "source_id": "geosite.felixonmars.dnsmasq-china-list",
+  "dataset_kind": "geosite-domain-rules",
+  "upstream": {
+    "repository": "felixonmars/dnsmasq-china-list",
+    "web_url": "https://github.com/felixonmars/dnsmasq-china-list",
+    "web_file_url": "https://github.com/felixonmars/dnsmasq-china-list/blob/cec9ce1eb38bc8feced1282cf494a82e4e8b1e5f/accelerated-domains.china.conf",
+    "ref_type": "commit",
+    "ref_name": "cec9ce1eb38bc8feced1282cf494a82e4e8b1e5f",
+    "commit_sha": "cec9ce1eb38bc8feced1282cf494a82e4e8b1e5f",
+    "source_path": "accelerated-domains.china.conf",
+    "content_format": "dnsmasq",
+    "upstream_license_file": "LICENSE"
+  },
+  "snapshot": {
+    "immutable": true,
+    "captured_at": "2026-12-31T00:00:00Z",
+    "tree_or_blob_sha": "d9b13003bd45a6c225fc5de43189bc34b10e81d6"
+  },
+  "artifact": {
+    "artifact_type": "raw-source-file",
+    "file_name": "accelerated-domains.china.conf",
+    "sha256": "480cb73504d5de7fd02d697e7b861a2de1e566f098666d1b23f40e88fa9dc300",
+    "sha256_status": "verified",
+    "size_bytes": 3939020,
+    "content_retention": "retain-immutable"
+  },
+  "provenance": [],
+  "license_review": {
+    "status": "approved",
+    "declared_license": "WTFPL",
+    "license_scope": "repository",
+    "evidence_urls": [
+      "https://github.com/felixonmars/dnsmasq-china-list/blob/cec9ce1eb38bc8feced1282cf494a82e4e8b1e5f/LICENSE",
+      "https://github.com/felixonmars/dnsmasq-china-list"
+    ],
+    "obligations": [
+      "保留 WTFPL v2 许可文本及上游版权声明"
+    ],
+    "review_notes": "上游仓库许可证、README 声明和具体数据路径已核验；此结论仅覆盖列明固定版本文件。",
+    "reviewed_at": "2026-12-31"
+  },
+  "collection_policy": {
+    "fetch_allowed": true,
+    "retain_allowed": true,
+    "public_distribution_allowed": true,
+    "required_attribution": "dnsmasq-china-list (felixonmars/dnsmasq-china-list), WTFPL; 感谢 Felix Yan 及 dnsmasq-china-list 项目维护者和贡献者。",
+    "policy_notes": "保留原始内容、许可证、固定 commit 和来源鸣谢。"
+  },
+  "tags": [
+    "geosite",
+    "third-party-upstream",
+    "wtfpl"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "source_id": "geosite.gfwlist.gfwlist",
+  "dataset_kind": "geosite-domain-rules",
+  "upstream": {
+    "repository": "gfwlist/gfwlist",
+    "web_url": "https://github.com/gfwlist/gfwlist",
+    "web_file_url": "https://github.com/gfwlist/gfwlist/blob/5655e711d6ee48678d03e12865d22b0d8c908e2f/gfwlist.txt",
+    "ref_type": "commit",
+    "ref_name": "5655e711d6ee48678d03e12865d22b0d8c908e2f",
+    "commit_sha": "5655e711d6ee48678d03e12865d22b0d8c908e2f",
+    "source_path": "gfwlist.txt",
+    "content_format": "text",
+    "upstream_license_file": "COPYING.txt"
+  },
+  "snapshot": {
+    "immutable": true,
+    "captured_at": "2026-12-31T00:00:00Z",
+    "tree_or_blob_sha": "21f0155f8a04c776393a8af1a3ed48cc8010343c"
+  },
+  "artifact": {
+    "artifact_type": "raw-source-file",
+    "file_name": "gfwlist.txt",
+    "sha256": "d3702118672a2e19181d9342c75b48c10dda1f6b0c94ffa41ffbb9af71132950",
+    "sha256_status": "verified",
+    "size_bytes": 102339,
+    "content_retention": "retain-immutable"
+  },
+  "provenance": [],
+  "license_review": {
+    "status": "approved",
+    "declared_license": "LGPL-2.1",
+    "license_scope": "repository",
+    "evidence_urls": [
+      "https://github.com/gfwlist/gfwlist/blob/5655e711d6ee48678d03e12865d22b0d8c908e2f/COPYING.txt",
+      "https://github.com/gfwlist/gfwlist"
+    ],
+    "obligations": [
+      "保留 LGPL-2.1 许可证文本及版权声明；对修改或组合分发遵守 LGPL 条款"
+    ],
+    "review_notes": "上游仓库许可证、README 声明和具体数据路径已核验；此结论仅覆盖列明固定版本文件。",
+    "reviewed_at": "2026-12-31"
+  },
+  "collection_policy": {
+    "fetch_allowed": true,
+    "retain_allowed": true,
+    "public_distribution_allowed": true,
+    "required_attribution": "GFWList (gfwlist/gfwlist), LGPL-2.1; 感谢 GFWList 项目维护者及所有规则贡献者。",
+    "policy_notes": "保留原始内容、许可证、固定 commit 和来源鸣谢。"
+  },
+  "tags": [
+    "geosite",
+    "third-party-upstream",
+    "lgpl-2.1"
+  ]
+}
