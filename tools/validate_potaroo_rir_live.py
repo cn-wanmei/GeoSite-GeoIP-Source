@@ -35,7 +35,7 @@ RIR_URLS = {
     "lacnic": "https://ftp.lacnic.net/pub/stats/lacnic/delegated-lacnic-extended-latest",
     "ripencc": "https://ftp.ripe.net/pub/stats/ripencc/delegated-ripencc-extended-latest",
 }
-ATTRIBUTING_STATUSES = {"allocated", "assigned"}
+ATTRIBUTING_STATUSES = {"allocated", "assigned", "assigned-anycast"}
 
 
 def fetch_to_path(url: str, path: Path, retries: int = 2) -> dict[str, Any]:
@@ -102,7 +102,7 @@ def lookup_allocation(asn: int, index: tuple[list[int], list[dict[str, Any]]]) -
     if position < 0:
         return None
     row = rows[position]
-    if row["asn_start"] <= asn <= row["asn_end"] and row["status"] in ATTRIBUTING_STATUSES:
+    if row["asn_start"] <= asn <= row["asn_end"] and row["status"].lower() in ATTRIBUTING_STATUSES:
         return row
     return None
 
