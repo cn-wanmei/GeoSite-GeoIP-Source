@@ -68,3 +68,6 @@
 
 
 - RIR header 的 startdate/enddate 在真实数据中也可能为空；空值与 `00000000` 均表示未知日期，header metadata 中空值规范化为 null，`00000000` 保留原始哨兵字符串。
+
+
+- 真实 APNIC 文件中观测到个别 `allocated/assigned` ASN 记录的 country code 为空（与 NRO 规范中的常规两位代码不同）。解析器保留 country_code=null，不推断国家；关联仍可判定 ASN allocation 命中，但聚合报告单独统计 `country_attribution_unavailable_match_count` 与 `rir_attributing_records_without_country_count`。country_code=null 不参与国家冲突判定。
