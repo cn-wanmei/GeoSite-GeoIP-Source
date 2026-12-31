@@ -698,3 +698,11 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 新增 -1300 回归测试。
 - parser 提交：7ff690ecb15c7614946f33eb2fbcd08bd5b644e5；test 提交：c4d98e2a315712d8a7851de2ab9f0f20b7e45ae0。
 - 对应 Run 52945550374、52945555928 在本节写入时仍 queued；必须待真实 CI 完成后再更新结论。
+
+
+### UTCoffset 最终边界校验 CI 成功
+- Run 52945550374（parser commit 7ff690ecb15c7614946f33eb2fbcd08bd5b644e5）success，Job 163922132067，40 tests passed。
+- Run 52945555928（test commit c4d98e2a315712d8a7851de2ab9f0f20b7e45ae0）success，Job 163922149443，41 tests passed；Source catalog 24 entries，4 份 file-level Manifest、动态快照 Schema、GeoSite/GeoIP metadata dry-run、Artifact 上传全部成功。
+- 最终 parser UTCoffset 接受 0 或带符号 HHMM，负向最大 -12:00、正向最大 +14:00，分钟 00-59，+14:00 不允许非零分钟；并拒绝 startdate 晚于 enddate。新增 -1300 测试通过。
+- 这两次 CI 仅做离线单元测试和 metadata dry-run，不访问任何 RIR/BGP 上游，不代表实时采集已启用。
+- DEVELOPMENT_PLAN 与本规范同步更新；本轮 parser 工作验收完成。下一步转向 BGPKit Broker 离线响应格式审计与 fixture，不发起 live-feed 请求。
