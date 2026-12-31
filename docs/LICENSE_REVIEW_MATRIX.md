@@ -47,3 +47,10 @@ DB-IP 官方将免费 Lite 数据库授权为 CC BY 4.0；允许在满足许可�
 - 每个数据集必须记录：原始来源、上游版本/commit、原始路径、版权声明、许可证 URL/SPDX（若可确认）、署名文本、ShareAlike/下游条款、更新时间/删除义务、审核状态和审核证据。
 - `review`、`restricted`、`blocked` 均不得进入默认公开聚合产物；`restricted` 只能进入明确隔离且满足条件的独立流程。
 - 每次源文件更新都应重新检查 LICENSE、NOTICE、README、文件头和来源配置变化；许可证变化触发人工复核。
+
+
+## DB-IP Lite 2026-12 发行级证据更新
+
+2026-12-31 从 DB-IP 官方 Country Lite 下载页核验到 2026-12 发行：MMDB 格式，711,243 条记录，官方列出 MD5 `7e1ded689363cdb717d68a6fa678accb` 与 SHA1 `4b021e5c70e810a04ef3eee0eafe85b4b232dd9c`。官方页面明确 CC BY 4.0，要求署名 DB-IP.com；Web 应用在展示或使用结果的页面提供 DB-IP 回链。该具体月度文件的 file-level Manifest 已建立，项目 SHA-256 尚待实际下载后计算。状态维持 `approved-with-obligations`；允许受控下载/保留，但在所有分发形式落实署名前，公开分发关闭。
+
+官方证据：https://db-ip.com/db/download/ip-to-country-lite
