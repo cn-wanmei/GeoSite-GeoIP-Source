@@ -103,13 +103,13 @@
     {
       "source_id": "geoip.dbip.lite",
       "dataset_kind": "geoip",
-      "repository": "ip-location-db/dbip-country",
-      "ref": "official-lite-release",
+      "repository": "DB-IP official download portal",
+      "ref": "2026-12",
       "commit_sha": null,
-      "path": "official DB-IP Lite monthly download",
+      "path": "https://download.db-ip.com/free/dbip-country-lite-2026-12.mmdb.gz",
       "license": "CC-BY-4.0",
       "license_status": "approved-with-obligations",
-      "reason": "Only DB-IP Lite datasets; paid DB-IP products are excluded. Preserve attribution and license link; pin monthly release and hash.",
+      "reason": "Official DB-IP Country Lite December 2026 release. CC BY 4.0 permits use and redistribution with DB-IP attribution; public publication remains gated until attribution is integrated into every applicable distribution format.",
       "collection_mode": "controlled-fetch-with-attribution"
     },
     {
