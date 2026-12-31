@@ -170,3 +170,7 @@ Workflow 触发条件包括：
 - 上游仓库 MIT 仅作为代码许可证证据；不覆盖上述外部数据。
 - 对每个输出文件执行依赖闭包检查：若其生成依赖任何 review/restricted 输入，则不得进入 public distribution。
 - 在许可证状态有证据地变更前，China Operator IP 的三个现有 file-level Manifest 继续保持 review，所有自动 fetch/retain/public distribution 继续关闭。
+
+
+### 9.6 RIR 国家代码的语义限制
+APNIC 的 RIR statistics exchange format 明确：记录中的 `cc` 是资源最初分配/指派给的组织所在国家代码，并不构成该地址空间当前实际使用地的权威声明。因此 `china-rir` 只能描述为“登记国家代码为 CN 的 RIR 前缀兜底”，不能把它直接解释成“当前位于中国境内的全部 IP”。该语义限制必须传递到 Database 分类字段和 Rules 文档。
