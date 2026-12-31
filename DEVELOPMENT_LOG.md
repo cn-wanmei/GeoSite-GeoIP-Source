@@ -50,3 +50,25 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 2. 实现 file-level manifest 生成器与 SHA256 计算。
 3. 对 v2fly 和 sing-geosite 做固定 commit 的只读 dry-run。
 4. 完成许可证审核后再决定是否实际归档规则内容。
+
+
+## 2026-12-31：GeoSite file-level Manifest 生成器与只读 dry-run
+### 实际实现
+- 新增 `tools/build_file_manifest.py`：按 source catalog 固定 commit 调用 Git Trees API，拒绝 truncated tree，按来源选择 v2fly `data/` 与 sing-geosite 两分支根目录 `*.srs`。
+- 每个文件生成独立 JSONL provenance 记录，包含 source_id、commit SHA、原始路径、Git blob SHA、文件大小、上游文件链接及继承的许可证审查状态。
+- 生成器仅读取 Git tree 元数据，不下载文件内容；Git blob SHA 不冒充 SHA-256，sha256 保持 null / not-yet-collected。
+- 所有记录强制 fetch_allowed、retain_allowed、public_distribution_allowed 为 false，直到逐文件许可审查放行。
+- 新增单元测试，覆盖 truncated tree 拒绝、路径筛选、stable/unstable 比较和许可门禁；新增 dry-run 规范文档。
+### 本轮实时上游核验
+- v2fly/domain-list-community master：commit `a54b319844636541ebe75d7b0d35cf390cd631a6`，tree 未截断，`data/` 文件 1,572 个。
+- sing-geosite rule-set：commit `5bc9041258ec02e28d4a92d26524bdb3cbb3097f`，tree 未截断，根目录 SRS 文件 2,032 个。
+- sing-geosite rule-set-unstable：commit `8faf00604aab4e74f42767c5d8a221d75e1c47c6`，tree 未截断，根目录 SRS 文件 2,032 个。
+- stable 与 unstable 文件数量相同，但仍须逐路径比较 blob SHA；数量相同不代表内容相同。
+### 验证与限制
+- 新增测试尚待 GitHub Actions 实际执行；不预报 CI 成功。
+- 本阶段不下载原始文件，不计算内容 SHA-256，也不代表许可证已放行。
+### 下一步
+1. 将生成器测试纳入 CI 并执行 Actions。
+2. 生成三份 file-level JSONL 元数据清单和 stable/unstable 差异报告。
+3. 扩展逐文件贡献来源/许可审查；放行前保持内容采集与公开分发关闭。
+4. 再评估 GeoIP 上游 file-level 清单，GeoSite 与 GeoIP 分开管理。
