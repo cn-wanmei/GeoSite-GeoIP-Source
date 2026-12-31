@@ -1409,3 +1409,38 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - Job logs 未发现 ERROR、FAIL、Traceback 或 command-not-found。Node.js 20、punycode、url.parse deprecation warnings 仍存在，非阻断。
 - 本次回归测试明确验证 Google goog/cloud、Fastly CDN/Agent Relay 分离及八个动态 Feed source 的 review / metadata-only 状态，防止后续无许可误开放。
 - 测试 commit 后的 docs-only 更新不在 workflow push path filter 范围内；本次 CI 验证覆盖 catalog 与测试代码，不宣称验证随后所有文档提交。
+
+
+## 2026-12-31：DB-IP Country Lite checksum 与 Step Summary 修复复验
+
+### 1. 既有运行复核
+- Run 52939845840 / Job 163903057267：completed / success。
+- 复核完整 Job logs 后确认官方 MD5/SHA1 与解压 MMDB payload 一致，gzip integrity passed。
+- 下载 gzip：4,166,653 bytes；SHA256 377db6bea7629904eace4bfc84291d1bf9008bc05c71a1b24af2ffa37b10c521。
+- 解压 MMDB：8,412,283 bytes；SHA256 83d74f5ddede7aa8a842e4025318f5428e06db969593a9210b92c80b17c09c1d。
+- 官方 MD5 7e1ded689363cdb717d68a6fa678accb、SHA1 4b021e5c70e810a04ef3eee0eafe85b4b232dd9c 均匹配。
+- 但该次 Job logs 显示 Step Summary 使用 echo + 反引号，Shell 将 SHA256/size 当作命令执行，出现四条 command not found。因为该组命令没有触发最终 job failure，Run 仍为 success；因此不能把该次运行视为 Step Summary 完整通过。
+
+### 2. 修复后的真实复验
+- 当前 workflow 已使用 printf 输出反引号格式，避免 Shell 命令替换。
+- 为在没有 workflow_dispatch 写入工具的情况下复验该修复，更新 workflow 触发条件：保留 workflow_dispatch，并新增仅当 main 分支的该 workflow 文件本身变更时触发 push。不会因普通数据或文档提交自动下载数据库。
+- 触发配置提交：6db9815539e36c89bac5988759c1b9d977530745。
+- 新 Run：52959641752，run_number=4，event=push，head SHA=6db9815539e36c89bac5988759c1b9d977530745，completed / success。
+- Job：163969069116，verify，completed / success；下载、checksum、清理、证据 artifact 上传五个步骤全部成功。
+- 复验日志确认：gzip integrity passed；MD5/SHA1 与官方值匹配；gzip/MMDB SHA256 和文件大小与前次一致。
+- Step Summary 使用 printf 写入各项 SHA256/size；Job logs 未发现 command not found。Node.js punycode / url.parse / Node 20 deprecation warnings 仍为非阻断警告。
+- Artifact：dbip-country-lite-2026-12-verification，ID 18326913681，613 bytes。只上传文本验证证据，不上传 MMDB 二进制。
+- workflow 在 always() 清理步骤中删除 /tmp 下 gzip 与 MMDB；证据记录 binary_retained=false、public_distribution_allowed=false。
+
+### 3. 许可边界
+- 本次仅为 DB-IP Country Lite 2026-12 文件完整性校验，不是公开分发批准。
+- DB-IP Lite 仍为 approved-with-obligations；Rules 客户端署名注入和 Web 页面回链尚未完成，因此公开分发保持关闭。
+- 不得将此验证结果扩展解释为 MaxMind 或其他来源获得授权。
+
+## 2026-12-31：许可询证收件箱复查
+
+- 通过 Gmail 搜索 RIPE 工单号 1167775、Permission clarification request 与 delegated-extended statistics，结果共 7 个线程：六封本项目已发送的询证邮件，以及 RIPE NCC 自动工单回执。
+- RIPE NCC 工单线程 1a2cbda0e035885f 仍只有 1 封自动回执，没有人工许可答复。
+- AFRINIC、APNIC、ARIN、LACNIC 与 Potaroo 询证线程本次仍未发现答复或自动回执。
+- 该搜索结果仅说明当前 Gmail 查询范围内未检索到新回复，不代表收件机构已确认送达或拒绝。
+- 实质许可答复仍为 0；Potaroo 与五大 RIR 六项 source 继续 review / metadata-only，不得长期留存或公开分发原始数据及逐 ASN 关联明细。
