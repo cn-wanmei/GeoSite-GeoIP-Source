@@ -102,7 +102,7 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 
 ## P2：ipverse geo-ip-blocks / as-metadata 文件级试点（2026-12-31）
 - [x] 核验 geo-ip-blocks 固定 commit 的完整 Git tree、国家 JSON 路径与字段结构；归档 Andorra `country/ad/ad.json`，生成 SHA256 和 file-level manifest。
-- [x] 为 geo-ip-blocks 新增独立 `registration-country` parser，避免错误要求 `delegationStatus`；CI 将验证该数据结构。
+- [x] 为 geo-ip-blocks 新增独立 `registration-country` parser，避免错误要求 `delegationStatus`；Run `52962795071` 已通过。
 - [x] 固定 as-metadata commit 并核验 README、CC0、CSV/JSON 文件大小、字段结构；完整 CSV 读取扫描 126,882 行，0 重复 ASN、0 格式错误。
 - [x] 新增 30 行真实 CSV 测试 fixture、CSV parser 和 metadata-only file manifest。
 - [ ] 完整 as.csv 未成功写入仓库：6.3 MB GitHub contents / blob 写入返回 h2 protocol error；回读 404 确认未落盘。后续改用分块上传或本地 git push / CI 下载方案，成功回读 blob SHA 与 SHA256 后再标记归档。

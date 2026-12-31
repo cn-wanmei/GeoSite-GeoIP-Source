@@ -1563,12 +1563,12 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 新增 `manifests/file-level/geoip.ipverse.as-metadata.csv-source.json`（明确 metadata-only）。
 - 新增 `tests/fixtures/ipverse-as-metadata-sample.csv`、`tools/validate_ipverse_as_metadata.py`、`tests/test_ipverse_as_metadata.py`。
 - 修改 `tools/validate_ipverse_prefixes.py`、`tests/test_ipverse_prefixes.py`、`.github/workflows/validate-manifest.yml`、`docs/IPVERSE_CC0_DATASET_AUDIT.md`、`docs/DIRECTORY_STRUCTURE.md`、`DEVELOPMENT_PLAN.md`。
-- 本提交将把所有新增解析器/测试/manifest/文档作为一个原子 Git tree commit，CI 结果在下一条日志补记。
+- 新增解析器、测试、manifest 与文档已通过原子 Git tree commit `1571746b408424031192f530d1d350267ad45b3e` 提交；CI 结果见下方验收记录。
 
 ### 本轮当前状态
-- geo-ip-blocks Andorra JSON：已归档，待本轮 CI。
+- geo-ip-blocks Andorra JSON：已归档，并由 Run `52962795071` 的 parser、manifest integrity tests 验证通过。
 - as-metadata：完整 CSV 许可与结构已审查；仅 30 行 fixture + metadata manifest 在库，完整 CSV / JSON 未归档。
-- 代码与工作流变更提交后需检查 Actions；若失败，读取 job logs、定位根因、修复并复验。
+- 代码与工作流变更已由 Run `52962795071` 验证成功；job logs 已读取并将测试数、dry-run 与 warning 记录在下方。
 
 
 ## 2026-12-31：geo-ip-blocks / as-metadata CI 验收
