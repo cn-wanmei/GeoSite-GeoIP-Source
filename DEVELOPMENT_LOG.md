@@ -482,3 +482,12 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - OK: manifest manifests/file-level/geoip.china-operator-ip.rir-china-rir46.json
 - OK: manifest manifests/file-level/geoip.dbip-country-lite.2026-12.json
 - Ran 23 tests in 0.023s
+
+
+### DB-IP 压缩文件与解压 payload 摘要结构化分离
+- 复核发现 Manifest 原先只把 gzip SHA-256 放在 `artifact.sha256`，解压 MMDB SHA-256 仅写在 review_notes 文本中，结构化检索不够理想；review_notes 还保留了一句已过时的“SHA-256 尚待采集”描述。
+- 扩展 Schema：新增可选 `artifact.decompressed_payload`，明确记录解压 payload 的 SHA-256 与字节数，和下载文件的 `artifact.sha256`/`size_bytes` 分开。
+- 更新 DB-IP Manifest：`snapshot.captured_at=2026-12-31T09:29:22Z`；gzip SHA-256/大小仍对应下载文件；解压 payload SHA-256=`83d74f5ddede7aa8a842e4025318f5428e06db969593a9210b92c80b17c09c1d`、大小=8,412,283 bytes；重写 review_notes，移除过时待采集状态。
+- 新增 Schema 契约测试和 DB-IP Manifest 测试，分别校验 decompressed_payload 的 SHA-256 与 size。
+- Schema：`873a6f5a41cfb2528741ad0230fa1d6e2d6fda7f`；Manifest：`11c7183fea4d7d1ddab0635ef11d60982abd1f38`；Schema test：`b2f32ee97352a24b67c6b82de30fd2e9845e08e1`；DB-IP test：`3983f41e9bd86033e3d19d3dac4779c172175dc3`。
+- 新一轮 CI 待真实执行；不能在测试通过前宣称该 Schema 扩展完成。
