@@ -90,6 +90,17 @@ class LiveAggregateJoinTests(unittest.TestCase):
         self.assertEqual(len(evidence["fallback_failures"]), 1)
         self.assertEqual(fetch.call_count, 2)
 
+
+    def test_unknown_country_does_not_create_false_conflict(self) -> None:
+        potaroo = {"asn_records": [{"asn": 100}]}
+        datasets = [
+            dataset("apnic", [row("apnic", None, 100, 100)]),
+            dataset("arin", [row("arin", "US", 100, 100)]),
+        ]
+        result = aggregate_join(potaroo, datasets)
+        self.assertEqual(result["join_status_counts"]["matched"], 1)
+        self.assertEqual(result["join_status_counts"]["conflict"], 0)
+
     def test_overlapping_ranges_in_one_registry_are_rejected(self) -> None:
         data = dataset("apnic", [
             row("apnic", "CN", 100, 200),
