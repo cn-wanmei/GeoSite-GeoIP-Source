@@ -221,3 +221,18 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 2. 继续为 china IPv4/IPv6 单独文件、运营商分组、教育科研网络和 googlecn 建立分类映射。
 3. 完成底层数据来源与许可复核后，才考虑受控下载和内容 SHA-256。
 4. 检查本次新增 file-level Manifest 是否通过现有 schema/CI；如失败，依据真实 Actions 日志修复。
+
+
+## 2026-12-31：China Operator IP 文件拆分 CI 验证成功
+- GitHub Actions Run `52938790624` 成功，head commit `fe94d3e305c17616180b1e0a4177b89bb53d9285`。
+- Source catalog 16 项校验通过；四份 file-level Manifest（DB-IP 1 份 + China Operator IP 3 份）全部通过 JSON Schema 与许可门禁校验。
+- 单元测试 17/17 通过。
+- GeoSite metadata dry-run 5,636 条成功；GeoIP 原有 Git 来源 dry-run 33 条成功（v2fly config 1、Loyalsoldier config 1、China Operator IP root txt 31）。
+- Actions artifact `source-file-manifest-dry-run`，ID `18318721387`，大小 320,349 bytes，SHA-256 `f08f9c445100dca384c750abc21b6c6bc77bb40678132e70f0041e79131f7352`，保留至 2027-01-30。
+- 本次 CI 仅验证 metadata 和 schema，不下载任何上游 IP 内容、不计算源文件内容 SHA-256，也不改变 review/restricted 许可门禁。
+- Run URL：https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52938790624
+- Artifact URL：https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52938790624/artifacts/18318721387
+### 后续
+1. 继续审查 China Operator IP 上游生成链路；固定 ip-lists tree 仅包含数据文件、LICENSE、stat 与展示页面，未在该快照中发现生成脚本或 README，不能凭文件名推断底层来源细节。
+2. DB-IP 专用 Workflow 仍待手动 workflow_dispatch；该任务与本次 manifest CI 是两个不同工作流，不能混淆。
+3. 取得 DB-IP Actions 实际校验凭据后，再回填真实 SHA-256、文件大小和运行记录。
