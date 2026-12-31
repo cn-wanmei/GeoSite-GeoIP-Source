@@ -20,6 +20,8 @@ class DBIPManifestTests(unittest.TestCase):
   self.assertEqual(entry["artifact"]["sha256_status"],"verified")
   self.assertRegex(entry["artifact"]["sha256"],r"^[0-9a-f]{64}$")
   self.assertEqual(entry["artifact"]["size_bytes"],4166653)
+  self.assertEqual(entry["artifact"]["decompressed_payload"]["size_bytes"],8412283)
+  self.assertRegex(entry["artifact"]["decompressed_payload"]["sha256"],r"^[0-9a-f]{64}$")
   self.assertIn("md5",entry["artifact"]["checksums"])
   self.assertIn("sha1",entry["artifact"]["checksums"])
 if __name__=="__main__": unittest.main()
