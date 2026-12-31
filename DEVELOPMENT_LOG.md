@@ -1697,3 +1697,9 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - Run 52967144825 / Job 163993914972 仍失败于 WindowsSpyBlocker spy.txt 的来源级 UPSTREAM_MANIFEST SHA256；该 run 的 checkout HEAD 是 6224bdeabc1aba70f54dc8ce67cd202c2b010bb1，恰好位于 file-level manifest 修复之后、来源级 UPSTREAM_MANIFEST 修复提交 1f371b164b80ed89f15165e271616472bd84b5ad 之前，因此它读取的是旧来源级摘要。当前 main 已同时包含两个修复版本。
 - 更新回归测试，明确要求 file-level required_attribution 包含上游 GitHub 项目链接；由测试文件提交触发完整 CI，对当前完整 HEAD 重新验收。
 - 新测试提交：48f2453fe6b6d3870397703717d3167a8ac8ed38。
+
+
+### CI 第四轮摘要差异修复
+- Run 52967463895 / Job 163994979082：110 tests 中 1 个失败，WindowsSpyBlocker `data/hosts/update.txt` 的 manifest SHA256 与 CI 对实际归档文件的 hashlib 计算值不同；Git blob SHA 和 size 保持一致。
+- 采用 CI 独立重算值 `43bdc46e7f93d05a9779751cdf52284d63b203ec5d6877eda25220519ad4eed3` 同步修正 file-level manifest 与来源级 UPSTREAM_MANIFEST.json；原始文件未改动。
+- 修复提交：bf8be65dec57946ff8d39b1c81dd16bdadd27cb0；等待后续完整 CI。
