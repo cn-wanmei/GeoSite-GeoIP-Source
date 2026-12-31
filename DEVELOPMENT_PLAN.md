@@ -54,3 +54,11 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 - [x] 审计最近 100 次 GitHub Actions runs：51 次历史失败均已逐项读取日志、按根因分类并登记至 `DEVELOPMENT_LOG.md`；相关修复由最终 Source CI 92/92 tests、GeoSite 5,636 / GeoIP 33 metadata dry-run 和 Live Potaroo/RIR 7/7 tests 验证。
 - [x] 真实 Potaroo 与五大 RIR 关联工作流 Run `52953219870` success；普通 Source CI Run `52953219899` success。
 - [ ] 非阻断 warning：评估 GitHub Actions Node runtime 与 `url.parse()` deprecation warning 的 action 依赖升级；不影响本轮功能验收。
+
+
+## P0：Potaroo 与五大 RIR 数据许可审查（2026-12-31）
+- [x] 完成六个来源官方数据说明、格式文档、公开访问方式与许可证据缺口的首轮专项审查；详见 `docs/POTAROO_RIR_DATA_LICENSE_AUDIT.md`。
+- [x] 更新 source catalog 六项证据 URL 和 review notes；全部继续保持 `review` / `metadata-only`，未批准长期 retain 或 public distribution。
+- [ ] 获取 Potaroo 维护者及五个 RIR 对批量复制、历史保留、衍生数据库、公开镜像/再分发的明确条款或书面答复。
+- [ ] 按来源分别更新许可证结论；不得用 RIR format standard 或公开下载可用性代替再分发许可。
+- [ ] 许可证证据批准前，禁止将这些来源的原始数据和逐 ASN 关联明细进入公开 Database / Rules。
