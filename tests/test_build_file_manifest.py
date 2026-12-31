@@ -1,7 +1,7 @@
 import unittest, json
 from pathlib import Path
 from jsonschema import Draft202012Validator, FormatChecker
-from tools.build_file_manifest import compare_file_sets, select_files, build_entry
+from tools.build_file_manifest import compare_file_sets, select_files, build_entry, GEOsite_IDS, TARGETS
 class Tests(unittest.TestCase):
  def test_truncated_rejected(self):
   with self.assertRaises(RuntimeError): select_files({"truncated":True,"tree":[]},{"prefix":"data/","suffix":None})
@@ -31,4 +31,19 @@ class Tests(unittest.TestCase):
   e=build_entry(s,{"path":"data/example","sha":"b"*40,"size":10},"2026-12-31T00:00:00Z",{"scope":"geosite"})
   schema=json.loads((Path(__file__).resolve().parents[1]/"schemas/source-manifest.schema.json").read_text(encoding="utf-8"))
   self.assertEqual(list(Draft202012Validator(schema,format_checker=FormatChecker()).iter_errors(e)),[])
+
+ def test_geosite_scope_includes_approved_external_meta_inputs(self):
+  expected={"geosite.felixonmars.dnsmasq-china-list","geosite.gfwlist.gfwlist","geosite.crazy-max.windows-spy-blocker"}
+  self.assertTrue(expected.issubset(set(GEOsite_IDS)))
+  for source_id in expected:
+   self.assertIn("exact_paths",TARGETS[source_id])
+ def test_approved_source_entry_reflects_license_and_attribution(self):
+  s={"source_id":"geosite.test.approved","repository":"example/data","commit_sha":"a"*40,"dataset_kind":"geosite","license_status":"approved","license":"MIT","license_scope":"repository","license_file":"LICENSE","evidence_urls":["https://github.com/example/data/blob/main/LICENSE"],"required_attribution":"Example Data (https://github.com/example/data), MIT"}
+  e=build_entry(s,{"path":"rules.txt","sha":"b"*40,"size":5},"2026-12-31T00:00:00Z",{"scope":"geosite"})
+  self.assertEqual(e["license_review"]["status"],"approved")
+  self.assertTrue(e["collection_policy"]["fetch_allowed"])
+  self.assertTrue(e["collection_policy"]["retain_allowed"])
+  self.assertTrue(e["collection_policy"]["public_distribution_allowed"])
+  self.assertEqual(e["collection_policy"]["required_attribution"],s["required_attribution"])
+
 if __name__=="__main__": unittest.main()
