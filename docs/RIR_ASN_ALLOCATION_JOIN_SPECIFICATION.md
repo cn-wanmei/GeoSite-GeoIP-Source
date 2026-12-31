@@ -71,3 +71,12 @@
 
 
 - 真实 APNIC 文件中观测到个别 `allocated/assigned` ASN 记录的 country code 为空（与 NRO 规范中的常规两位代码不同）。解析器保留 country_code=null，不推断国家；关联仍可判定 ASN allocation 命中，但聚合报告单独统计 `country_attribution_unavailable_match_count` 与 `rir_attributing_records_without_country_count`。country_code=null 不参与国家冲突判定。
+
+
+## 五大 RIR 真实数据关联验证完成（2026-12-31）
+
+- Run `52953219870` success；AFRINIC、APNIC、ARIN、LACNIC、RIPE NCC 五份真实 delegated-extended 输入均完成解析。
+- 五大 RIR 共解析 118,112 条 ASN allocation records；Potaroo 输入为 123,827 个 unique ASN。
+- 聚合 join：matched 123,813、not-found 14（14 条均只命中非归属状态）、conflict 0；国家归属未知匹配 1。
+- 原始文件在 GitHub runner TemporaryDirectory 中处理后清理；没有 artifact、逐 ASN 关联表或原始数据留存。
+- 完整快照 SHA256 和统计报告见 `docs/POTAROO_RIR_LIVE_VALIDATION_2026-12-31.md`。
