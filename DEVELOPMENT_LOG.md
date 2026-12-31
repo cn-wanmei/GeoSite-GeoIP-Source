@@ -124,3 +124,14 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - Actions artifact：`source-file-manifest-dry-run`，ID `18318530318`，大小 320,345 bytes，保留 30 天；下载入口：https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52936699434/artifacts/18318530318
 - 新增持久化摘要 `reports/geoip-dry-run-summary.json`，记录上游 commit/tree SHA、文件筛选范围和限制。
 - 本轮仍未下载原始 IP 数据、未计算内容 SHA-256、未保留二进制或公开分发；三个 Git 来源均保持 review 门禁。
+
+
+## 2026-12-31：DB-IP Country Lite 2026-12 发行级 Manifest 与许可证义务
+- 重新查阅 DB-IP 官方 Country Lite 下载页，确认 2026-12 月度发行、MMDB gzip 格式、711,243 条记录、8.0 MB。
+- 官方提供 MD5 `7e1ded689363cdb717d68a6fa678accb` 与 SHA1 `4b021e5c70e810a04ef3eee0eafe85b4b232dd9c`；本项目尚未下载文件并计算 SHA-256，未将 MD5/SHA1 冒充 SHA-256。
+- 确认 DB-IP Lite 适用 CC BY 4.0，要求 DB-IP.com 署名；Web 应用展示/使用结果的页面需提供 DB-IP 回链。
+- 修正 source catalog：DB-IP source 不再误指向第三方 GitHub 聚合仓库，改为 DB-IP 官方下载门户和 2026-12 发行 URL。
+- 新增 `manifests/file-level/geoip.dbip-country-lite.2026-12.json`，记录月度版本、官方 URL、MD5/SHA1、许可证证据和署名义务。受控下载/保留允许，公开分发仍关闭，直到署名机制接入各分发格式。
+- 扩展 Manifest Schema 的 `artifact.checksums`，支持记录上游 MD5/SHA1 证据；SHA-256 字段仍独立。
+- CI 已扩展为校验已提交的 `manifests/file-level/*.json`，新增 DB-IP 发行 Manifest 与署名门禁测试。
+- 官方证据：https://db-ip.com/db/download/ip-to-country-lite 。本次仅更新元数据与规范，未下载或归档数据库内容。
