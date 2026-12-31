@@ -31,3 +31,14 @@ GeoSite 上游仓库的开源许可证明确允许复制、修改或再分发时
 
 - SagerNet/sing-geosite：仓库主分支 LICENSE 声明 GPL-3.0-or-later；稳定与不稳定规则分别来自 rule-set、rule-set-unstable。需将固定版本许可证文本、来源分支与二进制文件版本对应关系纳入 manifest 后采集。
 - MetaCubeX/meta-rules-dat：仓库 LICENSE 为 GPL-3.0，但 configs/geosite.yaml 是生成配置，构建依赖包含外部规则源；先拆分外部来源，不把第三方输入误归为 MetaCubeX 自有数据。
+
+
+## 第二批来源：SagerNet/sing-geosite
+
+- 项目名：sing-geosite
+- 仓库：https://github.com/SagerNet/sing-geosite
+- 许可证：GPL-3.0-or-later；固定许可证来源 commit：dd64ae0ebf2ee69166c0510042b3e96c085f27df，LICENSE blob SHA：3e3e29e359d205307555aa41f19fb2a8415de885。
+- stable 数据分支：rule-set，commit：5bc9041258ec02e28d4a92d26524bdb3cbb3097f，2,032 个 SRS 文件。
+- unstable 数据分支：rule-set-unstable，commit：8faf00604aab4e74f42767c5d8a221d75e1c47c6，2,032 个 SRS 文件。
+- 两个数据分支均不含 LICENSE 文件；归档时从固定 main commit 复制完整 GPL-3.0-or-later LICENSE，并在各自 manifest 中单独记录 license_commit_sha。
+- stable 与 unstable 必须分开保存，不能按标签名覆盖。鸣谢 SagerNet/sing-geosite 项目维护者及所有贡献者。
