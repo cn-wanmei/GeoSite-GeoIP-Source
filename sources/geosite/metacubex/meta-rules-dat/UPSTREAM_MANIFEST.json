@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "source_id": "geosite.metacubex.meta-rules-dat-config-files",
+  "project_name": "meta-rules-dat configuration",
+  "upstream_repository": "MetaCubeX/meta-rules-dat",
+  "upstream_url": "https://github.com/MetaCubeX/meta-rules-dat",
+  "source_branch": "master",
+  "source_paths": [
+    "configs/geosite.yaml",
+    "configs/geosite-lite.yaml",
+    "patches/cn-remove.txt"
+  ],
+  "commit_sha": "1c2632157e3aa3e80c66d0ac74a9bc620a61e18",
+  "license": "GPL-3.0",
+  "license_scope": "repository",
+  "license_file": "LICENSE",
+  "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+  "license_sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+  "license_size_bytes": 35149,
+  "captured_at": "2026-12-31T00:00:00Z",
+  "file_count": 3,
+  "total_bytes": 3452,
+  "files": [
+    {
+      "path": "configs/geosite.yaml",
+      "blob": "6323b1e797130401227094311e8971e9c93b43da",
+      "sha": "d9097676fe19cdf98e321dfc1486dacd950e2171038a66aed8f725b5da482853",
+      "size": 1758
+    },
+    {
+      "path": "configs/geosite-lite.yaml",
+      "blob": "608cfba83cf1b1492d59ad5041216a7a157a5a55",
+      "sha": "028559f0caeb3aebdc6a10a63eb51da1081a564beffaf375209ef009834ec656",
+      "size": 1690
+    },
+    {
+      "path": "patches/cn-remove.txt",
+      "blob": "bf1a1fdefa3c7f4b0180a75a951e9574662a8bc8",
+      "sha": "f7de2947c64cb6435e15fb2bef359d1ed5f6356b2aebb7b20535e3772904e6db",
+      "size": 4
+    }
+  ],
+  "acknowledgement": "感谢 MetaCubeX/meta-rules-dat 项目维护者及所有贡献者。",
+  "notice": "仅归档上游 GPL-3.0 配置和补丁源文件；这些配置引用的第三方数据仍按各自来源许可独立管理，不能据此批准 MetaCubeX 编译产物。"
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0.0",
+  "source_id": "geosite.metacubex.meta-rules-dat-config-files",
+  "dataset_kind": "generator-config",
+  "service_or_category": "metacubex-geosite-config",
+  "upstream": {
+    "repository": "MetaCubeX/meta-rules-dat",
+    "web_url": "https://github.com/MetaCubeX/meta-rules-dat",
+    "web_file_url": "https://github.com/MetaCubeX/meta-rules-dat/blob/1c2632157e3aa3e80c66d0ac74a9bc620a61e18/configs/geosite-lite.yaml",
+    "ref_type": "commit",
+    "ref_name": "1c2632157e3aa3e80c66d0ac74a9bc620a61e18",
+    "commit_sha": "1c2632157e3aa3e80c66d0ac74a9bc620a61e18",
+    "source_path": "configs/geosite-lite.yaml",
+    "upstream_default_branch": "master",
+    "content_format": "yaml",
+    "upstream_license_file": "LICENSE"
+  },
+  "snapshot": {
+    "immutable": true,
+    "captured_at": "2026-12-31T00:00:00Z",
+    "tree_or_blob_sha": "608cfba83cf1b1492d59ad5041216a7a157a5a55"
+  },
+  "artifact": {
+    "artifact_type": "generator-config",
+    "file_name": "configs/geosite-lite.yaml",
+    "sha256": "028559f0caeb3aebdc6a10a63eb51da1081a564beffaf375209ef009834ec656",
+    "sha256_status": "verified",
+    "size_bytes": 1690,
+    "content_retention": "retain-immutable"
+  },
+  "provenance": [],
+  "license_review": {
+    "status": "approved",
+    "declared_license": "GPL-3.0",
+    "license_scope": "repository",
+    "evidence_urls": [
+      "https://github.com/MetaCubeX/meta-rules-dat/blob/1c2632157e3aa3e80c66d0ac74a9bc620a61e18/LICENSE",
+      "https://github.com/MetaCubeX/meta-rules-dat/blob/1c2632157e3aa3e80c66d0ac74a9bc620a61e18/configs/geosite-lite.yaml"
+    ],
+    "obligations": [
+      "保留完整 GPL-3.0 许可证和版权声明；修改后分发须遵守 GPL-3.0 对应源代码及修改标记要求。"
+    ],
+    "review_notes": "本条仅批准 MetaCubeX 仓库自身配置/补丁文件；配置所引用的外部规则输入及生成二进制产物不继承此许可结论。",
+    "reviewed_at": "2026-12-31"
+  },
+  "collection_policy": {
+    "fetch_allowed": true,
+    "retain_allowed": true,
+    "public_distribution_allowed": true,
+    "required_attribution": "MetaCubeX/meta-rules-dat (https://github.com/MetaCubeX/meta-rules-dat), GPL-3.0; 感谢 MetaCubeX 项目维护者及所有贡献者。",
+    "policy_notes": "仅分发上游仓库自身的固定版本配置源文件；第三方输入许可独立管理。"
+  },
+  "tags": [
+    "geosite",
+    "generator-config",
+    "metacubex",
+    "gpl-3.0"
+  ]
+}
