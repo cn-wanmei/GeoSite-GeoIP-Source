@@ -64,7 +64,7 @@ def parse_rir_header(lines: Iterable[str], expected_registry: str) -> dict[str, 
         if startdate != "00000000" and enddate != "00000000" and startdate > enddate:
             raise ValueError("startdate must not be later than enddate")
         if not UTC_OFFSET.fullmatch(utc_offset):
-            raise ValueError("UTCoffset must be 0 or a signed HHMM offset")
+            raise ValueError(f"UTCoffset must be blank, 0, or a signed HHMM offset; found {utc_offset!r}")
         if utc_offset not in {"", "0"}:
             hours = int(utc_offset[1:3])
             minutes = int(utc_offset[3:5])
