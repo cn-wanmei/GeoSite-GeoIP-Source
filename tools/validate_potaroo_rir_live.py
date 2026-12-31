@@ -34,8 +34,14 @@ RIR_URLS = {
         "https://ftp.apnic.net/stats/afrinic/delegated-afrinic-extended-latest",
     ),
     "apnic": ("https://ftp.apnic.net/stats/apnic/delegated-apnic-extended-latest",),
-    "arin": ("https://ftp.arin.net/pub/stats/arin/delegated-arin-extended-latest",),
-    "lacnic": ("https://ftp.lacnic.net/pub/stats/lacnic/delegated-lacnic-extended-latest",),
+    "arin": (
+        "https://ftp.arin.net/pub/stats/arin/delegated-arin-extended-latest",
+        "https://ftp.apnic.net/stats/arin/delegated-arin-extended-latest",
+    ),
+    "lacnic": (
+        "https://ftp.lacnic.net/pub/stats/lacnic/delegated-lacnic-extended-latest",
+        "https://ftp.apnic.net/stats/lacnic/delegated-lacnic-extended-latest",
+    ),
     "ripencc": ("https://ftp.ripe.net/pub/stats/ripencc/delegated-ripencc-extended-latest",),
 }
 ATTRIBUTING_STATUSES = {"allocated", "assigned", "assigned-anycast"}
