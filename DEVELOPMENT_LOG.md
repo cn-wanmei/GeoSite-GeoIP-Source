@@ -905,3 +905,12 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 修复：明确支持 `2` 与 `2.3` 两种已知格式版本，保留原始 format_version；未知版本仍 fail closed。新增 version 2.3 单元测试。
 - 修复提交：parser `9d5e0703399eaa5ce89624d94f6cbfb5f3819941`；测试 `ed822a7062d305f5f0f1a5aea8ae3f4b0236ead5`；规格文档 `6ffde93e61a67d6844c518acd0465ab741e377ae`。
 - Run **52952642044** 失败已定位为版本号兼容，不是文件下载或数据记录损坏。最新 live run 将重新验证 AFRINIC 与 APNIC，并继续后续三个 RIR。
+
+
+### APNIC header 空日期兼容（2026-12-31）
+- Run **52952799683** 的 Potaroo 解析通过（123,827 unique ASN），AFRINIC 镜像下载并解析成功（4,350 ASN allocation records）；随后 APNIC 自身文件下载成功（9,348,928 bytes），header parser 在 startdate 字段遇到空字符串。
+- 根因：NRO 格式允许 header startdate/enddate 表示时间区间边界，但实际 APNIC header 可留空；parser 此前只接受合法 YYYYMMDD 或 `00000000`。
+- 修复：header 日期空字符串规范化为 null；`00000000` 继续保留为未知日期哨兵；只有两端都是真实日期时才比较先后顺序。新增空 header 日期回归测试。Schema 原本已允许 header 日期为 string/null，无需扩大格式边界。
+- 修复提交：parser `5047871e80e768889343b101bd6c289ae37c2ae4`；测试 `e565a9c02b03fa06d1cc3359b882a2e77d28d4c5`；规格文档 `a6c8fce40df62327ba15fbd282cbf84939d738d1`。
+- AFRINIC 的 4,350 条 ASN allocation records 是真实解析结果；APNIC 自身文件目前只确认下载成功，尚未确认解析成功。
+- 最新 live run 将继续验证 APNIC、ARIN、LACNIC、RIPE NCC，并生成聚合关联统计；当前仍不得标记五大 RIR 关联完成。
