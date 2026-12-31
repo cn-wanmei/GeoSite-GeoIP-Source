@@ -774,3 +774,4 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 根因：ASN_PATTERN 原先要求 AS 编号后必须紧跟空白字符，输入仅含 AS64500 的异常记录不被识别为 ASN token，因此报出 no ASN records found，而不是预期的 empty description。该错误会降低异常记录诊断准确性。
 - 修复：正则 lookahead 改为允许空白或输入末尾（(?=\\s|$)），使缺失描述的 ASN 进入后续字段校验并明确失败。修复提交 bb f72337aa26ba21d2b5772280a350ccecc14d53（完整 SHA：bbf72337aa26ba21d2b5772280a350ccecc14d53）。
 - 修复后 CI 尚待运行/完成；不得将本次修复标记通过。下一步读取修复提交对应 Run 与 Job 日志。
+- 补充核验：最终 Schema 提交对应 Run 52948117388 / Job 163930722920 也因同一测试失败而失败（62 tests，1 failure），并非第二个独立根因；日志合并归类为同一正则边界问题。
