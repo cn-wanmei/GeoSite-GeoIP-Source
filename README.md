@@ -38,3 +38,11 @@
 - [ ] P3：稳定的 manifest 与下游交接。
 
 GeoSite 已完成 v2fly 与 sing-geosite 三个固定版本数据树的首轮完整归档，包含逐文件 SHA256、Git blob SHA、许可证文本和来源鸣谢。GeoIP 仍处于独立采集阶段，现有 ipverse 内容仅为小样本，不代表完整 GeoIP 数据集。
+
+
+## GeoSite 新增第三方原始来源（2026-12-31）
+- dnsmasq-china-list（WTFPL v2）：3 个文件，3,952,294 bytes。
+- GFWList（LGPL-2.1）：原始 gfwlist.txt，102,339 bytes。
+- WindowsSpyBlocker（MIT）：3 个 hosts 文件，49,359 bytes。
+- 本轮新增 7 个原始文件，4,103,992 bytes；每个来源附许可证、项目链接、固定 commit、SHA256、Git blob SHA、逐文件 manifest 和鸣谢。
+- xishang0128/rules 因缺少许可证声明、XIU2 TrackerListCollection 因包含未逐项审查的外部输入，均未采集。
