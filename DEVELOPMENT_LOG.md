@@ -1162,3 +1162,14 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 2. 将书面答复或官方条款 URL、版本、日期、适用数据产品和限制写入 source catalog。
 3. 只有证据充分时才将单个 source 从 review 调整为 approved 或 approved-with-obligations；不能用一份 RIR 格式标准批准五个 RIR。
 4. 在获得明确授权前继续保持 metadata-only，不将 Potaroo/RIR 数据导入公开 Database / Rules 构建链路。
+
+
+### 本轮 Source Catalog CI 验证
+- 更新六个 source catalog 条目后触发 Validate source manifests Run `52955444407`，head commit `23808d0da15babe85b99a20edc2e4c8547aeb0db`，结论 success。
+- Job `163955166256` 所有步骤 completed/success：catalog/schema、dynamic snapshot schema/catalog、unit tests、GeoSite/GeoIP metadata dry-run、Artifact upload。
+- 单元测试 92/92 passed。
+- GeoSite metadata dry-run 5,636 条成功；GeoIP metadata dry-run 33 条成功。
+- Artifact `source-file-manifest-dry-run` ID `18325562628`，320,341 bytes。
+- CI 回读确认六个来源的 `license_status=review`、`collection_mode=metadata-only`，Source Catalog schema 与依赖门禁通过。
+- 当前 main HEAD 后续还有纯文档提交（许可审查文档、join spec、LICENSE_REVIEW_MATRIX、DEVELOPMENT_LOG/PLAN）；这些文档提交不在 workflow push path filter 中，因此没有再触发 CI。source catalog 实际变更本身已由 Run 52955444407 验证。
+- 本次 CI 仍出现 Node.js 20 runtime、Node punycode 与 url.parse deprecation warnings；均非失败，继续列入 action dependency maintenance，不影响 92/92 测试和 metadata dry-run 结果。
