@@ -13,7 +13,7 @@
 | geoip.ipverse.as-ip-blocks | ipverse/as-ip-blocks | 5e04faf85910a460da324ac2fae514f890fc7d22 | 2203da170367cd3ed7aace2b1dab2baea54db006 | 1e81501f1d7b8f43030d4eb17e3685ada0ba0cbe | CC0-1.0 |
 | geoip.ipverse.as-metadata | ipverse/as-metadata | 88e788704a02e73521e64e092fc576ba3fd24787 | 8bdb49255c9e9f46d4589014c0efe99f4c07dd67 | 9c9c866c75f0e51fb440e5d8274b3c000b6f5783 | CC0-1.0 |
 
-四个仓库 README 均明确声明数据以 CC0 1.0 Universal 发布，LICENSE blob SHA 均为 0e259d42c996742e9e3cba14c677129b2c1b6311，内容为 CC0 1.0 Universal Legal Code。证据 URL 固定到 commit SHA，不使用浮动 latest URL。
+country-ip-blocks、as-ip-blocks、as-metadata 三个仓库 README 明确声明数据以 CC0 1.0 Universal 发布；geo-ip-blocks 的 GitHub 仓库元数据标记 CC0-1.0，且固定版本根 LICENSE 为 CC0 1.0 Universal，但 README 未重复许可说明，因此其 license_scope 单独标记为 repository。四个 LICENSE blob SHA 均为 0e259d42c996742e9e3cba14c677129b2c1b6311。证据 URL 固定到 commit SHA，不使用浮动 latest URL。
 
 ## 许可适用范围
 
