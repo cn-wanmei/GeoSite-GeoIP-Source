@@ -116,3 +116,11 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 - [x] 3 种前缀 JSON parser（country、registration-country、asn）与 as-metadata CSV fixture parser 全部通过；单元测试 107/107。
 - [x] GeoSite metadata dry-run 5,636 条；GeoIP metadata dry-run 33 条；artifact `source-file-manifest-dry-run` ID `18328343050`，320,341 bytes，保留 30 天。
 - [ ] 完整 as.csv 与 as.json 仍未归档；本轮成功仅覆盖 30 行 fixture，不得把全量数据采集标记完成。
+
+
+## P0/P2：GeoSite 上游许可证直接采集（2026-12-31）
+- [x] 用户确认：上游仓库开源许可允许分发时，直接按其许可采集，并注明项目名、链接、许可证与鸣谢。
+- [x] v2fly/domain-list-community 固定 commit a54b319844636541ebe75d7b0d35cf390cd631a6 的 MIT 许可范围已在 catalog 放行；新增自动采集脚本与 GitHub Actions 工作流。
+- [ ] 等待工作流运行并核验全量文件数、逐文件 SHA256、LICENSE/NOTICE 和最终提交；完成前不标记数据归档成功。
+- [ ] 按相同规则采集 sing-geosite stable/unstable，附 GPL-3.0-or-later 完整许可文本。
+- [ ] MetaCubeX 配置引用外部规则源，需拆分 provenance 后再采集。

@@ -29,7 +29,7 @@
 - [x] 仓库已创建并核验可写。
 - [x] 初始化项目说明与开发文档。
 - [x] P0：新增 4 个明确声明 CC0 的 ipverse GeoIP/ASN 编译数据源（许可仅覆盖发布产品，不扩展到底层原始输入）。
-- [ ] P0：继续审查其余上游与逐文件权利链。
+- [x] P0：GeoSite 上游许可证直接采集政策已确认；v2fly/domain-list-community MIT 固定版本进入自动采集流程（实际归档以 Actions 验收为准）。
 - [x] P1：source catalog 扩展至 31 条，其中新增 4 个明确 CC0 的 ipverse 编译数据产品；CI Run 52960779349 success，94/94 tests。
 - [x] P1：country-ip-blocks 与 as-ip-blocks 已完成两份固定版本样本、file-level manifests、SHA256 与 parser 校验（Run 52961193051 success，101/101 tests）。
 - [ ] P1：为 geo-ip-blocks、as-metadata 建立小样本 manifest 并评估全量采集。

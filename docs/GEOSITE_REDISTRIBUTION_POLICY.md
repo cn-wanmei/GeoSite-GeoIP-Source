@@ -1,0 +1,33 @@
+# GeoSite 上游许可证与直接采集政策
+
+更新日期：2026-12-31
+
+## 用户确认的执行规则
+
+GeoSite 上游仓库的开源许可证明确允许复制、修改或再分发时，按该上游仓库许可证直接采集，不再额外要求逐条规则单独取得许可。每个来源必须随数据保留项目名称、仓库链接、许可证名称/SPDX、许可证原文、固定版本、原始路径、校验信息和鸣谢。
+
+## 边界
+
+- 许可证范围按上游仓库声明执行，但不扩大到仓库外部第三方输入、另行授权数据、私有数据或上游明确排除的内容。
+- 原始文件保持原样；不同来源同名文件不得覆盖。
+- MIT：随副本保留完整版权声明与许可文本。
+- GPL-3.0 / GPL-3.0-or-later：保留完整许可证、版权声明、对应源文件和修改标记；分发修改版本时遵守相应 copyleft 条款。
+- 每个快照使用不可变 commit，计算 Git blob SHA、SHA256、文件大小，并生成逐文件 manifest。
+
+## 首批来源：v2fly/domain-list-community
+
+- 项目名：Domain List Community
+- 仓库：https://github.com/v2fly/domain-list-community
+- 数据目录：https://github.com/v2fly/domain-list-community/tree/a54b319844636541ebe75d7b0d35cf390cd631a6/data
+- 固定 commit：a54b319844636541ebe75d7b0d35cf390cd631a6
+- 许可证：MIT
+- 许可证文件：https://github.com/v2fly/domain-list-community/blob/a54b319844636541ebe75d7b0d35cf390cd631a6/LICENSE
+- 采集范围：data/**
+- 采集后附带完整 LICENSE、README、UPSTREAM_MANIFEST.json、UPSTREAM_NOTICE.md。
+- 鸣谢：感谢 v2fly 项目维护者及所有贡献者维护 Domain List Community。
+- 声明：本项目仅归档并标注上游来源，不代表 v2fly 对本项目或其规则用途作出背书。
+
+## 后续来源
+
+- SagerNet/sing-geosite：仓库主分支 LICENSE 声明 GPL-3.0-or-later；稳定与不稳定规则分别来自 rule-set、rule-set-unstable。需将固定版本许可证文本、来源分支与二进制文件版本对应关系纳入 manifest 后采集。
+- MetaCubeX/meta-rules-dat：仓库 LICENSE 为 GPL-3.0，但 configs/geosite.yaml 是生成配置，构建依赖包含外部规则源；先拆分外部来源，不把第三方输入误归为 MetaCubeX 自有数据。

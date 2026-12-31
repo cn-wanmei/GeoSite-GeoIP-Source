@@ -469,9 +469,16 @@
       "path": "data/",
       "observed_file_count": 1572,
       "license": "MIT",
-      "license_status": "review",
-      "reason": "Repository license verified; individual contribution provenance and third-party data rights remain to be assessed.",
-      "collection_mode": "metadata-and-controlled-review"
+      "license_status": "approved",
+      "reason": "Per user-confirmed GeoSite policy, the pinned upstream repository MIT license is applied to its data/ tree for redistribution. The complete MIT copyright and permission notice is retained with every snapshot. Approval is limited to this upstream repository snapshot and does not authorize external third-party inputs.",
+      "collection_mode": "immutable-git-snapshot",
+      "license_scope": "repository",
+      "evidence_urls": [
+        "https://github.com/v2fly/domain-list-community/tree/a54b319844636541ebe75d7b0d35cf390cd631a6/data",
+        "https://github.com/v2fly/domain-list-community/blob/a54b319844636541ebe75d7b0d35cf390cd631a6/LICENSE",
+        "https://github.com/v2fly/domain-list-community/blob/a54b319844636541ebe75d7b0d35cf390cd631a6/README.md"
+      ],
+      "required_attribution": "Source: v2fly/domain-list-community (https://github.com/v2fly/domain-list-community), MIT License; pinned commit a54b319844636541ebe75d7b0d35cf390cd631a6. Preserve upstream LICENSE and copyright notice."
     }
   ]
 }

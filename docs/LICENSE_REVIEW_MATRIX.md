@@ -6,7 +6,7 @@
 
 | 来源 | 仓库声明/证据 | 数据来源或特殊条件 | 当前状态 | 自动公开策略 |
 |---|---|---|---|---|
-| v2fly/domain-list-community | MIT LICENSE | 贡献者与域名数据权利链仍需抽样/逐项确认 | review | 暂不自动放行 |
+| v2fly/domain-list-community | 固定 commit a54b319844636541ebe75d7b0d35cf390cd631a6 的仓库 LICENSE 为 MIT；README 明确 data/ 是 GeoSite 域名规则数据 | 按用户确认的上游仓库许可政策，允许随原始 LICENSE 一并采集、保留和再分发；不扩展到仓库外部第三方输入 | approved（repository-level） | 直接采集；每份快照附完整 LICENSE、项目名、仓库链接、固定 commit 与鸣谢 |
 | SagerNet/sing-geosite | GPL-3.0-or-later LICENSE | SRS 生成数据是否全部受该许可覆盖需分析；标签 provenance 待核验 | review | 暂不自动放行 |
 | MetaCubeX/meta-rules-dat | GPL-3.0 LICENSE | 配置引用多个外部数据源；release 是生成产物 | review | 先追踪输入源 |
 | MetaCubeX/geo | GPL-3.0 LICENSE | 当前核验主要是 Go 实现代码，不是独立规则数据集 | review | 仅作实现参考 |
@@ -93,3 +93,9 @@ DB-IP 官方将免费 Lite 数据库授权为 CC BY 4.0；允许在满足许可�
 四个仓库 README 均声明其数据以 CC0 1.0 Universal 发布，LICENSE blob SHA 均为 0e259d42c996742e9e3cba14c677129b2c1b6311。许可范围仅覆盖 ipverse 发布的编译数据产品，不扩展到底层 RIR、BGP、WHOIS、RouteViews、RIPE RIS 或运营商 geofeed 原始数据。详细证据与数据语义见 docs/IPVERSE_CC0_DATASET_AUDIT.md。
 
 不纳入本轮放行：ipverse/bot-ip-blocks 虽声明 CC0，但其数据汇集多个第三方供应商 feed；逐供应商条款尚未审核，暂列候选，不采集。
+
+## GeoSite 上游仓库许可证直接采集政策（2026-12-31）
+
+用户确认：对 GeoSite 上游，若上游仓库开源许可证允许复制和再分发，则按该仓库许可证直接采集；随数据保留项目名称、仓库链接、许可证名称/文本、固定 commit、原始路径、校验信息和鸣谢。此政策不扩大到仓库外部第三方输入、另行授权数据或未被上游许可覆盖的内容。每个来源必须携带原始 LICENSE/NOTICE（如存在），并保留 provenance。
+
+首批放行：v2fly/domain-list-community，MIT，固定 commit a54b319844636541ebe75d7b0d35cf390cd631a6，范围 data/。详见 docs/GEOSITE_REDISTRIBUTION_POLICY.md。

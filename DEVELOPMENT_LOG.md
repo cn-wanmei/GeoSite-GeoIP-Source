@@ -1594,3 +1594,14 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 107/107 tests；8 个 file-level manifests schema 全部通过；country、registration-country、asn JSON 样本与 30-row as-metadata CSV fixture 验证通过。
 - GeoSite dry-run 5,636 条、GeoIP dry-run 33 条；artifact `source-file-manifest-dry-run` ID `18329266069`，320,342 bytes。
 - 上游 as.csv 完整 SHA256 已由固定 commit 全文件内容计算并写入 manifest；content_retention 仍为 metadata-only，完整 CSV 原文未存入仓库。
+
+
+## 2026-12-31：GeoSite 上游许可证直接采集规则与 v2fly 自动化
+
+- 用户明确要求：GeoSite 上游仓库开源许可证允许分发时，直接按上游许可采集，并注明许可证、项目名、链接和鸣谢。
+- v2fly/domain-list-community 固定 commit a54b319844636541ebe75d7b0d35cf390cd631a6 的 MIT 状态调整为 approved（repository-level），范围仅为该仓库 data/ 快照；完整 MIT LICENSE 随附。
+- 新增 docs/GEOSITE_REDISTRIBUTION_POLICY.md、tools/collect_geosite.py、.github/workflows/collect-geosite.yml。
+- 采集器校验固定 commit，原样复制 data/，逐文件计算 SHA256/大小并记录 Git blob SHA，生成 UPSTREAM_MANIFEST.json 与 UPSTREAM_NOTICE.md，同时复制 LICENSE/README。
+- sing-geosite main 分支 LICENSE 已核验为 GPL-3.0-or-later（blob SHA 3e3e29e359d205307555aa41f19fb2a8415de885）；规则分支无 LICENSE 文件，后续需附带主分支许可文本并记录版本证据。
+- MetaCubeX/meta-rules-dat GPL-3.0 LICENSE 已核验，但 configs/geosite.yaml 引用外部规则输入，暂不把配置误当成完整原始 GeoSite 数据。
+- 本次只建立自动采集能力；实际文件数、SHA256、采集提交和 CI 结果以 Actions 运行结果为准，尚未宣称原始数据已归档。

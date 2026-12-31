@@ -1,0 +1,49 @@
+name: Collect licensed GeoSite upstreams
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/collect_geosite.py'
+      - '.github/workflows/collect-geosite.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect-geosite-main
+  cancel-in-progress: false
+
+jobs:
+  collect-v2fly:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Source repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Checkout pinned v2fly upstream
+        run: |
+          git clone --filter=blob:none --no-checkout https://github.com/v2fly/domain-list-community.git /tmp/domain-list-community
+          git -C /tmp/domain-list-community fetch --depth=1 origin a54b319844636541ebe75d7b0d35cf390cd631a6
+          git -C /tmp/domain-list-community checkout --detach a54b319844636541ebe75d7b0d35cf390cd631a6
+      - name: Collect original data and provenance
+        run: python tools/collect_geosite.py --upstream-dir /tmp/domain-list-community --target-dir sources/geosite/v2fly/domain-list-community
+      - name: Record collection result
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          m=json.loads(Path('sources/geosite/v2fly/domain-list-community/UPSTREAM_MANIFEST.json').read_text())
+          s='\n\n## 2026-12-31：v2fly GeoSite MIT 数据直接采集\n- 上游：v2fly/domain-list-community；项目名 Domain List Community。\n- 固定 commit：'+m['commit_sha']+'；许可证 MIT，完整 LICENSE 随数据归档。\n- 采集文件：'+str(m['file_count'])+' 个；总字节数：'+str(sum(x['size_bytes'] for x in m['files']))+'。\n- 每个文件均记录 Git blob SHA、SHA256 和大小；manifest、README、LICENSE、来源链接及鸣谢已入库。\n'
+          for n in ('DEVELOPMENT_LOG.md','DEVELOPMENT_PLAN.md'):
+              p=Path(n); p.write_text(p.read_text() + s)
+          PY
+      - name: Commit collected snapshot
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add sources/geosite/v2fly/domain-list-community DEVELOPMENT_LOG.md DEVELOPMENT_PLAN.md
+          git commit -m 'data(geosite): collect pinned v2fly domain lists'
+          git push origin HEAD:main

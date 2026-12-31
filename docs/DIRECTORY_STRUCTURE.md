@@ -57,3 +57,8 @@ docs/
 - `sources/geoip/ipverse/geo-ip-blocks/country/{countryCode}/{countryCode}.json`：网络注册数据口径的国家 IP 前缀，和 RIR delegation 口径分开。
 - `sources/geoip/ipverse/as-metadata/`：ASN 注册机构元数据；完整 CSV 归档尚待解决连接器大文件写入限制。
 - `tests/fixtures/ipverse-as-metadata-sample.csv`：来自固定上游 commit 的 30 行 CSV 验证 fixture，不是全量源文件。
+
+
+## GeoSite 原始来源归档（新增）
+
+- sources/geosite/v2fly/domain-list-community/：原样保存 v2fly data/、完整 LICENSE、上游 README、UPSTREAM_MANIFEST.json（逐文件 Git blob SHA/SHA256/大小）及 UPSTREAM_NOTICE.md（项目名、来源链接、许可证和鸣谢）。
