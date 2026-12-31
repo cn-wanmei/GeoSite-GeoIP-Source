@@ -22,39 +22,41 @@
 - MetaCubeX release 产物含 `GeoLite2-ASN.mmdb`，需确认构建输入及 GeoLite2 EULA 义务；当前不采集二进制。
 
 ## 2026-12-31：Manifest 契约与来源登记
+- 新增 JSON Schema、16 项 source-level 上游登记、Manifest 规范文档。
+- Database 新增 Source Manifest 输入契约；Rules 新增 Manifest 许可发布门禁。
+- schema 与 catalog 已从 GitHub 回读，均为合法 JSON；catalog 是 source-level 登记，不是 file-level manifest，不包含伪造的文件 SHA256。
+
+## 2026-12-31：Manifest 校验器与 CI 实现
 ### 本次目标
-把上游审查结果固化为 Source → Database → Rules 共用的机器可读契约，防止后续采集遗漏来源和许可义务。
+实现 Source manifest 基础校验、来源目录唯一性/许可门禁检查和 GitHub Actions 自动测试。
 
 ### 实际变更
-新增：
-- `schemas/source-manifest.schema.json`：JSON Schema Draft 2020-12，定义 source_id、数据类型、上游仓库/分支/commit/路径、快照、blob/tree SHA、SHA256、provenance、license_review、collection_policy。
-- `manifests/upstream-sources.json`：登记 16 个候选上游/外部输入，标记当前分支、commit、目录/路径、许可证状态和采集策略。
-- `docs/MANIFEST_SPECIFICATION.md`：解释 file-level manifest、不可变快照、许可门禁、GeoLite2 例外和校验要求。
-- `docs/GEOIP_INPUT_SOURCE_AUDIT.md`、`docs/LICENSE_REVIEW_MATRIX.md`、`docs/UPSTREAM_AUDIT.md`：记录来源和许可审查证据。
+- 新增 `tools/validate_manifest.py`：校验 Draft 2020-12 schema、file-level manifest 许可门禁、重复 provenance，以及 source catalog 唯一 source_id、许可状态、commit SHA 和 restricted 元数据策略。
+- 新增 `tests/test_validate_manifest.py`：覆盖 review/restricted 禁止公开、approved-with-obligations 必须记录义务、catalog 重复 ID、restricted 仅 metadata-only 等场景。
+- 新增 `requirements.txt`：声明 jsonschema 依赖。
+- 新增 `.github/workflows/validate-manifest.yml`：在相关文件 push/PR 和手动触发时运行校验与单元测试。
 
-### 验证结果
-- GitHub API 已回读 Source 根目录树，新增 schema、manifest、规范文档均存在。
-- 已回读 `source-manifest.schema.json` 与 `upstream-sources.json`，两者均可解析为合法 JSON。
-- catalog 当前有 16 个 source-level 登记项；它不是 file-level manifest，也没有伪造任何文件 SHA256。
-- Database 已新增 `docs/SOURCE_MANIFEST_CONTRACT.md`。
-- Rules 已新增 `docs/MANIFEST_PUBLICATION_GATE.md`。
-- 三个仓库本轮文档/契约写入均成功；当前仍未部署 schema validator 或 CI。
+### CI 验证
+- Workflow Run：52930377467
+- 结果：`success`
+- Source catalog：16 entries 校验通过。
+- JSON Schema：Draft 2020-12 schema 自身检查通过。
+- 单元测试：6 项全部通过（6 tests, OK）。
+- GitHub Actions 日志确认依赖安装、catalog/schema 校验和 unittest 均成功。
+- 运行链接：https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52930377467
 
 ### 成功项
-- 固定了三项目之间的数据契约和许可状态枚举。
-- 将 GeoLite2 restricted、DB-IP Lite approved-with-obligations、官方 IP Feed review 等状态写入来源登记。
-- 将 MetaCubeX 与 Loyalsoldier 的外部输入依赖拆分登记。
-- 明确任何 review/restricted 输入均不得进入默认公开 Rules 产物。
+Manifest validator 和首个 CI 门禁已真实运行成功。当前仓库具备基础的来源目录结构检查和许可证发布限制检查。
 
 ### 限制与未完成
-- 本次仅建立 source-level catalog；尚未逐个下载 1,572 个 v2fly 标签和 2,032 个 SRS 计算文件 SHA256。
-- 许可证审查仍未完成全部文件级权利链和官方 Feed 再分发条款。
-- JSON 已通过解析验证，但尚未运行正式 JSON Schema validator。
-- 尚未实现采集器、数据库 parser/normalizer、客户端适配器、Actions 或 Raw 产物。
+- 尚未对真实 file-level manifest 执行批量校验；目前 catalog 是 source-level 登记。
+- 尚未下载完整 GeoSite/SRS 文件集合或计算文件 SHA256。
+- 尚未实现采集器、内容差异检测、自动 manifest 生成器。
+- GeoSite/GeoIP 的完整许可证与来源权利链审查仍未完成。
+- Actions 日志有 GitHub runner 对 actions/checkout@v4、setup-python@v5 的 Node 20 弃用提示；当前运行成功，后续应跟踪官方兼容版本。
 
 ### 下一步
-1. 补齐 MetaCubeX 所有外部输入的版本固定和许可证据。
-2. 完成 GeoSite 文件级差异、属性和内容 provenance 审查。
-3. 完成 GeoIP Feed 条款审查，确认 DB-IP Lite 署名流程。
-4. 实现 manifest schema validator 与 catalog consistency tests。
-5. 只有 P0 门禁满足后，才启动受许可约束的 Source 采集器。
+1. 扩展 source catalog 的结构校验和外部依赖关系检查。
+2. 实现 file-level manifest 生成器及 SHA256 计算。
+3. 对 v2fly、sing SRS 做可重复的固定 commit 批量采集 dry-run。
+4. 在 dry-run 通过且许可状态放行后，再决定是否提交原始文件。
