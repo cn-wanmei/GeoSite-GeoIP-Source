@@ -35,8 +35,20 @@ jobs:
           ACTUAL_SHA1="$(sha1sum "$FILE" | awk '{print $1}')"
           ACTUAL_SHA256="$(sha256sum "$FILE" | awk '{print $1}')"
           SIZE="$(stat -c '%s' "$FILE")"
-          test "$ACTUAL_MD5" = "$EXPECTED_MD5"
-          test "$ACTUAL_SHA1" = "$EXPECTED_SHA1"
+          echo "Downloaded bytes: $SIZE"
+          echo "Actual MD5: $ACTUAL_MD5"
+          echo "Expected MD5: $EXPECTED_MD5"
+          echo "Actual SHA1: $ACTUAL_SHA1"
+          echo "Expected SHA1: $EXPECTED_SHA1"
+          echo "Calculated SHA256: $ACTUAL_SHA256"
+          if [[ "$ACTUAL_MD5" != "$EXPECTED_MD5" ]]; then
+            echo "::error::DB-IP MD5 mismatch: expected=$EXPECTED_MD5 actual=$ACTUAL_MD5"
+            exit 1
+          fi
+          if [[ "$ACTUAL_SHA1" != "$EXPECTED_SHA1" ]]; then
+            echo "::error::DB-IP SHA1 mismatch: expected=$EXPECTED_SHA1 actual=$ACTUAL_SHA1"
+            exit 1
+          fi
           gzip --test "$FILE"
           cat > evidence/dbip-country-lite-2026-12-verification.txt <<EOF
           source=https://download.db-ip.com/free/dbip-country-lite-2026-12.mmdb.gz
