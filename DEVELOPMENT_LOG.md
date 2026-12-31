@@ -730,3 +730,12 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 1. 核验最终 CI 结果；如失败读取日志、修复根因并记录。
 2. 若 CI 通过，更新计划状态；下一步实现真实响应采集前的请求参数规范、响应原始字节留存/摘要流程，但仍不执行 live API 查询。
 3. 许可证审查继续独立推进；未批准前不下载 RIB、不留存原始 BGP 数据、不公开分发。
+
+
+### BGPKIT Broker 离线响应解析器 CI 验证成功
+- 最终相关 Run 52945841761 success，head commit 25e829a00a9e89e1a44f7aaf0367bfe0145ab0b2，Job 163923090463 全部步骤成功。
+- Source catalog 24 entries、4 份 file-level Manifest、动态快照 Schema 校验通过；单元测试 51/51 通过；GeoSite metadata dry-run 5,636 条、GeoIP metadata dry-run 33 条成功；Artifact 上传成功，ID 18321967704，大小 320344 bytes。
+- 同一功能的 parser、fixture、tests、Schema 连续提交触发 Run 52945808635、52945825783、52945830993、52945841761，四次均 success；最终 Schema commit 的完整 CI 51/51 tests。
+- 最终 main HEAD 经 GitHub API 回读为 b028d7fab1fbb477efea829860c80937d5e54b8b（开发日志提交）。
+- 本轮仅验证离线响应 JSON 解析，不访问 BGPKIT API、不下载 RIB；fixture 不可作为真实上游 snapshot。M3 仅完成离线解析准备，真实 metadata discovery 仍未实施。
+- DEVELOPMENT_PLAN 与动态输入快照规范已同步更新。后续应先设计请求参数和原始响应字节证据流程，再独立处理许可证审查；在未授权前保持不发起 live query、不下载、不留存、不分发。
