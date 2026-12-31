@@ -34,8 +34,9 @@
 - [x] P1：country-ip-blocks 与 as-ip-blocks 已完成两份固定版本样本、file-level manifests、SHA256 与 parser 校验（Run 52961193051 success，101/101 tests）。
 - [x] GeoSite：v2fly MIT 固定版本 1,572 个原始数据文件已归档；sing-geosite GPL-3.0-or-later stable/unstable 各 2,032 个 SRS 文件已归档。
 - [x] GeoSite：MetaCubeX 外部输入已拆分；dnsmasq-china-list、GFWList、WindowsSpyBlocker 已按各自许可证归档；无许可证的 xishang 和含未审查外部输入的 TrackerList 保持 review。
-- [ ] P2：GeoSite / GeoIP 首轮采集及完整性校验。
-- [x] P3：固定 commit 的不可变 file-level JSONL manifest 已发布至 `manifests/generated/geosite/`，Database 已消费 v2fly / sing stable / unstable 三份清单并导入 5,636 条标签元数据（metadata-only）。
+- [x] P2：GeoSite 固定版本原始数据与 file-level manifest 已完成；v2fly 1,572、sing stable/unstable 各 2,032、已批准外部源 10。
+- [ ] P2：GeoIP 全量采集及完整性核验仍在推进，当前 ipverse 仅有小样本。
+- [x] P3：固定 commit 的不可变 file-level JSONL manifest 已发布；Database 已消费主干清单并导入 5,636 条标签元数据（metadata-only）。
 
 GeoSite 已完成 v2fly、sing-geosite stable/unstable，以及 MetaCubeX 三个可许可外部输入源的固定版本归档；目前共 5,646 个原始文件、7,243,170 bytes，包含逐文件 SHA256、Git blob SHA、许可证文本和来源鸣谢。GeoIP 仍处于独立采集阶段，现有 ipverse 内容仅为小样本，不代表完整 GeoIP 数据集。
 
