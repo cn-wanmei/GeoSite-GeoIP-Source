@@ -45,12 +45,14 @@
       "ref": "live-feed",
       "commit_sha": null,
       "path": "https://bgp.potaroo.net/cidr/autnums.html",
-      "license": "Not identified; review required",
+      "license": "No explicit dataset license or redistribution terms located; review required",
       "license_status": "review",
-      "reason": "ASN name and country metadata used by operators.yaml pattern matching and country-aware BGP classification; no clear redistribution license identified in this audit.",
+      "reason": "The autnums HTML is publicly accessible, but no license for this specific dataset or permission for bulk copying, historical retention, derivative databases, or public redistribution was located. Copyright notices for other Potaroo documents are not assumed to govern this dataset.",
       "collection_mode": "metadata-only",
       "evidence_urls": [
-        "https://bgp.potaroo.net/cidr/"
+        "https://bgp.potaroo.net/cidr/autnums.html",
+        "https://www.potaroo.net/papers.html",
+        "https://blog.apnic.net/2026/03/24/the-why-and-what-of-the-cidr-report/"
       ]
     },
     {
@@ -93,12 +95,14 @@
       "ref": "live-feed",
       "commit_sha": null,
       "path": "https://ftp.afrinic.net/stats/afrinic/delegated-afrinic-extended-latest",
-      "license": "Official data terms not yet confirmed",
+      "license": "Public daily statistics; explicit third-party redistribution terms not confirmed",
       "license_status": "review",
-      "reason": "Daily RIR allocation/assignment snapshot used for CN registry fallback and ASN allocation provenance; corrected to the HTTPS statistics directory documented by AFRINIC. Redistribution rights remain under review.",
+      "reason": "AFRINIC documents daily extended statistics and public endpoints, but this audit did not locate explicit permission for third-party historical retention, derivative databases, or public redistribution. APNIC mirror availability does not change AFRINIC data provenance.",
       "collection_mode": "metadata-only",
       "evidence_urls": [
-        "https://www.afrinic.net/ip-resources-management"
+        "https://www.afrinic.net/ip-resources-management",
+        "https://www.nro.net/about/rirs/statistics/",
+        "https://ftp.afrinic.net/stats/afrinic/"
       ]
     },
     {
@@ -108,12 +112,14 @@
       "ref": "live-feed",
       "commit_sha": null,
       "path": "https://ftp.apnic.net/stats/apnic/delegated-apnic-extended-latest",
-      "license": "Official data terms not yet confirmed",
+      "license": "Public RIR exchange format; explicit third-party redistribution grant not located",
       "license_status": "review",
-      "reason": "Daily RIR allocation/assignment snapshot used for CN registry fallback; APNIC exchange format is documented, but this does not itself establish redistribution permission.",
+      "reason": "APNIC's exchange format documents daily publication, world-readable access, record semantics and retention behavior; it is a format/operations standard, not an explicit license granting this project historical retention or public redistribution.",
       "collection_mode": "metadata-only",
       "evidence_urls": [
-        "https://www.apnic.net/about-apnic/corporate-documents/documents/resource-guidelines/rir-statistics-exchange-format/"
+        "https://www.apnic.net/about-apnic/corporate-documents/documents/resource-guidelines/rir-statistics-exchange-format/",
+        "https://www.nro.net/about/rirs/statistics/",
+        "https://ftp.apnic.net/stats/apnic/"
       ]
     },
     {
@@ -123,12 +129,14 @@
       "ref": "live-feed",
       "commit_sha": null,
       "path": "https://ftp.arin.net/pub/stats/arin/delegated-arin-extended-latest",
-      "license": "Official data terms not yet confirmed",
+      "license": "Public daily statistics; explicit third-party redistribution terms not confirmed",
       "license_status": "review",
-      "reason": "Daily RIR allocation/assignment snapshot used for CN registry fallback; official statistics endpoint confirmed, redistribution terms remain under review.",
+      "reason": "ARIN documents daily NRO-format extended delegation statistics and HTTPS availability, but this audit did not locate an explicit license for third-party historical retention or public redistribution. ARIN Whois and Routing Registry policies are separate products and are not assumed to govern this file.",
       "collection_mode": "metadata-only",
       "evidence_urls": [
-        "https://www.arin.net/reference/research/statistics/nro_stats/"
+        "https://www.arin.net/reference/research/statistics/nro_stats/",
+        "https://www.nro.net/about/rirs/statistics/",
+        "https://ftp.arin.net/pub/stats/arin/"
       ]
     },
     {
@@ -138,10 +146,15 @@
       "ref": "live-feed",
       "commit_sha": null,
       "path": "https://ftp.lacnic.net/pub/stats/lacnic/delegated-lacnic-extended-latest",
-      "license": "Official data terms not yet confirmed",
+      "license": "Public daily statistics; explicit third-party redistribution terms not confirmed",
       "license_status": "review",
-      "reason": "Daily RIR allocation/assignment snapshot used for CN registry fallback; redistribution terms remain under review.",
-      "collection_mode": "metadata-only"
+      "reason": "LACNIC's public statistics README and exchange-format file document daily reports and resource types, but no explicit permission for third-party historical retention, derivative databases, or public redistribution was located.",
+      "collection_mode": "metadata-only",
+      "evidence_urls": [
+        "https://ftp.lacnic.net/pub/stats/lacnic/README",
+        "https://ftp.lacnic.net/pub/stats/lacnic/RIR-Statistics-Exchange-Format.txt",
+        "https://ftp.lacnic.net/pub/stats/lacnic/"
+      ]
     },
     {
       "source_id": "geoip.china-operator-ip.rir.ripencc",
@@ -150,12 +163,14 @@
       "ref": "live-feed",
       "commit_sha": null,
       "path": "https://ftp.ripe.net/pub/stats/ripencc/delegated-ripencc-extended-latest",
-      "license": "Official data terms not yet confirmed",
+      "license": "Delegated statistics terms not confirmed; RIPE Database terms applicability unresolved",
       "license_status": "review",
-      "reason": "Daily RIR allocation/assignment snapshot used for CN registry fallback and ASN allocation provenance; corrected to the official /pub/stats/ripencc path. Redistribution terms remain under review.",
+      "reason": "RIPE NCC publishes daily delegated-extended statistics through the NRO process. RIPE Database Terms restrict substantial reuse of RIPE Database data, but this audit cannot assume those terms automatically apply to the separate delegated-extended statistics file or assume the file is exempt; obtain product-specific clarification.",
       "collection_mode": "metadata-only",
       "evidence_urls": [
-        "https://www.apnic.net/about-apnic/corporate-documents/documents/resource-guidelines/rir-statistics-exchange-format/"
+        "https://www.nro.net/about/rirs/statistics/",
+        "https://ftp.ripe.net/pub/stats/ripencc/",
+        "https://www.ripe.net/manage-ips-and-asns/db/support/documentation/terms/"
       ]
     },
     {
