@@ -145,7 +145,8 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 - [x] 新增逐文件 Git blob SHA-1、SHA256、size 与上游 Git tree / manifest 文件集合核验器。
 - [x] Run 52964619539 / Job 163985563915 成功，输出 VALIDATED 1572 files，835107 bytes，SHA256 与 Git blob SHA 全量复核通过。
 - [x] 修复 Git tree 合并时误覆盖 sources/geoip 子树的问题；当前递归 tree 已回读确认原 GeoIP 样本和工具链恢复。
-- [ ] 等待 Run 52964771592 对完整 Source catalog、GeoIP 样本、manifest、测试及 GeoSite 许可回归执行最终验收。
+- [x] Run 52964771592 / Job 163986076183 success：108/108 tests；31-entry catalog；GeoSite 5,636 / GeoIP 33 dry-run；artifact 18329462339。
+- [x] Run 52965052437 / Job 163986983557 success：108/108 tests；v2fly MIT / sing GPL catalog 回归通过；artifact 18330021218。
 
 
 ## 2026-12-31：sing-geosite GPL-3.0-or-later 数据直接采集
@@ -161,3 +162,11 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 - [x] sing stable/unstable 全量文件集合、Git blob SHA、SHA256、大小、GPL LICENSE 和鸣谢验证通过；Run 52965091138 / Job 163987112445 success。
 - [ ] MetaCubeX/meta-rules-dat：GPL-3.0 仓库，但 geosite.yaml 依赖外部输入；先拆分依赖来源，再采集其许可允许的原始规则。
 - [ ] 继续发现其他 MIT/Apache/GPL/CC 系列许可允许分发的 GeoSite 上游，逐个固定版本采集并保留 attribution。
+
+
+## GeoSite 当前归档汇总（2026-12-31）
+- v2fly/domain-list-community：1,572 文件，835,107 bytes，MIT。
+- sing-geosite stable：2,032 SRS，1,150,310 bytes，GPL-3.0-or-later。
+- sing-geosite unstable：2,032 SRS，1,150,309 bytes，GPL-3.0-or-later。
+- 合计 5,636 文件，3,135,726 bytes；每份来源独立目录，包含许可证、来源 notice 和 file-level manifest。
+- MetaCubeX 生成配置与外部规则依赖仍需拆分，不计入上述原始数据归档。
