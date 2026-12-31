@@ -62,3 +62,10 @@ docs/
 ## GeoSite 原始来源归档（新增）
 
 - sources/geosite/v2fly/domain-list-community/：原样保存 v2fly data/、完整 LICENSE、上游 README、UPSTREAM_MANIFEST.json（逐文件 Git blob SHA/SHA256/大小）及 UPSTREAM_NOTICE.md（项目名、来源链接、许可证和鸣谢）。
+
+
+## GeoSite 已采集目录
+
+- sources/geosite/v2fly/domain-list-community/data/：v2fly MIT 固定版本 1,572 个原始规则文件；同目录附 LICENSE、README、UPSTREAM_MANIFEST.json、UPSTREAM_NOTICE.md。
+- sources/geosite/sagernet/sing-geosite/rule-set/：sing-geosite stable 2,032 个 SRS；附 GPL-3.0-or-later LICENSE、manifest 与 notice。
+- sources/geosite/sagernet/sing-geosite/rule-set-unstable/：sing-geosite unstable 2,032 个 SRS；与 stable 独立保存，附同样的许可证和 provenance 文件。
