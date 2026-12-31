@@ -1,26 +1,27 @@
 # CI 历史失败审计报告
 
 审计日期：2026-12-31  
-审计范围：GitHub Actions API 返回的本仓库全部 224 次 workflow runs（分页 1–3）；同时复核 Database、Rules 两个关联仓库的全部当前 workflow runs。  
+审计范围：GitHub Actions API 返回的本仓库全部 234 次 workflow runs（分页 1–3）；同时复核 Database、Rules 两个关联仓库的全部当前 workflow runs。  
 审计原则：历史失败记录保持原样；只以修复提交后的新运行判断是否闭环，不重写历史结论。
 
 ## 一、Source 全量统计
 
 | Workflow | 总运行 | 成功 | 失败 | 当前最新运行 |
 |---|---:|---:|---:|---|
-| Validate source manifests | 161 | 120 | 41 | Run 52971259620，success |
+| Validate source manifests | 166 | 123 | 43 | Run 52973093205，success |
 | Live Potaroo and five-RIR ASN validation | 51 | 7 | 44 | Run 52964488352，success |
 | Controlled DB-IP Country Lite verification | 5 | 3 | 2 | Run 52964488289，success |
 | Collect sing-geosite licensed branches | 1 | 1 | 0 | success |
 | Collect licensed GeoSite upstreams | 2 | 2 | 0 | success |
 | Validate licensed external GeoSite snapshots | 4 | 1 | 3 | Run 52971563866，success |
-| **合计** | **224** | **134** | **90** | **各工作流最新运行均成功** |
+| Audit GeoSite label coverage | 5 | 1 | 4 | Run 52973165702，success |
+| **合计** | **234** | **138** | **96** | **各工作流最新运行均成功** |
 
 失败数按 workflow run 的 conclusion 统计，不把同一根因的连续提交/重试折算成一个事件。历史失败保留是正常的 GitHub 审计记录，不代表当前 main 仍然失败。
 
 ## 二、失败类别与修复闭环
 
-### A. Source manifest 校验：41 次历史失败
+### A. Source manifest 校验：43 次历史失败
 
 主要根因类别：
 1. Source manifest / file-level manifest 与 JSON Schema 不一致，包括不支持的 dataset_kind、枚举值、完整 commit SHA 长度及字段约束。
@@ -89,7 +90,7 @@
 
 ## 四、当前状态与剩余风险
 
-1. 截至本次审计，Source 六个 workflow 的最新运行均为 success；Database 与 Rules 的最新运行也为 success。
+1. 截至本次审计，Source 七个 workflow 的最新运行均为 success；Database 与 Rules 的最新运行也为 success。
 2. 外部快照专用 CI Run 52971563866 验证的 Source 代码提交为 68e6f0cbb3d6e1cb505ced1cd011ffb8cab516a2；随后仅追加审计报告、开发日志与开发计划文档。Source 最新 manifest CI 的 head SHA 为 00dcda358a46f3ae55d17cda85dfa5f9e478e67e。最终 main HEAD 以本轮最后的 GitHub ref 复核结果为准，不将 workflow head SHA 与当前 main HEAD 混淆。
 3. 仍有非阻断依赖弃用警告：actions/checkout@v4、actions/setup-python@v5、actions/upload-artifact@v4 的 Node.js 20 runtime 警告，以及 Node punycode、url.parse deprecation。它们不是本轮 87 次失败的根因，但应在后续单独升级并验证。
 4. 外部 RIR/Potaroo 数据许可仍未批准；live validation 不等于允许归档、长期留存、衍生数据库或公开分发。
@@ -98,11 +99,12 @@
 
 ## 五、后续动作
 
-- [x] 读取 Source 全部 218 次 Actions runs 并按 workflow 统计。
+- [x] 读取 Source 全部 234 次 Actions runs 并按 workflow 统计。
 - [x] 读取关联 Database、Rules 的全部 Actions runs。
 - [x] 读取代表性失败 job logs，核对根因、修复提交和后续成功 run。
 - [x] 重新核验三个仓库 main HEAD 与各工作流最新结果。
 - [ ] 单独规划并升级 Node.js 24 兼容的 GitHub Actions 依赖，消除弃用警告。
+- [x] 完成 GeoSite 全标签名称覆盖审计，新增每周工作流、4 项离线测试和可下载 JSON/Markdown 报告；Run 52973165702 success。
 - [ ] 继续 Source 上游许可审查与新增来源的可复现采集自动化；未批准来源继续保持 review / metadata-only。
 - [ ] Database 真实 Source manifest ingestion 尚未实现；Rules 客户端适配器、Egern 语法测试和 Raw 分发尚未实现。
 
@@ -118,3 +120,21 @@
 - Run 52971563866 / Job 164008555417：completed / success；3/3 contract tests；4 个来源全部通过；10 个文件、四份 LICENSE、file-level manifests 和 attribution notice 均通过逐字节/摘要校验。四个上游 master 分支 HEAD 均仍等于当前固定 commit，没有发现待人工审查的新版本。
 
 当前工作流只负责固定快照的可复现性验证与上游变更提示，不代表自动更新已启用。新 commit 必须先重新审查许可和数据路径，再人工更新 catalog、source snapshot 和 file-level manifests。
+
+
+### E. GeoSite 标签覆盖审计：4 次失败、1 次成功
+
+新增工具 `tools/audit_geosite_coverage.py`、测试 `tests/test_geosite_coverage_audit.py` 和每周工作流 `.github/workflows/audit-geosite-coverage.yml`。工作流读取固定 commit 的 Git Trees 和 MetaCubeX 两份 YAML 配置，只做标签名、路径和 Git blob identity 比较；不下载或合并所有域名规则。
+
+审计结果：v2fly 1,572 个基础标签；sing-geosite stable / unstable 各 2,032 个 SRS 文件、1,569 个基础标签和 463 个属性变体。v2fly 与 sing stable 同名 1,569 个，v2fly 独有 kingdee、nfnews、xinhua 三个，sing 独有零个。sing 属性分布为 @cn 157、@ads 135、@telemetry 109、@!cn 62。stable / unstable 具有 2,032 个共同路径，但 2,032 个 Git blob 全部不同。
+
+MetaCubeX geosite.yaml 有 12 个键、geosite-lite.yaml 有 24 个键，去重后 34 个；与 v2fly 标签同名 21 个，未同名 13 个。配置键是生成规则名称，不等于上游标签语义。xishang0128/rules、XIU2/TrackersListCollection 及 MetaCubeX 编译产物继续 review，不得因 MetaCubeX 仓库 GPL-3.0 而扩大数据授权范围。
+
+真实 CI 失败及修复：
+- Run 52972871574（audit）与 52972865119（manifest）：初版 YAML 键名正则只按缩进匹配，错误捕获其他根级区块下的键；测试发现解析器没有限定 `rules:` 区块。
+- Run 52972952538（audit）与 52972952449（manifest）：只调整缩进正则仍未解决区块上下文问题；改为显式跟踪顶层 `rules:` 区块，只提取其下两空格缩进的规则键。
+- Run 52973064731 与 52973093255（audit）：离线测试通过，但外部 GitHub API 请求返回 401。根因是工作流把错误转义的 GITHUB_TOKEN 表达式传入公开上游请求；删除该环境变量，改为匿名只读访问公开 GitHub API，避免无效凭证覆盖匿名访问。
+- Run 52973165702 / Job 164013861323：completed / success；4/4 离线测试通过；固定上游读取成功；报告生成并上传 artifact 18332782259（16,313 bytes，保留 90 天）。
+- 随后 Run 52973093205 的完整 manifest workflow success，120/120 测试通过，确认新增测试没有破坏 Source 原有测试。
+
+报告文件：`reports/GEOSITE_LABEL_COVERAGE.md` 和 `reports/geosite-label-coverage-summary.json`；完整标签列表及细节 JSON 在 Actions artifact。报告明确标注名称比较不等于语义等价，也不改变任何来源的许可证状态。
