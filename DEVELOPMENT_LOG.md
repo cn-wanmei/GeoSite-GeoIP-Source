@@ -822,3 +822,56 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - DEVELOPMENT_PLAN 对应项目已标记完成；完成范围仅为离线 ASN allocation 解析和归属匹配函数，不代表五大 RIR 真实文件已经采集或国家归属数据库已经生成。
 - 许可边界不变：五大 RIR 仍为 review / metadata-only；没有下载真实 delegated 文件，没有生成生产 join report，没有公开分发。
 - 下一步：建立五大 RIR 独立 file-level manifest/metadata snapshot 流程；获取真实文件必须先完成许可审查，并逐源确认数据保留和再分发条件。然后将 Potaroo ASN 描述与 RIR allocation 关联输出 matched/conflict/not-found 报告，始终保留双来源 provenance。
+
+
+## 2026-12-31：授权执行 Potaroo ASN 与五大 RIR ASN 真实数据关联验证
+
+### 授权与数据安全边界
+- 用户已明确授权：允许临时下载、解析、关联和测试；原始数据及关联明细未经许可证审核不得公开分发。
+- 本次执行仅在 GitHub Actions runner 的 `TemporaryDirectory` 中保存下载文件；退出时自动清理。
+- 工作流不上传原始数据、不上传逐 ASN 关联明细、不创建包含原始数据的 artifact。成功时仅在 Actions 日志输出来源 URL、实际下载 URL、SHA256、文件大小、header 元数据、记录数量和聚合匹配统计。
+- Potaroo 与五大 RIR 的许可证仍为 review / metadata-only；用户授权不等于上游再分发许可，不改变 catalog 门禁。
+
+### 新增实现
+- 新增 `tools/validate_potaroo_rir_live.py`：临时下载 Potaroo 与五大 RIR delegated-extended；计算 SHA256 和大小；调用本地 Potaroo/RIR 解析器；使用二分区间索引做 ASN 匹配；只输出 matched / conflict / not-found 聚合数量、跨 RIR 多命中数和国家冲突数。
+- 新增 `.github/workflows/validate-potaroo-rir-live.yml`：支持 workflow_dispatch，并在相关 parser/test 文件 push 时触发；Python 3.12；先运行离线回归测试，再运行真实数据验证；不上传任何 artifact。
+- 增加官方端点优先、镜像回退机制；记录 canonical_url、实际 URL、fallback_used、attempted_urls 和 fallback_failures。AFRINIC、ARIN、LACNIC 在官方端点不可用时可回退 APNIC 对应 registry 的镜像目录。
+- Potaroo 解析器升级为 1.2.0，按 HTML table row 边界解析，每行只把首个 ASN token 作为记录键；避免将 anchor label 重复项或组织描述中的 AS<number> 字符串误当新记录。
+- RIR delegated parser 现在跳过 `registry|*|type|*|count|summary` 汇总行，并核对 ASN summary count 与 version header records；允许 ASN 0 作为 reserved range 起点；允许 header 日期 `00000000` 作为 unknown sentinel。
+- RIR country attribution 状态区分：`allocated`、`assigned`、`assigned-anycast`（大小写不敏感）参与匹配；`reserved`、`available`、`policy-reserved` 不作为已分配国家归属。原始 status 字段保持不变。
+- 同一 RIR 内 ASN range 重叠直接失败；跨 RIR 多 registry 命中保留统计，国家代码不一致才记为 country conflict。
+- 更新 Source catalog：修正 AFRINIC HTTPS stats 路径；修正 RIPE NCC 的 `/pub/stats/ripencc/` 路径。
+
+### 真实数据已取得的结果
+- Potaroo 页面真实 HTTP 响应大小为 **13,220,814 bytes**；解析器 1.2.0 成功解析 **123,827 个唯一 ASN**。
+- AFRINIC 官方 HTTPS 主机在 runner 上出现 TLS handshake EOF/timeout；APNIC 镜像 `https://ftp.apnic.net/stats/afrinic/delegated-afrinic-extended-latest` 下载成功，大小 **1,016,808 bytes**。镜像 URL 被明确记录为实际下载来源，不伪装成 AFRINIC 官方直连。
+- 目前尚未完成五大 RIR 全部文件的解析与关联，尚未产生最终 aggregate join report；Potaroo 成功不等于五大 RIR 验证成功。
+
+### 真实运行失败、根因与修复记录
+1. Live validator 初版 import block 因转义换行写入错误而失败；修复为真实多行 import，并兼容 CLI 与 package import。
+2. 离线测试中 synthetic ASN 0 fixture 的 country code 使用了无效值；修正为两位大写代码。该问题仅是测试 fixture，不是上游数据问题。
+3. RIR ASN parser 作为 package import 时无法导入 `parse_rir_metadata`；增加相对导入与 CLI fallback。
+4. Run **52950775753**：真实 Potaroo 页面遇到 AS23 link label 与可见 ASN 前缀重复，产生空描述；增加重复前缀识别并回归测试。
+5. Run **52950870494**：真实 Potaroo 页面中的组织标识 `AINET-AS60` 被正则误判为第二条 AS60；正则排除连字符内部 ASN token。
+6. Run **52951016263**：真实 Potaroo 行 AS6981 的组织描述还包含 AS11456，跨整页匹配导致 AS6981 空描述；修复为按 HTML 行边界解析，描述内 ASN 字符串不再拆成记录。
+7. Run **52951282122**：AFRINIC 原始 `/pub/stats/` HTTPS 路径发生 SSL unexpected EOF；依据 AFRINIC 官方页面和 APNIC 镜像目录证据修正官方 stats URL，并增加 APNIC mirror fallback。
+8. Run **52951650877**：Potaroo 与 AFRINIC 镜像均下载成功，但 header 的 startdate 为 `00000000`，旧 parser 将其当作无效日历日期；修复为 unknown-date sentinel。
+9. Run **52951983829**：startdate 哨兵已通过，但 AFRINIC header 的 UTCoffset 仍未匹配当前格式约束；加入精确值诊断（异常信息会输出 repr），等待下一次真实运行确认其实际值并按规范修复。
+10. 多次 live run 的离线回归测试均通过；失败均发生在真实上游格式或网络阶段。不能把这些失败写成真实关联完成。
+
+### CI 与提交证据
+- Potaroo row-aware parser：`674b7c844d2c776fa46ede23c8fe81d3c33e3197`、最终完整重写 `1cf21765e32ac10d1973dd3e6114d0f59fc1f2fa`；Potaroo 新增测试：`33279bdfcd04a1ec8a2e66d00c951c4d19b19565`、`6f56f31a4e2c959b0aa6c65189700a39d372eb4d`、`bbbd26d86ba85d056fb3b7efd1e640f25626dd7d`。
+- RIR summary/records parser：`a68c8f503fbee328224af0efa175bf9ed721ad18`；RIR ASN package import 修复：`5b3485439739c116d690bf39c7c5494d95d50f83`；assigned-anycast parser：`810bd3f6cfd21520cb923f74c210043d6797f2a3`。
+- RIR header sentinel/UTCoffset 相关：`03ca6fdd854dab0439722a077565760eac01e635`、`2373295a6d2042cca96c1aa282843ace897db0cb`、诊断提交 `c6f492e2cda9ddbca39900d6a9e9c6f7f98f24d7`。
+- Live validator 的 mirror fallback / provenance / registry 状态修复：`e3af0faa7da218714b3f374065215938a9e21b6d`、`d11efeb525aee9824eb4729b6caaf51bf21d873b`、`a49b2876fbe8bdc0ea4df8db1d87b451a1ade5d3`、`f5be8a05077702e6484184d08c54ae42c05f9904`、`28da48f0cdb6484bc8b151dc8b5eab5a7c056e8b`。
+- Run **52951983839** 的普通 Source manifest/Schema/单元测试 CI success；这不代表 live validation 成功。
+- 最新 live diagnostic Run **52952174430** 在本节写入时仍为 in_progress/等待最终结果；必须继续读取 Job logs，不能提前判定成功。
+- AFRINIC 实际 mirror 文件虽成功下载，但在 header UTCoffset 校验失败后 TemporaryDirectory 清理；未保留文件、未生成 join 明细、未上传 artifact。
+
+### 当前状态与下一步
+- Potaroo 真实响应获取和解析：成功（123,827 unique ASN）。
+- AFRINIC：镜像下载成功；header 日期哨兵已修复；UTCoffset 实际值待诊断。
+- APNIC、ARIN、LACNIC、RIPE NCC：当前尚未确认完成真实解析。
+- Potaroo + 五大 RIR 完整真实 ASN 关联：**未完成**。
+- 下一步读取 Run 52952174430 的完整日志，根据 UTCoffset 的真实值修复 parser；随后继续处理可能出现的 registry-specific status、summary count、header record count 差异；直至五大 RIR 全部通过，生成只含 aggregate evidence 的最终报告。
+- 最终通过后再更新 DEVELOPMENT_PLAN；许可证仍保持 review / metadata-only，不生成公开原始数据或逐 ASN 关联明细。
