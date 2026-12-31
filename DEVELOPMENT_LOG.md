@@ -1527,3 +1527,12 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 另外三个来源 README 明确声明数据以 CC0 1.0 Universal 发布。
 - ipverse/bot-ip-blocks 虽有 CC0 仓库许可，但其输入来自多个第三方供应商 feed；本轮不纳入 catalog 放行，不采集，待逐供应商核查。
 - 本轮仅采集两个小样本，不是全量 country / ASN 数据库，也没有生成最终 GeoIP 数据库。
+
+
+### 8. geo-ip-blocks 许可范围回归失败与修复记录
+- Catalog scope correction commit 2ecb3fa1238f3d3ee6827852d9ee7b1a0daa72c8 将 geo-ip-blocks 的 license_scope 从 dataset 收紧为 repository，因为其 README 未重复 CC0 声明，证据为 GitHub repository license metadata + pinned root LICENSE。
+- 该 catalog commit 触发 Run 52961342702 / Job 163974668157，失败发生在单元测试 test_ipverse_cc0_datasets_are_pinned_and_scope_limited。
+- 日志错误：AssertionError: 'repository' != 'dataset'。根因是该次运行基于 catalog scope 修正提交，但 regression test 文件仍是旧版本，仍将四个 source 的 scope 全部期望为 dataset；不是 catalog schema、许可声明、数据文件或 parser 错误。
+- 修复：更新 tests/test_validate_manifest.py，按 source_id 对 geo-ip-blocks 单独期望 repository，其余三个期望 dataset；修复提交 1026772cf15e7631a5208d1104d9f0e43f143f95。
+- 修复后 Run 52961361675 / Job 163974733821 completed / success；source catalog 31 entries，101/101 tests；两个 ipverse sample parser 均 OK；两个 file-level manifests 均通过 schema 校验；GeoSite 5,636 / GeoIP 33 metadata dry-run 成功。
+- 首次失败 run 保留，未删除或覆盖。最终以 Run 52961361675 为许可 scope 回归修复后的验收依据。
