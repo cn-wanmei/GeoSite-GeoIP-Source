@@ -54,3 +54,17 @@ DB-IP 官方将免费 Lite 数据库授权为 CC BY 4.0；允许在满足许可�
 2026-12-31 从 DB-IP 官方 Country Lite 下载页核验到 2026-12 发行：MMDB 格式，711,243 条记录，官方列出 MD5 `7e1ded689363cdb717d68a6fa678accb` 与 SHA1 `4b021e5c70e810a04ef3eee0eafe85b4b232dd9c`。官方页面明确 CC BY 4.0，要求署名 DB-IP.com；Web 应用在展示或使用结果的页面提供 DB-IP 回链。该具体月度文件的 file-level Manifest 已建立，项目 SHA-256 尚待实际下载后计算。状态维持 `approved-with-obligations`；允许受控下载/保留，但在所有分发形式落实署名前，公开分发关闭。
 
 官方证据：https://db-ip.com/db/download/ip-to-country-lite
+
+
+## Potaroo ASN 与五大 RIR delegated statistics 专项复核（2026-12-31）
+
+| 来源 | 本轮官方证据 | 未解决问题 | 当前状态 | 自动公开策略 |
+|---|---|---|---|---|
+| Potaroo autnums | https://bgp.potaroo.net/cidr/autnums.html；https://www.potaroo.net/papers.html；APNIC 对 CIDR Report 的介绍 | 未找到 autnums 数据文件自身明确许可证；其他文章的版权声明不能自动套用到该数据表 | review | 暂不自动公开 |
+| AFRINIC delegated-extended | https://www.afrinic.net/ip-resources-management；NRO statistics | 确认每日公开发布，未确认第三方历史保留/衍生/再分发授权 | review | 暂不自动公开 |
+| APNIC delegated-extended | https://www.apnic.net/about-apnic/corporate-documents/documents/resource-guidelines/rir-statistics-exchange-format/ | 标准规定公开可访问与格式，但未发现第三方再分发许可；旧文件无上游保留义务 | review | 暂不自动公开 |
+| ARIN delegated-extended | https://www.arin.net/reference/research/statistics/nro_stats/ | 确认公开每日统计文件，未确认该数据产品的第三方再分发许可 | review | 暂不自动公开 |
+| LACNIC delegated-extended | https://ftp.lacnic.net/pub/stats/lacnic/README；https://ftp.lacnic.net/pub/stats/lacnic/RIR-Statistics-Exchange-Format.txt | README/格式和签名文件未明确授权第三方长期保存和再分发 | review | 暂不自动公开 |
+| RIPE NCC delegated-extended | https://www.nro.net/about/rirs/statistics/；https://ftp.ripe.net/pub/stats/ripencc/；RIPE Database Terms | RIPE Database Terms 的适用对象与 delegated-extended 文件是否相同尚未确认 | review | 暂不自动公开 |
+
+补充：RIR `cc` 表示资源持有组织的法定所在地，不是 IP 当前实际使用地；APNIC 标准明确不建议将其直接作为 IP 地理定位依据。详细审查见 `docs/POTAROO_RIR_DATA_LICENSE_AUDIT.md`。
