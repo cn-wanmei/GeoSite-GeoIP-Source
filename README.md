@@ -31,8 +31,9 @@
 - [x] P0：新增 4 个明确声明 CC0 的 ipverse GeoIP/ASN 编译数据源（许可仅覆盖发布产品，不扩展到底层原始输入）。
 - [ ] P0：继续审查其余上游与逐文件权利链。
 - [x] P1：source catalog 扩展至 31 条，其中新增 4 个明确 CC0 的 ipverse 编译数据产品；CI Run 52960779349 success，94/94 tests。
-- [ ] P1：为四个新增来源建立 file-level manifests 并完成小样本采集。
+- [x] P1：country-ip-blocks 与 as-ip-blocks 已完成两份固定版本样本、file-level manifests、SHA256 与 parser 校验（Run 52961193051 success，101/101 tests）。
+- [ ] P1：为 geo-ip-blocks、as-metadata 建立小样本 manifest 并评估全量采集。
 - [ ] P2：GeoSite / GeoIP 首轮采集及完整性校验。
 - [ ] P3：稳定的 manifest 与下游交接。
 
-当前尚未开始自动采集，文档中的目录为目标设计，不代表数据已采集完成。
+自动化全量采集尚未开始；当前仅纳入两份人工固定版本小样本，不能视为完整 GeoIP 数据集。
