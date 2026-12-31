@@ -64,3 +64,4 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 - [ ] 许可证证据批准前，禁止将这些来源的原始数据和逐 ASN 关联明细进入公开 Database / Rules。
 
 - [x] 六个 source catalog 许可说明更新通过 CI：Run `52955444407` success，92/92 tests、GeoSite 5,636 / GeoIP 33 metadata dry-run 成功；六项仍为 review / metadata-only。
+- [x] 建立逐源许可询证模板 `docs/POTAROO_RIR_PERMISSION_REQUEST_TEMPLATE.md`；模板尚未发送，尚未取得外部许可答复。
