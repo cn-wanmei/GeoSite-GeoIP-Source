@@ -87,13 +87,13 @@ class RIRASNAllocationTests(unittest.TestCase):
         parsed = parse_rir_asn_allocations(lines, "afrinic")
         self.assertIsNone(parsed["allocations"][0]["country_code"])
 
-    def test_requires_country_code_for_assigned_asn_record(self):
+    def test_allows_assigned_asn_without_country_code_as_unknown(self):
         lines = [
-            "2|afrinic|1|1|00000000|20261231|00000",
-            "afrinic||asn|64500|1|20200101|assigned",
+            "2|apnic|1|1|00000000|20261231|+1000",
+            "apnic||asn|64500|1|20200101|assigned",
         ]
-        with self.assertRaisesRegex(ValueError, "requires a country code"):
-            parse_rir_asn_allocations(lines, "afrinic")
+        parsed = parse_rir_asn_allocations(lines, "apnic")
+        self.assertIsNone(parsed["allocations"][0]["country_code"])
 
 
     def test_allows_blank_date_for_available_asn_record(self):
