@@ -21,6 +21,7 @@ ALLOWED_LICENSE_STATES = {
     "blocked",
 }
 PUBLIC_BLOCKING_STATES = {"restricted", "review", "blocked"}
+LICENSE_SEVERITY = {"approved": 0, "approved-with-obligations": 1, "review": 2, "restricted": 3, "blocked": 4}
 SHA40 = re.compile(r"^[0-9a-f]{40}$")
 
 
@@ -150,6 +151,22 @@ def validate_catalog(catalog: dict[str, Any]) -> list[str]:
 
     for source_id in graph:
         visit(source_id)
+
+    # A derived source cannot claim a more permissive license state than any
+    # input in its declared dependency closure.
+    for source_id, dependencies in graph.items():
+        parent = source_by_id.get(source_id, {})
+        parent_state = parent.get("license_status")
+        if parent_state not in LICENSE_SEVERITY:
+            continue
+        for dependency in dependencies:
+            child = source_by_id.get(dependency, {})
+            child_state = child.get("license_status")
+            if child_state in LICENSE_SEVERITY and LICENSE_SEVERITY[parent_state] < LICENSE_SEVERITY[child_state]:
+                errors.append(
+                    f"source {source_id!r} is less restrictive than dependency "
+                    f"{dependency!r} ({parent_state} < {child_state})"
+                )
 
     return errors
 
