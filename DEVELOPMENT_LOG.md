@@ -1830,3 +1830,11 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - Database 已据此建立 metadata-only GeoSite label index Schema 1.0.0、validator、三类 fixture 和独立 CI；专项 Run 52974349884 success，18/18 tests；完整 manifest workflow Run 52974349791 success，18/18 tests。
 - Database 仅建立 3 条代表性测试记录，尚未批量导入 Source 的 1,572 个基础标签或 4,064 个 sing SRS 文件；没有域名规则解析或公开发布。
 - Source 侧后续配合提供稳定 file-level manifest 引用和来源级许可状态，不能将 Git blob SHA 当作内容 SHA256，也不能把 MetaCubeX generator-config-key 当作原始域名规则。
+
+
+
+## 2026-12-31：Database Source file-level GeoSite importer 已建立（合成验证）
+- Database 新增 `tools/import_source_geosite_labels.py`，支持 v2fly 一级 `data/<label>` 与 sing-geosite `geosite-<label>[@attribute].srs` 文件名到 metadata-only label index 的映射。
+- Database Run 52975217829 success，26/26 tests；CLI 从合成 JSONL 导入 2 条受支持标签记录，明确跳过 1 条 xishang review-only 输入。
+- importer 不解析规则内容，不伪造内容 SHA256；未支持的来源输出 SKIP，approved-with-obligations 缺少稳定 obligation IDs 时失败关闭。
+- Source 的真实全量 file-level JSONL artifact 尚未建立自动交接，Database 尚未导入实际 1,572 个 v2fly 标签或 4,064 个 sing-geosite 文件。后续需建立可验证的 artifact/Raw manifest 交接。
