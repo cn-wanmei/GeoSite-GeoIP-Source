@@ -197,3 +197,9 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 - [x] dry-run 工具纳入 3 个新来源的精确路径；Run 52967997062 / Job 163996745834 success，112/112 tests，GeoSite 5,643 / GeoIP 33 metadata entries，artifact 18331237018。
 - [x] xishang0128/rules 与 XIU2 TrackerListCollection 明确保持 review，不下载、不公开分发。
 - [ ] 下一步：归档 MetaCubeX 自身 GPL-3.0 配置文件作为独立 generator-config 来源，并继续审查其他上游。
+
+
+## MetaCubeX 自有 GPL 配置归档
+- [x] 独立登记 `geosite.metacubex.meta-rules-dat-config-files`，与外部输入依赖审核记录分离。
+- [x] 归档 geosite.yaml、geosite-lite.yaml、cn-remove.txt 三个配置/补丁文件及完整 GPL-3.0 LICENSE、provenance、鸣谢。
+- [x] 修正完整 commit SHA（40 字符）及 catalog evidence URLs；等待 CI 最终验收。
