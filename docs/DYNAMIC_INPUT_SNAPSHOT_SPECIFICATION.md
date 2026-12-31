@@ -1,6 +1,6 @@
 # 动态上游输入快照规范
 
-**状态：** M2 快照 Schema/Validator 已通过 CI；M4 RIR version/header 本地解析器及边界校验已通过 CI（41 项测试）。当前不执行上游网络采集，动态来源仍按许可证状态实施 metadata-only 门禁。  
+**状态：** M2 快照 Schema/Validator、M4 RIR version/header 本地解析器及边界校验、M3 BGPKIT Broker 响应离线解析器均已通过 CI（Source 当前 51 项测试）。尚未执行任何真实 Broker/RIR 网络查询，动态来源仍按许可证状态实施 metadata-only 门禁。  
 **适用范围：** GeoIP 动态 BGP RIB、RIR delegated statistics、ASN 名称/国家元数据及其派生结果  
 **目的：** 解决只固定生成器 commit、却没有固定动态输入版本，导致无法复现历史 IP 列表的问题。
 
@@ -110,7 +110,7 @@ Potaroo 的再分发许可尚未确认前，保持 metadata-only，不将其内�
 
 1. **M1：** 建立 source-level dependency graph（已完成初版）。
 2. **M2：** 通用 snapshot JSON Schema、source catalog 关联校验、许可证 metadata-only 门禁和确定性 snapshot_id validator 已实现并通过 CI（Run 52943968414）。
-3. **M3：** 已实现保存响应 JSON 的离线解析器与 fixture；尚未执行真实 Broker metadata discovery。下一步在许可证及访问边界确认后，才可查询元数据；不下载 RIB。
+3. **M3：** 已实现保存响应 JSON 的离线解析器、per-collector RIB metadata、fixture 与 Schema，并通过 Run 52945841761；尚未执行真实 Broker metadata discovery。下一步先定义请求参数与原始响应留存规范；真实 metadata query 需在许可证及访问边界确认后另行启用，不下载 RIB。
 4. **M4：** 五个 RIR 通用 version/header 本地解析器已实现并通过 CI（Run 52945555928，41 项测试）；支持 registry 匹配、serial/records 非负整数、真实日期与日期顺序、UTCoffset -12:00 至 +14:00 范围验证，并在 version line 后立即停止读取；尚未对五个实时上游执行网络采集。许可证通过后才考虑下载并校验内容。
 5. **M5：** 实现 Potaroo ASN metadata parser；许可证通过后再下载。
 6. **M6：** 将输入快照与生成输出 SHA-256、generator commit、CI run 绑定。
