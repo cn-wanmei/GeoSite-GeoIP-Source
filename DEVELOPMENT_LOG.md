@@ -1750,3 +1750,24 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 非阻断警告：GitHub Actions 当前仍提示 checkout@v4 / setup-python@v5 / upload-artifact@v4 的 Node.js 20 runtime 弃用，以及 punycode、url.parse deprecation；列为后续依赖升级，不与功能失败混淆。
 - 许可边界继续有效：Potaroo/RIR 真实解析成功不等于获得再分发授权；六项来源仍 review / metadata-only。DB-IP 数据完整性校验成功不代表所有客户端 attribution 已履行，公开分发继续关闭。Rules 通过仅覆盖合成 sidecar，不代表客户端适配器、Egern 或 Raw 发布完成。
 - 本轮 CI 审计结论：**当前三仓库可见 workflow 最新运行全部成功；历史失败已分类并由后续成功运行闭环。** 进入下一阶段时继续优先完成新增 GeoSite 来源自动化和上游许可审查，不得跳过许可门禁。
+
+
+## 2026-12-31：新增已许可 GeoSite 外部快照自动核验与上游变更检测
+
+### 实现内容
+- 新增 tools/validate_external_geosite_snapshots.py：按 catalog 中已批准来源的固定 commit 获取上游仓库；核对本地原始文件与上游内容逐字节一致，并重算 Git blob SHA-1、SHA256、size；核对完整 LICENSE 原文、license blob SHA、license SHA256、大小、来源级 UPSTREAM_MANIFEST、file-level manifests 和 attribution notice。
+- 覆盖 dnsmasq-china-list（WTFPL v2，3 文件）、GFWList（LGPL-2.1，1 文件）、WindowsSpyBlocker（MIT，3 文件）、MetaCubeX 自有配置/补丁（GPL-3.0，3 文件），合计 4 个来源、10 个文件。
+- 新增 tests/test_external_geosite_snapshots.py，覆盖四个来源布局、Git blob NUL 分隔符、临时 Git 仓库固定快照校验和归档被篡改时失败关闭，共 3 项测试。
+- 新增 .github/workflows/validate-external-geosite.yml：相关文件 push、每周定时和 workflow_dispatch 触发；仅 contents: read，不修改或覆盖 Source 归档。
+- 工作流同时比较上游 branch HEAD 与 catalog 固定 commit。发现新 commit 只输出 UPDATE REVIEW REQUIRED，不自动升级；任何上游版本变化必须重新做许可证和数据范围审查。
+
+### 真实 CI 失败与修复
+- Run 52971265579、52971294269、52971401927 连续三次失败，均定位到 WindowsSpyBlocker LICENSE 的 source-level SHA256 与仓库真实字节不一致。上游 LICENSE 与归档文件逐字节相同，Git blob SHA 与 size 正常，说明问题仅在 license_sha256 元数据。
+- 首次按文本渲染内容计算得到的 SHA256 不可靠；第二次手工整理换行后仍与仓库字节不一致。最终改用 GitHub Contents API base64 内容，按原始字节解码后计算 SHA256，正确值为 2f39b073aeaa8761f239f5b598d8b08acb3188153b2a8c7aa8b10f03a4d74bc3，并更新 WindowsSpyBlocker UPSTREAM_MANIFEST。
+- 同时发现 MetaCubeX source-level UPSTREAM_MANIFEST 的 files 数组使用 blob/sha/size 历史别名；已统一为 git_blob_sha/sha256/size_bytes，和其他三个来源保持一致。
+- 最终 Run 52971563866 / Job 164008555417 completed / success：3/3 tests；四个来源全部 VALIDATED；合计 10 个文件；dnsmasq、GFWList、WindowsSpyBlocker、MetaCubeX 的 master HEAD 均与各自固定 commit 一致。
+
+### 当前边界与后续
+- 这是固定版本的完整性验证与更新检测，不是自动升级数据；不自动下载新版本覆盖现有快照。
+- 新上游 commit 必须先确认数据路径、许可证范围和第三方输入，再更新 catalog、原始快照、来源级 manifest、file-level manifests 和日志。
+- 本轮 Source Actions 总量更新为 224 次：134 success、90 historical failure。新增工作流 4 次运行，3 次历史失败已由 Run 52971563866 成功闭环。完整分类见根目录 CI_FAILURE_AUDIT.md。
