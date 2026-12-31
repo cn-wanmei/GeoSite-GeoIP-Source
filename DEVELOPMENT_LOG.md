@@ -491,3 +491,21 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 新增 Schema 契约测试和 DB-IP Manifest 测试，分别校验 decompressed_payload 的 SHA-256 与 size。
 - Schema：`873a6f5a41cfb2528741ad0230fa1d6e2d6fda7f`；Manifest：`11c7183fea4d7d1ddab0635ef11d60982abd1f38`；Schema test：`b2f32ee97352a24b67c6b82de30fd2e9845e08e1`；DB-IP test：`3983f41e9bd86033e3d19d3dac4779c172175dc3`。
 - 新一轮 CI 待真实执行；不能在测试通过前宣称该 Schema 扩展完成。
+
+
+### DB-IP 解压 payload 结构化摘要字段 CI 验证成功
+- GitHub Actions Run `52941350505` 完成，结论 success，head commit=`3983f41e9bd86033e3d19d3dac4779c172175dc3`。
+- 新增 `artifact.decompressed_payload` Schema、DB-IP Manifest 结构化字段和两处回归断言均通过 CI。
+- 下载 gzip 文件的 `artifact.sha256/size_bytes` 与解压 MMDB 的 `artifact.decompressed_payload.sha256/size_bytes` 已分层保存；官方 MD5/SHA1 仍通过 `checksums_scope=decompressed-payload` 绑定解压 payload。
+- Source catalog、四份 file-level Manifest、全部单元测试、GeoSite/GeoIP metadata dry-run 和 Artifact 上传均成功。
+- Artifact `source-file-manifest-dry-run`，ID `18318404382`，大小 `320343` bytes，SHA-256=`sha256:d0c549893574c6facd7c7140bb76abbe51306fe6fe97523c5b05b8b079553c52`，保留至 2027-01-30。
+- Run URL：https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52941350505
+- Artifact URL：https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52941350505/artifacts/18318404382
+- 该 CI 不会下载或保留 China Operator IP 动态输入，也不改变其 review 门禁。
+- 实际日志摘要：
+- OK: source catalog (24 entries)
+- OK: manifest manifests/file-level/geoip.china-operator-ip.bgp-china46.json
+- OK: manifest manifests/file-level/geoip.china-operator-ip.operator-asns.json
+- OK: manifest manifests/file-level/geoip.china-operator-ip.rir-china-rir46.json
+- OK: manifest manifests/file-level/geoip.dbip-country-lite.2026-12.json
+- Ran 23 tests in 0.024s
