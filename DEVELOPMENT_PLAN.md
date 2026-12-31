@@ -87,4 +87,4 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 
 ## 动态网络前缀 Feed 回归保护
 - [x] 新增 `tests/test_validate_manifest.py` 回归用例，锁定 Google goog/cloud 独立 feed、Fastly CDN/Agent Relay 独立 feed、Cloudflare/Telegram/Tor 来源 URL，以及所有相关条目 review / metadata-only 的安全门禁。
-- [ ] 回归测试提交 `f9a2a5e4d8ed9e33d51ba94eb9f6a5b1c82ce889` 对应 CI Run `52957405734` 正在运行；完成后读取完整 Job logs 并更新结果。
+- [x] 回归测试提交 `f9a2a5e4d8ed9e33d51ba94eb9f6a5b1c82ce889` 对应 CI Run `52957405734` success；93/93 tests、27-entry catalog、GeoSite 5,636 / GeoIP 33 metadata dry-run 全部通过。Artifact ID `18327081064`。
