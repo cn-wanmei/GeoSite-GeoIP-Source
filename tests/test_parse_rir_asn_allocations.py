@@ -60,6 +60,24 @@ class RIRASNAllocationTests(unittest.TestCase):
         self.assertEqual(parsed["allocations"][0]["asn_start"], 0)
         self.assertEqual(parsed["allocations"][0]["asn_end"], 0)
 
+
+    def test_assigned_anycast_status_can_match_asn(self):
+        dataset = {
+            "registry": "afrinic",
+            "allocations": [{
+                "registry": "afrinic",
+                "country_code": "ZA",
+                "asn_start": 64500,
+                "asn_end": 64500,
+                "asn_count": 1,
+                "date": "20261231",
+                "status": "ASSIGNED-ANYCAST",
+            }],
+        }
+        result = match_asn_to_rir_allocations(64500, [dataset])
+        self.assertEqual(result["match_status"], "matched")
+        self.assertEqual(result["matches"][0]["status"], "ASSIGNED-ANYCAST")
+
     def test_rejects_invalid_asn_query(self):
         with self.assertRaisesRegex(ValueError, "asn must be an integer"):
             match_asn_to_rir_allocations(0, [self.dataset])
