@@ -170,3 +170,13 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 - sing-geosite unstable：2,032 SRS，1,150,309 bytes，GPL-3.0-or-later。
 - 合计 5,636 文件，3,135,726 bytes；每份来源独立目录，包含许可证、来源 notice 和 file-level manifest。
 - MetaCubeX 生成配置与外部规则依赖仍需拆分，不计入上述原始数据归档。
+
+
+## 2026-12-31：MetaCubeX 外部 GeoSite 输入拆分
+- [x] 按 configs/geosite.yaml / geosite-lite.yaml 拆分外部输入与转换工具。
+- [x] 直接采集 dnsmasq-china-list WTFPL v2：3 文件，3,952,294 bytes。
+- [x] 直接采集 GFWList LGPL-2.1 原始 gfwlist.txt：1 文件，102,339 bytes；转换工具 GPL-3.0 独立登记，不混淆数据许可证。
+- [x] 直接采集 WindowsSpyBlocker MIT hosts：3 文件，49,359 bytes。
+- [x] 为 7 个原始文件建立 SHA256、Git blob SHA、大小和 file-level manifests。
+- [x] xishang0128/rules 无 LICENSE，保持 review；XIU2 TrackerListCollection 的 GPL-3.0 聚合数据包含外部第三方来源，保持 review。
+- [ ] 通过 Source CI 完成 schema、catalog、逐文件 manifest 与 SHA 完整验收。
