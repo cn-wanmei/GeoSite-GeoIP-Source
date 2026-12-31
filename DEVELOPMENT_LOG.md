@@ -1771,3 +1771,54 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 这是固定版本的完整性验证与更新检测，不是自动升级数据；不自动下载新版本覆盖现有快照。
 - 新上游 commit 必须先确认数据路径、许可证范围和第三方输入，再更新 catalog、原始快照、来源级 manifest、file-level manifests 和日志。
 - 本轮 Source Actions 总量更新为 224 次：134 success、90 historical failure。新增工作流 4 次运行，3 次历史失败已由 Run 52971563866 成功闭环。完整分类见根目录 CI_FAILURE_AUDIT.md。
+
+
+
+## 2026-12-31：GeoSite 全标签覆盖审计与自动化报告
+
+### 审计目标与固定版本
+- v2fly/domain-list-community master：`a54b319844636541ebe75d7b0d35cf390cd631a6`，MIT。
+- SagerNet/sing-geosite stable rule-set：`5bc9041258ec02e28d4a92d26524bdb3cbb3097f`，GPL-3.0-or-later。
+- SagerNet/sing-geosite unstable rule-set：`8faf00604aab4e74f42767c5d8a221d75e1c47c6`，GPL-3.0-or-later。
+- MetaCubeX/meta-rules-dat master：`1c2632157e3aa3e80c66d0ac74a9bc620a61e18d`；GPL-3.0 的本轮批准范围仍仅限已归档配置/补丁文件。
+- 四个固定 commit 均由 GitHub API 验证，递归 Git Tree 均未截断。
+
+### 真实标签比较结果
+- v2fly data/：1,572 个基础标签。
+- sing-geosite stable：2,032 个 SRS 文件，拆分为 1,569 个基础标签、463 个属性变体。
+- sing-geosite unstable：2,032 个 SRS 文件，拆分为 1,569 个基础标签、463 个属性变体。
+- v2fly 与 sing stable 同名基础标签 1,569 个；v2fly 独有 kingdee、nfnews、xinhua 三个；sing 独有基础标签 0 个。
+- sing 属性变体分布：@cn 157、@ads 135、@telemetry 109、@!cn 62。
+- stable 与 unstable 的 2,032 个文件名路径完全一致，但共同路径的 Git blob SHA 全部不同（同 blob 0，不同 blob 2,032）；不得互相覆盖或推断内容语义等价。
+- MetaCubeX geosite.yaml 12 个规则键，geosite-lite.yaml 24 个，去重后 34 个（共同键 biliintl、cn）；其中 21 个与 v2fly 标签同名，13 个未同名。
+
+### 关键输入许可结论
+- MetaCubeX 配置键是生成规则名称，不是 v2fly 原始标签或内容等价证明。
+- xishang0128/rules 的 biliintl.list、sharepoint.list 未确认许可证；XIU2/TrackersListCollection 虽有 GPL-3.0 仓库许可证，但汇集的第三方列表未逐项确认。两者继续 review，不采集、不公开分发。
+- MetaCubeX geosite.dat、geosite.db、MRS/SRS 编译产物的第三方输入 provenance 与再分发范围未闭环，继续 review。MetaCubeX 自有 GPL-3.0 配置文件许可不自动扩张到输入和编译产物。
+- configs/geosite-lite.yaml 引用的 ./community/data/* 路径不在该固定仓库 Git Tree；configs/geosite.yaml 引用的 ./gfwlist2dnsmasq/temp-gfwlist.txt 是未在本项目固定归档的工具链中间输入。均需补齐构建输入清单。
+
+### 新增实现与文件
+- 新增 `tools/audit_geosite_coverage.py`：读取固定 commit 的 Git Tree，解析 v2fly 标签名、sing SRS 基础标签/属性变体、stable/unstable Git blob 差异，并提取 MetaCubeX YAML 规则键。
+- 新增 `tests/test_geosite_coverage_audit.py`：4 项离线 contract tests，覆盖 v2fly 目录筛选、sing 属性变体、MetaCubeX rules 区块键提取、集合差异。
+- 新增 `.github/workflows/audit-geosite-coverage.yml`：相关文件变更、每周定时、手动触发；匿名只读访问公开 GitHub API；报告 artifact 保留 90 天。
+- 新增 `reports/GEOSITE_LABEL_COVERAGE.md` 和 `reports/geosite-label-coverage-summary.json`；完整 1,572 标签名及机器可读报告在 Actions artifact。
+- Artifact：Run 52973165702，Artifact ID 18332782259，16,313 bytes，创建于 2026-12-31，保留至 2027-03-31。
+
+### CI 失败、根因与修复
+- Run 52972871574（audit）与 52972865119（manifest）失败：初版 YAML 键正则只按缩进提取，误把其他根级区块下的键识别为 MetaCubeX 规则键。修复方向为显式跟踪顶层 `rules:` 区块。
+- Run 52972952538（audit）与 52972952449（manifest）失败：仅收紧缩进仍未限定 YAML 区块上下文；改为逐行识别顶层 rules 区块，仅提取其下一级规则键。
+- Run 52973064731、52973093255（audit）失败：4 项离线测试已通过，但公开 GitHub API 请求返回 HTTP 401。根因是工作流向匿名公共请求注入了错误转义的 GITHUB_TOKEN 表达式；移除该 token 环境变量，改用公开 API 匿名只读请求后解决。
+- Run 52973165702 / Job 164013861323：completed / success；4/4 专项测试通过；固定上游读取和报告生成成功，artifact 18332782259 上传成功。
+- 完整 Source manifest workflow Run 52973093205：completed / success，120/120 tests；确认新增解析器测试和原有 Source 校验套件兼容。
+
+### CI 总量更新与当前状态
+- 本轮新增 10 次 Source Actions runs：4 次 success、6 次 failure；其中 manifest workflow 新增 5 次（3 success / 2 failure），GeoSite audit workflow 新增 5 次（1 success / 4 failure）。全部失败均已由最终成功运行闭环，历史失败保留。
+- Source Actions 累计更新为 234 次：138 success、96 historical failure。最新 manifest workflow Run 52973093205 success；最新 GeoSite coverage workflow Run 52973165702 success；外部快照 workflow Run 52971563866 success。
+- 完整根因与运行分类同步见根目录 `CI_FAILURE_AUDIT.md`。
+
+### 下一步
+1. 为 463 个 sing-geosite 属性变体建立属性语义字典，先保留原样标签和值，不进行未经证据的属性翻译。
+2. 建立 MetaCubeX 34 个配置键到输入 source_id、路径、固定 commit、许可证状态的逐键依赖矩阵；补查 community/data 与 temp-gfwlist 的真实构建来源。
+3. 以本次标签差异为基础设计 Database label entity：source_label、normalized_label、attribute、source_id、commit、path、blob SHA、内容 SHA256、license_status。
+4. 在 Database 接入前保持 Source 只读原始归档，不把标签名覆盖、SRS 内容解码或跨来源语义合并标记为已完成。
