@@ -20,7 +20,10 @@ from typing import Any
 
 try:  # Support both direct script execution and unittest package imports.
     from .parse_potaroo_asnames import parse_potaroo_asnames
-    from .parse_rir_asn_allocations import parse_rir_asn_allocations\nexcept ImportError:  # pragma: no cover - exercised by the CLI workflow\n    from parse_potaroo_asnames import parse_potaroo_asnames\n    from parse_rir_asn_allocations import parse_rir_asn_allocations
+    from .parse_rir_asn_allocations import parse_rir_asn_allocations
+except ImportError:  # pragma: no cover - exercised by the CLI workflow
+    from parse_potaroo_asnames import parse_potaroo_asnames
+    from parse_rir_asn_allocations import parse_rir_asn_allocations
 
 USER_AGENT = "cn-wanmei-GeoSite-GeoIP-Source/1.0 (authorized provenance validation)"
 MAX_DOWNLOAD_BYTES = 256 * 1024 * 1024
