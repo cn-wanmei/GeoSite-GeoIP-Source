@@ -58,3 +58,7 @@
 - 真实 AFRINIC 文件的 UTCoffset 字段观测值为 `00000`。解析器将其规范化为 `0`，同时在 metadata 中保留 `utc_offset_raw=00000`，不丢失原始 header 证据。
 - RIR 格式规范允许 available 记录的 cc 为 `ZZ` 或空值；因此非归属状态记录的 country_code 可为 null。allocated / assigned / assigned-anycast 仍必须提供有效的两位大写 country code。
 - Schema 同步允许 ASN allocation 的 country_code 为 string 或 null；null 仅用于没有归属国家语义的记录，不参与 matched/conflict 计算。
+
+
+- RIR ASN allocation 的 date 字段允许空字符串或 `00000000` 表示未知日期；解析结果统一为 null。真实日期仍必须通过 YYYYMMDD 日历校验。
+- AFRINIC 的 UTCoffset 原始值 `00000` 规范化为 `0`，同时保留 `utc_offset_raw`；其他有效偏移仍按 signed HHMM 范围校验。
