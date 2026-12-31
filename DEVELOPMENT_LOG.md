@@ -1248,3 +1248,44 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 3. 建立每个来源的许可行为矩阵，分别判断 fetch、temporary process、retain、derive、public distribution、commercial use。
 4. 若收件地址退信或被转介，切换至对应机构官方表单/数据团队渠道并记录完整过程。
 5. 在有明确授权证据之前，六个来源继续 review / metadata-only，不进入常规采集、永久归档和公开 Database / Rules 构建链路。
+
+
+## 2026-12-31：DB-IP Country Lite 2026-12 专项工作流历史成功核验及 Step Summary 修复审计
+
+### 1. 找到并核验真实 workflow_dispatch 运行
+- 通过 GitHub Actions 历史运行分页找到专项工作流 Run `52939845840`，事件为 `workflow_dispatch`，状态 completed / success。
+- Run head SHA：`9c5200918a6de75b68f36ac04068358f44124ac9`。
+- Job：`163903057267`，名称 verify，状态 success。
+- 关键步骤：Download official DB-IP release、Verify official checksums and calculate SHA-256、Remove downloaded database、Upload verification evidence only，均显示 completed / success。
+- Artifact：`dbip-country-lite-2026-12-verification`，ID `18319441328`，613 bytes，artifact ZIP digest `576e4f790d6bd51c3ca3da6f7e5e26aebffed6009cc41114242a82820f898934`，到期时间 2027-01-30T09:29:22Z。
+
+### 2. 官方校验与内容摘要结果
+- 下载 gzip：4,166,653 bytes；gzip integrity passed。
+- 解压 MMDB：8,412,283 bytes。
+- 官方 MD5（解压 MMDB）：实际 `7e1ded689363cdb717d68a6fa678accb`，预期 `7e1ded689363cdb717d68a6fa678accb`，匹配。
+- 官方 SHA1（解压 MMDB）：实际 `4b021e5c70e810a04ef3eee0eafe85b4b232dd9c`，预期 `4b021e5c70e810a04ef3eee0eafe85b4b232dd9c`，匹配。
+- 下载 gzip SHA-256：`377db6bea7629904eace4bfc84291d1bf9008bc05c71a1b24af2ffa37b10c521`。
+- 解压 MMDB SHA-256：`83d74f5ddede7aa8a842e4025318f5428e06db969593a9210b92c80b17c09c1d`。
+- Workflow 日志显示临时文件删除步骤成功；artifact 只上传 verification evidence，不上传 MMDB 二进制。
+- Manifest `manifests/file-level/geoip.dbip-country-lite.2026-12.json` 已记录上述 gzip/payload SHA-256、大小、checksum scope 和 Run URL；当前文件回读确认字段一致。
+- 该结果只证明 2026-12 下载样本通过官方完整性校验；不意味着 DB-IP 署名义务已在 Rules 所有输出渠道落实。公开分发继续关闭。
+
+### 3. 发现的非致命 Shell 错误
+- Run `52939845840` 的官方校验步骤实际通过，但 Step Summary 生成代码使用了双引号包裹的反引号，例如 `echo "- Downloaded gzip SHA256: `$GZ_SHA256`"`。
+- Bash 将反引号解释为命令替换，日志出现四条 `command not found`，涉及 gzip SHA256、MMDB SHA256、gzip bytes、MMDB bytes。
+- 该错误没有令 Job 失败，因为 echo 命令本身仍返回成功；因此不能只看 Job conclusion 忽略日志异常。
+- 通过当前 main workflow 文件回读，已确认修复提交 `8834b5e8caf288db5ea9a2b666388b86cee949a6` 将这四行改为 `printf -- '- ...: `%s`\\n' "$VALUE"`，避免 shell command substitution。
+- 修复提交时间在该次 workflow run 之后；当前 main workflow 文件已包含 printf 修复。
+
+### 4. 修复验证边界与执行错误
+- 当前 GitHub 连接可读取 Actions runs、jobs、logs 和 artifacts，但没有可用的 workflow_dispatch 写入操作。
+- 尝试读取 workflow 专属 runs endpoint 时，GitHub Fetch wrapper 返回 HTTP 400（endpoint not allowed）；没有对仓库产生任何写入或副作用。
+- 随后改用允许的 repository Actions runs 分页 endpoint，第二页成功找到 Run `52939845840`；再读取 job logs 和 artifact metadata 完成审计。
+- 修复后的 workflow 尚未重新 dispatch，因此 Step Summary 的 printf 修复目前属于“代码已合并、待下一次手动运行验证”，不能写成已由 CI 验证。
+- Node.js 20、punycode、url.parse deprecation warnings 仍为 action runtime 非阻断警告；与本次 checksum 正确性无关。
+
+### 5. 后续安排
+1. 下一次具备手动 dispatch 能力时重新运行 `.github/workflows/collect-dbip-country-lite.yml`，确认四个 Step Summary 行正确显示且不再出现 command not found。
+2. artifact 到期前保留其 ID、digest 和 run URL；若需长期审计，保存验证文本摘要（不保存受限或无必要的二进制）。
+3. DB-IP 的 CC BY 4.0 attribution 仍须接入所有公开输出格式，完成前不开放 public distribution。
+4. 不把此专项工作流的 success 外推为 Source 全部 workflows 或整个 GeoIP 采集链路通过。
