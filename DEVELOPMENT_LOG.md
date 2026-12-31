@@ -1645,3 +1645,15 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - rule-set：2032 个 SRS 文件，1150310 bytes；数据 commit 5bc9041258ec02e28d4a92d26524bdb3cbb3097f；GPL LICENSE commit dd64ae0ebf2ee69166c0510042b3e96c085f27df。
 - rule-set-unstable：2032 个 SRS 文件，1150309 bytes；数据 commit 8faf00604aab4e74f42767c5d8a221d75e1c47c6；GPL LICENSE commit dd64ae0ebf2ee69166c0510042b3e96c085f27df。
 - stable 与 unstable 独立归档；逐文件 Git blob SHA、SHA256、大小、完整 GPL LICENSE、项目来源和鸣谢均已核验。
+
+
+## 2026-12-31：sing-geosite stable / unstable GPL 数据全量采集成功
+
+- 用户确认的 GeoSite 许可政策适用于本轮：上游仓库许可证允许分发时直接采集，并保留许可证、项目名、链接与鸣谢。
+- 已核验 SagerNet/sing-geosite main 固定 commit dd64ae0ebf2ee69166c0510042b3e96c085f27df 的 LICENSE，声明 GPL-3.0-or-later，LICENSE blob SHA 3e3e29e359d205307555aa41f19fb2a8415de885。数据分支本身没有 LICENSE 文件，因此将该固定 main commit 的完整 LICENSE 随两份数据分别归档，并在 manifest 记录 license_commit_sha。
+- stable：rule-set，commit 5bc9041258ec02e28d4a92d26524bdb3cbb3097f，2,032 个 SRS 文件，1,150,310 bytes。
+- unstable：rule-set-unstable，commit 8faf00604aab4e74f42767c5d8a221d75e1c47c6，2,032 个 SRS 文件，1,150,309 bytes。
+- 每个 SRS 文件均记录 Git blob SHA、SHA256、大小；每个分支独立保存 UPSTREAM_MANIFEST.json、UPSTREAM_NOTICE.md 和完整 LICENSE。
+- GitHub Actions Run 52965091138 / Job 163987112445 completed/success；采集器和验证器全部成功，完成提交 push。stable/unstable 文件集合、Git blob SHA、SHA256、size、许可证副本与 attribution notice 均逐项验证。
+- 数据提交：622f8599f605f32bb583f574458c82541a8457d8。当前递归仓库 tree 5,754 项，原有 GeoIP 样本与工具链仍存在。
+- Source GeoSite 当前完成归档：v2fly 1,572 个文本规则文件 + sing stable/unstable 4,064 个 SRS 文件；MetaCubeX 及其他来源仍未采集。
