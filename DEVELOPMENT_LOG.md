@@ -1365,3 +1365,34 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 2. 对六家许可询证持续监控；RIPE NCC 以 ticket #1167775 为主线程跟踪，不将自动回执当成许可。
 3. 对 Cloudflare、Google goog/cloud、Fastly CDN/Agent Relay、Telegram CIDR、Tor Exit List 分别寻找 feed-level 明确许可或官方书面答复；保持隔离。
 4. 继续处理其他上游源与采集工程，不将未批准 feed 接入自动公开构建链路。
+
+
+## 2026-12-31：动态网络前缀 Feed Catalog CI 验证与回归测试
+
+### 1. Catalog 更新 CI 验证
+- Catalog commit：`2c8e799f06c032b9f50d75fc4ffa42a4ef2b6f8b`。
+- Actions Run：`52957266605`，workflow `Validate source manifests`，head SHA 与 catalog commit 一致，结论 `success`。
+- Job：`163961208187`，结论 `success`。
+- Catalog validator 输出：`OK: source catalog (27 entries)`。
+- Unit tests：92/92 passed。
+- GeoSite metadata dry-run：5,636 entries 成功。
+- GeoIP metadata dry-run：33 entries 成功。
+- Artifact：`source-file-manifest-dry-run`，ID `18326167147`，320,341 bytes，SHA256 `072e936a2eb59459cb51f19ffad2712307c6a0b834569a4cf123d60afbea281e`。
+- Job logs 无 ERROR、FAIL、Traceback 或 command-not-found。仍出现 Node.js 20 deprecation、punycode 和 url.parse deprecation warnings，属于 action/runtime 维护事项，不影响本次验证结论。
+
+### 2. 新增 catalog 语义回归测试
+- 文件：`tests/test_validate_manifest.py`。
+- 新增 `LivePrefixFeedCatalogRegressionTests.test_google_and_fastly_feeds_are_separate_and_review_only`。
+- 测试锁定 Google composite 的两个依赖、goog/cloud URL、Fastly CDN/Agent Relay URL、Cloudflare v4/v6 URL、Telegram CIDR URL、Tor Exit List URL。
+- 对所有八个受保护 source IDs 检查 `license_status=review` 和 `collection_mode=metadata-only`，防止未来误把官方 feed 可访问性改写为公开授权。
+- Commit：`f9a2a5e4d8ed9e33d51ba94eb9f6a5b1c82ce889`。
+- 对应 Actions Run `52957405734`，本日志更新时状态为 `in_progress`；尚未读取 Job 结果，不得提前标记测试通过。
+
+### 3. 本轮执行脚本错误记录
+- 在追加 CI 结果文档时，首次本地脚本因 JavaScript 字符串包含未正确处理的引号/反引号产生 `SyntaxError: Unexpected identifier 'Source'`。该错误发生在 GitHub API 调用之前，无仓库写入副作用。随后改用普通字符串拼接和分段执行；本节日志由后续成功写入操作补记。
+- 此前用于创建测试的脚本成功提交；测试变更触发了新的 CI run。
+
+### 4. 下一步
+1. 回读 Run `52957405734` 的最终 conclusion、Job logs 和测试数；若失败，读取完整错误并修复，再重新验证。
+2. CI 成功后更新本日志和开发计划，记录准确的测试总数、artifact ID 和 digest。
+3. 继续保持动态 feed source 的 review / metadata-only，不将当前公开 feed 响应保存为正式快照或公开分发。
