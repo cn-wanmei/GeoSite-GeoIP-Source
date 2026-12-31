@@ -99,3 +99,17 @@ DB-IP 官方将免费 Lite 数据库授权为 CC BY 4.0；允许在满足许可�
 用户确认：对 GeoSite 上游，若上游仓库开源许可证允许复制和再分发，则按该仓库许可证直接采集；随数据保留项目名称、仓库链接、许可证名称/文本、固定 commit、原始路径、校验信息和鸣谢。此政策不扩大到仓库外部第三方输入、另行授权数据或未被上游许可覆盖的内容。每个来源必须携带原始 LICENSE/NOTICE（如存在），并保留 provenance。
 
 首批放行：v2fly/domain-list-community，MIT，固定 commit a54b319844636541ebe75d7b0d35cf390cd631a6，范围 data/。详见 docs/GEOSITE_REDISTRIBUTION_POLICY.md。
+
+
+## MetaCubeX GeoSite 外部输入许可复核（2026-12-31）
+
+| 来源 | 许可证证据 | 状态 | 采集决策 |
+|---|---|---|---|
+| felixonmars/dnsmasq-china-list | README 明确 WTFPL v2，固定 LICENSE | approved | 已采集 3 个配置数据文件 |
+| gfwlist/gfwlist | 仓库 LGPL-2.1 metadata，COPYING.txt 为 LGPL 2.1 | approved | 已采集原始 gfwlist.txt；转换工具另行登记 |
+| crazy-max/WindowsSpyBlocker | README 明确 MIT，hosts 文件头含 MIT | approved | 已采集 3 个 hosts 数据文件 |
+| cokebar/gfwlist2dnsmasq | GPL-3.0 | approved（工具引用） | 仅作为转换工具，不作为数据许可 |
+| xishang0128/rules | 未发现 LICENSE 或 license metadata | review | 不采集、不公开分发 |
+| XIU2/TrackersListCollection | GPL-3.0，但 README 列出多个外部数据输入 | review | 等待逐输入许可核验，不采集 |
+
+MetaCubeX/meta-rules-dat 本身 GPL-3.0 不自动覆盖其配置引用的第三方输入或编译产物。
