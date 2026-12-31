@@ -144,3 +144,11 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - Actions artifact：`source-file-manifest-dry-run`，ID `18316799376`，大小 320,342 bytes，保留 30 天；下载入口：https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52937004094/artifacts/18316799376
 - DB-IP 的官方 MD5/SHA1 作为上游校验提示记录；项目 SHA-256 尚未计算。Manifest 允许受控 fetch/retain，但公开分发仍为 false，直至各输出渠道实现署名传递。
 - 随后将 GeoIP dry-run 摘要中的 DB-IP 状态同步为已登记、受控采集允许、公开分发待署名集成，避免摘要保留旧状态。
+
+
+## 2026-12-31：DB-IP 文件下载尝试与环境限制
+- 在当前执行容器尝试访问 DB-IP 官方 2026-12 MMDB gzip 下载地址，`container.download` 未能下载；随后通过 Python urllib 复核，DNS 返回 `Temporary failure in name resolution`。
+- 该失败发生在当前运行环境的域名解析层，不能据此判断 DB-IP 官方文件损坏或链接失效；没有改用未经授权的第三方镜像，也没有生成虚假的 SHA-256。
+- 当前 DB-IP Manifest 保持：官方 MD5/SHA1 已记录、项目 SHA-256 为 null、公开分发关闭。受控下载权限仅在许可证义务范围内开放。
+- 修复/继续方案：在具备正常 DNS/出站网络的受控 GitHub Actions runner 上，使用固定 2026-12 官方 URL 下载；先核验官方 MD5/SHA1，再计算 SHA-256，记录实际字节数；下载成功后才更新 Manifest。若官方校验不匹配，立即中止并保留旧元数据，不尝试自动替换来源。
+- 本轮没有把二进制内容写入仓库，避免在无法完成完整性校验时归档不可信文件。
