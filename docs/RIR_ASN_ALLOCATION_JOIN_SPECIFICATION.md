@@ -40,3 +40,15 @@
 2. 为不同 RIR 的 ASN allocation 建立 file-level provenance Manifest。
 3. 建立 Potaroo ASN 名称与 RIR ASN 范围的 join report，保留 matched/conflict/not-found。
 4. 继续许可证审查，未批准前保持 metadata-only。
+
+
+## 真实数据兼容性补充（2026-12-31）
+
+- RIR 文件中的 summary 行形如 `registry|*|type|*|count|summary`；解析器跳过 summary 行，并分别校验 ASN summary 数量与 version header 的 records 总数。
+- ASN 范围允许起点为 0，以保留 RIR 的保留编号范围；Potaroo 的实际 ASN 仍只匹配 1..4294967295。
+- RIR header 日期字段允许 `00000000` 作为未知日期哨兵，不把它解释为真实日历日期。
+- AFRINIC ASN 状态存在 `assigned-anycast`；匹配器对状态做大小写归一化，将 `allocated`、`assigned`、`assigned-anycast` 作为已分配/指派状态。诸如 `reserved`、`available`、`policy-reserved` 不参与国家归属。
+- 同一 RIR 文件内部 ASN allocation range 重叠会失败；跨 RIR 重叠保留为多 registry 命中统计，若 country_code 不同则标记 conflict。
+- 真实采集入口以官方端点优先；AFRINIC 官方 HTTPS 主机在 GitHub runner 上出现 TLS 握手问题，已加入 APNIC 的 AFRINIC 镜像作为显式 fallback，并记录 canonical_url、实际下载 URL、fallback_used、SHA256 和字节数。ARIN/LACNIC 同样配置 APNIC mirror fallback。
+- 当前 live workflow 仅输出来源元数据、文件摘要、记录数量和聚合匹配统计；不上传原始文件、逐 ASN 关联明细或 artifact。原始文件仅位于 runner TemporaryDirectory，流程退出后清理。
+- Potaroo 与 RIR 的再分发许可仍未批准；该实时验证不改变 source catalog 的 review / metadata-only 状态。
