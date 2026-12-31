@@ -17,6 +17,8 @@ UTC_OFFSET = re.compile(r"^(?:0|[+-][0-9]{4})$")
 
 
 def parse_date(value: str, field: str) -> str:
+    if value == "00000000":
+        return value
     if not re.fullmatch(r"[0-9]{8}", value):
         raise ValueError(f"{field} must use YYYYMMDD format")
     try:
@@ -59,7 +61,7 @@ def parse_rir_header(lines: Iterable[str], expected_registry: str) -> dict[str, 
             raise ValueError("records must be a non-negative integer")
         startdate = parse_date(startdate, "startdate")
         enddate = parse_date(enddate, "enddate")
-        if startdate > enddate:
+        if startdate != "00000000" and enddate != "00000000" and startdate > enddate:
             raise ValueError("startdate must not be later than enddate")
         if not UTC_OFFSET.fullmatch(utc_offset):
             raise ValueError("UTCoffset must be 0 or a signed HHMM offset")
