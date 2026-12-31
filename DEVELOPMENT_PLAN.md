@@ -33,9 +33,11 @@
 - 采集失败时保留最后有效快照。
 
 ### P3：下游交接
-- 输出不可变的采集 manifest。
-- 为 Database 提供确定性输入版本。
-- 生成来源、许可证和采集质量报告。
+- [x] 输出不可变的采集 manifest。
+- [x] 为 Database 提供确定性输入版本。
+- [x] 生成来源、许可证和采集质量报告。
+- [x] Source 已发布 7 份 GeoSite file-level JSONL；Database 已消费其中 3 份并生成 5,636 条 metadata-only 标签索引。
+
 
 ## 验收标准
 
@@ -286,3 +288,16 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 - [ ] 规则级语义映射、内容去重、冲突队列、生产 Database snapshot 与 Rules handoff 尚未完成。
 
 当前已完成文件级元数据的稳定交接和全量标签索引，不代表域名规则内容已经导入或允许公开发布。
+
+
+
+## P2 / P3 GeoSite 当前验收状态（2026-12-31）
+- [x] GeoSite 原始数据归档：v2fly 1,572、sing stable 2,032、sing unstable 2,032、已批准外部源 10，共 5,646 个原始文件。
+- [x] GeoSite 标签名称审计：v2fly 1,572 基础标签；sing stable/unstable 各 1,569 基础标签、463 属性变体；差异报告已归档。
+- [x] 7 份固定 commit 的 file-level JSONL 不可变发布，5,646 条元数据；publisher 重复执行 7/7 unchanged。
+- [x] Database 从 Raw 导入 5,636 条 v2fly/sing 标签元数据，26/26 tests；规则内容仍未解析。
+- [ ] GeoIP 全量采集与完整性核验仍未完成；ipverse 当前有小样本，Potaroo/RIR 等仍 review / metadata-only。
+- [ ] MetaCubeX generator config 依赖矩阵和规则内容许可审查仍需继续。
+- [ ] 规则内容 parser、跨源语义归一化、冲突审查和 Rules 分发仍未完成。
+
+Source Actions 最新总量：238 次，142 success、96 historical failure；Source 八个 workflow 的最新运行均成功。详情见根目录 CI_FAILURE_AUDIT.md。
