@@ -79,3 +79,13 @@
 - 6 封询证邮件已发送；RIPE NCC 产生 1 个支持工单自动回执。
 - 实质许可答复：0。
 - 所有 6 个 source 继续 `review` / `metadata-only`。
+
+
+## 7. 收件箱复查（2026-12-31 后续核验）
+
+- Gmail 查询条件覆盖 RIPE 工单号 1167775、Permission clarification request、delegated-extended statistics。
+- 返回 7 个线程：六封已发送询证邮件，以及 RIPE NCC 自动回执线程。
+- RIPE NCC 自动回执线程仍为 1 封消息，未发现人工回复。
+- AFRINIC、APNIC、ARIN、LACNIC、Potaroo 线程仍未检索到回复或自动回执。
+- 仅代表本次 Gmail 搜索结果；不推断邮件送达、被阅读或机构拒绝。
+- 实质许可答复仍为 0；六项 source 均继续 review / metadata-only。
