@@ -56,3 +56,12 @@
 - 本次只保留聚合统计与来源 SHA256；不保留原始 HTML/RIR 文件、不输出逐 ASN 关联明细。
 - 详细来源 URL、快照 header、文件大小、SHA256、统计结果和限制见 `docs/POTAROO_RIR_LIVE_VALIDATION_2026-12-31.md`。
 - Potaroo license_review 仍为 review / metadata-only；本次验证不授予公开分发权。
+
+
+## Potaroo 与五大 RIR 数据许可复核（2026-12-31）
+
+- 新增专项审查文档：`docs/POTAROO_RIR_DATA_LICENSE_AUDIT.md`。
+- Potaroo autnums 与 AFRINIC/APNIC/ARIN/LACNIC/RIPE NCC 五个 delegated-extended 来源均未取得足以批准本项目历史归档和公开再分发的明确许可依据。
+- RIR 格式标准和公开可下载只证明发布/格式事实，不自动构成第三方再分发许可。
+- RIPE Database Terms 与 RIPE delegated-extended statistics 必须分开判断；当前尚未取得 RIPE NCC 对 delegated-extended 文件的产品级许可解释。
+- 六个来源在 source catalog 中均继续保持 `license_status=review`、`collection_mode=metadata-only`。
