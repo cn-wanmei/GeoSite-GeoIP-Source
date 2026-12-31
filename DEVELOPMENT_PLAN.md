@@ -206,3 +206,18 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 
 - [x] MetaCubeX GPL-3.0 generator-config 三文件独立归档；Run 52968627510 / Job 163998845848 success，113/113 tests，catalog 38 entries，GeoSite dry-run 5,646 / GeoIP 33。
 - [x] GeoSite 当前固定版本原始归档合计 5,646 文件，7,243,170 bytes。
+
+
+## CI 历史失败审计（2026-12-31）
+
+- [x] 审计 Source 全部 218 次 Actions runs：131 success、87 historical failure；按 manifest / live ASN / DB-IP 工作流归类。
+- [x] 审计 Database 全部 1 次运行：1 success、0 failure。
+- [x] 审计 Rules 全部 2 次运行：1 failure 已由修复后 1 success 闭环。
+- [x] 读取代表性失败 Job logs，确认 schema、manifest、parser、fixture、checksum 等根因与修复提交。
+- [x] 复核 Source manifest 113/113、live ASN 7/7、DB-IP checksum、Database 10/10、Rules 7/7 的最新成功验收。
+- [x] 生成根目录 CI_FAILURE_AUDIT.md，保留所有历史失败，不篡改 GitHub 记录。
+- [ ] 后续单独升级 GitHub Actions 至 Node.js 24 兼容版本，消除弃用警告。
+- [ ] 继续新增 GeoSite 上游的固定版本采集自动化；先核对许可和来源，不把 review 来源纳入自动归档。
+- [ ] 继续 GeoSite 标签覆盖审计，并将已批准输入交给 Database 设计只读导入映射。
+
+审计后当前边界：最新 workflow 全部成功不等于生产数据流水线已完成。Source 的部分新增来源尚无自动更新采集器；Database 尚无真实 Source manifest ingestion / parser / normalizer / snapshot builder；Rules 尚无 Egern 等客户端适配器、格式测试和 GitHub Raw 发布产物。
