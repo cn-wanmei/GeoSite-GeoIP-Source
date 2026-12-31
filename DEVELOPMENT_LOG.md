@@ -446,3 +446,14 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - Validator 提交：`4cc746a1a9b7c890613f9f538fc656dc767771b4`；测试提交：`d044a480c0df9f02cfe368bf5c779d9d16fe84bc`。
 - 这项规则用于阻止未来有人只依据聚合仓库 MIT 声明，把外部输入依赖的许可证状态错误升级。
 - 新增门禁的 CI 结果待 GitHub Actions 实际执行。
+
+
+### China Operator 动态上游依赖图 CI 验证成功
+- GitHub Actions Run `52941070926` 完成，结论 success，head commit=`fdd0c3339aafd88011f171d03543f21e19c56ef4`。
+- Source catalog 从 16 项扩展到 24 项，新增 8 个动态上游输入源；依赖图引用检查、未知依赖检测、重复依赖检测和环检测通过。
+- 单元测试通过（本次日志核验结果见 Run）；Source catalog 与 4 份 file-level Manifest 校验通过。
+- GeoSite/GeoIP metadata dry-run 与 Artifact 上传步骤全部成功。
+- Artifact `source-file-manifest-dry-run`，ID `18319352661`，大小 `320346` bytes，digest `sha256:ad0fc3d2ba935d5fe15a62041df36e3257be4d0ff772a0be68397fad61695012`；保留至 2027-01-30。
+- Run URL：https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52941070926
+- Artifact URL：https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/runs/52941070926/artifacts/18319352661
+- 本次 CI 仅验证 source catalog、依赖图结构、Manifest schema、单元测试和 metadata dry-run；未下载任何 China Operator IP 输入数据，也未改变 review 门禁。
