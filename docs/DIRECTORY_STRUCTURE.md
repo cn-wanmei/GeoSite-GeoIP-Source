@@ -1,0 +1,50 @@
+# 目录结构规划
+
+以下是目标结构，随 P0 审查和采集器实现逐步建立；当前不代表全部目录和数据已存在。
+
+```text
+sources/
+  geosite/
+    v2fly/
+    sing-geosite/
+    metacubex/
+    other/
+  geoip/
+    country/
+    asn/
+    providers/
+    other/
+  registry/
+    sources.yaml
+    licenses.yaml
+geosite/
+  _index/
+  _categories/
+  services/
+  _unclassified/
+geoip/
+  country/
+  region/
+  asn/
+  providers/
+metadata/
+  manifests/
+  snapshots/
+  checksums/
+reports/
+  source-audit/
+  license-audit/
+scripts/
+tests/
+.github/workflows/
+docs/
+```
+
+## 组织约定
+
+- `sources/` 保存按来源隔离的原始输入。
+- `geosite/` 与 `geoip/` 提供可检索的采集结果视图或索引，不得破坏原始来源路径。
+- `_categories/` 管理分类标签；`services/` 按服务或品牌动态组织；无法可靠归类的进入 `_unclassified/`。
+- 属性变体保留原始标签和属性，不为每个属性变体创建品牌目录。
+- `metadata/` 保存来源、版本、校验和与快照清单。
+- `reports/` 保存审查与采集报告。
