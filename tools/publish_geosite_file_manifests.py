@@ -2,6 +2,7 @@
 """Publish immutable, versioned GeoSite file-level JSONL manifests for Database handoff."""
 from __future__ import annotations
 import argparse
+import hashlib
 import json
 from pathlib import Path
 from typing import Any
@@ -23,6 +24,17 @@ def stable_rows(rows:list[dict[str,Any]])->list[dict[str,Any]]:
   item.get("snapshot",{}).pop("captured_at",None)
   result.append(item)
  return result
+
+def policy_revision(rows:list[dict[str,Any]])->str:
+ policies=[]
+ for row in rows:
+  policies.append({
+   "license_review":row.get("license_review",{}),
+   "collection_policy":row.get("collection_policy",{}),
+   "policy_tags":[tag for tag in row.get("tags",[]) if str(tag).startswith("license-")],
+  })
+ canonical=json.dumps(policies,ensure_ascii=False,sort_keys=True,separators=(",",":")).encode("utf-8")
+ return hashlib.sha256(canonical).hexdigest()[:16]
 
 def publish_snapshots(catalog:dict[str,Any],input_dir:Path,output_dir:Path,source_ids:list[str]|None=None)->dict[str,int]:
  selected=source_ids or GEOsite_IDS
@@ -49,17 +61,18 @@ def publish_snapshots(catalog:dict[str,Any],input_dir:Path,output_dir:Path,sourc
    if path in seen: raise ValueError(f"{source_id}: duplicate source path {path}")
    seen.add(path)
   total+=len(rows)
-  target=output_dir/f"{source_id}@{commit}.jsonl"
+  revision=policy_revision(rows)
+  target=output_dir/f"{source_id}@{commit}.policy-{revision}.jsonl"
   if target.exists():
    old_rows=read_jsonl(target)
    if stable_rows(old_rows)!=stable_rows(rows):
     raise ValueError(f"immutable manifest already exists but content changed: {target}; create a new source commit/version")
    unchanged+=1
-   print(f"UNCHANGED {target}: {len(rows)} rows; immutable version already published")
+   print(f"UNCHANGED {target}: {len(rows)} rows; immutable data+policy revision already published")
   else:
    target.write_text(source_file.read_text(encoding="utf-8"),encoding="utf-8",newline="\n")
    created+=1
-   print(f"PUBLISHED {target}: {len(rows)} rows; commit={commit}")
+   print(f"PUBLISHED {target}: {len(rows)} rows; commit={commit}; policy_revision={revision}")
  return {"created_files":created,"unchanged_files":unchanged,"record_count":total}
 
 def main()->int:
