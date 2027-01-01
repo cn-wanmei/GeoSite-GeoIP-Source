@@ -2268,3 +2268,25 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 ### 后续安排
 1. 等用户对决策包五项作出决策；批准前不迁移、不删数据、不改 manifest schema。
 2. sing-geosite 许可证适用范围继续审查，未确认前保持 review 隔离；全程不开启公开导出。
+
+## 2027-01-02：三仓库文档治理（Source）
+
+### 推进详情
+- 回填：存储决策包 PR #4 已合并（合并提交 515e238），无 CI check runs，未宣称 CI 通过；远端 main 现为 515e238，本次以远端 main 新鲜内容为基线。
+- README 新增「当前状态（2027-01-02，单一事实源）」：下游 active 1,987、pending 45、内部合并 snapshot 190,553（public_export=false）、Rules 阶段 3/4 内部适配完成、MIT LICENSE 范围、存储决策待批；修正「sing 未进入 snapshot」「尚未解析规则内容」等过期现在时表述，历史段标注为历史里程碑。
+- DEVELOPMENT_PLAN 追加 2027-01-02 当前状态节，声明上方过期「当前」表述已被取代；docs/LICENSE_POLICY.md 补本仓库 MIT 范围；docs/DIRECTORY_STRUCTURE.md 修正 ipverse 试点样本/CSV 未归档过期表述。
+- 新增 tests/test_docs_governance.py 守卫 README 真值与 LICENSE 范围，并触发 CI validate。
+
+### 当前进度
+- 三仓库 README/状态文档已与实测一致：active 1,987、pending 45、内部合并 snapshot 190,553、阶段 3/4 内部适配完成、根目录 MIT LICENSE（仅自有代码/文档）。
+- 公开导出保持关闭，sing review 隔离，公开树只摘要；本次未改任何数据、批准状态与公开门禁。
+
+### 是否成功、失败与修复
+- 本次推进成功（文档与守卫测试）。无失败；GEBSITE 报告旧文件因 workflow 引用与 Workflows 403 暂保留，已如实记录，不冒充已删除。
+
+### 测试结果
+- 本地新增文档治理守卫测试 2 项 OK（README 当前状态真值、MIT LICENSE 范围）；全量套件以本 PR CI checks 为准，无 check runs 时不宣称 CI 通过。提交 SHA 以 PR head 为准，合并后下一次记录回填。
+
+### 后续安排
+1. pending 45 决策、Snapshot CI Workflows 403、真机抽查、存储决策等遗留不变，待用户决策/配合。
+2. 公开导出仍须单独批准；真值变更时同步 README 当前状态段与守卫测试。

@@ -47,7 +47,7 @@ docs/
 
 ## 组织约定
 
-- `sources/` 保存按来源隔离的原始输入；当前已实际建立 `sources/geoip/ipverse/`，其中 country-ip-blocks 与 as-ip-blocks 含两份固定 commit 的试点样本。
+- `sources/` 保存按来源隔离的原始输入；`sources/geoip/ipverse/` 四产品已完成固定 commit 全量采集（294,806 文件，试点样本表述已作废），GeoSite 三主干与外部来源目录见下文已采集目录。
 - `geosite/` 与 `geoip/` 提供可检索的采集结果视图或索引，不得破坏原始来源路径。
 - `_categories/` 管理分类标签；`services/` 按服务或品牌动态组织；无法可靠归类的进入 `_unclassified/`。
 - 属性变体保留原始标签和属性，不为每个属性变体创建品牌目录。
@@ -55,7 +55,7 @@ docs/
 - `reports/` 保存审查与采集报告。
 
 - `sources/geoip/ipverse/geo-ip-blocks/country/{countryCode}/{countryCode}.json`：网络注册数据口径的国家 IP 前缀，和 RIR delegation 口径分开。
-- `sources/geoip/ipverse/as-metadata/`：ASN 注册机构元数据；完整 CSV 归档尚待解决连接器大文件写入限制。
+- `sources/geoip/ipverse/as-metadata/`：ASN 注册机构元数据；完整 CSV/JSON 已随 ipverse 全量采集归档（2 文件，见 README GeoIP 状态表）。
 - `tests/fixtures/ipverse-as-metadata-sample.csv`：来自固定上游 commit 的 30 行 CSV 验证 fixture，不是全量源文件。
 
 

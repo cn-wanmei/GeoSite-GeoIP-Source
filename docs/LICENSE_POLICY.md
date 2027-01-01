@@ -28,3 +28,7 @@
 - GPL-3.0-or-later LICENSE 来自 main commit `dd64ae0ebf2ee69166c0510042b3e96c085f27df`，单独保留其文本、SHA256、Git blob SHA 和 URL。
 - 用户接受按上游开源许可证分发的一般原则，但未找到对该 repository-level GPL 明确适用于两个独立分支快照的单独确认。因此 stable/unstable 当前 `license_status=review`，不得标为 approved，不得进入公开分发。
 - 复制 LICENSE 是许可证证据保全，不等于证明其对无共同历史的分支快照具有追溯适用性。需要后续通过上游明确说明、历史文档或权利人确认解决。
+
+## 本仓库代码许可证（2027-01-02）
+
+根目录 `LICENSE` 为 MIT（Copyright cn-wanmei），仅覆盖本仓库自有代码与文档，不重新许可任何归档上游数据；review/restricted 数据不因该文件获得额外权利。下游状态：Database mapping active 1,987、pending 45，内部合并 snapshot 190,553 条（public_export=false），公开导出保持关闭。
