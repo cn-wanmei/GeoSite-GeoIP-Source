@@ -1,18 +1,19 @@
+# [ARCHIVED 2027-01-02] 一次性/钉版历史 workflow：已移除 push 触发，仅保留 workflow_dispatch。
+# 原因：钉版合并同时改动全部 workflow 文件时，paths 触发全批一次性 workflow 并发回推 main，
+# 引发 non-fast-forward / rebase 文档追加冲突 / ref lock 竞态，且不可变证据守卫拒绝重跑覆盖。
+# 证据保留：本文件、历史 run 记录与已入库报告/快照均不删除。确需重跑时由维护者手动 dispatch，
+# 并预期不可变守卫可能拒绝覆盖既有证据（fail-closed，不得绕过）。更新 pin 后亦手动 dispatch。
 name: Controlled DB-IP Country Lite verification
 
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/collect-dbip-country-lite.yml"
-
 permissions:
   contents: read
 
 concurrency:
   group: dbip-country-lite-2026-12
   cancel-in-progress: false
+  queue: max
 
 jobs:
   verify:
