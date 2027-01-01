@@ -1,0 +1,16 @@
+{
+  "asn": 403201,
+  "metadata": {
+    "handle": "STEFAN",
+    "description": "Austin Hadley Sole Proprietorship",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2a13:c8c4:f200::/48" ]
+  }
+}

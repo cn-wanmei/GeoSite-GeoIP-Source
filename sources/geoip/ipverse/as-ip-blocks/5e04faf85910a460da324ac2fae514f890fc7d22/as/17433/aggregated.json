@@ -1,0 +1,16 @@
+{
+  "asn": 17433,
+  "metadata": {
+    "handle": "HNSL-AS-AP",
+    "description": "Hytron Network Services Limited",
+    "countryCode": "HK",
+    "country": "Hong Kong SAR China",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "major_transit"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2401:b60:e202::/48" ]
+  }
+}

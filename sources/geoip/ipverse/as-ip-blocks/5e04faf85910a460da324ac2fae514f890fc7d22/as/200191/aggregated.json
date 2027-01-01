@@ -1,0 +1,16 @@
+{
+  "asn": 200191,
+  "metadata": {
+    "handle": "RAFFEL-INTERNET",
+    "description": "Raffel Internet B.V.",
+    "countryCode": "NL",
+    "country": "Netherlands",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "185.21.184.0/22" ],
+    "ipv6": [ ]
+  }
+}

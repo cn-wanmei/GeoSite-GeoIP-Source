@@ -1,0 +1,16 @@
+{
+  "asn": 397246,
+  "metadata": {
+    "handle": "PONCACITYBROADBAND",
+    "description": "PC Broadband",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "178.238.80.0/20", "216.122.192.0/19" ],
+    "ipv6": [ ]
+  }
+}

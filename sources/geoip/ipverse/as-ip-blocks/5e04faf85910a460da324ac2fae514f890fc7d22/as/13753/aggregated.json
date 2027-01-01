@@ -1,0 +1,16 @@
+{
+  "asn": 13753,
+  "metadata": {
+    "handle": "AS-BFG",
+    "description": "Bedrock Fiber Group inc.",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

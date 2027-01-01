@@ -1,0 +1,16 @@
+{
+  "asn": 214052,
+  "metadata": {
+    "handle": "TNCA",
+    "description": "TNCA LLC",
+    "countryCode": "KZ",
+    "country": "Kazakhstan",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "84.38.1.0/24", "84.38.5.0/24" ],
+    "ipv6": [ ]
+  }
+}

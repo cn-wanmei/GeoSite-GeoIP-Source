@@ -1,0 +1,16 @@
+{
+  "asn": 214598,
+  "metadata": {
+    "handle": "ENVARO",
+    "description": "envaro UG",
+    "countryCode": "DE",
+    "country": "Germany",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "5.175.203.0/24" ],
+    "ipv6": [ "2a00:4ac0::/29" ]
+  }
+}

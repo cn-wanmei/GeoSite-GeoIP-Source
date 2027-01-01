@@ -1,0 +1,4 @@
+# AS46482 (LANTRONIX-NERO)
+# Lantronix Inc.
+#
+204.50.13.0/24

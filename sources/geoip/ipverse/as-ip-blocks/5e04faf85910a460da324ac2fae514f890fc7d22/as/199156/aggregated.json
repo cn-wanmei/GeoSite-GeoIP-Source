@@ -1,0 +1,16 @@
+{
+  "asn": 199156,
+  "metadata": {
+    "handle": "ROUBICEK-AS",
+    "description": "Peter Roubicek",
+    "countryCode": "AT",
+    "country": "Austria",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "66.228.88.0/24" ],
+    "ipv6": [ "2001:678:1248::/48" ]
+  }
+}

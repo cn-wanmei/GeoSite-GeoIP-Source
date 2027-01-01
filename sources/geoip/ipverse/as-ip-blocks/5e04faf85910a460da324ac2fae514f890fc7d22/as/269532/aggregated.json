@@ -1,0 +1,16 @@
+{
+  "asn": 269532,
+  "metadata": {
+    "handle": "ROUTINGER-INTERNET-TI",
+    "description": "ROUTINGER INTERNET E TI",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "45.188.140.0/23", "45.188.143.0/24" ],
+    "ipv6": [ "2804:6614::/34", "2804:6614:8000::/34" ]
+  }
+}

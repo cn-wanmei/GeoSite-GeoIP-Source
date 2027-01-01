@@ -1,0 +1,4 @@
+# AS402405 (PAWPAYMENTS)
+# PawPayments Inc.
+#
+139.64.146.0/24

@@ -1,0 +1,16 @@
+{
+  "asn": 48691,
+  "metadata": {
+    "handle": "SPECIALIST-AS",
+    "description": "Specialist Ltd",
+    "countryCode": "MD",
+    "country": "Moldova",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "91.211.200.0/23" ],
+    "ipv6": [ ]
+  }
+}

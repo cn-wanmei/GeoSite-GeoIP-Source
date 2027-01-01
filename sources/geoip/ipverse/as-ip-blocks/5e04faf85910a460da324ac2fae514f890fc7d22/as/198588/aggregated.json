@@ -1,0 +1,16 @@
+{
+  "asn": 198588,
+  "metadata": {
+    "handle": "TUNGSTEN",
+    "description": "Hangzhou Tungsten Cloud Technology Co. Ltd.",
+    "countryCode": "CN",
+    "country": "China",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

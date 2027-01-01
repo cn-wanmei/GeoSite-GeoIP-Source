@@ -1,0 +1,16 @@
+{
+  "asn": 63179,
+  "metadata": {
+    "handle": "XAI",
+    "description": "Twitter Inc.",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "access_provider"
+  },
+  "prefixes": {
+    "ipv4": [ "69.12.56.0/21", "192.48.236.0/23", "209.237.208.0/24" ],
+    "ipv6": [ ]
+  }
+}

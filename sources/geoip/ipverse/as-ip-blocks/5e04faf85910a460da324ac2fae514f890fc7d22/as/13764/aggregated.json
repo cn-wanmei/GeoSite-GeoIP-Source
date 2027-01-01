@@ -1,0 +1,16 @@
+{
+  "asn": 13764,
+  "metadata": {
+    "handle": "KPU-CA-AS-1",
+    "description": "Kwantlen Polytechnic University",
+    "countryCode": "CA",
+    "country": "Canada",
+    "origin": "authoritative",
+    "category": "education_research",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "142.231.18.0/24", "162.245.248.0/21" ],
+    "ipv6": [ ]
+  }
+}

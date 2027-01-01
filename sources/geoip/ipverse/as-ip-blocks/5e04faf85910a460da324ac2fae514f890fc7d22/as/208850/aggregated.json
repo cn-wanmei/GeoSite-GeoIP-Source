@@ -1,0 +1,16 @@
+{
+  "asn": 208850,
+  "metadata": {
+    "handle": "JOSEKI-AI",
+    "description": "Iraj Taghlidi",
+    "countryCode": "NL",
+    "country": "Netherlands",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 39631,
+  "metadata": {
+    "handle": "OML-IT-RU-NET",
+    "description": "OML IT Resheniya LLC",
+    "countryCode": "RU",
+    "country": "Russia",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "93.170.244.0/24" ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 268479,
+  "metadata": {
+    "handle": "ANTONIO-MARCOS-SANTOS",
+    "description": "Antonio Marcos dos Santos-ME",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "45.7.224.0/22", "45.161.240.0/22" ],
+    "ipv6": [ "2804:51d0::/32" ]
+  }
+}

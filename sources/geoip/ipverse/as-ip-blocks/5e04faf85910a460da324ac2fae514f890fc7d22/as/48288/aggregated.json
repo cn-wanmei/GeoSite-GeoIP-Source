@@ -1,0 +1,16 @@
+{
+  "asn": 48288,
+  "metadata": {
+    "handle": "EWII",
+    "description": "EWII Bredbaand A/S",
+    "countryCode": "DK",
+    "country": "Denmark",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "87.104.232.0/24" ],
+    "ipv6": [ ]
+  }
+}

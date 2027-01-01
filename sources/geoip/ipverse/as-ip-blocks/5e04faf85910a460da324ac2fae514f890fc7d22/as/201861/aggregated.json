@@ -1,0 +1,16 @@
+{
+  "asn": 201861,
+  "metadata": {
+    "handle": "GEODEMA-AS",
+    "description": "Aleksejs Pinajevs",
+    "countryCode": "LV",
+    "country": "Latvia",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

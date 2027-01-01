@@ -1,0 +1,16 @@
+{
+  "asn": 263424,
+  "metadata": {
+    "handle": "FONELIGHT-TELECOMUNICACOES",
+    "description": "Fonelight Telecomunicações S/A",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "access_provider"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2804:1194::/32", "2804:854c::/32" ]
+  }
+}

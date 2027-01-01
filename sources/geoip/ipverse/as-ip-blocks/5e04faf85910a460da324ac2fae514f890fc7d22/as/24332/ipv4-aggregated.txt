@@ -1,0 +1,4 @@
+# AS24332 (XBP-AS-AP)
+# XBP Asia IT Solutions Private Limited
+#
+122.144.16.0/21

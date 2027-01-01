@@ -1,0 +1,16 @@
+{
+  "asn": 211083,
+  "metadata": {
+    "handle": "SERVERGURUS",
+    "description": "ServerGurus UG",
+    "countryCode": "DE",
+    "country": "Germany",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "185.198.70.0/24" ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 27247,
+  "metadata": {
+    "handle": "SCHWARZ-PAPER",
+    "description": "Schwarz Paper",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "inferred",
+    "category": null,
+    "networkRole": null
+  },
+  "prefixes": {
+    "ipv4": [ "65.248.229.0/24" ],
+    "ipv6": [ ]
+  }
+}

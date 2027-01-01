@@ -1,0 +1,16 @@
+{
+  "asn": 212512,
+  "metadata": {
+    "handle": "DETAI",
+    "description": "Detai Prosperous Technologies Limited",
+    "countryCode": "GB",
+    "country": "United Kingdom",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

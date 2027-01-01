@@ -1,0 +1,16 @@
+{
+  "asn": 268964,
+  "metadata": {
+    "handle": "NET-LIVRE-BANDA-LARGA",
+    "description": "NET LIVRE BANDA LARGA",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "45.177.36.0/24", "45.177.38.0/23" ],
+    "ipv6": [ "2804:5d50::/32" ]
+  }
+}

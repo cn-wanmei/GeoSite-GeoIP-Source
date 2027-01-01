@@ -1,0 +1,5 @@
+# AS218520 (ORG-LACL1-AS)
+# Lumen Arc Connect LLC
+#
+187.79.244.0/23
+202.148.222.0/24

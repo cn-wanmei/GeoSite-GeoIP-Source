@@ -1,0 +1,16 @@
+{
+  "asn": 153305,
+  "metadata": {
+    "handle": "DCS1PTELTD-AS-AP",
+    "description": "DCS1 Pte. Ltd.",
+    "countryCode": "SG",
+    "country": "Singapore",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "203.123.53.0/24" ],
+    "ipv6": [ ]
+  }
+}

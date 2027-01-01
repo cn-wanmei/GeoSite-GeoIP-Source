@@ -1,0 +1,16 @@
+{
+  "asn": 219062,
+  "metadata": {
+    "handle": "NERA",
+    "description": "Nera sp z.o.o",
+    "countryCode": "PL",
+    "country": "Poland",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "midsize_transit"
+  },
+  "prefixes": {
+    "ipv4": [ "94.229.94.0/23" ],
+    "ipv6": [ "2a0c:2c00::/29" ]
+  }
+}

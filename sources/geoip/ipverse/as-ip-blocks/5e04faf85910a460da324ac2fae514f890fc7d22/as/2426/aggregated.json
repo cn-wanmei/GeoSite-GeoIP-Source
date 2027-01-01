@@ -1,0 +1,16 @@
+{
+  "asn": 2426,
+  "metadata": {
+    "handle": "FR-RENATER-RUBIS",
+    "description": "RENATER",
+    "countryCode": "FR",
+    "country": "France",
+    "origin": "authoritative",
+    "category": "education_research",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

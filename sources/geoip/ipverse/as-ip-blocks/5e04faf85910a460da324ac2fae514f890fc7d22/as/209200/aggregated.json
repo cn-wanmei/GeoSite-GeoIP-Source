@@ -1,0 +1,16 @@
+{
+  "asn": 209200,
+  "metadata": {
+    "handle": "PIAST-GROUP",
+    "description": "RFC Internet Sp. z o.o.",
+    "countryCode": "PL",
+    "country": "Poland",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "185.179.56.0/24" ],
+    "ipv6": [ ]
+  }
+}

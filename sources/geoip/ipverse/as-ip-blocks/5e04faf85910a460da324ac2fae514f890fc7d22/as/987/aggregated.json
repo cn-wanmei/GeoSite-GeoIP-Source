@@ -1,0 +1,16 @@
+{
+  "asn": 987,
+  "metadata": {
+    "handle": "WIBX",
+    "description": "WIBX SAS",
+    "countryCode": "FR",
+    "country": "France",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "144.56.56.0/24" ],
+    "ipv6": [ "2a07:5900::/32" ]
+  }
+}

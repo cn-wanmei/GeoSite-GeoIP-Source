@@ -1,0 +1,16 @@
+{
+  "asn": 131474,
+  "metadata": {
+    "handle": "NETX1-AS-AP",
+    "description": "NETX",
+    "countryCode": "BD",
+    "country": "Bangladesh",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "103.114.94.0/23", "103.123.168.0/24" ],
+    "ipv6": [ ]
+  }
+}

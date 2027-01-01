@@ -1,0 +1,5 @@
+# AS262496 (CLONIX-TELECOM)
+# Clonix Telecom Ltda
+#
+177.66.128.0/20
+191.240.168.0/21

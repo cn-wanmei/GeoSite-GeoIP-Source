@@ -1,0 +1,16 @@
+{
+  "asn": 403301,
+  "metadata": {
+    "handle": "TEAM-INVERSE-LLC",
+    "description": "Team Inverse LLC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "23.156.156.0/24", "216.86.69.0/24" ],
+    "ipv6": [ "2602:f23f::/48" ]
+  }
+}

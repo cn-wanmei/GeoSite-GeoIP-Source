@@ -1,0 +1,16 @@
+{
+  "asn": 152706,
+  "metadata": {
+    "handle": "TNC-AS-AP",
+    "description": "Neotel",
+    "countryCode": "NR",
+    "country": "Nauru",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "103.36.150.0/23" ],
+    "ipv6": [ ]
+  }
+}

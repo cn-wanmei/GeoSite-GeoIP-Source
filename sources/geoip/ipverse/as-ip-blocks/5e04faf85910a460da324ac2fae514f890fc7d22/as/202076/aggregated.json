@@ -1,0 +1,16 @@
+{
+  "asn": 202076,
+  "metadata": {
+    "handle": "SCOTTISHFIBRE",
+    "description": "Fibre Networks (Scotland) Limited",
+    "countryCode": "GB",
+    "country": "United Kingdom",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

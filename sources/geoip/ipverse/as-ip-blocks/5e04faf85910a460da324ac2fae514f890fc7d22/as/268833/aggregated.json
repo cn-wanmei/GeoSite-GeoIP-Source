@@ -1,0 +1,16 @@
+{
+  "asn": 268833,
+  "metadata": {
+    "handle": "WEB+-SERVICOS-EM",
+    "description": "WEB+ SERVICOS EM TELECOMUNICACOES",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "45.173.232.0/23", "45.173.235.0/24" ],
+    "ipv6": [ "2804:5b4c::/32" ]
+  }
+}

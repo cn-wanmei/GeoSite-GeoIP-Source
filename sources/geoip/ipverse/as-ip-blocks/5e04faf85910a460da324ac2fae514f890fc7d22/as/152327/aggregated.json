@@ -1,0 +1,16 @@
+{
+  "asn": 152327,
+  "metadata": {
+    "handle": "RASUWEBHOST-AS-AP",
+    "description": "Rasu Web Host",
+    "countryCode": "BD",
+    "country": "Bangladesh",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

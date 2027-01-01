@@ -1,0 +1,16 @@
+{
+  "asn": 61021,
+  "metadata": {
+    "handle": "MAVOTEL-AS",
+    "description": "Invest Mobile LLC",
+    "countryCode": "RU",
+    "country": "Russia",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

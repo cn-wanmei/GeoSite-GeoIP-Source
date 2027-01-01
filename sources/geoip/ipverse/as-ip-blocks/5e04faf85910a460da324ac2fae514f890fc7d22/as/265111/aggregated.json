@@ -1,0 +1,16 @@
+{
+  "asn": 265111,
+  "metadata": {
+    "handle": "ZAAZ-PROVEDOR-INTERNET",
+    "description": "ZAAZ PROVEDOR DE INTERNET E TELECOMUNICACOES LTDA",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "access_provider"
+  },
+  "prefixes": {
+    "ipv4": [ "170.254.192.0/22" ],
+    "ipv6": [ "2804:3304::/32" ]
+  }
+}

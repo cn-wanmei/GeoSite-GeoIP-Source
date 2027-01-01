@@ -1,0 +1,16 @@
+{
+  "asn": 43950,
+  "metadata": {
+    "handle": "SPILSBY-AS",
+    "description": "Terence Froy trading as Spilsby Internet Solutions",
+    "countryCode": "GB",
+    "country": "United Kingdom",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "193.239.8.0/22" ],
+    "ipv6": [ "2a01:568::/32" ]
+  }
+}

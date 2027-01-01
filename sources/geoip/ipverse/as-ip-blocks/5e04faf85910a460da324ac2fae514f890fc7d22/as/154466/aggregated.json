@@ -1,0 +1,16 @@
+{
+  "asn": 154466,
+  "metadata": {
+    "handle": "IRINN-OJI001-AS-IN",
+    "description": "OJI COMMUNICATIONS PRIVATE LIMITED",
+    "countryCode": "IN",
+    "country": "India",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "103.80.152.0/24", "103.204.0.0/23", "144.79.198.0/23" ],
+    "ipv6": [ "2001:df1:2740::/48", "2402:5220::/32" ]
+  }
+}

@@ -1,0 +1,5 @@
+# AS198154 (PARSABR)
+# Pars Abr Toseeh Ertebatat LTD
+#
+2a05:9080::/48
+2a05:9080:7::/48

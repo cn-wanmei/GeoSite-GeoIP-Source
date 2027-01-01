@@ -1,0 +1,16 @@
+{
+  "asn": 12325,
+  "metadata": {
+    "handle": "IRM-AS",
+    "description": "Internet Resources Management SRL",
+    "countryCode": "RO",
+    "country": "Romania",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

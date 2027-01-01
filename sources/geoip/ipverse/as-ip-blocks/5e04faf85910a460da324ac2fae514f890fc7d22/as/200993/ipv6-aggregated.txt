@@ -1,0 +1,4 @@
+# AS200993 (NYACORE)
+# Yanislav Basiuk
+#
+2a12:4141::/48

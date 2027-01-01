@@ -1,0 +1,16 @@
+{
+  "asn": 203938,
+  "metadata": {
+    "handle": "SAMUEL-COSGROVE",
+    "description": "Samuel Cosgrove",
+    "countryCode": "GB",
+    "country": "United Kingdom",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

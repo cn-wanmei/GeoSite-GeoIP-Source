@@ -1,0 +1,16 @@
+{
+  "asn": 218500,
+  "metadata": {
+    "handle": "KROTTISRV-WARTENSTEIN",
+    "description": "David Trolp",
+    "countryCode": "AT",
+    "country": "Austria",
+    "origin": "authoritative",
+    "category": "education_research",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

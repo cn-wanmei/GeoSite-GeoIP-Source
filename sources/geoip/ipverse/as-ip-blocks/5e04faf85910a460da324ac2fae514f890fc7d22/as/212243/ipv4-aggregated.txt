@@ -1,0 +1,4 @@
+# AS212243 (CAPITALBANK)
+# OJSC Capital Bank of Central Asia
+#
+185.248.26.0/24

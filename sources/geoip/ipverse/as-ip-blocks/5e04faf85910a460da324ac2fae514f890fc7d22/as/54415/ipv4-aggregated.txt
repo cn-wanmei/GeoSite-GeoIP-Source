@@ -1,0 +1,5 @@
+# AS54415 (WIZASSOCIATES-AS-AP)
+# Wiz & Associates K.K.
+#
+103.99.168.0/22
+209.146.50.0/23

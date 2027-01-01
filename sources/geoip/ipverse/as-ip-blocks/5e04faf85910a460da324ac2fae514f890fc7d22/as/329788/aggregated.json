@@ -1,0 +1,16 @@
+{
+  "asn": 329788,
+  "metadata": {
+    "handle": "C-SQUARED-GHANA-LIMITED",
+    "description": "C Squared Ghana Limited",
+    "countryCode": "GH",
+    "country": "Ghana",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "access_provider"
+  },
+  "prefixes": {
+    "ipv4": [ "102.201.176.0/24" ],
+    "ipv6": [ "2c0f:52a0:d200::/44" ]
+  }
+}

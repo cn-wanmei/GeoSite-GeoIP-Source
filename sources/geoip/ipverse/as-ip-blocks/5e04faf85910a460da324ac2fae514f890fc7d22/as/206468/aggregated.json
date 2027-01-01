@@ -1,0 +1,16 @@
+{
+  "asn": 206468,
+  "metadata": {
+    "handle": "TREBORADICENET-AS",
+    "description": "wvg solution s.r.o.",
+    "countryCode": "CZ",
+    "country": "Czechia",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "185.174.171.0/24" ],
+    "ipv6": [ ]
+  }
+}

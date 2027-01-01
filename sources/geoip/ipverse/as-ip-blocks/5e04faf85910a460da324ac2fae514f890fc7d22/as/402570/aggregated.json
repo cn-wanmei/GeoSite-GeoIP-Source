@@ -1,0 +1,16 @@
+{
+  "asn": 402570,
+  "metadata": {
+    "handle": "PANDA",
+    "description": "PANDA LLC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "51.194.191.0/24", "192.120.208.0/24" ],
+    "ipv6": [ "2602:f39d:100::/48", "2602:f39d:300::/48", "2602:f39d:400::/48" ]
+  }
+}

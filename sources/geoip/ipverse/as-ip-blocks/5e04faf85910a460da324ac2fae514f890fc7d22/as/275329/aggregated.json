@@ -1,0 +1,16 @@
+{
+  "asn": 275329,
+  "metadata": {
+    "handle": "GIGA-10-INTERNET",
+    "description": "GIGA 10 INTERNET LTDA",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "151.244.203.0/24" ],
+    "ipv6": [ "2804:9b4c::/32" ]
+  }
+}

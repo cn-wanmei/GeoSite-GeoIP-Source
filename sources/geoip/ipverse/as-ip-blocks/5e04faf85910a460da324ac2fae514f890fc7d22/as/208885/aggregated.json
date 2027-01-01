@@ -1,0 +1,16 @@
+{
+  "asn": 208885,
+  "metadata": {
+    "handle": "NFS-AS",
+    "description": "Noyobzoda Faridduni Saidilhom",
+    "countryCode": "TJ",
+    "country": "Tajikistan",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "95.85.244.0/24", "103.214.74.0/24" ],
+    "ipv6": [ ]
+  }
+}

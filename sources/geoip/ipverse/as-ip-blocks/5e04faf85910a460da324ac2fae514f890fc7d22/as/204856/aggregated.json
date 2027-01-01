@@ -1,0 +1,16 @@
+{
+  "asn": 204856,
+  "metadata": {
+    "handle": "ABJUST-NET",
+    "description": "Lijun Li",
+    "countryCode": "CN",
+    "country": "China",
+    "origin": "authoritative",
+    "category": "education_research",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

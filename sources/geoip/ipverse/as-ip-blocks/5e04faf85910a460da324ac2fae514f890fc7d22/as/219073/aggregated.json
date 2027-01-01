@@ -1,0 +1,16 @@
+{
+  "asn": 219073,
+  "metadata": {
+    "handle": "AKTIF-SUNUCUM-BILISIM-TEKNOLOJILERI",
+    "description": "cemil celil ozel",
+    "countryCode": "TR",
+    "country": "Türkiye",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "89.28.202.0/24" ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 219499,
+  "metadata": {
+    "handle": "ZUNGWAICLOUD",
+    "description": "HK ZUNGWAI CLOUD LIMITED",
+    "countryCode": "HK",
+    "country": "Hong Kong SAR China",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "access_provider"
+  },
+  "prefixes": {
+    "ipv4": [ "45.192.178.0/24", "154.48.242.0/24", "156.236.118.0/24" ],
+    "ipv6": [ "2404:de80:a00::/39" ]
+  }
+}

@@ -1,0 +1,5 @@
+# AS134573 (SMSB-AS-AP)
+# Shopee Mobile Sdn Bhd
+#
+103.120.230.0/23
+134.65.126.0/23

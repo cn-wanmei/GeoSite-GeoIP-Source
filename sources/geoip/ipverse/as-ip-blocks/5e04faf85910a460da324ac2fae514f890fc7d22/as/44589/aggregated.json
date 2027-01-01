@@ -1,0 +1,16 @@
+{
+  "asn": 44589,
+  "metadata": {
+    "handle": "DIGITAL",
+    "description": "DIGITAL NETWORK S.R.L.",
+    "countryCode": "MD",
+    "country": "Moldova",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 39567,
+  "metadata": {
+    "handle": "MD6-FR",
+    "description": "OCI Cloud SAS",
+    "countryCode": "FR",
+    "country": "France",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

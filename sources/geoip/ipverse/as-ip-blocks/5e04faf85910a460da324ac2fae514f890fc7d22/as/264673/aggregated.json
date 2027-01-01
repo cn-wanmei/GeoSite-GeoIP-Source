@@ -1,0 +1,16 @@
+{
+  "asn": 264673,
+  "metadata": {
+    "handle": "CL-3-CABLE-VISION",
+    "description": "C.L. 3 CABLE VISION S.A.",
+    "countryCode": "AR",
+    "country": "Argentina",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "168.181.24.0/22" ],
+    "ipv6": [ ]
+  }
+}

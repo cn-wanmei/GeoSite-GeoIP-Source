@@ -1,0 +1,16 @@
+{
+  "asn": 205397,
+  "metadata": {
+    "handle": "AS-69HOST",
+    "description": "69HOST LLC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "102.135.10.0/24" ],
+    "ipv6": [ ]
+  }
+}

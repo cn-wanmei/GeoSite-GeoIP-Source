@@ -1,0 +1,16 @@
+{
+  "asn": 401947,
+  "metadata": {
+    "handle": "TRIAD-PATHFINDERS",
+    "description": "Triad Pathfinders LLC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "199.88.165.0/24" ],
+    "ipv6": [ "2602:f447::/40" ]
+  }
+}

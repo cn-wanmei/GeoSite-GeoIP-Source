@@ -1,0 +1,16 @@
+{
+  "asn": 149050,
+  "metadata": {
+    "handle": "FASTCOMMUNICATION-AS-AP",
+    "description": "Fast Communication",
+    "countryCode": "BD",
+    "country": "Bangladesh",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "103.177.122.0/24" ],
+    "ipv6": [ ]
+  }
+}

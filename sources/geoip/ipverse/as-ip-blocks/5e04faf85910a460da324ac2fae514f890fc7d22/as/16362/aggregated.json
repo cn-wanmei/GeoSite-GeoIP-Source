@@ -1,0 +1,16 @@
+{
+  "asn": 16362,
+  "metadata": {
+    "handle": "THE-LONDON-METAL-EXCHANGE",
+    "description": "The London Metal Exchange",
+    "countryCode": "GB",
+    "country": "United Kingdom",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "66.33.92.0/23" ],
+    "ipv6": [ ]
+  }
+}

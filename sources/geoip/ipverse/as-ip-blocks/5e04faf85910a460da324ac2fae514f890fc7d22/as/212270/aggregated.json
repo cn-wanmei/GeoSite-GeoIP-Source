@@ -1,0 +1,16 @@
+{
+  "asn": 212270,
+  "metadata": {
+    "handle": "CHARLESDECOUX-AS",
+    "description": "Charles Decoux",
+    "countryCode": "FR",
+    "country": "France",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

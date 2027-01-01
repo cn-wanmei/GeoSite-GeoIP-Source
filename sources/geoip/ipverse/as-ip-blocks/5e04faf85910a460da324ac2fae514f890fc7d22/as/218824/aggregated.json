@@ -1,0 +1,16 @@
+{
+  "asn": 218824,
+  "metadata": {
+    "handle": "NETIYO",
+    "description": "SOLTANTECH TEKNOLOJI BILISIM SISTEMLERI SANAYI VE TICARET LIMITED SIRKETI",
+    "countryCode": "TR",
+    "country": "Türkiye",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "191.44.21.0/24" ],
+    "ipv6": [ "2a06:9801:f9b::/48" ]
+  }
+}

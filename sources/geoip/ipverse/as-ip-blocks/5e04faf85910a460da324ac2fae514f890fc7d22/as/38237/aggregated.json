@@ -1,0 +1,16 @@
+{
+  "asn": 38237,
+  "metadata": {
+    "handle": "LOADEDGE",
+    "description": "LoadEdge Limited",
+    "countryCode": "GB",
+    "country": "United Kingdom",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "123.253.104.0/24" ],
+    "ipv6": [ ]
+  }
+}

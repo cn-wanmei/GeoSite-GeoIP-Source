@@ -1,0 +1,16 @@
+{
+  "asn": 6551,
+  "metadata": {
+    "handle": "MOBILETNET",
+    "description": "America ISP",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "207.182.96.0/19" ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,5 @@
+# AS153128 (IDNIC-TECHCHANDRA-AS-ID)
+# PT Techchandra Solusi Telematika
+#
+160.187.165.0/24
+203.62.165.0/24

@@ -1,0 +1,6 @@
+# AS28158 (AMPERNET-TELECOMUNICACOES)
+# Ampernet Telecomunicações Ltda
+#
+2804:3a4::/32
+2804:6fc::/32
+2804:4be4::/32

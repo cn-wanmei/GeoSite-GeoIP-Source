@@ -1,0 +1,16 @@
+{
+  "asn": 267673,
+  "metadata": {
+    "handle": "C-D-M",
+    "description": "C D M DA SILVA SERVIÇOS DE INTERNET ME",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "45.224.220.0/23", "45.224.223.0/24" ],
+    "ipv6": [ "2804:451c:4000::/34", "2804:451c:c000::/34" ]
+  }
+}

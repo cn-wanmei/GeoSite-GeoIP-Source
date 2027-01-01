@@ -1,0 +1,5 @@
+# AS21080 (PRONEXON-AUTNUM)
+# pronexon GmbH
+#
+2001:67c:253c::/48
+2a05:5a80::/29

@@ -1,0 +1,4 @@
+# AS52962 (VIPNET-BAIXADA-TELECOM)
+# Vipnet Baixada Telecom. e Informática Ltda
+#
+179.97.48.0/20

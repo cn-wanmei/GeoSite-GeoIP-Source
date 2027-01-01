@@ -1,0 +1,16 @@
+{
+  "asn": 272596,
+  "metadata": {
+    "handle": "G5-PROVEDORES",
+    "description": "G5 provedores",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2804:85b8::/32" ]
+  }
+}

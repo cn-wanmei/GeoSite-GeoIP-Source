@@ -1,0 +1,16 @@
+{
+  "asn": 139321,
+  "metadata": {
+    "handle": "ATLAS",
+    "description": "Dennis Przytarski",
+    "countryCode": "DE",
+    "country": "Germany",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "199.89.231.0/24" ],
+    "ipv6": [ "2001:678:acc::/48" ]
+  }
+}

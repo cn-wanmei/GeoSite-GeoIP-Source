@@ -1,0 +1,16 @@
+{
+  "asn": 219393,
+  "metadata": {
+    "handle": "DEEP-BLUE-EDGE-LIMITED",
+    "description": "Deep Blue Edge Limited",
+    "countryCode": "HK",
+    "country": "Hong Kong SAR China",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

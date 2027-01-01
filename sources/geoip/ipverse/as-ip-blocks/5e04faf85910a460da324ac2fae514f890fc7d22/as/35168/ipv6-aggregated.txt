@@ -1,0 +1,5 @@
+# AS35168 (TNS-PLUS-CORE)
+# TNS-Plus LLP
+#
+2a01:68c0::/32
+2a01:b0c0:1101::/48

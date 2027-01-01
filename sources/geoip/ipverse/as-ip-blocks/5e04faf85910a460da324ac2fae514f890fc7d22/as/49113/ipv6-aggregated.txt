@@ -1,0 +1,4 @@
+# AS49113 (CABLOTEL)
+# Cablotel S.A.
+#
+2a00:cd40::/32

@@ -1,0 +1,4 @@
+# AS262702 (GRANADANET-TELECOM)
+# Granadanet Telecom Ltda.
+#
+187.103.80.0/20

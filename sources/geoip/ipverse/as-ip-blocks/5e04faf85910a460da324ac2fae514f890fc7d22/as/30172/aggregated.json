@@ -1,0 +1,16 @@
+{
+  "asn": 30172,
+  "metadata": {
+    "handle": "FAMC-1",
+    "description": "Citizens Bank National Association",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 44264,
+  "metadata": {
+    "handle": "UNICOTEL-AS",
+    "description": "Unicotel Ltd.",
+    "countryCode": "HU",
+    "country": "Hungary",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "91.199.72.0/24" ],
+    "ipv6": [ ]
+  }
+}

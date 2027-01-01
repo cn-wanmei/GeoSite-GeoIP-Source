@@ -1,0 +1,4 @@
+# AS36714 (CMG-MORTGAGE)
+# CMG Mortgage Inc.
+#
+192.26.129.0/24

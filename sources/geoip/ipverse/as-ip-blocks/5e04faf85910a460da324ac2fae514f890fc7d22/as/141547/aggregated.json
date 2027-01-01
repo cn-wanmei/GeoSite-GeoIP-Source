@@ -1,0 +1,16 @@
+{
+  "asn": 141547,
+  "metadata": {
+    "handle": "RNPLNETW-AS-IN",
+    "description": "Rankeshwar Network Private Limited",
+    "countryCode": "IN",
+    "country": "India",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

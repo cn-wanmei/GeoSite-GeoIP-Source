@@ -1,0 +1,16 @@
+{
+  "asn": 55136,
+  "metadata": {
+    "handle": "CF-ASN",
+    "description": "CARLTON FIELDS P.A.",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "8.21.129.0/24" ],
+    "ipv6": [ ]
+  }
+}

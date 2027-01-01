@@ -1,0 +1,16 @@
+{
+  "asn": 218791,
+  "metadata": {
+    "handle": "BETTERNETWORX",
+    "description": "BetterNetworx GmbH",
+    "countryCode": "DE",
+    "country": "Germany",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "149.170.176.0/23", "149.245.200.0/24" ],
+    "ipv6": [ "2001:678:1314::/48" ]
+  }
+}

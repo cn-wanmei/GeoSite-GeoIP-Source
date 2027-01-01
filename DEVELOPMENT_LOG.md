@@ -1992,3 +1992,13 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 重要纠正：此前 GitHub recursive tree API 的 `truncated=true` 结果仅显示 64,957 个可见 blobs，绝非全量；本次固定 commit 的本地 `git ls-tree -r` 实际枚举到 293,337 个数据文件。后续一律使用完整本地 Git tree 统计，不引用 truncated API 的可见数量作为总量。
 - 56 个文件缺少 handle/description，作为 metadata warning 保留；ASN 与 prefix 校验仍通过，不丢弃这些有效前缀文件。
 - Run 53107657607 在 as-ip 数据校验成功后，artifact 上传阶段因切换 tar 打包传输策略而被 supersede/cancel；上述数字是 runner 已成功生成的 summary，不代表已上传或入库。Run 53108117954 正在以 tar artifact 方式重新执行四产品并行采集。
+
+## 2027-01-01：ipverse 四项 GeoIP 快照归档验收
+- Collection Run：53108117954
+- Recovery Publisher Run：53108667541
+- as-ip-blocks：293337 files；58982501 bytes；validation records 625935；manifest 55626688 bytes；metadata warning files 56。
+- as-metadata：2 files；78996337 bytes；validation records 253764；manifest 348 bytes；metadata warning files 0。
+- country-ip-blocks：708 files；8736648 bytes；validation records 250989；manifest 136217 bytes；metadata warning files 0。
+- geo-ip-blocks：759 files；25317274 bytes；validation records 698008；manifest 140222 bytes；metadata warning files 0。
+- 已保留固定 commit、tree SHA、README/LICENSE、逐文件 Git blob SHA、SHA256、size 和压缩后的 JSONL manifest。
+- CC0 许可只覆盖 ipverse 发布产品，不扩展至底层数据提供方。

@@ -1,0 +1,16 @@
+{
+  "asn": 1014,
+  "metadata": {
+    "handle": "GLOBAL-ISP",
+    "description": "NetLab Global",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "154.36.162.0/24" ],
+    "ipv6": [ ]
+  }
+}

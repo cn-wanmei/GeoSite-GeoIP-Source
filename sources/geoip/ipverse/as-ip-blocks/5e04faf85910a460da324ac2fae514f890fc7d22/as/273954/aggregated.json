@@ -1,0 +1,16 @@
+{
+  "asn": 273954,
+  "metadata": {
+    "handle": "FIBER57-TECHNOLOGY",
+    "description": "FIBER57 TECHNOLOGY SRL",
+    "countryCode": "DO",
+    "country": "Dominican Republic",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "64.204.57.0/24" ],
+    "ipv6": [ "2803:3f50::/32" ]
+  }
+}

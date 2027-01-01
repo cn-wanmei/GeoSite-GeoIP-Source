@@ -1,0 +1,16 @@
+{
+  "asn": 11472,
+  "metadata": {
+    "handle": "YOUR-TOWN-ONLINE",
+    "description": "Your Town Online",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "government_admin",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "208.65.32.0/22" ],
+    "ipv6": [ "2605:8480::/32" ]
+  }
+}

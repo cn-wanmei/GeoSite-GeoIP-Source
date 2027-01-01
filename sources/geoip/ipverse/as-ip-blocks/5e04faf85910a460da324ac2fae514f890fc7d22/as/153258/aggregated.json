@@ -1,0 +1,16 @@
+{
+  "asn": 153258,
+  "metadata": {
+    "handle": "KAPTECH-AS-IN",
+    "description": "KAP TECHNOSOFT PVT LTD",
+    "countryCode": "IN",
+    "country": "India",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "101.1.29.0/24", "160.187.234.0/23", "163.52.194.0/24" ],
+    "ipv6": [ "2001:df7:9640::/48", "2401:cc20::/32" ]
+  }
+}

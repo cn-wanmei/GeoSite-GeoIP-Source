@@ -1,0 +1,16 @@
+{
+  "asn": 151641,
+  "metadata": {
+    "handle": "PLS-AS-AP",
+    "description": "PLS GROUP LIMITED",
+    "countryCode": "AU",
+    "country": "Australia",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "103.248.220.0/23" ],
+    "ipv6": [ ]
+  }
+}

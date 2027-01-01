@@ -1,0 +1,16 @@
+{
+  "asn": 58703,
+  "metadata": {
+    "handle": "AMRITANET-IN",
+    "description": "Amrita Vishwa Vidyapeetham",
+    "countryCode": "IN",
+    "country": "India",
+    "origin": "authoritative",
+    "category": "education_research",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "103.10.24.0/23" ],
+    "ipv6": [ "2401:f480::/32" ]
+  }
+}

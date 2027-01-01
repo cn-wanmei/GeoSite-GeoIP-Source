@@ -1,0 +1,16 @@
+{
+  "asn": 197735,
+  "metadata": {
+    "handle": "VARS-AS",
+    "description": "Vars Sp. z o.o.",
+    "countryCode": "PL",
+    "country": "Poland",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "91.226.26.0/23" ],
+    "ipv6": [ ]
+  }
+}

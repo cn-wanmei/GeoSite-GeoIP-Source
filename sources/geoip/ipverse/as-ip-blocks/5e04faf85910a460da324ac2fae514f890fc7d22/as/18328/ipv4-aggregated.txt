@@ -1,0 +1,5 @@
+# AS18328 (DOTNAME-AS)
+# Dotname Korea Corp
+#
+45.120.65.0/24
+121.0.64.0/18

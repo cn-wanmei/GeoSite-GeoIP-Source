@@ -1,0 +1,8 @@
+# AS203217 (HORIZON-SCOPE-IQ)
+# Horizon Scope Mobile Telecom WLL
+#
+2a0b:1880:1::/48
+2a0b:1880:7::/48
+2a0b:1880:18::/48
+2a0b:1880:1001::/48
+2a0b:1880:1002::/48

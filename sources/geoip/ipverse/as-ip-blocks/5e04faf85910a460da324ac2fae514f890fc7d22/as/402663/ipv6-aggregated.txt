@@ -1,0 +1,5 @@
+# AS402663 (PHOENIXNET-LABS)
+# PhoenixNet-Labs
+#
+2602:f370::/47
+2602:f370:2::/48

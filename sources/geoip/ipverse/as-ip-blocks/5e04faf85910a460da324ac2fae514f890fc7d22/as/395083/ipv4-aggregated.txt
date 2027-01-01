@@ -1,0 +1,4 @@
+# AS395083 (APOG-SUNYCANTON-NY)
+# Boldyn Networks Higher Ed LLC
+#
+69.80.176.0/24

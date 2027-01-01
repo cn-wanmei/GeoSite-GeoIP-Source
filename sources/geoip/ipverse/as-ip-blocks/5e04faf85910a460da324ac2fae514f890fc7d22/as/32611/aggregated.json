@@ -1,0 +1,16 @@
+{
+  "asn": 32611,
+  "metadata": {
+    "handle": "AS32611",
+    "description": "MERCEDES-BENZ USA LLC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "141.113.158.0/23", "141.113.168.0/23", "141.113.171.0/24", "141.113.176.0/20" ],
+    "ipv6": [ "2a03:9e41::/32" ]
+  }
+}

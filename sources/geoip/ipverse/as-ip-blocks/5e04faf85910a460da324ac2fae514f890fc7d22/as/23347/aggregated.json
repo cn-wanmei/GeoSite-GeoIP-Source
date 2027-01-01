@@ -1,0 +1,16 @@
+{
+  "asn": 23347,
+  "metadata": {
+    "handle": "ZYC",
+    "description": "ZYC Network LLC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2602:814:f000::/40", "2602:f921::/48" ]
+  }
+}

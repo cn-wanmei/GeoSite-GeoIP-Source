@@ -1,0 +1,4 @@
+# AS25163 (NG-NIGERIA-AS)
+# 21st Century Technologies Limited
+#
+80.248.0.0/20

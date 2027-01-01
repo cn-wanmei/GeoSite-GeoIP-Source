@@ -1,0 +1,16 @@
+{
+  "asn": 33397,
+  "metadata": {
+    "handle": "GENSOCIETYUTAH",
+    "description": "Genealogical Society of Utah",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "204.9.224.0/22", "216.49.189.0/24" ],
+    "ipv6": [ "2632:1:400::/40", "2632:104::/32" ]
+  }
+}

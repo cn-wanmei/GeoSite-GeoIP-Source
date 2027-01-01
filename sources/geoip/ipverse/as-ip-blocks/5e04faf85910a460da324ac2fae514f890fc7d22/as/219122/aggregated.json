@@ -1,0 +1,16 @@
+{
+  "asn": 219122,
+  "metadata": {
+    "handle": "EXPONET",
+    "description": "EXPONET VERI MERKEZI HIZMETLERI SAN. VE TIC. LTD. STI.",
+    "countryCode": "TR",
+    "country": "Türkiye",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "access_provider"
+  },
+  "prefixes": {
+    "ipv4": [ "9.247.144.0/24" ],
+    "ipv6": [ ]
+  }
+}

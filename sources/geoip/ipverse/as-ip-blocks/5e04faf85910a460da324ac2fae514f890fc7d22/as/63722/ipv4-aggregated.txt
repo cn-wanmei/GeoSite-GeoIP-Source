@@ -1,0 +1,4 @@
+# AS63722 (HODONET)
+# Hodo Telecom Co Ltd.
+#
+103.81.120.0/22

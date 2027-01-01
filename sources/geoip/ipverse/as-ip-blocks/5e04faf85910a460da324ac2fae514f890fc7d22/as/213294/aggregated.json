@@ -1,0 +1,16 @@
+{
+  "asn": 213294,
+  "metadata": {
+    "handle": "SAV-AS",
+    "description": "Shestavina Alevtina Vitalevna",
+    "countryCode": "RU",
+    "country": "Russia",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2a11:77c7::/32", "2a11:7d03::/32", "2a11:7d05::/32", "2a11:9645::/32", "2a11:ab81::/32", "2a12:e80::/32" ]
+  }
+}

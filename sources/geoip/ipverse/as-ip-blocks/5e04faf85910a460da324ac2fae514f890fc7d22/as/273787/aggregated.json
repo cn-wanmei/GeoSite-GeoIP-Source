@@ -1,0 +1,16 @@
+{
+  "asn": 273787,
+  "metadata": {
+    "handle": "E-FIBRA-TELECOMUNICACOES",
+    "description": "E FIBRA TELECOMUNICACOES LTDA",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "152.237.233.0/24" ],
+    "ipv6": [ "2804:8c34::/32" ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 201066,
+  "metadata": {
+    "handle": "PINGUIN",
+    "description": "eGroup Technologies AG",
+    "countryCode": "DE",
+    "country": "Germany",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "193.35.212.0/22" ],
+    "ipv6": [ ]
+  }
+}

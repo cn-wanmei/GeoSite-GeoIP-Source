@@ -1,0 +1,16 @@
+{
+  "asn": 218356,
+  "metadata": {
+    "handle": "MEHRAN-ABBASI",
+    "description": "Mehran Abbasi",
+    "countryCode": "IR",
+    "country": "Iran",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "89.47.198.0/24", "178.239.155.0/24" ],
+    "ipv6": [ ]
+  }
+}

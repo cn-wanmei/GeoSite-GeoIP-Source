@@ -1,0 +1,16 @@
+{
+  "asn": 154115,
+  "metadata": {
+    "handle": "KANHALABSORG-AS-IN",
+    "description": "KANHALABS-ORG",
+    "countryCode": "IN",
+    "country": "India",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

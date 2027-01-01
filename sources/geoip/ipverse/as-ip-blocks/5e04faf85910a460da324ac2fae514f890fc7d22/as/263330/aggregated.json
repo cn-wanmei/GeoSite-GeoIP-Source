@@ -1,0 +1,16 @@
+{
+  "asn": 263330,
+  "metadata": {
+    "handle": "FUNDACAO-EDUCACIONAL-PATOS",
+    "description": "Fundação Educacional de Patos de Minas",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "education_research",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "191.7.224.0/19" ],
+    "ipv6": [ "2801:80:950::/48" ]
+  }
+}

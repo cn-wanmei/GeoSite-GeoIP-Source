@@ -1,0 +1,4 @@
+# AS55696 (SCOM-AS-ID)
+# Starcom Solusindo PT.
+#
+202.50.200.0/22

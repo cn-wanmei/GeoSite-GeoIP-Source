@@ -1,0 +1,16 @@
+{
+  "asn": 396524,
+  "metadata": {
+    "handle": "GMF-AS-1",
+    "description": "GM Financial",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "63.96.15.0/24", "139.180.26.0/23", "169.155.41.0/24" ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 268515,
+  "metadata": {
+    "handle": "WEH-SERVICOS-TELECOMUNICACAO",
+    "description": "WEH SERVICOS DE TELECOMUNICACAO LTDA",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "45.162.116.0/22" ],
+    "ipv6": [ ]
+  }
+}

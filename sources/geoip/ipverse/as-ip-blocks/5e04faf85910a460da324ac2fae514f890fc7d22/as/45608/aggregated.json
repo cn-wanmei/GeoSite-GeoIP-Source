@@ -1,0 +1,16 @@
+{
+  "asn": 45608,
+  "metadata": {
+    "handle": "SMARTBRO-PH",
+    "description": "Smart Broadband Inc.",
+    "countryCode": "PH",
+    "country": "Philippines",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

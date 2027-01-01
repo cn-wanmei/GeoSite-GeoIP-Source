@@ -1,0 +1,16 @@
+{
+  "asn": 270970,
+  "metadata": {
+    "handle": "LIKENET-SERVICOS-COMUNICACAO",
+    "description": "Likenet Serviços de Comunicação Multimídia LTDA",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "177.74.108.0/22" ],
+    "ipv6": [ "2804:7444::/32" ]
+  }
+}

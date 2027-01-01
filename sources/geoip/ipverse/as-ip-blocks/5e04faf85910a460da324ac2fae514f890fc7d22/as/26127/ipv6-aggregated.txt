@@ -1,0 +1,4 @@
+# AS26127 (FRONTIERLABRESEARCH)
+# Verizon Business
+#
+2001:1960:12::/48

@@ -1,0 +1,16 @@
+{
+  "asn": 26215,
+  "metadata": {
+    "handle": "XCLUTEL",
+    "description": "Xclutel LLC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "access_provider"
+  },
+  "prefixes": {
+    "ipv4": [ "38.71.194.0/24", "38.71.198.0/23", "162.245.112.0/22" ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,5 @@
+# AS24369 (CNGI-SY-IX-AS-AP)
+# CERNET2 IX at Northeast University
+#
+202.118.0.0/16
+210.30.0.0/16

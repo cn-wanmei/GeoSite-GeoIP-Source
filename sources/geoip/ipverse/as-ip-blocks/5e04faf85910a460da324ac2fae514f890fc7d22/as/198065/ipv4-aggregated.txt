@@ -1,0 +1,4 @@
+# AS198065 (CSCOVERSEAS)
+# CSC Europe Limited
+#
+185.164.76.0/24

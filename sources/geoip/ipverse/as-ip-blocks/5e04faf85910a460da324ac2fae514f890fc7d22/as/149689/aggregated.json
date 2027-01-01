@@ -1,0 +1,16 @@
+{
+  "asn": 149689,
+  "metadata": {
+    "handle": "IDNIC-AKMLINK-AS-ID",
+    "description": "PT Akm Link Net",
+    "countryCode": "ID",
+    "country": "Indonesia",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "103.70.212.0/22", "119.160.213.0/24", "119.160.216.0/22", "119.160.222.0/24", "185.90.216.0/22" ],
+    "ipv6": [ ]
+  }
+}

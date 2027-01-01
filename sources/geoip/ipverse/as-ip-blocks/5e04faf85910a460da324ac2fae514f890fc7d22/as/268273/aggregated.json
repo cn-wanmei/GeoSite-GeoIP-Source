@@ -1,0 +1,16 @@
+{
+  "asn": 268273,
+  "metadata": {
+    "handle": "CABOSAT-INTERNET-EIRELI",
+    "description": "CABOSAT INTERNET EIRELI",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 16835,
+  "metadata": {
+    "handle": "CENTURYLINK-LEGACY-MR-MEBLANE-AND-RCMT",
+    "description": "CenturyLink Communications LLC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "64.40.64.0/24" ],
+    "ipv6": [ ]
+  }
+}

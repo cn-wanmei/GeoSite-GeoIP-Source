@@ -1,0 +1,16 @@
+{
+  "asn": 205964,
+  "metadata": {
+    "handle": "CODE200-180",
+    "description": "UAB code200",
+    "countryCode": "LT",
+    "country": "Lithuania",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "104.143.248.0/22", "104.143.254.0/23", "104.239.0.0/22", "104.239.4.0/23", "185.170.252.0/22" ],
+    "ipv6": [ "2a13:6cc1::/32" ]
+  }
+}

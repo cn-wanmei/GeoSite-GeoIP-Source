@@ -1,0 +1,16 @@
+{
+  "asn": 402702,
+  "metadata": {
+    "handle": "HIGHLANDER-FOUR-ISP",
+    "description": "Highlander Four Group LLC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "23.160.228.0/24" ],
+    "ipv6": [ ]
+  }
+}

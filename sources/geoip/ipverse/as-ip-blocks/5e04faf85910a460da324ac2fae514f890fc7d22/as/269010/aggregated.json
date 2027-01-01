@@ -1,0 +1,16 @@
+{
+  "asn": 269010,
+  "metadata": {
+    "handle": "UNEX-BUSINESS",
+    "description": "UNEX BUSINESS LTDA",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "45.177.24.0/22" ],
+    "ipv6": [ "2804:5e14::/32" ]
+  }
+}

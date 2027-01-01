@@ -1,0 +1,6 @@
+# AS218564 (DE-FELIXWILHELM-20260924)
+# Felix Wilhelm-Steier
+#
+2001:678:13b0::/48
+2a0c:b641:c90::/47
+2a0c:b641:c92::/48

@@ -1,0 +1,16 @@
+{
+  "asn": 218742,
+  "metadata": {
+    "handle": "BASIC-SCRIPT-LTD",
+    "description": "BASIC SCRIPT LIMITED",
+    "countryCode": "GB",
+    "country": "United Kingdom",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "157.254.31.0/24", "161.114.40.0/24" ],
+    "ipv6": [ ]
+  }
+}

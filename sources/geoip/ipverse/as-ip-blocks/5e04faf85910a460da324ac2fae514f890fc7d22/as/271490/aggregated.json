@@ -1,0 +1,16 @@
+{
+  "asn": 271490,
+  "metadata": {
+    "handle": "L-BARBOSA-SERVICOS",
+    "description": "L. BARBOSA SERVICOS DE COMUNICACAO LTDA",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "181.233.136.0/22" ],
+    "ipv6": [ "2804:7c58::/32" ]
+  }
+}

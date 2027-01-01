@@ -1,0 +1,16 @@
+{
+  "asn": 141511,
+  "metadata": {
+    "handle": "TARANG7-AS-IN",
+    "description": "Tarang Cable Network",
+    "countryCode": "IN",
+    "country": "India",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

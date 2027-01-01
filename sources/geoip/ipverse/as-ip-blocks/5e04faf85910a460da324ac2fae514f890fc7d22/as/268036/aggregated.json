@@ -1,0 +1,16 @@
+{
+  "asn": 268036,
+  "metadata": {
+    "handle": "NAVIX-SOLUCOES-EM",
+    "description": "NAVIX SOLUCOES EM INTERNET LTDA - ME",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "45.168.24.0/24", "45.168.26.0/23" ],
+    "ipv6": [ "2804:56fc::/40", "2804:56fc:400::/38" ]
+  }
+}

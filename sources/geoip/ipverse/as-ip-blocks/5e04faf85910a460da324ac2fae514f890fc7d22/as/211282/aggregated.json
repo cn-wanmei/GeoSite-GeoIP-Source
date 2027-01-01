@@ -1,0 +1,16 @@
+{
+  "asn": 211282,
+  "metadata": {
+    "handle": "PG19-VEYDELEVKA",
+    "description": "Consumer Internet Cooperative PG-19",
+    "countryCode": "RU",
+    "country": "Russia",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

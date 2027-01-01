@@ -1,0 +1,16 @@
+{
+  "asn": 401605,
+  "metadata": {
+    "handle": "WEB-HOST-MOST-ASN-1",
+    "description": "Web Host Most LLC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "43.255.190.0/24", "66.78.41.0/24", "104.224.88.0/24" ],
+    "ipv6": [ "2602:f72d::/38", "2602:f72d:800::/37" ]
+  }
+}

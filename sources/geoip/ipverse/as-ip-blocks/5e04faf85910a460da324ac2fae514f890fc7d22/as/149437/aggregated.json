@@ -1,0 +1,16 @@
+{
+  "asn": 149437,
+  "metadata": {
+    "handle": "FAIZAONLINE-AS-AP",
+    "description": "FAIZA ONLINE",
+    "countryCode": "BD",
+    "country": "Bangladesh",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "103.134.240.0/24" ],
+    "ipv6": [ ]
+  }
+}

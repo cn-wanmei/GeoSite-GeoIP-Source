@@ -1,0 +1,4 @@
+# AS265374 (FAZZY-TELECOM)
+# Fazzy Telecom Ltda
+#
+2804:3320::/32

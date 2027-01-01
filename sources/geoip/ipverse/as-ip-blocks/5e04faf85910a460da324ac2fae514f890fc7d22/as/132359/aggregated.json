@@ -1,0 +1,16 @@
+{
+  "asn": 132359,
+  "metadata": {
+    "handle": "MSROBITRADERS-AS-AP",
+    "description": "M/S ROBI TRADERS",
+    "countryCode": "BD",
+    "country": "Bangladesh",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

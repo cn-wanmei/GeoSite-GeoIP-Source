@@ -1,0 +1,16 @@
+{
+  "asn": 399515,
+  "metadata": {
+    "handle": "PEERTAG-INFRA-CORE",
+    "description": "PeerTag LLC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "94.74.171.0/24", "102.177.146.0/23" ],
+    "ipv6": [ ]
+  }
+}

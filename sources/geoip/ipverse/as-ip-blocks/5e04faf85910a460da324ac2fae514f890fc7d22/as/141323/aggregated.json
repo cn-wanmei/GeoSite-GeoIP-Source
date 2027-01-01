@@ -1,0 +1,16 @@
+{
+  "asn": 141323,
+  "metadata": {
+    "handle": "COMPLAIA-AS",
+    "description": "Compliance Broadband Private Limited",
+    "countryCode": "IN",
+    "country": "India",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

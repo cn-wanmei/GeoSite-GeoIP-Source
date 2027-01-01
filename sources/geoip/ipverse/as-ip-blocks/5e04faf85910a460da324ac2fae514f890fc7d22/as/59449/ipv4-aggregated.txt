@@ -1,0 +1,4 @@
+# AS59449 (KONZOLANET)
+# Mitja Herbaj
+#
+44.31.230.0/24

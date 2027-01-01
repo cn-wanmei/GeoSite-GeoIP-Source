@@ -1,0 +1,16 @@
+{
+  "asn": 270263,
+  "metadata": {
+    "handle": "F-J-C",
+    "description": "F J C Evolution Provedores de Internet Ltda",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2804:6954::/32" ]
+  }
+}

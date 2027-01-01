@@ -1,0 +1,16 @@
+{
+  "asn": 207972,
+  "metadata": {
+    "handle": "ASPARAGO",
+    "description": "Marco Bauce",
+    "countryCode": "IT",
+    "country": "Italy",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2a06:9801:3525::/48", "2a10:fa81:2d00::/48" ]
+  }
+}

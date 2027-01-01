@@ -1,0 +1,16 @@
+{
+  "asn": 46104,
+  "metadata": {
+    "handle": "CUSTOM-NETWORK-SOLUTIONS",
+    "description": "Custom Network Solutions",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "inferred",
+    "category": null,
+    "networkRole": null
+  },
+  "prefixes": {
+    "ipv4": [ "65.246.192.0/24" ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 205828,
+  "metadata": {
+    "handle": "VAA-AS",
+    "description": "Vyshegorodtseva Alla Alekseevna",
+    "countryCode": "RU",
+    "country": "Russia",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2a11:7d06::/32", "2a11:9641::/32", "2a11:bdc1::/32", "2a11:bdc2::/32", "2a11:eac4::/32", "2a12:e84::/32", "2a12:d804::/32", "2a12:f984::/32" ]
+  }
+}

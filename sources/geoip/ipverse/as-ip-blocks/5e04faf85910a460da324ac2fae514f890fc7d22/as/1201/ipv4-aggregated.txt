@@ -1,0 +1,5 @@
+# AS1201 (ODU-AS)
+# Old Dominion University
+#
+128.82.0.0/16
+157.21.0.0/16

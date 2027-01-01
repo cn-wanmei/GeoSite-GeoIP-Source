@@ -1,0 +1,16 @@
+{
+  "asn": 155078,
+  "metadata": {
+    "handle": "APHL-AS-AP",
+    "description": "ArcNode (Asia Pacific) Holdings Limited",
+    "countryCode": "HK",
+    "country": "Hong Kong SAR China",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "202.50.60.0/23" ],
+    "ipv6": [ "2001:df7:cdc0::/48", "2602:faa8:8a::/48" ]
+  }
+}

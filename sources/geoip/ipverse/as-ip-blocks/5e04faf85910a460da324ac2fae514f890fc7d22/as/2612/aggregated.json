@@ -1,0 +1,16 @@
+{
+  "asn": 2612,
+  "metadata": {
+    "handle": "SITASYS-AG",
+    "description": "SITASYS AG",
+    "countryCode": "CH",
+    "country": "Switzerland",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2001:67c:264c::/48" ]
+  }
+}

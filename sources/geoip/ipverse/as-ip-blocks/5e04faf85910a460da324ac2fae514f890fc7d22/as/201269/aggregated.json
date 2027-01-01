@@ -1,0 +1,16 @@
+{
+  "asn": 201269,
+  "metadata": {
+    "handle": "IVANS-AS",
+    "description": "Ivans Lavrentjevs",
+    "countryCode": "LV",
+    "country": "Latvia",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "2.26.154.0/24", "2.26.165.0/24", "31.76.201.0/24", "31.76.202.0/24", "31.77.255.0/24", "48.102.253.0/24" ],
+    "ipv6": [ ]
+  }
+}

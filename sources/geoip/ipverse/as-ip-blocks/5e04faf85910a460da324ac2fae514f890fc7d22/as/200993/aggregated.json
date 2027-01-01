@@ -1,0 +1,16 @@
+{
+  "asn": 200993,
+  "metadata": {
+    "handle": "NYACORE",
+    "description": "Yanislav Basiuk",
+    "countryCode": "RU",
+    "country": "Russia",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "access_provider"
+  },
+  "prefixes": {
+    "ipv4": [ "91.193.111.0/24", "145.11.148.0/24" ],
+    "ipv6": [ "2a12:4141::/48" ]
+  }
+}

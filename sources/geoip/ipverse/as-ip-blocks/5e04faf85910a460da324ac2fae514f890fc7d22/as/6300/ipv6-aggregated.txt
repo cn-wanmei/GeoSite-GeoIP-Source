@@ -1,0 +1,4 @@
+# AS6300 (FIDIUM-TEXAS)
+# Fidium
+#
+2605:d00::/32

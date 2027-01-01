@@ -1,0 +1,16 @@
+{
+  "asn": 13447,
+  "metadata": {
+    "handle": "QYRUS-INC",
+    "description": "QYRUS INC.",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "136.227.136.0/23", "136.227.138.0/24" ],
+    "ipv6": [ ]
+  }
+}

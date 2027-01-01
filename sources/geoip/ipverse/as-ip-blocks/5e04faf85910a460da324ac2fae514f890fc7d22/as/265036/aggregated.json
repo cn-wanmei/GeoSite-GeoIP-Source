@@ -1,0 +1,16 @@
+{
+  "asn": 265036,
+  "metadata": {
+    "handle": "BMJNET-TELECOMUNICACOES",
+    "description": "BMJNET TELECOMUNICACOES LTDA",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "midsize_transit"
+  },
+  "prefixes": {
+    "ipv4": [ "170.150.224.0/22", "177.21.156.0/22" ],
+    "ipv6": [ "2804:31c4::/32" ]
+  }
+}

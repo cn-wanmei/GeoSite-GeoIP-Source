@@ -1,0 +1,4 @@
+# AS274726 (GIGA-SPEED-PROVEDOR)
+# Giga Speed Provedor de acessi a internet LTDA
+#
+177.177.248.0/23

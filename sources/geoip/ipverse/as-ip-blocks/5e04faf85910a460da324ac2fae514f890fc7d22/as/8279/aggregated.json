@@ -1,0 +1,16 @@
+{
+  "asn": 8279,
+  "metadata": {
+    "handle": "ASSTRATEGIYA",
+    "description": "JSC PRODUCTION ASSOCIATION ALTAI TYRE PLANT",
+    "countryCode": "RU",
+    "country": "Russia",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "91.231.162.0/23" ],
+    "ipv6": [ ]
+  }
+}

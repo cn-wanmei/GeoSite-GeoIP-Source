@@ -1,0 +1,16 @@
+{
+  "asn": 36698,
+  "metadata": {
+    "handle": "FATBANANA-BROADBAND",
+    "description": "Fatbanana Broadband Inc.",
+    "countryCode": "CA",
+    "country": "Canada",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

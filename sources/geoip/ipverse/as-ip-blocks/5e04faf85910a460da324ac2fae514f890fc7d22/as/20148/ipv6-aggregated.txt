@@ -1,0 +1,5 @@
+# AS20148 (VANTIVA-CH)
+# Vantiva USA Shared Services Inc.
+#
+2001:5c8:f7f9::/48
+2001:5c8:f7fc::/48

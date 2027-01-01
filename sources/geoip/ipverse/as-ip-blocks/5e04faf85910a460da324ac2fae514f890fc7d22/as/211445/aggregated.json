@@ -1,0 +1,16 @@
+{
+  "asn": 211445,
+  "metadata": {
+    "handle": "MEUKRALUPY",
+    "description": "Mesto Kralupy nad Vltavou",
+    "countryCode": "CZ",
+    "country": "Czechia",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "78.108.127.0/24" ],
+    "ipv6": [ "2a14:aa80::/32" ]
+  }
+}

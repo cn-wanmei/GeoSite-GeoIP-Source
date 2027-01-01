@@ -1,0 +1,16 @@
+{
+  "asn": 9083,
+  "metadata": {
+    "handle": "CARPENET",
+    "description": "carpeNet Information Technologies GmbH",
+    "countryCode": "DE",
+    "country": "Germany",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "content_network"
+  },
+  "prefixes": {
+    "ipv4": [ "212.96.128.0/19" ],
+    "ipv6": [ ]
+  }
+}

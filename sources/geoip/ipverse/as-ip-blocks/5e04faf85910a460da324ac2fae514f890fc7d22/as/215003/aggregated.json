@@ -1,0 +1,16 @@
+{
+  "asn": 215003,
+  "metadata": {
+    "handle": "TUBES-AS",
+    "description": "Internet Tubes LTD",
+    "countryCode": "GB",
+    "country": "United Kingdom",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "142.202.90.0/24" ],
+    "ipv6": [ ]
+  }
+}

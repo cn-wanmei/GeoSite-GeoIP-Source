@@ -1,0 +1,16 @@
+{
+  "asn": 49979,
+  "metadata": {
+    "handle": "LAWIRELESS-AS",
+    "description": "LA Wireless Srl",
+    "countryCode": "IT",
+    "country": "Italy",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

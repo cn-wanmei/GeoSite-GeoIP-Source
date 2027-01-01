@@ -1,0 +1,16 @@
+{
+  "asn": 219365,
+  "metadata": {
+    "handle": "QYRO",
+    "description": "Kateryna Maznichenko",
+    "countryCode": "UA",
+    "country": "Ukraine",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2a0d:d940:80::/44", "2a0d:d940:2014::/48" ]
+  }
+}

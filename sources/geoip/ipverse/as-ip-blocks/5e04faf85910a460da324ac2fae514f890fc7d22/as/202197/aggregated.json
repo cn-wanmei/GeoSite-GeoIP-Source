@@ -1,0 +1,16 @@
+{
+  "asn": 202197,
+  "metadata": {
+    "handle": "LAB-AS",
+    "description": "Volodymyr Chystiakov",
+    "countryCode": "UA",
+    "country": "Ukraine",
+    "origin": "authoritative",
+    "category": "education_research",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 53365,
+  "metadata": {
+    "handle": "WEBAIR-INTERNET-MTL",
+    "description": "Webair Internet Development Company Inc",
+    "countryCode": "CA",
+    "country": "Canada",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "66.207.36.0/22", "173.225.114.0/24", "173.239.60.0/24" ],
+    "ipv6": [ "2604:9e02::/32" ]
+  }
+}

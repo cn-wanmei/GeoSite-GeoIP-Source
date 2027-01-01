@@ -1,0 +1,4 @@
+# AS63073 (UT-MAIN)
+# The University of Tampa
+#
+45.42.207.0/24

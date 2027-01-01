@@ -1,0 +1,16 @@
+{
+  "asn": 215346,
+  "metadata": {
+    "handle": "BIGDATAHOST-AS",
+    "description": "Big Data Host LLC",
+    "countryCode": "RU",
+    "country": "Russia",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "170.168.45.0/24" ],
+    "ipv6": [ "2a06:1301:4300::/48" ]
+  }
+}

@@ -1,0 +1,4 @@
+# AS216280 (BKT)
+# Banka Kombetare Tregtare Sh.A.
+#
+185.97.212.0/24

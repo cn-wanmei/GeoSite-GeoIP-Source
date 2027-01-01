@@ -1,0 +1,16 @@
+{
+  "asn": 207724,
+  "metadata": {
+    "handle": "WEBDADE",
+    "description": "Web Dadeh Paydar Co (Ltd)",
+    "countryCode": "IR",
+    "country": "Iran",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "85.8.232.0/24" ],
+    "ipv6": [ ]
+  }
+}

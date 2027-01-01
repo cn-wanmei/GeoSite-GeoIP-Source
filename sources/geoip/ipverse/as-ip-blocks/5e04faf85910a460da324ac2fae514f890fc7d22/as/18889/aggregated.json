@@ -1,0 +1,16 @@
+{
+  "asn": 18889,
+  "metadata": {
+    "handle": "CITY-OF-RUSTON",
+    "description": "Rightfiber",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "government_admin",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "192.152.192.0/23" ],
+    "ipv6": [ ]
+  }
+}

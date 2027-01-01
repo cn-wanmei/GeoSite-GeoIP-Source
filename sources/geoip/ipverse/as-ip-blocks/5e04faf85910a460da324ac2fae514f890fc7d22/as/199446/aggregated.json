@@ -1,0 +1,16 @@
+{
+  "asn": 199446,
+  "metadata": {
+    "handle": "EF1-HOLDING",
+    "description": "Daniel-Pascal Engelschalk trading as GitCom IT-Services OHG",
+    "countryCode": "DE",
+    "country": "Germany",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "185.37.101.0/24" ],
+    "ipv6": [ "2a07:8ec0::/32", "2a07:8ec1::/44", "2a07:8ec2::/44" ]
+  }
+}

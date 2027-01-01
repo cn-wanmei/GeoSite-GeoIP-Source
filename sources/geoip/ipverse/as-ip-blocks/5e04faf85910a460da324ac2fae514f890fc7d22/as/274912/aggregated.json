@@ -1,0 +1,16 @@
+{
+  "asn": 274912,
+  "metadata": {
+    "handle": "MEGACABLE-NETWORK",
+    "description": "MEGACABLE NETWORK SAC",
+    "countryCode": "PE",
+    "country": "Peru",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "201.218.146.0/24", "206.62.104.0/23" ],
+    "ipv6": [ "2803:3e30::/32" ]
+  }
+}

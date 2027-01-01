@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0.0",
+  "source_id": "geoip.ipverse.as-metadata",
+  "product": "as-metadata",
+  "upstream_repository": "ipverse/as-metadata",
+  "commit_sha": "88e788704a02e73521e64e092fc576ba3fd24787",
+  "tree_sha": "8bdb49255c9e9f46d4589014c0efe99f4c07dd67",
+  "captured_at": "2027-01-01T07:39:58.738304+00:00",
+  "data_file_count": 2,
+  "data_total_bytes": 78996337,
+  "validation_record_count": 253764,
+  "metadata_warning_file_count": 0,
+  "metadata_warning_count": 0,
+  "metadata_warning_samples": [],
+  "manifest_jsonl": "manifests/generated/geoip/ipverse/as-metadata/88e788704a02e73521e64e092fc576ba3fd24787.jsonl",
+  "license": "CC0-1.0",
+  "license_scope": "dataset",
+  "license_file_sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+  "license_file_blob_sha": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+  "readme_sha256": "0caf781bd368c06626da73d27748d2d7619d7ab09fdc45065d1b3adb1cc1f650",
+  "readme_blob_sha": "9c9c866c75f0e51fb440e5d8274b3c000b6f5783",
+  "semantic_scope": "ASN handle, organization and registration metadata; derived connectivity fields remain source-labelled",
+  "public_distribution_allowed": true,
+  "manifest_record_schema": [
+    "path",
+    "git_blob_sha",
+    "sha256",
+    "size_bytes"
+  ],
+  "manifest_record_count": 2,
+  "manifest_bytes": 348,
+  "data_file_counts_by_extension": {
+    ".csv": 1,
+    ".json": 1
+  },
+  "manifest_compacted": true
+}

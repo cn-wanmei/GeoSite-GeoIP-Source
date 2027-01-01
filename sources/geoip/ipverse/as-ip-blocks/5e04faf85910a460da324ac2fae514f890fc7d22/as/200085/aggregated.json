@@ -1,0 +1,16 @@
+{
+  "asn": 200085,
+  "metadata": {
+    "handle": "WEILNET",
+    "description": "WeilNet LLC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

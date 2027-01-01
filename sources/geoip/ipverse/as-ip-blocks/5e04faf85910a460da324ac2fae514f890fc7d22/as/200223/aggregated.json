@@ -1,0 +1,16 @@
+{
+  "asn": 200223,
+  "metadata": {
+    "handle": "ETHERON",
+    "description": "64IP B.V.",
+    "countryCode": "NL",
+    "country": "Netherlands",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "5.181.134.0/24", "45.131.60.0/24", "185.114.156.0/22", "185.229.32.0/24" ],
+    "ipv6": [ "2a03:3a61::/32" ]
+  }
+}

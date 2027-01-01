@@ -1,0 +1,16 @@
+{
+  "asn": 131541,
+  "metadata": {
+    "handle": "CHINA-INTERNET-NETWORK",
+    "description": "China Internet Network Information Center",
+    "countryCode": "BD",
+    "country": "Bangladesh",
+    "origin": "inferred",
+    "category": null,
+    "networkRole": null
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

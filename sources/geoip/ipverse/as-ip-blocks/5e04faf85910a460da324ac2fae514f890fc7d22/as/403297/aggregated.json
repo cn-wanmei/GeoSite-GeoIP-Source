@@ -1,0 +1,16 @@
+{
+  "asn": 403297,
+  "metadata": {
+    "handle": "RSX2",
+    "description": "RSx2 Networks Ltd.",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "23.168.212.0/24" ],
+    "ipv6": [ "2602:f241::/40" ]
+  }
+}

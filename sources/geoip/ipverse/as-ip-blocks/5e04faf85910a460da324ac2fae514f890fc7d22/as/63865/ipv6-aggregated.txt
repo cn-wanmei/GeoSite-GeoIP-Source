@@ -1,0 +1,5 @@
+# AS63865 (IDNIC-MADC-AS-ID)
+# PT Mataram Data Center
+#
+2001:df7:2e40::/48
+2001:df7:9fc0::/48

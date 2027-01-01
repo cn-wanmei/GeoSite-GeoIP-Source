@@ -1,0 +1,16 @@
+{
+  "asn": 215453,
+  "metadata": {
+    "handle": "NUFIBRE-AS",
+    "description": "Nufibre Ltd",
+    "countryCode": "GB",
+    "country": "United Kingdom",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2a10:4744::/32" ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 11161,
+  "metadata": {
+    "handle": "DIGITALVIRT",
+    "description": "DigitalVirt",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "45.135.161.0/24", "64.83.0.0/19", "64.178.112.0/23", "64.178.122.0/23", "64.178.124.0/22", "154.36.128.0/21" ],
+    "ipv6": [ "2400:8a20:130::/48" ]
+  }
+}

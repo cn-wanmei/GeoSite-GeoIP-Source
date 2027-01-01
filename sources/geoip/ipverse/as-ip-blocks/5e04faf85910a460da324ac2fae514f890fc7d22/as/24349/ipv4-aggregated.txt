@@ -1,0 +1,6 @@
+# AS24349 (CNGI-BJ-IX3-AS-AP)
+# CERNET2 IX at Peking University
+#
+115.27.0.0/16
+162.105.0.0/16
+183.174.0.0/16

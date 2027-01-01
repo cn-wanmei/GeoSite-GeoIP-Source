@@ -1,0 +1,6 @@
+# AS212762 (CK-IT-AS)
+# Casper Krook trading as Ck IT Solutions
+#
+2a05:dfc1:5503::/48
+2a05:dfc1:5506::/48
+2a0f:6280:1501::/48

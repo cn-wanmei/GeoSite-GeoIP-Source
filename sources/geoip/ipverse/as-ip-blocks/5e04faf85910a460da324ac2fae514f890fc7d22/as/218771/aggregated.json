@@ -1,0 +1,16 @@
+{
+  "asn": 218771,
+  "metadata": {
+    "handle": "SNARKNET2",
+    "description": "Snark Holding Corp.",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "205.153.18.0/24" ],
+    "ipv6": [ "2602:f6d0:e0::/48", "2a06:9801:f99::/48" ]
+  }
+}

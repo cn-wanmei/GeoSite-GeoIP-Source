@@ -1,0 +1,16 @@
+{
+  "asn": 46860,
+  "metadata": {
+    "handle": "DASIANET",
+    "description": "Dasia.Net LLC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "66.187.168.0/21" ],
+    "ipv6": [ ]
+  }
+}

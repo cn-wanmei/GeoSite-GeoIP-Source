@@ -1,0 +1,4 @@
+# AS60970 (HERMANIT-AS)
+# Data-Enter Oy
+#
+185.22.132.0/22

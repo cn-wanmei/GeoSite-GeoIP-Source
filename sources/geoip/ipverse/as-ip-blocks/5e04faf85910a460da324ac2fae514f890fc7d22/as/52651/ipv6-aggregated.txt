@@ -1,0 +1,4 @@
+# AS52651 (DELTAATIVA-TELECOMUNICACOES)
+# DeltaAtiva Telecomunicacoes
+#
+2804:bf0::/32

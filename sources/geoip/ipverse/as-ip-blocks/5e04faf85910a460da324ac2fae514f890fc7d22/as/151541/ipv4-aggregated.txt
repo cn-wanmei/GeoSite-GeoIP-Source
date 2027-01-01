@@ -1,0 +1,5 @@
+# AS151541 (IDNIC-UNMUHJEMBER-AS-ID)
+# Universitas Muhammadiyah Jember
+#
+103.242.78.0/24
+160.236.123.0/24

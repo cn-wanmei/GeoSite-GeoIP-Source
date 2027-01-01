@@ -1,0 +1,5 @@
+# AS402317 (RP-GLOBAL)
+# Medical Imaging Associates of Idaho Falls Inc.
+#
+52.144.123.0/24
+207.89.59.0/24

@@ -1,0 +1,16 @@
+{
+  "asn": 40355,
+  "metadata": {
+    "handle": "SUNDANCE-NET",
+    "description": "Sundance International LLC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "199.244.88.0/22", "205.153.96.0/24", "205.153.99.0/24", "216.38.228.0/22" ],
+    "ipv6": [ ]
+  }
+}

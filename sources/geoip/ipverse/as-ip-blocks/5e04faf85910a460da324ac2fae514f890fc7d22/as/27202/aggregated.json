@@ -1,0 +1,16 @@
+{
+  "asn": 27202,
+  "metadata": {
+    "handle": "CBK-AS",
+    "description": "City of Bardstown Kentucky",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "government_admin",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "67.215.208.0/24", "208.45.201.0/24" ],
+    "ipv6": [ ]
+  }
+}

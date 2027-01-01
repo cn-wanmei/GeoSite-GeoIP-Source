@@ -1,0 +1,4 @@
+# AS101 (WASH-NSF-AS)
+# University of Washington
+#
+209.124.176.0/20

@@ -1,0 +1,16 @@
+{
+  "asn": 42611,
+  "metadata": {
+    "handle": "ZZOOMM",
+    "description": "Full Fibre Limited",
+    "countryCode": "GB",
+    "country": "United Kingdom",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "content_network"
+  },
+  "prefixes": {
+    "ipv4": [ "84.18.224.0/19", "85.208.12.0/22", "91.193.8.0/22", "149.13.192.0/19" ],
+    "ipv6": [ "2a09:8040::/29" ]
+  }
+}

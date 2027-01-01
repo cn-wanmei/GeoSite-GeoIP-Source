@@ -1,0 +1,16 @@
+{
+  "asn": 266795,
+  "metadata": {
+    "handle": "EMPIREHOST-LIMITADA",
+    "description": "EMPIREHOST LIMITADA",
+    "countryCode": "CL",
+    "country": "Chile",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

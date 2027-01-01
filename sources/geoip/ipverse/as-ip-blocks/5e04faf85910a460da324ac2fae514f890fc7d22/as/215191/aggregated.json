@@ -1,0 +1,16 @@
+{
+  "asn": 215191,
+  "metadata": {
+    "handle": "STONEAPP-NETWORK",
+    "description": "Dong-Han Yang",
+    "countryCode": "TW",
+    "country": "Taiwan",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2a0b:4e07:f0::/46", "2a0e:b107:28b8::/45", "2a0f:6280:1088::/48", "2a12:cb41:a00::/44" ]
+  }
+}

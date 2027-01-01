@@ -1,0 +1,16 @@
+{
+  "asn": 402782,
+  "metadata": {
+    "handle": "AS-JPY",
+    "description": "TAIPEI101 NETWORK LLC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "access_provider"
+  },
+  "prefixes": {
+    "ipv4": [ "85.149.217.0/24", "143.20.8.0/23" ],
+    "ipv6": [ "2602:faa8:659::/48", "2602:faa8:800::/44", "2602:faa8:ab0::/44" ]
+  }
+}

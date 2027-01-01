@@ -1,0 +1,16 @@
+{
+  "asn": 52196,
+  "metadata": {
+    "handle": "TREC-AS",
+    "description": "Tehran Regional Electricity Joint Stock Company",
+    "countryCode": "IR",
+    "country": "Iran",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

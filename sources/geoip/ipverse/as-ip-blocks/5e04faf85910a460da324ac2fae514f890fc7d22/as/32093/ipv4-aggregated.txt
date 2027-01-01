@@ -1,0 +1,6 @@
+# AS32093 (TACCNET)
+# University of Texas at Austin
+#
+129.114.0.0/17
+198.213.32.0/19
+206.76.192.0/18

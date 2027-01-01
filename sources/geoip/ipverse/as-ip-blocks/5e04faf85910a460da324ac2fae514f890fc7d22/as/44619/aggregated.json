@@ -1,0 +1,16 @@
+{
+  "asn": 44619,
+  "metadata": {
+    "handle": "TPTEL-VOSKRESENSK-AS",
+    "description": "JOINT-STOCK COMPANY TELEPORT TELECOM",
+    "countryCode": "RU",
+    "country": "Russia",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "91.202.92.0/22", "176.117.8.0/21" ],
+    "ipv6": [ ]
+  }
+}

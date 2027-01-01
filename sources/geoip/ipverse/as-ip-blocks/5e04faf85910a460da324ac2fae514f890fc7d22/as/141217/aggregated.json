@@ -1,0 +1,16 @@
+{
+  "asn": 141217,
+  "metadata": {
+    "handle": "ABS1-AS-AP",
+    "description": "A.B.S. Online Service",
+    "countryCode": "BD",
+    "country": "Bangladesh",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "122.50.11.0/24", "138.252.102.0/23" ],
+    "ipv6": [ ]
+  }
+}

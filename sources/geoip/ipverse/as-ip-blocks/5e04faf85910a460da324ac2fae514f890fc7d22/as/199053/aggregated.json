@@ -1,0 +1,16 @@
+{
+  "asn": 199053,
+  "metadata": {
+    "handle": "EURONODES",
+    "description": "Euronodes Ltd",
+    "countryCode": "CY",
+    "country": "Cyprus",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "62.129.141.0/24", "149.245.209.0/24", "149.245.213.0/24", "157.173.36.0/23", "178.159.34.0/24", "188.241.16.0/24", "188.241.18.0/24", "194.9.62.0/24", "203.30.33.0/24" ],
+    "ipv6": [ "2a0d:9a40:100::/40" ]
+  }
+}

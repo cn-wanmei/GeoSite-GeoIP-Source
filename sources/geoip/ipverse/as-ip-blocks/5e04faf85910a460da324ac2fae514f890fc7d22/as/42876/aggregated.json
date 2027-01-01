@@ -1,0 +1,16 @@
+{
+  "asn": 42876,
+  "metadata": {
+    "handle": "UNIT-IT-AS",
+    "description": "Unit IT A/S",
+    "countryCode": "DK",
+    "country": "Denmark",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "77.221.224.0/19", "86.54.12.0/22", "193.47.186.0/24", "194.60.243.0/24" ],
+    "ipv6": [ ]
+  }
+}

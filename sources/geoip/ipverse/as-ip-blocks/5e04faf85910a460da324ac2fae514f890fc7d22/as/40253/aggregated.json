@@ -1,0 +1,16 @@
+{
+  "asn": 40253,
+  "metadata": {
+    "handle": "ELYSIA-ROOT-LC",
+    "description": "Elysia Root L.C.",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "2.27.104.0/24", "69.36.44.0/23", "69.36.46.0/24" ],
+    "ipv6": [ "2602:f494::/36", "2602:fed2:7080::/48" ]
+  }
+}

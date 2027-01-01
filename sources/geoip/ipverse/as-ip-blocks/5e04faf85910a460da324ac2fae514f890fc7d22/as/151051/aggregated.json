@@ -1,0 +1,16 @@
+{
+  "asn": 151051,
+  "metadata": {
+    "handle": "CLASSICBROADBAND-AS-AP",
+    "description": "Classic Broadband",
+    "countryCode": "PK",
+    "country": "Pakistan",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

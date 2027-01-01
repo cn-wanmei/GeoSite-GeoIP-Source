@@ -1,0 +1,16 @@
+{
+  "asn": 273857,
+  "metadata": {
+    "handle": "RED-DORADA-CA",
+    "description": "RED DORADA C.A",
+    "countryCode": "VE",
+    "country": "Venezuela",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "38.196.208.0/23" ],
+    "ipv6": [ ]
+  }
+}

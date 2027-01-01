@@ -1,0 +1,16 @@
+{
+  "asn": 154978,
+  "metadata": {
+    "handle": "SEYFERTAK",
+    "description": "SEYFERT",
+    "countryCode": "IN",
+    "country": "India",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "103.124.78.0/23" ],
+    "ipv6": [ "2001:df2:3640::/48" ]
+  }
+}

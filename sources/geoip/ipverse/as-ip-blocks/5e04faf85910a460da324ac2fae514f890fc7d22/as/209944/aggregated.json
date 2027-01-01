@@ -1,0 +1,16 @@
+{
+  "asn": 209944,
+  "metadata": {
+    "handle": "EJX",
+    "description": "Contrust Solutions S.R.L.",
+    "countryCode": "MD",
+    "country": "Moldova",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "94.26.1.0/24", "104.253.40.0/24" ],
+    "ipv6": [ ]
+  }
+}

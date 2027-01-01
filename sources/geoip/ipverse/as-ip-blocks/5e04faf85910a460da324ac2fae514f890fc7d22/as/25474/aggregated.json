@@ -1,0 +1,16 @@
+{
+  "asn": 25474,
+  "metadata": {
+    "handle": "OKB-TELECOM-AS",
+    "description": "Limited Liability Company In Onlain",
+    "countryCode": "RU",
+    "country": "Russia",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "62.105.32.0/21" ],
+    "ipv6": [ ]
+  }
+}

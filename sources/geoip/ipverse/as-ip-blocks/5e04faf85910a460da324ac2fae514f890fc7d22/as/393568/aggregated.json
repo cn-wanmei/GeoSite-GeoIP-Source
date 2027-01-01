@@ -1,0 +1,16 @@
+{
+  "asn": 393568,
+  "metadata": {
+    "handle": "ITT-CORPORATION",
+    "description": "ITT Corporation",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "199.253.112.0/22", "199.253.116.0/23", "199.253.119.0/24", "199.253.120.0/21" ],
+    "ipv6": [ ]
+  }
+}

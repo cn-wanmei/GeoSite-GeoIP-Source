@@ -1,0 +1,16 @@
+{
+  "asn": 209654,
+  "metadata": {
+    "handle": "FIBERNETLB",
+    "description": "FIBER net lb s.a.r.l",
+    "countryCode": "LB",
+    "country": "Lebanon",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "95.214.212.0/24", "95.214.215.0/24" ],
+    "ipv6": [ ]
+  }
+}

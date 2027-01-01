@@ -1,0 +1,16 @@
+{
+  "asn": 218031,
+  "metadata": {
+    "handle": "LEENAERT",
+    "description": "Jelle Leenaert",
+    "countryCode": "BE",
+    "country": "Belgium",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "150.251.49.0/24" ],
+    "ipv6": [ "2001:678:1410::/48" ]
+  }
+}

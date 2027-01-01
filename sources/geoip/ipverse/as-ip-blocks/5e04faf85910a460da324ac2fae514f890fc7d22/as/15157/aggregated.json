@@ -1,0 +1,16 @@
+{
+  "asn": 15157,
+  "metadata": {
+    "handle": "NORWORLD",
+    "description": "NORTHWESTERN CORPORATION",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "199.3.108.0/23", "206.107.235.0/24" ],
+    "ipv6": [ ]
+  }
+}

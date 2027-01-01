@@ -1,0 +1,16 @@
+{
+  "asn": 43109,
+  "metadata": {
+    "handle": "CUSTOMER-AS",
+    "description": "Pitline Ltd",
+    "countryCode": "UA",
+    "country": "Ukraine",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "45.81.112.0/24", "77.83.39.0/24" ],
+    "ipv6": [ ]
+  }
+}

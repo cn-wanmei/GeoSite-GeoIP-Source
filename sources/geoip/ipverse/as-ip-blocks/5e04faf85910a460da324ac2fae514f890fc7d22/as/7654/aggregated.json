@@ -1,0 +1,16 @@
+{
+  "asn": 7654,
+  "metadata": {
+    "handle": "ISSP-AS-AP",
+    "description": "Internet Solution & Service Provider Co. Ltd.",
+    "countryCode": "TH",
+    "country": "Thailand",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "202.57.128.0/24", "202.57.130.0/24", "202.57.160.0/24", "202.57.176.0/22", "202.57.191.0/24" ],
+    "ipv6": [ ]
+  }
+}

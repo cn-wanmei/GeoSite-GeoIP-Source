@@ -1,0 +1,16 @@
+{
+  "asn": 402003,
+  "metadata": {
+    "handle": "EZGAMEHOST-NET-1",
+    "description": "EZ Game Host LLC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "65.86.198.0/24", "91.244.199.0/24", "192.132.108.0/23", "206.197.90.0/24" ],
+    "ipv6": [ "2602:f54f::/40" ]
+  }
+}

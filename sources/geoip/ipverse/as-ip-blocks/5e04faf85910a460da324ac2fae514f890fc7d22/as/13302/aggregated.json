@@ -1,0 +1,16 @@
+{
+  "asn": 13302,
+  "metadata": {
+    "handle": "LINKEY-CLOUD",
+    "description": "Linkey Ltd",
+    "countryCode": "RU",
+    "country": "Russia",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "access_provider"
+  },
+  "prefixes": {
+    "ipv4": [ "92.53.224.0/23", "185.166.16.0/22" ],
+    "ipv6": [ "2a02:17e8::/40", "2a09:55c0::/35" ]
+  }
+}

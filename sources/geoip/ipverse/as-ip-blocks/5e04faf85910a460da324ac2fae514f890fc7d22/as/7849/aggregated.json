@@ -1,0 +1,16 @@
+{
+  "asn": 7849,
+  "metadata": {
+    "handle": "APC-CC",
+    "description": "RingSquared CC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "161.77.0.0/16" ],
+    "ipv6": [ ]
+  }
+}

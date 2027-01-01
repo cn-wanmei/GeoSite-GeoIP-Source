@@ -1,0 +1,16 @@
+{
+  "asn": 219347,
+  "metadata": {
+    "handle": "ANDI",
+    "description": "Anderson Vulczak",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "44.30.224.0/24" ],
+    "ipv6": [ "2a06:9801:7d0::/48" ]
+  }
+}

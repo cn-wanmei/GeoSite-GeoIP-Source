@@ -1,0 +1,16 @@
+{
+  "asn": 401673,
+  "metadata": {
+    "handle": "BRTEL-USAS1",
+    "description": "Bullroar Telecom Ltd.",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "23.164.164.0/24", "82.38.216.0/23", "199.48.243.0/24" ],
+    "ipv6": [ "2602:f371::/36" ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 43878,
+  "metadata": {
+    "handle": "EUROPE-CONNECTED",
+    "description": "Clouvider Limited",
+    "countryCode": "GB",
+    "country": "United Kingdom",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "96.62.202.0/23", "179.254.215.0/24" ],
+    "ipv6": [ ]
+  }
+}

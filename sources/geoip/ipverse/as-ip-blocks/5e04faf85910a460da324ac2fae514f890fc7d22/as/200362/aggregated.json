@@ -1,0 +1,16 @@
+{
+  "asn": 200362,
+  "metadata": {
+    "handle": "INTERNET-SYSTEMS-LLC",
+    "description": "Internet Systems LLC",
+    "countryCode": "RU",
+    "country": "Russia",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "94.140.214.0/23" ],
+    "ipv6": [ ]
+  }
+}

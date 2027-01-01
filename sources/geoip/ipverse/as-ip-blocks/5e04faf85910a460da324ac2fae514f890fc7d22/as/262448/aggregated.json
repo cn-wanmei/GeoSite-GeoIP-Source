@@ -1,0 +1,16 @@
+{
+  "asn": 262448,
+  "metadata": {
+    "handle": "DIALHOST-INTERNET-EIRELI",
+    "description": "DIALHOST INTERNET EIRELI",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

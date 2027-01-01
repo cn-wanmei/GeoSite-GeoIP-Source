@@ -1,0 +1,4 @@
+# AS57242 (ASFREENET)
+# FOP Martyinchuk Aleksandr Vasilevich
+#
+2001:678:13dc::/48

@@ -1,0 +1,4 @@
+# AS42305 (SMART-AS)
+# Edgenix LTD
+#
+62.197.45.0/24

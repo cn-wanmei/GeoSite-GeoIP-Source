@@ -1,0 +1,16 @@
+{
+  "asn": 207199,
+  "metadata": {
+    "handle": "ZITCOM",
+    "description": "team.blue Denmark A/S",
+    "countryCode": "DK",
+    "country": "Denmark",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "80.70.4.0/23", "80.70.6.0/24" ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 32931,
+  "metadata": {
+    "handle": "PEAKTERA",
+    "description": "Peaktera",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "162.246.40.0/22", "199.91.104.0/22", "205.153.168.0/22" ],
+    "ipv6": [ ]
+  }
+}

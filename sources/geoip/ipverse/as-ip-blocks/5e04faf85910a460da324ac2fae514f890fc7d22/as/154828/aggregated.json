@@ -1,0 +1,16 @@
+{
+  "asn": 154828,
+  "metadata": {
+    "handle": "ABIG-AS-AP",
+    "description": "Airnet Broadband Internet Gateway",
+    "countryCode": "BD",
+    "country": "Bangladesh",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "192.86.12.0/24" ],
+    "ipv6": [ ]
+  }
+}

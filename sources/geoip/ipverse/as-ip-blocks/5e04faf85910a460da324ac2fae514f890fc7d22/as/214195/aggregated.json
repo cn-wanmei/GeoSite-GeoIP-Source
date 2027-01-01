@@ -1,0 +1,16 @@
+{
+  "asn": 214195,
+  "metadata": {
+    "handle": "LINK-IX",
+    "description": "Tres Teknoloji A.S.",
+    "countryCode": "TR",
+    "country": "Türkiye",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "access_provider"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

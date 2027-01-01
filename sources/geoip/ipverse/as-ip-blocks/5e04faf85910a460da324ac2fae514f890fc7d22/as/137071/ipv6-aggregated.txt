@@ -1,0 +1,5 @@
+# AS137071 (AIRTELAUSTRALIA-AS-AP)
+# Airtel Australia
+#
+2402:78e0::/34
+2402:78e0:4000::/36

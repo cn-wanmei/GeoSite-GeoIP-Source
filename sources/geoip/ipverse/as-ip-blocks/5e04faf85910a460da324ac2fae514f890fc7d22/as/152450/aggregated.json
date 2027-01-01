@@ -1,0 +1,16 @@
+{
+  "asn": 152450,
+  "metadata": {
+    "handle": "CHANGLIAN1-AS-AP",
+    "description": "ChangLian Network Technology Co. Limited",
+    "countryCode": "HK",
+    "country": "Hong Kong SAR China",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "45.146.115.0/24" ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,4 @@
+# AS52808 (IPROVNET-TELECOM)
+# IprovNet Telecom
+#
+177.53.164.0/22

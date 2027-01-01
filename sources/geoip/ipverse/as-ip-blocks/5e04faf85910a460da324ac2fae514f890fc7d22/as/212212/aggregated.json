@@ -1,0 +1,16 @@
+{
+  "asn": 212212,
+  "metadata": {
+    "handle": "AS-POWERVPP",
+    "description": "Power NMS VPP SRL",
+    "countryCode": "RO",
+    "country": "Romania",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "151.248.70.0/23" ],
+    "ipv6": [ ]
+  }
+}

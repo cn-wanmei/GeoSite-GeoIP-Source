@@ -1,0 +1,16 @@
+{
+  "asn": 11169,
+  "metadata": {
+    "handle": "ARQUENZO-KCMO-01",
+    "description": "Arquenzo LLC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

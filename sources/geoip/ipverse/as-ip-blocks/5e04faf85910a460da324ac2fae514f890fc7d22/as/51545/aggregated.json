@@ -1,0 +1,16 @@
+{
+  "asn": 51545,
+  "metadata": {
+    "handle": "ZSAH",
+    "description": "revx Technologies Ltd",
+    "countryCode": "GB",
+    "country": "United Kingdom",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "91.217.245.0/24", "185.155.104.0/24", "185.155.107.0/24" ],
+    "ipv6": [ ]
+  }
+}

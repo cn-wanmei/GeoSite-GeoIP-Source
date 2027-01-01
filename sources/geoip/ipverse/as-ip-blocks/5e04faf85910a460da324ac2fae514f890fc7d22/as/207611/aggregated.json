@@ -1,0 +1,16 @@
+{
+  "asn": 207611,
+  "metadata": {
+    "handle": "UNI-BONN",
+    "description": "Rheinische Friedrich-Wilhelms-Universitaet Bonn",
+    "countryCode": "DE",
+    "country": "Germany",
+    "origin": "authoritative",
+    "category": "education_research",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "131.220.0.0/16", "193.30.3.0/24" ],
+    "ipv6": [ "2a00:5ba0::/33", "2a00:5ba1::/32", "2a00:5ba2::/31", "2a00:5ba4::/30" ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 218464,
+  "metadata": {
+    "handle": "VERKUT",
+    "description": "Aleksei Ivanov",
+    "countryCode": "RU",
+    "country": "Russia",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "5.231.203.0/24" ],
+    "ipv6": [ "2a0d:d940:a030::/44" ]
+  }
+}

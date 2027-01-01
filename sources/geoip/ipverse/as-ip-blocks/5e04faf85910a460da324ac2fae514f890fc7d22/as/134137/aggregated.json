@@ -1,0 +1,16 @@
+{
+  "asn": 134137,
+  "metadata": {
+    "handle": "AIDC-AS-AP",
+    "description": "Arise IDC Company Limited",
+    "countryCode": "TH",
+    "country": "Thailand",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "103.55.3.0/24" ],
+    "ipv6": [ ]
+  }
+}

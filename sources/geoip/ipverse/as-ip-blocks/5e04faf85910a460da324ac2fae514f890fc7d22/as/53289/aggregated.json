@@ -1,0 +1,16 @@
+{
+  "asn": 53289,
+  "metadata": {
+    "handle": "FUTURELINK-AS1",
+    "description": "Future Link Of Illinois INC.",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "74.121.72.0/21" ],
+    "ipv6": [ ]
+  }
+}

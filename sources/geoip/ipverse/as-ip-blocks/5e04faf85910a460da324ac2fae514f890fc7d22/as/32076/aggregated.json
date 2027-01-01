@@ -1,0 +1,16 @@
+{
+  "asn": 32076,
+  "metadata": {
+    "handle": "ASN-EXXONMOBIL-US",
+    "description": "Exxon Mobil Corporation",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "64.30.148.0/24" ],
+    "ipv6": [ ]
+  }
+}

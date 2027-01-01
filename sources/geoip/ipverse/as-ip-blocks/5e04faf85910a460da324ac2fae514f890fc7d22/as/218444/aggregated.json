@@ -1,0 +1,16 @@
+{
+  "asn": 218444,
+  "metadata": {
+    "handle": "AS218444",
+    "description": "Muhammet Eren Karaman",
+    "countryCode": "TR",
+    "country": "Türkiye",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "199.201.236.0/23" ],
+    "ipv6": [ "2602:f86f:50::/44" ]
+  }
+}

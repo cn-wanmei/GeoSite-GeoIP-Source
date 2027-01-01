@@ -1,0 +1,4 @@
+# AS8696 (AS8696-ONE-HU)
+# One Hungary Ltd.
+#
+80.244.96.0/20

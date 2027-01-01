@@ -1,0 +1,16 @@
+{
+  "asn": 212996,
+  "metadata": {
+    "handle": "ZEROAV-CUST",
+    "description": "Zero Attack Vector LLC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2a13:d8c4:5::/48", "2a13:d8c4:6::/48" ]
+  }
+}

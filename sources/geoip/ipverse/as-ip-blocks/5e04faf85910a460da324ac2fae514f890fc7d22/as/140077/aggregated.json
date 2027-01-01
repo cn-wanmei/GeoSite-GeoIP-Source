@@ -1,0 +1,16 @@
+{
+  "asn": 140077,
+  "metadata": {
+    "handle": "CNETBROADBAND-AS-AP",
+    "description": "C Net Broadband",
+    "countryCode": "BD",
+    "country": "Bangladesh",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "103.24.16.0/23", "103.148.51.0/24" ],
+    "ipv6": [ "2405:cbc0::/32" ]
+  }
+}

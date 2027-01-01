@@ -1,0 +1,5 @@
+# AS52631 (AS-INFORMATICA)
+# As Informática LTDA
+#
+177.128.24.0/21
+179.42.138.0/23

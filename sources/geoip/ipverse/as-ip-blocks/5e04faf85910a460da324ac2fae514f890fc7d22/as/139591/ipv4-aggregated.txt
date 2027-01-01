@@ -1,0 +1,5 @@
+# AS139591 (NTPCL-AS-AP)
+# National Telecom Public Company Limited
+#
+141.140.56.0/21
+209.15.120.0/21

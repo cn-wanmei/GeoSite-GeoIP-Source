@@ -1,0 +1,16 @@
+{
+  "asn": 274319,
+  "metadata": {
+    "handle": "PLATINIUM-SYSTEM-CABLE-CA",
+    "description": "PLATINIUM SYSTEM CABLE C.A.",
+    "countryCode": "VE",
+    "country": "Venezuela",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "38.226.17.0/24" ],
+    "ipv6": [ "2803:4c30:1000::/36", "2803:4c30:3000::/36" ]
+  }
+}

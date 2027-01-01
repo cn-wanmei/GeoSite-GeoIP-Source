@@ -1,0 +1,16 @@
+{
+  "asn": 329532,
+  "metadata": {
+    "handle": "HEVIS-CO-SYSTEMS-PTY-LTD",
+    "description": "HEVIS CO SYSTEMS (PTY) LTD",
+    "countryCode": "ZA",
+    "country": "South Africa",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "44.30.68.0/24", "102.205.243.0/24" ],
+    "ipv6": [ "2a0f:85c1:c00::/44", "2c0f:fc78:5300::/40", "2c0f:fc78:faf0::/44" ]
+  }
+}

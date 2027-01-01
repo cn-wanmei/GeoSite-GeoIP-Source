@@ -1,0 +1,16 @@
+{
+  "asn": 203045,
+  "metadata": {
+    "handle": "KETTLER-NET",
+    "description": "Kettler Textil-Konfektion GmbH",
+    "countryCode": "DE",
+    "country": "Germany",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 210501,
+  "metadata": {
+    "handle": "MAGNASOLUTIONS",
+    "description": "Magna Solutions BV",
+    "countryCode": "NL",
+    "country": "Netherlands",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "content_network"
+  },
+  "prefixes": {
+    "ipv4": [ "194.69.167.0/24" ],
+    "ipv6": [ "2a0f:5e00::/29" ]
+  }
+}

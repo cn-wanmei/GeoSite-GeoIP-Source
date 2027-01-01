@@ -1,0 +1,16 @@
+{
+  "asn": 218796,
+  "metadata": {
+    "handle": "GREYWINDNET",
+    "description": "Yunsheng Deng",
+    "countryCode": "CN",
+    "country": "China",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2406:840:9110::/44", "2a0f:1cc5:57c0::/43", "2a0f:1cc5:57e0::/44", "2a0f:1cc5:57f9::/48", "2a0f:1cc5:57fa::/47", "2a0f:1cc5:57fc::/47", "2a0f:1cc5:57ff::/48", "2a13:9500:1fc::/48" ]
+  }
+}

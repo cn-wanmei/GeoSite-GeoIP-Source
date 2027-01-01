@@ -1,0 +1,16 @@
+{
+  "asn": 218517,
+  "metadata": {
+    "handle": "DR-NEFARIOS-LAB",
+    "description": "Dmitrijs Bolasnikovs",
+    "countryCode": "LV",
+    "country": "Latvia",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "31.58.94.0/24", "31.76.203.0/24", "179.236.139.0/24", "179.253.175.0/24" ],
+    "ipv6": [ ]
+  }
+}

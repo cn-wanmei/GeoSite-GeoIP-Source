@@ -1,0 +1,16 @@
+{
+  "asn": 46455,
+  "metadata": {
+    "handle": "NLI-ISP",
+    "description": "WWLTH Inc",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "midsize_transit"
+  },
+  "prefixes": {
+    "ipv4": [ "38.224.12.0/22", "76.77.16.0/23", "76.77.21.0/24", "152.36.158.0/24", "199.71.231.0/24", "216.229.123.0/24" ],
+    "ipv6": [ "2604:c880::/32" ]
+  }
+}

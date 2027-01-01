@@ -1,0 +1,16 @@
+{
+  "asn": 31965,
+  "metadata": {
+    "handle": "RXO-31965",
+    "description": "RXO Corporate Solutions LLC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "162.247.249.0/24" ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 210108,
+  "metadata": {
+    "handle": "SZYBSZYNET-AS",
+    "description": "Michal Polaszek trading as FIRMA KOMPUTEROWA 3 D",
+    "countryCode": "PL",
+    "country": "Poland",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "185.38.220.0/24", "194.49.100.0/22" ],
+    "ipv6": [ "2a13:ce00:100::/48", "2a13:ce00:105::/48", "2a13:ce00:106::/48", "2a13:ce00:110::/47" ]
+  }
+}

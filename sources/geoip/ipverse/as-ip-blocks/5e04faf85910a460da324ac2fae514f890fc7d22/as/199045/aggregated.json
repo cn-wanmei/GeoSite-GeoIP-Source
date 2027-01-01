@@ -1,0 +1,16 @@
+{
+  "asn": 199045,
+  "metadata": {
+    "handle": "SKYNET-AS",
+    "description": "LTD Sky-Net",
+    "countryCode": "GE",
+    "country": "Georgia",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "5.10.33.0/24", "5.10.34.0/23" ],
+    "ipv6": [ ]
+  }
+}

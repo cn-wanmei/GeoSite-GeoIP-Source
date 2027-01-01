@@ -1,0 +1,16 @@
+{
+  "asn": 49342,
+  "metadata": {
+    "handle": "SPEEDYLINE",
+    "description": "OOO MediaSeti",
+    "countryCode": "RU",
+    "country": "Russia",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

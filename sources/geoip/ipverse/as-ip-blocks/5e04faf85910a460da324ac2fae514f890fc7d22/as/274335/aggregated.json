@@ -1,0 +1,16 @@
+{
+  "asn": 274335,
+  "metadata": {
+    "handle": "R-JESUS-TELECOMUNICACOES",
+    "description": "R. de Jesus - Telecomunicacoes LTDA",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "45.165.252.0/22" ],
+    "ipv6": [ "2804:9670::/32" ]
+  }
+}

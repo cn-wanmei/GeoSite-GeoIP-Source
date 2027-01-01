@@ -1,0 +1,4 @@
+# AS213609 (UPCBROADBANDSLOVAKIA)
+# O2 Slovakia s.r.o.
+#
+2a02:ab00::/29

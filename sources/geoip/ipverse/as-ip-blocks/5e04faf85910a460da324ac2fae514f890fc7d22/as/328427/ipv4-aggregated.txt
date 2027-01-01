@@ -1,0 +1,5 @@
+# AS328427 (AIRLINK-BROADBAND-AS)
+# AirLink Broadband Limited
+#
+102.68.136.0/22
+102.202.16.0/22

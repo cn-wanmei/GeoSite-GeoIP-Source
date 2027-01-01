@@ -1,0 +1,16 @@
+{
+  "asn": 275853,
+  "metadata": {
+    "handle": "EDUMAR-TELECOMUNICACOES",
+    "description": "Edumar Telecomunicações LTDA",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "45.227.125.0/24" ],
+    "ipv6": [ "2804:9aac::/32" ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 268466,
+  "metadata": {
+    "handle": "ESTRUTECH-SOLUCOES-CORPORATIVAS",
+    "description": "ESTRUTECH SOLUCOES CORPORATIVAS LTDA",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "45.161.160.0/22" ],
+    "ipv6": [ "2804:51a0::/32" ]
+  }
+}

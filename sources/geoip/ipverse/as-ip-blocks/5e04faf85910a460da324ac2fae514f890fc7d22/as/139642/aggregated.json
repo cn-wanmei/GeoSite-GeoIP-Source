@@ -1,0 +1,16 @@
+{
+  "asn": 139642,
+  "metadata": {
+    "handle": "SMARTLINK-AS-AP",
+    "description": "Smart Link",
+    "countryCode": "BD",
+    "country": "Bangladesh",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "103.141.200.0/23", "143.203.217.0/24" ],
+    "ipv6": [ "2602:f34c:a000::/36", "2602:f34c:e000::/36" ]
+  }
+}

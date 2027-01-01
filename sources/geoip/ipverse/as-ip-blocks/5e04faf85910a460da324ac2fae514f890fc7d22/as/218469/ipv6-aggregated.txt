@@ -1,0 +1,5 @@
+# AS218469 (MARTINMINKUS-AS)
+# Martin Minkus
+#
+2001:67c:a98::/48
+2602:2f7::/44

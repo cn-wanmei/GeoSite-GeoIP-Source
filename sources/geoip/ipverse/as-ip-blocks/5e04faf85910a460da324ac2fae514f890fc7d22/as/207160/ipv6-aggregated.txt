@@ -1,0 +1,5 @@
+# AS207160 (FACTORY-CAMPUS)
+# Factory Campus Verwaltungs-GmbH
+#
+2a14:d100::/32
+2a14:d102:3::/48

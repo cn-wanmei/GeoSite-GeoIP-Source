@@ -1,0 +1,4 @@
+# AS8586 (OBSL-AS)
+# Telecomms Remainco Limited
+#
+2001:4160::/32

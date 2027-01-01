@@ -1,0 +1,16 @@
+{
+  "asn": 210328,
+  "metadata": {
+    "handle": "ALMAZ",
+    "description": "AO ALMAZ",
+    "countryCode": "RU",
+    "country": "Russia",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "77.91.65.0/24", "185.136.15.0/24" ],
+    "ipv6": [ ]
+  }
+}

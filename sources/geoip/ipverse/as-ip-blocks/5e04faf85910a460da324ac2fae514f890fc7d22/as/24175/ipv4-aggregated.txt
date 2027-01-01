@@ -1,0 +1,4 @@
+# AS24175 (VINAREN-AS-AP)
+# Department of Scientific Information Statistics and Evaluation
+#
+203.191.48.0/21

@@ -1,0 +1,16 @@
+{
+  "asn": 57738,
+  "metadata": {
+    "handle": "HARD-AS",
+    "description": "Marktgemeinde Hard",
+    "countryCode": "AT",
+    "country": "Austria",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "91.216.8.0/24" ],
+    "ipv6": [ "2001:678:1438::/48" ]
+  }
+}

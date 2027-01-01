@@ -1,0 +1,16 @@
+{
+  "asn": 204730,
+  "metadata": {
+    "handle": "FLASHNET",
+    "description": "PHU Flashnet - Mariusz Sikora",
+    "countryCode": "PL",
+    "country": "Poland",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "77.65.218.0/24" ],
+    "ipv6": [ ]
+  }
+}

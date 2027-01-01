@@ -1,0 +1,16 @@
+{
+  "asn": 219454,
+  "metadata": {
+    "handle": "FTH",
+    "description": "FLORIAN THIERCELIN",
+    "countryCode": "FR",
+    "country": "France",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "191.222.252.0/24" ],
+    "ipv6": [ "2a0e:97c0:d50::/44" ]
+  }
+}

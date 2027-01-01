@@ -1,0 +1,16 @@
+{
+  "asn": 218834,
+  "metadata": {
+    "handle": "NKX",
+    "description": "Kaixiang Nie",
+    "countryCode": "CN",
+    "country": "China",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "187.7.197.0/24", "217.217.197.0/24" ],
+    "ipv6": [ "2a0e:4007:1::/48", "2a0e:4007:2::/47", "2a0e:4007:4::/48", "2a0e:4007:6::/47" ]
+  }
+}

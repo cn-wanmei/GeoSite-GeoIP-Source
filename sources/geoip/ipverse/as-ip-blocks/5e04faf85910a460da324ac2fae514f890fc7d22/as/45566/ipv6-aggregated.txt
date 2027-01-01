@@ -1,0 +1,6 @@
+# AS45566 (GSPL-AS-AP)
+# Google Singapore Pte. Ltd.
+#
+2401:fa00::/32
+2620:0:1000::/40
+2a00:79e0::/32

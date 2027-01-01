@@ -1,0 +1,16 @@
+{
+  "asn": 198889,
+  "metadata": {
+    "handle": "JERDA-NET",
+    "description": "Jerzy Dabrowski",
+    "countryCode": "DE",
+    "country": "Germany",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

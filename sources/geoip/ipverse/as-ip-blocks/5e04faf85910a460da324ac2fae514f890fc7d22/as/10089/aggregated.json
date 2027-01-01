@@ -1,0 +1,16 @@
+{
+  "asn": 10089,
+  "metadata": {
+    "handle": "REALFUTURE-AS-AP",
+    "description": "True Move Company Limited",
+    "countryCode": "TH",
+    "country": "Thailand",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "access_provider"
+  },
+  "prefixes": {
+    "ipv4": [ "115.67.0.0/24", "115.67.100.0/23", "115.67.108.0/24" ],
+    "ipv6": [ "2404:8d04::/32" ]
+  }
+}

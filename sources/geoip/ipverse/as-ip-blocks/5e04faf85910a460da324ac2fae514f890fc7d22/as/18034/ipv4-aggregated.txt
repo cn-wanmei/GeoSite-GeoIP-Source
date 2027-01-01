@@ -1,0 +1,5 @@
+# AS18034 (KANGNUNG-AS)
+# Gangneung-Wonju National University
+#
+203.243.41.0/24
+203.243.42.0/24

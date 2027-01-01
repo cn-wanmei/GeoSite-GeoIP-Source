@@ -1,0 +1,16 @@
+{
+  "asn": 399596,
+  "metadata": {
+    "handle": "BOLD-RIDER-UNIVERSITY",
+    "description": "Boldyn Networks Higher Ed LLC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "education_research",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "100.43.1.0/24" ],
+    "ipv6": [ ]
+  }
+}

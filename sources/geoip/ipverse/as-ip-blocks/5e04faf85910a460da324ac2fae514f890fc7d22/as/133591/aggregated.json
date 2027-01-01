@@ -1,0 +1,16 @@
+{
+  "asn": 133591,
+  "metadata": {
+    "handle": "LIONETVIP-AS-IN",
+    "description": "LIONET ONLINE PVT LTD",
+    "countryCode": "IN",
+    "country": "India",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "103.154.27.0/24", "103.181.7.0/24", "154.18.164.0/22" ],
+    "ipv6": [ ]
+  }
+}

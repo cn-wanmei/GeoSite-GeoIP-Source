@@ -1,0 +1,4 @@
+# AS30896 (ECHO-NAMIBIA-AS)
+# Afsat Communications Ltd
+#
+77.220.0.0/20

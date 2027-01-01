@@ -1,0 +1,16 @@
+{
+  "asn": 212361,
+  "metadata": {
+    "handle": "NETCURE",
+    "description": "NET CURE COMPUTERS LTD",
+    "countryCode": "IL",
+    "country": "Israel",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "147.234.90.0/24" ],
+    "ipv6": [ ]
+  }
+}

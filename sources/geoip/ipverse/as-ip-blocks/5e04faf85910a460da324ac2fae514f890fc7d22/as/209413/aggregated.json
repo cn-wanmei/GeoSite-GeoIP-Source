@@ -1,0 +1,16 @@
+{
+  "asn": 209413,
+  "metadata": {
+    "handle": "DEDIK-CH",
+    "description": "DEDIK SERVICES LIMITED",
+    "countryCode": "GB",
+    "country": "United Kingdom",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "45.141.232.0/24", "141.229.234.0/24", "151.243.150.0/24", "176.65.144.0/24" ],
+    "ipv6": [ ]
+  }
+}

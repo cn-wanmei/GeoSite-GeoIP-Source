@@ -1,0 +1,16 @@
+{
+  "asn": 51006,
+  "metadata": {
+    "handle": "ANTDC",
+    "description": "Antwerp DC bvba",
+    "countryCode": "BE",
+    "country": "Belgium",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "154.42.2.0/24" ],
+    "ipv6": [ ]
+  }
+}

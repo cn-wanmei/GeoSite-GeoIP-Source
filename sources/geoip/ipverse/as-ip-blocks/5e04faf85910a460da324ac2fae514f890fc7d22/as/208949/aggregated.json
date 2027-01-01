@@ -1,0 +1,16 @@
+{
+  "asn": 208949,
+  "metadata": {
+    "handle": "HBING-AS",
+    "description": "HBING LIMITED",
+    "countryCode": "GB",
+    "country": "United Kingdom",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "13.141.65.0/24", "45.88.0.0/24", "45.148.145.0/24", "45.148.146.0/24", "79.182.13.0/24", "102.129.200.0/24", "102.165.51.0/24", "185.149.233.0/24" ],
+    "ipv6": [ ]
+  }
+}

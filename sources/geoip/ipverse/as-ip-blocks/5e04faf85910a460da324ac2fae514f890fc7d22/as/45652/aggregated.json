@@ -1,0 +1,16 @@
+{
+  "asn": 45652,
+  "metadata": {
+    "handle": "VPLS",
+    "description": "VPLS Inc.",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "67.43.148.0/23", "103.233.82.0/23" ],
+    "ipv6": [ ]
+  }
+}

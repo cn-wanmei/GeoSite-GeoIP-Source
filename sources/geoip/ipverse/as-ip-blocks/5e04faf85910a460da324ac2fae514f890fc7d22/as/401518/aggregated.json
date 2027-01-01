@@ -1,0 +1,16 @@
+{
+  "asn": 401518,
+  "metadata": {
+    "handle": "OPENAI",
+    "description": "OpenAI OpCo LLC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "48.101.196.0/22", "48.101.200.0/22", "48.101.204.0/23", "199.47.142.0/23" ],
+    "ipv6": [ ]
+  }
+}

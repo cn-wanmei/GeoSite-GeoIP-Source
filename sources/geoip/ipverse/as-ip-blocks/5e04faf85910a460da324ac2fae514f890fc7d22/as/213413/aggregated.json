@@ -1,0 +1,16 @@
+{
+  "asn": 213413,
+  "metadata": {
+    "handle": "MISIU-NET",
+    "description": "Michal Pawski",
+    "countryCode": "PL",
+    "country": "Poland",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2a14:7584:2fff::/48" ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 205702,
+  "metadata": {
+    "handle": "COMPLICITY",
+    "description": "Zoe O'Connell",
+    "countryCode": "PT",
+    "country": "Portugal",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "44.30.175.0/24" ],
+    "ipv6": [ "2a06:9801:2b5::/48" ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 12515,
+  "metadata": {
+    "handle": "MPAE-AS-TOP",
+    "description": "MPAE Srl",
+    "countryCode": "IT",
+    "country": "Italy",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

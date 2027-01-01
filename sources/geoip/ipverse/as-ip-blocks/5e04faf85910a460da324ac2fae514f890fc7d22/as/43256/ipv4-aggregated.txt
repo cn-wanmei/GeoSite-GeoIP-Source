@@ -1,0 +1,6 @@
+# AS43256 (KIN-AS)
+# Global Broadband Solution Inc
+#
+31.209.128.0/21
+197.215.220.0/22
+217.171.88.0/21

@@ -1,0 +1,4 @@
+# AS47637 (INFERNA)
+# INFERNA UG (haftungsbeschraenkt)
+#
+2a00:ccc6::/32

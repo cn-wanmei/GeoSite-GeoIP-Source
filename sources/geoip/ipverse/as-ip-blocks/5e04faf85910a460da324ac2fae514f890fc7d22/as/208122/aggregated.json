@@ -1,0 +1,16 @@
+{
+  "asn": 208122,
+  "metadata": {
+    "handle": "TRACTUM-ISP",
+    "description": "TRACTUM FOR CONTRACTING LLC",
+    "countryCode": "LB",
+    "country": "Lebanon",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "195.254.180.0/24" ],
+    "ipv6": [ ]
+  }
+}

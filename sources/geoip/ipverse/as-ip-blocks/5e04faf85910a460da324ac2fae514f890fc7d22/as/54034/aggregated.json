@@ -1,0 +1,16 @@
+{
+  "asn": 54034,
+  "metadata": {
+    "handle": "LEGACY-INFOGIX",
+    "description": "Precisely Software Incorporated",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "198.17.178.0/24" ],
+    "ipv6": [ ]
+  }
+}

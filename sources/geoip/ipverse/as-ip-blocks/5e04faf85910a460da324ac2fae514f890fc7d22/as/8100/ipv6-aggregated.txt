@@ -1,0 +1,4 @@
+# AS8100 (SPLICE-AS-AP)
+# Splice Internet
+#
+2402:58a0::/32

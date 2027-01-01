@@ -1,0 +1,4 @@
+# AS399596 (BOLD-RIDER-UNIVERSITY)
+# Boldyn Networks Higher Ed LLC
+#
+100.43.1.0/24

@@ -1,0 +1,16 @@
+{
+  "asn": 202986,
+  "metadata": {
+    "handle": "LUKASTAUTZ",
+    "description": "Lukas Tautz",
+    "countryCode": "DE",
+    "country": "Germany",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2001:678:123c::/48" ]
+  }
+}

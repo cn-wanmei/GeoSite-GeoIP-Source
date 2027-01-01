@@ -1,0 +1,16 @@
+{
+  "asn": 45353,
+  "metadata": {
+    "handle": "NITC-AS-AP",
+    "description": "National Information Technology Center",
+    "countryCode": "NP",
+    "country": "Nepal",
+    "origin": "authoritative",
+    "category": "government_admin",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "103.69.124.0/23", "103.69.126.0/24", "103.175.192.0/23", "202.45.144.0/22" ],
+    "ipv6": [ ]
+  }
+}

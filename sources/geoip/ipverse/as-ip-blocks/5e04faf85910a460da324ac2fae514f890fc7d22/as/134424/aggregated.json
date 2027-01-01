@@ -1,0 +1,16 @@
+{
+  "asn": 134424,
+  "metadata": {
+    "handle": "ORANGE-3-AS-AP",
+    "description": "Orange Communication",
+    "countryCode": "BD",
+    "country": "Bangladesh",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

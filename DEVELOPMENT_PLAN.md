@@ -367,3 +367,13 @@ Source Actions 最新总量：238 次，142 success、96 historical failure；So
 - [x] 56 个 ASN metadata 缺失/空字段作为 warning 保留，不阻断有效前缀归档。
 - [ ] Run 53107657607 的 artifact upload 被 supersede；需等待 tar 传输 Run 53108117954 的 artifact 与最终 publish commit。
 - 旧的 GitHub recursive tree 可见 64,957 blobs 是 truncated 子集，不能再作为完整总数引用。
+
+## 2027-01-01：ipverse 四项 GeoIP 快照归档验收
+- Collection Run：53108117954
+- Recovery Publisher Run：53108667541
+- as-ip-blocks：293337 files；58982501 bytes；validation records 625935；manifest 55626688 bytes；metadata warning files 56。
+- as-metadata：2 files；78996337 bytes；validation records 253764；manifest 348 bytes；metadata warning files 0。
+- country-ip-blocks：708 files；8736648 bytes；validation records 250989；manifest 136217 bytes；metadata warning files 0。
+- geo-ip-blocks：759 files；25317274 bytes；validation records 698008；manifest 140222 bytes；metadata warning files 0。
+- 已保留固定 commit、tree SHA、README/LICENSE、逐文件 Git blob SHA、SHA256、size 和压缩后的 JSONL manifest。
+- CC0 许可只覆盖 ipverse 发布产品，不扩展至底层数据提供方。

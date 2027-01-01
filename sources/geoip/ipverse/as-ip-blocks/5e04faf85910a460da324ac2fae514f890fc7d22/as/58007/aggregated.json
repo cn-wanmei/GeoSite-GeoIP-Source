@@ -1,0 +1,16 @@
+{
+  "asn": 58007,
+  "metadata": {
+    "handle": "WITINE",
+    "description": "Witine Limited",
+    "countryCode": "GB",
+    "country": "United Kingdom",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "content_network"
+  },
+  "prefixes": {
+    "ipv4": [ "194.8.28.0/24" ],
+    "ipv6": [ "2a13:4380:10::/48" ]
+  }
+}

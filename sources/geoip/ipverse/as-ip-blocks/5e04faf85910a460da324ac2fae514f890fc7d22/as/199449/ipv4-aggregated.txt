@@ -1,0 +1,4 @@
+# AS199449 (NETKOMPLANET)
+# Netkom Sp. z o.o.
+#
+185.16.32.0/22

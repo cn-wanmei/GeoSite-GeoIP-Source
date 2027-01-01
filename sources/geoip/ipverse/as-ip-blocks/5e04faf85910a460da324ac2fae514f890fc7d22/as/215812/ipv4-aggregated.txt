@@ -1,0 +1,4 @@
+# AS215812 (ENKITECH)
+# EnkiTech Bilisim Limited Sirketi
+#
+193.58.116.0/24

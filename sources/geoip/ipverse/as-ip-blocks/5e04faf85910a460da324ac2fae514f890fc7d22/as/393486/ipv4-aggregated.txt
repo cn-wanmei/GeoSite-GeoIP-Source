@@ -1,0 +1,4 @@
+# AS393486 (APOG-MUOP)
+# Boldyn Networks Higher Ed LLC
+#
+69.80.178.0/23

@@ -1,0 +1,16 @@
+{
+  "asn": 203374,
+  "metadata": {
+    "handle": "RR",
+    "description": "Romuald Richard trading as NAVISOFT",
+    "countryCode": "FR",
+    "country": "France",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

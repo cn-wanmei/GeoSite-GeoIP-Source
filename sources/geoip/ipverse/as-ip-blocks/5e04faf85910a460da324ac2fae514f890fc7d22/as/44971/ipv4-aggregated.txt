@@ -1,0 +1,4 @@
+# AS44971 (GOETEC-AS)
+# London and South East University Group
+#
+78.24.112.0/21

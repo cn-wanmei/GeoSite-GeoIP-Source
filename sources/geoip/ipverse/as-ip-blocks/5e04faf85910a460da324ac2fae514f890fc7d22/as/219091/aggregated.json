@@ -1,0 +1,16 @@
+{
+  "asn": 219091,
+  "metadata": {
+    "handle": "ZALUPA",
+    "description": "LUPA LLP",
+    "countryCode": "KZ",
+    "country": "Kazakhstan",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "179.253.164.0/24", "179.253.168.0/24" ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 269942,
+  "metadata": {
+    "handle": "ASOCIACION-COMUNITARIA-TELEBOYACA",
+    "description": "ASOCIACION COMUNITARIA TELEBOYACA",
+    "countryCode": "CO",
+    "country": "Colombia",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "190.83.76.0/23" ],
+    "ipv6": [ "2803:5ae0::/33" ]
+  }
+}

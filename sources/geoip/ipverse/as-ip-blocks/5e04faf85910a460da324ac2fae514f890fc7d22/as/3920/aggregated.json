@@ -1,0 +1,16 @@
+{
+  "asn": 3920,
+  "metadata": {
+    "handle": "PUSHPKT",
+    "description": "PUSHPKT OU",
+    "countryCode": "EE",
+    "country": "Estonia",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "midsize_transit"
+  },
+  "prefixes": {
+    "ipv4": [ "84.247.19.0/24", "103.88.42.0/24", "117.18.118.0/24" ],
+    "ipv6": [ "2a13:adc0::/46" ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 269055,
+  "metadata": {
+    "handle": "HIGH-FIVE-TECNOLOGIA-EIRELLI",
+    "description": "high five tecnologia eirelli",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "45.178.162.0/23" ],
+    "ipv6": [ ]
+  }
+}

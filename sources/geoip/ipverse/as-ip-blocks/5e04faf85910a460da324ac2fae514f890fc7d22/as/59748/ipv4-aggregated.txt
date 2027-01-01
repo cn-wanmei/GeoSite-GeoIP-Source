@@ -1,0 +1,4 @@
+# AS59748 (KPMS)
+# Kaiser Beteiligungen Anstalt
+#
+185.73.156.0/22

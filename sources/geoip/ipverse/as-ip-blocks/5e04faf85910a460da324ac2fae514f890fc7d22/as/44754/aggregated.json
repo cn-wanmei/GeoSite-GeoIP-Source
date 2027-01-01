@@ -1,0 +1,16 @@
+{
+  "asn": 44754,
+  "metadata": {
+    "handle": "SPACEMINE-AS",
+    "description": "SpaceMine Ltd",
+    "countryCode": "GB",
+    "country": "United Kingdom",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

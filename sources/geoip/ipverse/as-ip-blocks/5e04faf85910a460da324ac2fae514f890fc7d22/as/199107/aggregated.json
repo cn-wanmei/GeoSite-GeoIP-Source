@@ -1,0 +1,16 @@
+{
+  "asn": 199107,
+  "metadata": {
+    "handle": "HUANGSHENGLONG",
+    "description": "Nexatrise Hosting Limited",
+    "countryCode": "HK",
+    "country": "Hong Kong SAR China",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "103.161.139.0/24" ],
+    "ipv6": [ ]
+  }
+}

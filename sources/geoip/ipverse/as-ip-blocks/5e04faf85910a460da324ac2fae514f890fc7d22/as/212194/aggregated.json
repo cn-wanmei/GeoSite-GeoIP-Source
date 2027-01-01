@@ -1,0 +1,16 @@
+{
+  "asn": 212194,
+  "metadata": {
+    "handle": "YUUSEI",
+    "description": "YUUSEI LTD",
+    "countryCode": "GB",
+    "country": "United Kingdom",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "2.26.200.0/21", "2.27.146.0/23", "2.27.212.0/23", "151.242.65.0/24", "169.40.128.0/24" ],
+    "ipv6": [ "2a14:67c4:11::/48", "2a14:67c4:12::/47", "2a14:67c4:100::/48" ]
+  }
+}

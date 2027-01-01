@@ -1,0 +1,16 @@
+{
+  "asn": 40165,
+  "metadata": {
+    "handle": "VCS",
+    "description": "Voxology Carrier Services Inc.",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "206.128.80.0/23", "206.128.83.0/24", "206.128.84.0/22", "206.128.88.0/22", "206.128.93.0/24", "206.128.94.0/23", "208.72.184.0/21" ],
+    "ipv6": [ ]
+  }
+}

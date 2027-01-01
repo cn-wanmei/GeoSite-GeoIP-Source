@@ -1,0 +1,16 @@
+{
+  "asn": 134315,
+  "metadata": {
+    "handle": "ACTIVEL-AS-IN",
+    "description": "Activline Fibernet Private Limited",
+    "countryCode": "IN",
+    "country": "India",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "access_provider"
+  },
+  "prefixes": {
+    "ipv4": [ "103.148.1.0/24", "103.152.114.0/24", "165.99.46.0/23" ],
+    "ipv6": [ "2001:df3:f080::/48", "2001:df5:8840::/48" ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 45036,
+  "metadata": {
+    "handle": "IPEX-NO",
+    "description": "IP Excess AB",
+    "countryCode": "SE",
+    "country": "Sweden",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2a12:a4c2::/32" ]
+  }
+}

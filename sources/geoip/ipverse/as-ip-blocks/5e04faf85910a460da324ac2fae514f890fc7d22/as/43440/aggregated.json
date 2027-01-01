@@ -1,0 +1,16 @@
+{
+  "asn": 43440,
+  "metadata": {
+    "handle": "DIGITALESUISSE",
+    "description": "Digitale Suisse AG",
+    "countryCode": "CH",
+    "country": "Switzerland",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "midsize_transit"
+  },
+  "prefixes": {
+    "ipv4": [ "185.227.148.0/22" ],
+    "ipv6": [ ]
+  }
+}

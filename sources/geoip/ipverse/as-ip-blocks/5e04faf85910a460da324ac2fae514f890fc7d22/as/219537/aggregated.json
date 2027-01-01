@@ -1,0 +1,16 @@
+{
+  "asn": 219537,
+  "metadata": {
+    "handle": "VORGAN-SEC",
+    "description": "VORGAN SIBER GUVENLIK VE YAZILIM TEKNOLOJILERI ANONIM SIRKETI",
+    "countryCode": "TR",
+    "country": "Türkiye",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "66.228.84.0/24" ],
+    "ipv6": [ ]
+  }
+}

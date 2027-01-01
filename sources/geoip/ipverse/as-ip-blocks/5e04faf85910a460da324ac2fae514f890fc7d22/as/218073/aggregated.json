@@ -1,0 +1,16 @@
+{
+  "asn": 218073,
+  "metadata": {
+    "handle": "VEY-AS",
+    "description": "Vaseva Evgeniya Yurievna",
+    "countryCode": "RU",
+    "country": "Russia",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "37.235.196.0/24" ],
+    "ipv6": [ ]
+  }
+}

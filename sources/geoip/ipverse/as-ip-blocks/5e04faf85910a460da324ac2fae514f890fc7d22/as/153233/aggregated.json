@@ -1,0 +1,16 @@
+{
+  "asn": 153233,
+  "metadata": {
+    "handle": "TOSHAM1-AS-IN",
+    "description": "TOSHAM TELECOM PRIVATE LIMITED",
+    "countryCode": "IN",
+    "country": "India",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "160.191.136.0/23", "161.248.218.0/24" ],
+    "ipv6": [ "2001:df4:85c0::/48" ]
+  }
+}

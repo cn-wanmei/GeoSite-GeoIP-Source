@@ -1,0 +1,16 @@
+{
+  "asn": 200173,
+  "metadata": {
+    "handle": "AGMAIL",
+    "description": "AdGuard Software Limited",
+    "countryCode": "CY",
+    "country": "Cyprus",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "141.195.127.0/24", "165.140.92.0/24", "179.254.99.0/24", "216.238.38.0/24" ],
+    "ipv6": [ ]
+  }
+}

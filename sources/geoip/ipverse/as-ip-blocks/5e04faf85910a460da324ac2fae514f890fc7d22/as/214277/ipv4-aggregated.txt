@@ -1,0 +1,5 @@
+# AS214277 (EMOFID)
+# Mofid Brokerage PJSC
+#
+45.156.200.0/22
+85.209.41.0/24

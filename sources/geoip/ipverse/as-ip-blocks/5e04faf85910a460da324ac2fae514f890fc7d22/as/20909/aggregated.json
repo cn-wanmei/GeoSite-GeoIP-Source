@@ -1,0 +1,16 @@
+{
+  "asn": 20909,
+  "metadata": {
+    "handle": "UNIVIO",
+    "description": "UNIVIO Sp. z o.o.",
+    "countryCode": "PL",
+    "country": "Poland",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "91.217.171.0/24" ],
+    "ipv6": [ "2001:67c:15c4::/48" ]
+  }
+}

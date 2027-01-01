@@ -1,0 +1,16 @@
+{
+  "asn": 200065,
+  "metadata": {
+    "handle": "SERVICE-AS",
+    "description": "LLC Service Telecom",
+    "countryCode": "RU",
+    "country": "Russia",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

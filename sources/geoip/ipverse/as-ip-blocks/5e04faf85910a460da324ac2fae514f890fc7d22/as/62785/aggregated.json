@@ -1,0 +1,16 @@
+{
+  "asn": 62785,
+  "metadata": {
+    "handle": "AMAZON-FC",
+    "description": "Amazon.com Services LLC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "173.83.0.0/17" ],
+    "ipv6": [ ]
+  }
+}

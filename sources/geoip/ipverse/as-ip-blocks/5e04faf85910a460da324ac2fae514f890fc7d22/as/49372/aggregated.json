@@ -1,0 +1,16 @@
+{
+  "asn": 49372,
+  "metadata": {
+    "handle": "WICHITA-INTER-KONNECTS-1LL4H",
+    "description": "Anastasiia Hein",
+    "countryCode": "UA",
+    "country": "Ukraine",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "185.217.2.0/24", "185.222.160.0/24" ],
+    "ipv6": [ ]
+  }
+}

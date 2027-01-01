@@ -1,0 +1,16 @@
+{
+  "asn": 209697,
+  "metadata": {
+    "handle": "PARKERBROADBAND",
+    "description": "Parker Broadband LLC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "92.113.9.0/24" ],
+    "ipv6": [ ]
+  }
+}

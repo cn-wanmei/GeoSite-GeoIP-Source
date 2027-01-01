@@ -1,0 +1,16 @@
+{
+  "asn": 58299,
+  "metadata": {
+    "handle": "OPENFACTORY-AS",
+    "description": "Default Gateway GmbH",
+    "countryCode": "CH",
+    "country": "Switzerland",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "midsize_transit"
+  },
+  "prefixes": {
+    "ipv4": [ "45.11.248.0/24" ],
+    "ipv6": [ "2a00:6340:2043::/48", "2a00:6340:4000::/48" ]
+  }
+}

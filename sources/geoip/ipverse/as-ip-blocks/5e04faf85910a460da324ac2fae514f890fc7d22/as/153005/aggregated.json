@@ -1,0 +1,16 @@
+{
+  "asn": 153005,
+  "metadata": {
+    "handle": "PTCLOUD-VN",
+    "description": "PHU THANH CLOUD COMPANY LIMITED",
+    "countryCode": "VN",
+    "country": "Vietnam",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "160.187.156.0/23" ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,4 @@
+# AS42109 (VIVA-ARMENIA)
+# Viva Armenia CJSC
+#
+185.78.144.0/24

@@ -1,0 +1,16 @@
+{
+  "asn": 216266,
+  "metadata": {
+    "handle": "HCSRA-SET",
+    "description": "Hachshara Insurance Company LTD",
+    "countryCode": "IL",
+    "country": "Israel",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "192.207.47.0/24" ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 218435,
+  "metadata": {
+    "handle": "YF-AS",
+    "description": "Yumiao Fu",
+    "countryCode": "SG",
+    "country": "Singapore",
+    "origin": "authoritative",
+    "category": null,
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

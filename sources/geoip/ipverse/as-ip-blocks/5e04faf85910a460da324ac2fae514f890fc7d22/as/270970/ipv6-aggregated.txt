@@ -1,0 +1,4 @@
+# AS270970 (LIKENET-SERVICOS-COMUNICACAO)
+# Likenet Serviços de Comunicação Multimídia LTDA
+#
+2804:7444::/32

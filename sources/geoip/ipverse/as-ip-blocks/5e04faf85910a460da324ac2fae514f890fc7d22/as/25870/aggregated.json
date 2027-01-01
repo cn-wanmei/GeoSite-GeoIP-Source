@@ -1,0 +1,16 @@
+{
+  "asn": 25870,
+  "metadata": {
+    "handle": "CANIX-TORONTO-SERVICES",
+    "description": "CANIX Solutions & Services",
+    "countryCode": "CA",
+    "country": "Canada",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "149.112.137.0/24" ],
+    "ipv6": [ "2602:f777:500::/40" ]
+  }
+}

@@ -1,0 +1,4 @@
+# AS399324 (BOLD-SDELHI)
+# Boldyn Networks Higher Ed LLC
+#
+204.137.251.0/24

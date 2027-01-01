@@ -1,0 +1,4 @@
+# AS17435 (ONENZ-AS-AP)
+# One New Zealand Group Limited
+#
+2001:e20::/32

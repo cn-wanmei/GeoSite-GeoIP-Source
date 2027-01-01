@@ -1,0 +1,16 @@
+{
+  "asn": 37257,
+  "metadata": {
+    "handle": "BBI",
+    "description": "Broadband Botswana Internet",
+    "countryCode": "BW",
+    "country": "Botswana",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "41.87.168.0/22", "41.87.172.0/23", "41.87.190.0/23" ],
+    "ipv6": [ ]
+  }
+}

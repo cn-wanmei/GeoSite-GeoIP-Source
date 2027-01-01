@@ -1,0 +1,4 @@
+# AS52890 (CITEXBR)
+# Centro Integrado de Telemática do Exército
+#
+2804:1f18::/32

@@ -1,0 +1,16 @@
+{
+  "asn": 274560,
+  "metadata": {
+    "handle": "A-B-LA-COLETTA",
+    "description": "A B DE LA COLETTA",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "177.155.199.0/24" ],
+    "ipv6": [ ]
+  }
+}

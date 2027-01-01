@@ -1,0 +1,16 @@
+{
+  "asn": 218543,
+  "metadata": {
+    "handle": "EASYIX",
+    "description": "EasyIX Networks Limited",
+    "countryCode": "GB",
+    "country": "United Kingdom",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "217.216.148.0/24" ],
+    "ipv6": [ "2a06:9801:1586::/48" ]
+  }
+}

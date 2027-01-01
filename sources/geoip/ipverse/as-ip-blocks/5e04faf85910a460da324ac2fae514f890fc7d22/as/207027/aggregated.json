@@ -1,0 +1,16 @@
+{
+  "asn": 207027,
+  "metadata": {
+    "handle": "EXIMIUS-AS",
+    "description": "LLC Eximius",
+    "countryCode": "RU",
+    "country": "Russia",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "91.227.16.0/22" ],
+    "ipv6": [ ]
+  }
+}

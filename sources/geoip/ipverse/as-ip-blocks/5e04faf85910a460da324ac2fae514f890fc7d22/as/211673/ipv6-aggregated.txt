@@ -1,0 +1,6 @@
+# AS211673 (MYNYMBOX)
+# Mynymbox Hosting LLC
+#
+2a14:1ec7:f900::/47
+2a14:1ec7:f903::/48
+2a14:1ec7:f904::/46

@@ -1,0 +1,16 @@
+{
+  "asn": 6475,
+  "metadata": {
+    "handle": "KESMAI",
+    "description": "Kesmai Corporation",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "5.253.39.0/24", "16.5.62.0/24", "61.14.225.0/24", "109.106.13.0/24" ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,4 @@
+# AS20472 (SYNN)
+# Synergy Networks
+#
+65.87.192.0/21

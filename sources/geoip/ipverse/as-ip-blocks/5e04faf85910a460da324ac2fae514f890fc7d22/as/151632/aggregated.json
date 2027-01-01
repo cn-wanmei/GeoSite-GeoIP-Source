@@ -1,0 +1,16 @@
+{
+  "asn": 151632,
+  "metadata": {
+    "handle": "WASN-AS-AP",
+    "description": "Web and Soft Network",
+    "countryCode": "BD",
+    "country": "Bangladesh",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "103.243.234.0/23" ],
+    "ipv6": [ ]
+  }
+}

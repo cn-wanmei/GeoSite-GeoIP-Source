@@ -1,0 +1,4 @@
+# AS48700 (AREXICO)
+# Julian Lang trading as Arexico
+#
+2a01:b40::/29

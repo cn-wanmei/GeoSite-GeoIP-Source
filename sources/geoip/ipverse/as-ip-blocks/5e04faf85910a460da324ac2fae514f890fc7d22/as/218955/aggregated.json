@@ -1,0 +1,16 @@
+{
+  "asn": 218955,
+  "metadata": {
+    "handle": "ZENLAYER",
+    "description": "LOCKLINE NETWORKS LIMITED",
+    "countryCode": "HK",
+    "country": "Hong Kong SAR China",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

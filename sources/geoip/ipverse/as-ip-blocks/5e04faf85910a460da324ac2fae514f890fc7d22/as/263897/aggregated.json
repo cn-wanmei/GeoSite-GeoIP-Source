@@ -1,0 +1,16 @@
+{
+  "asn": 263897,
+  "metadata": {
+    "handle": "ESDRAS-JUNIOR",
+    "description": "Esdras Junior",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "138.204.112.0/22" ],
+    "ipv6": [ "2804:2760::/32" ]
+  }
+}

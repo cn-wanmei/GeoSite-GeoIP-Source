@@ -1,0 +1,16 @@
+{
+  "asn": 399546,
+  "metadata": {
+    "handle": "ASIA-PACIFIC-NETWORK",
+    "description": "Asia Pacific Network Information Center Pty. Ltd.",
+    "countryCode": "AU",
+    "country": "Australia",
+    "origin": "inferred",
+    "category": null,
+    "networkRole": null
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

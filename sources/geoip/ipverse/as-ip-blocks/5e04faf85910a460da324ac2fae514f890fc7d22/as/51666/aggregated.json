@@ -1,0 +1,16 @@
+{
+  "asn": 51666,
+  "metadata": {
+    "handle": "AS-OKHOST-LLC",
+    "description": "TRADITSII TORGOVLI LLC",
+    "countryCode": "RU",
+    "country": "Russia",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "185.24.42.0/23" ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 12074,
+  "metadata": {
+    "handle": "COSIT",
+    "description": "County of Saginaw",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "government_admin",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "216.52.233.0/24", "216.52.249.0/24" ],
+    "ipv6": [ ]
+  }
+}

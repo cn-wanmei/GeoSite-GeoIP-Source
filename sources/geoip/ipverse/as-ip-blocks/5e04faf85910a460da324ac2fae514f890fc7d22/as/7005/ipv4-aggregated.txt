@@ -1,0 +1,4 @@
+# AS7005 (INTERSERVER)
+# InterServer SA
+#
+200.0.212.0/24

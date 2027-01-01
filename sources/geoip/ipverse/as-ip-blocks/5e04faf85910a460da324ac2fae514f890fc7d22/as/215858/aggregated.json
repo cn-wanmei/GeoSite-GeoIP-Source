@@ -1,0 +1,16 @@
+{
+  "asn": 215858,
+  "metadata": {
+    "handle": "DELTA-TELECOM-DC",
+    "description": "Delta Telecom Ltd",
+    "countryCode": "AZ",
+    "country": "Azerbaijan",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "89.37.17.0/24", "89.37.18.0/23", "89.37.20.0/22" ],
+    "ipv6": [ ]
+  }
+}

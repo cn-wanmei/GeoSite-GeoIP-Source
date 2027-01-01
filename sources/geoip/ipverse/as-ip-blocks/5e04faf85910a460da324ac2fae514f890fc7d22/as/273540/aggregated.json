@@ -1,0 +1,16 @@
+{
+  "asn": 273540,
+  "metadata": {
+    "handle": "ALEXSANDRO-SOUZA-SANTOS",
+    "description": "ALEXSANDRO SOUZA SANTOS",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2804:9044::/32" ]
+  }
+}

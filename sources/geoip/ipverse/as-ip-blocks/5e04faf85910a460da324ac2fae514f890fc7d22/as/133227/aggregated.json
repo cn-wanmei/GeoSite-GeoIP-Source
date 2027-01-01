@@ -1,0 +1,16 @@
+{
+  "asn": 133227,
+  "metadata": {
+    "handle": "AATTIZEN-AS-IN",
+    "description": "AATTIZEN TELECOM PRIVATE LIMITED",
+    "countryCode": "IN",
+    "country": "India",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "access_provider"
+  },
+  "prefixes": {
+    "ipv4": [ "103.48.2.0/23", "103.71.112.0/23", "103.137.112.0/23", "103.153.224.0/23", "163.52.46.0/23" ],
+    "ipv6": [ "2404:de40::/32" ]
+  }
+}

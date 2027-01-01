@@ -1,0 +1,16 @@
+{
+  "asn": 396840,
+  "metadata": {
+    "handle": "SPI-BLOCK-A",
+    "description": "Sky Path Inc.",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "access_provider"
+  },
+  "prefixes": {
+    "ipv4": [ "208.93.161.0/24" ],
+    "ipv6": [ ]
+  }
+}

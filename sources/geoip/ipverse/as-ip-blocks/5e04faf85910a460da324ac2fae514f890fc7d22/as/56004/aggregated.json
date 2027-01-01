@@ -1,0 +1,16 @@
+{
+  "asn": 56004,
+  "metadata": {
+    "handle": "SHRX",
+    "description": "Shanghai Online Information Network Co. Ltd",
+    "countryCode": "CN",
+    "country": "China",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2405:d900::/32" ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 264577,
+  "metadata": {
+    "handle": "SILVA-TELECOM",
+    "description": "SILVA TELECOM",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "138.36.116.0/22" ],
+    "ipv6": [ "2804:21d8::/32" ]
+  }
+}

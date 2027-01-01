@@ -1,0 +1,16 @@
+{
+  "asn": 265254,
+  "metadata": {
+    "handle": "LOGNET-SERVICOS-EM",
+    "description": "Lognet Serviços em Telecomunicações LTDA ME",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "168.0.167.0/24" ],
+    "ipv6": [ "2804:2cf8:8000::/33" ]
+  }
+}

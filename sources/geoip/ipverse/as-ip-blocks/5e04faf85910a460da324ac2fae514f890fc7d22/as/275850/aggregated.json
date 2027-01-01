@@ -1,0 +1,16 @@
+{
+  "asn": 275850,
+  "metadata": {
+    "handle": "G10-TELECOM",
+    "description": "G10 Telecom Ltda",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "access_provider"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2804:9aa0::/32" ]
+  }
+}

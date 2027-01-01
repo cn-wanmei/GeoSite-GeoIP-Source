@@ -1,0 +1,4 @@
+# AS26250 (OPEN-TEXT-INC)
+# Open Text Inc.
+#
+66.35.53.0/24

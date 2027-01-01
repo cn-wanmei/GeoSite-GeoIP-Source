@@ -1,0 +1,4 @@
+# AS59861 (ASCITINFNET)
+# LLC Setevye Innovatsii
+#
+2a10:dc7::/32

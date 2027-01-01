@@ -1,0 +1,16 @@
+{
+  "asn": 208371,
+  "metadata": {
+    "handle": "GRAMOTA",
+    "description": "Gramota LLC",
+    "countryCode": "RU",
+    "country": "Russia",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "89.223.98.0/24" ],
+    "ipv6": [ ]
+  }
+}

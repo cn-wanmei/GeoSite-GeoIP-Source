@@ -1,0 +1,16 @@
+{
+  "asn": 398202,
+  "metadata": {
+    "handle": "ASSET-BLACK",
+    "description": "Momentum Telecom Inc.",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "209.42.181.0/24" ],
+    "ipv6": [ ]
+  }
+}

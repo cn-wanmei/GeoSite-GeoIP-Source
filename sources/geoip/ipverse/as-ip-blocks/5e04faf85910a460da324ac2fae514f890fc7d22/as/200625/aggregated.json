@@ -1,0 +1,16 @@
+{
+  "asn": 200625,
+  "metadata": {
+    "handle": "MA-P-NET",
+    "description": "Maciej Peczyk",
+    "countryCode": "PL",
+    "country": "Poland",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2a06:9801:8e::/48", "2a0e:97c3::/40", "2a14:67c3:670::/44", "2a14:c380:1c0::/44" ]
+  }
+}

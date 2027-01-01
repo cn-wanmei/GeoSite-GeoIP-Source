@@ -1,0 +1,16 @@
+{
+  "asn": 269111,
+  "metadata": {
+    "handle": "NETLINK-PROVEDOR",
+    "description": "Netlink Provedor",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "access_provider"
+  },
+  "prefixes": {
+    "ipv4": [ "45.178.212.0/24", "45.178.214.0/23" ],
+    "ipv6": [ "2804:5f98::/32" ]
+  }
+}

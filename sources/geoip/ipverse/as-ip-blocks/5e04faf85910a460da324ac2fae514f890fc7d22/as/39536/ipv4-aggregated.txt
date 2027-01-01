@@ -1,0 +1,4 @@
+# AS39536 (BOTIC)
+# BOTIC Management S.L.
+#
+194.110.255.0/24

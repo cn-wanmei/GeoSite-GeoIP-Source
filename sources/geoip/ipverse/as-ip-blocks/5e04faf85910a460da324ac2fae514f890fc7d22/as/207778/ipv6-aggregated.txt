@@ -1,0 +1,5 @@
+# AS207778 (LINSERVERS)
+# Jacobus Huijbrechts
+#
+2001:67c:3a0::/48
+2a0a:6040:d500::/40

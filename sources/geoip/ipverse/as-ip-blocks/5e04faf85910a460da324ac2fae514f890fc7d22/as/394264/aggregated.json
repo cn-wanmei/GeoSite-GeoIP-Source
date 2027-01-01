@@ -1,0 +1,16 @@
+{
+  "asn": 394264,
+  "metadata": {
+    "handle": "TENERUM-LLC",
+    "description": "Tenerum LLC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "inferred",
+    "category": null,
+    "networkRole": null
+  },
+  "prefixes": {
+    "ipv4": [ "172.110.43.0/24" ],
+    "ipv6": [ ]
+  }
+}

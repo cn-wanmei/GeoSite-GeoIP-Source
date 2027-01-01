@@ -1,0 +1,16 @@
+{
+  "asn": 219004,
+  "metadata": {
+    "handle": "YN-NETWORKS",
+    "description": "Yuvaraj Mudaliar",
+    "countryCode": "IN",
+    "country": "India",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

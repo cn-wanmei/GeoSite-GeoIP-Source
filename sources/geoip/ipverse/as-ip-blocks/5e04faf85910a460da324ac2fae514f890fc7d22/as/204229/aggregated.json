@@ -1,0 +1,16 @@
+{
+  "asn": 204229,
+  "metadata": {
+    "handle": "GLOBAL-ROUTER",
+    "description": "Global Router LLC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "64.43.78.0/23", "64.43.96.0/23", "77.36.116.0/22", "91.245.188.0/22", "93.120.26.0/24", "109.207.134.0/23", "185.241.116.0/22", "188.74.140.0/22" ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 209862,
+  "metadata": {
+    "handle": "SKBKI-AS",
+    "description": "Michal Skibicki trading as skibicki.net",
+    "countryCode": "PL",
+    "country": "Poland",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2a06:9801:1800::/48", "2a06:9801:180a::/48", "2a06:9801:181e::/48", "2a0b:b87:ff17::/48" ]
+  }
+}

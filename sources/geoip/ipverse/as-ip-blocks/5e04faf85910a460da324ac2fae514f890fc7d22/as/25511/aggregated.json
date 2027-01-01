@@ -1,0 +1,16 @@
+{
+  "asn": 25511,
+  "metadata": {
+    "handle": "ASN-NET21",
+    "description": "JSC RCS",
+    "countryCode": "RU",
+    "country": "Russia",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "217.12.241.0/24", "217.12.242.0/24", "217.12.247.0/24", "217.12.248.0/21" ],
+    "ipv6": [ ]
+  }
+}

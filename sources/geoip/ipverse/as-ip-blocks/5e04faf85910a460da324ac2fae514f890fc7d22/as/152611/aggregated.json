@@ -1,0 +1,16 @@
+{
+  "asn": 152611,
+  "metadata": {
+    "handle": "BEIDOU",
+    "description": "Beidou LTD",
+    "countryCode": "TW",
+    "country": "Taiwan",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "103.23.108.0/23", "160.30.78.0/24" ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 134135,
+  "metadata": {
+    "handle": "UBER-AS-AP",
+    "description": "dA Tomato (Pvt.) Ltd.",
+    "countryCode": "BD",
+    "country": "Bangladesh",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "43.245.118.0/24" ],
+    "ipv6": [ ]
+  }
+}

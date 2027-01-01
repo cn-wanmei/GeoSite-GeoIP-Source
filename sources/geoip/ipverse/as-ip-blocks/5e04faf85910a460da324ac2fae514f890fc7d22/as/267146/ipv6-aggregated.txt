@@ -1,0 +1,4 @@
+# AS267146 (STEC-PROVEDOR-INTERNET)
+# Stec Provedor de Internet LTDA
+#
+2804:48d0::/32

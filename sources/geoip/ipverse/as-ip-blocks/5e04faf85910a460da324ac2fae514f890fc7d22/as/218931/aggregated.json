@@ -1,0 +1,16 @@
+{
+  "asn": 218931,
+  "metadata": {
+    "handle": "HOSTSTACK-PRO",
+    "description": "HOSTSTACK (OPC) PRIVATE LIMITED",
+    "countryCode": "IN",
+    "country": "India",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "151.247.13.0/24", "178.93.119.0/24" ],
+    "ipv6": [ "2a06:9801:f7b::/48", "2a13:9500:226::/48" ]
+  }
+}

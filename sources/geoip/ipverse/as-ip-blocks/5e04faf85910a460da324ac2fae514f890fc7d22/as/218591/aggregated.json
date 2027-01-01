@@ -1,0 +1,16 @@
+{
+  "asn": 218591,
+  "metadata": {
+    "handle": "BYTEHOST",
+    "description": "Aaron Janssen",
+    "countryCode": "DE",
+    "country": "Germany",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "94.249.201.0/24" ],
+    "ipv6": [ "2a09:3f00:1010::/48" ]
+  }
+}

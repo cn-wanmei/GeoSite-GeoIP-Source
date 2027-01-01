@@ -1,0 +1,16 @@
+{
+  "asn": 401190,
+  "metadata": {
+    "handle": "TREE-AS401190",
+    "description": "TREE TELECOM",
+    "countryCode": "CA",
+    "country": "Canada",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "147.78.120.0/24", "147.79.7.0/24", "150.241.138.0/24" ],
+    "ipv6": [ "2602:f894::/42", "2602:f894:40::/43" ]
+  }
+}

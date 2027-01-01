@@ -1,0 +1,16 @@
+{
+  "asn": 151382,
+  "metadata": {
+    "handle": "CJRC-AS",
+    "description": "Central Japan Railway Company",
+    "countryCode": "JP",
+    "country": "Japan",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "192.218.70.0/24" ],
+    "ipv6": [ ]
+  }
+}

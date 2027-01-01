@@ -1,0 +1,16 @@
+{
+  "asn": 205717,
+  "metadata": {
+    "handle": "GK-DENGA-AS",
+    "description": "LLC GK DENGA",
+    "countryCode": "RU",
+    "country": "Russia",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "78.140.236.0/23" ],
+    "ipv6": [ ]
+  }
+}

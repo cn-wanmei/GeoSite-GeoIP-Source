@@ -1,0 +1,16 @@
+{
+  "asn": 217875,
+  "metadata": {
+    "handle": "ECSO-CLOUD",
+    "description": "Robin Holl trading as ECSO CLOUD",
+    "countryCode": "DE",
+    "country": "Germany",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "87.83.14.0/24" ],
+    "ipv6": [ "2a09:3f00:2030::/47", "2a09:3f00:2033::/48", "2a09:3f00:2034::/47" ]
+  }
+}

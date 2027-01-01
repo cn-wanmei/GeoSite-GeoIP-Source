@@ -1,0 +1,16 @@
+{
+  "asn": 274061,
+  "metadata": {
+    "handle": "PAREDES-YOEL-TOMAS",
+    "description": "PAREDES YOEL TOMÁS (FIBERGO)",
+    "countryCode": "AR",
+    "country": "Argentina",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "38.211.6.0/24", "149.78.130.0/24", "181.232.239.0/24" ],
+    "ipv6": [ "2803:4830::/32" ]
+  }
+}

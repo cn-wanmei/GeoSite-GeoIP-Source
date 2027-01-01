@@ -1,0 +1,16 @@
+{
+  "asn": 394797,
+  "metadata": {
+    "handle": "MILLIK-ASN1",
+    "description": "Millikin University",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "education_research",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "136.144.0.0/20" ],
+    "ipv6": [ ]
+  }
+}

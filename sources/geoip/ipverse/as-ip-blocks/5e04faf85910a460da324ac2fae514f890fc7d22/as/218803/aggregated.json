@@ -1,0 +1,16 @@
+{
+  "asn": 218803,
+  "metadata": {
+    "handle": "TECHLEXITY-NET",
+    "description": "Techlexity Myroslav Koval",
+    "countryCode": "PL",
+    "country": "Poland",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "64.204.238.0/24" ],
+    "ipv6": [ ]
+  }
+}

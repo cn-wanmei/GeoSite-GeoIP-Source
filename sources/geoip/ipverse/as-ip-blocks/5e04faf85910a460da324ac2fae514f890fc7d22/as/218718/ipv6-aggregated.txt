@@ -1,0 +1,5 @@
+# AS218718 (SEPROGO)
+# ALEX GOMEZ trading as SEPROGO
+#
+2803:3a30:c000::/36
+2a06:9801:fcd::/48

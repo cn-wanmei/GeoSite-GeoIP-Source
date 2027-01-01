@@ -1,0 +1,16 @@
+{
+  "asn": 217996,
+  "metadata": {
+    "handle": "MAREKS-AS",
+    "description": "Mareks Bokans",
+    "countryCode": "LV",
+    "country": "Latvia",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "78.17.252.0/23", "78.17.254.0/24", "193.169.194.0/23" ],
+    "ipv6": [ ]
+  }
+}

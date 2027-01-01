@@ -1,0 +1,16 @@
+{
+  "asn": 214670,
+  "metadata": {
+    "handle": "NOMETRIC-NET",
+    "description": "No Metric Limited",
+    "countryCode": "GB",
+    "country": "United Kingdom",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "content_network"
+  },
+  "prefixes": {
+    "ipv4": [ "51.194.243.0/24", "181.215.32.0/24", "195.5.161.0/24" ],
+    "ipv6": [ "2a06:8184::/31" ]
+  }
+}

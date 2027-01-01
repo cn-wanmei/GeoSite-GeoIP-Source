@@ -1,0 +1,16 @@
+{
+  "asn": 199884,
+  "metadata": {
+    "handle": "RACKTECH",
+    "description": "RACKTECH CO. LTD.",
+    "countryCode": "TH",
+    "country": "Thailand",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "109.172.80.0/22", "130.49.185.0/24", "138.16.140.0/22", "138.16.236.0/22" ],
+    "ipv6": [ "2a07:14c0:dba::/48" ]
+  }
+}

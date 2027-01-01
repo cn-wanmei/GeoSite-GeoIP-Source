@@ -1,0 +1,16 @@
+{
+  "asn": 218008,
+  "metadata": {
+    "handle": "PLONKA",
+    "description": "Grzegorz Plonka",
+    "countryCode": "PL",
+    "country": "Poland",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "94.249.158.0/24" ],
+    "ipv6": [ "2a0c:9a40:e1e0::/48" ]
+  }
+}

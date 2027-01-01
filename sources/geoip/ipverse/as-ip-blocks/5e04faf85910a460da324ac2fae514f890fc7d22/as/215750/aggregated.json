@@ -1,0 +1,16 @@
+{
+  "asn": 215750,
+  "metadata": {
+    "handle": "TENONET",
+    "description": "DAQIAN HUANG",
+    "countryCode": "CN",
+    "country": "China",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2401:f860:7::/48", "2406:840:9600::/44" ]
+  }
+}

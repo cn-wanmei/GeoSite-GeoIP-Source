@@ -1,0 +1,16 @@
+{
+  "asn": 273836,
+  "metadata": {
+    "handle": "REY-CONNECT",
+    "description": "REY CONNECT SRL",
+    "countryCode": "DO",
+    "country": "Dominican Republic",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "67.215.226.0/24" ],
+    "ipv6": [ "2803:a950::/32" ]
+  }
+}

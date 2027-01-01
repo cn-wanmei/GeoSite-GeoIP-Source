@@ -1,0 +1,16 @@
+{
+  "asn": 202400,
+  "metadata": {
+    "handle": "TAIPEI101-NETWORK-LLC",
+    "description": "TAIPEI101 NETWORK LTD",
+    "countryCode": "GB",
+    "country": "United Kingdom",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2602:faa8:204::/48" ]
+  }
+}

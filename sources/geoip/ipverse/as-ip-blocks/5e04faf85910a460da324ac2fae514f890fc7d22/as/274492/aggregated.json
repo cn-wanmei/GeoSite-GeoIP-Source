@@ -1,0 +1,16 @@
+{
+  "asn": 274492,
+  "metadata": {
+    "handle": "INOV-TELECOM",
+    "description": "INOV TELECOM",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "38.4.234.0/23", "177.12.138.0/24" ],
+    "ipv6": [ "2804:9500::/32" ]
+  }
+}

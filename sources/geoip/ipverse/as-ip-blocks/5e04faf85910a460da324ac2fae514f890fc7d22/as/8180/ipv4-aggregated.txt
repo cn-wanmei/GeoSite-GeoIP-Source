@@ -1,0 +1,4 @@
+# AS8180 (EDGENIX-AS)
+# Edgenix LTD
+#
+185.196.10.0/24

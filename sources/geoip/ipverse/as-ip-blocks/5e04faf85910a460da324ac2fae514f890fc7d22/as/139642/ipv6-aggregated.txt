@@ -1,0 +1,5 @@
+# AS139642 (SMARTLINK-AS-AP)
+# Smart Link
+#
+2602:f34c:a000::/36
+2602:f34c:e000::/36

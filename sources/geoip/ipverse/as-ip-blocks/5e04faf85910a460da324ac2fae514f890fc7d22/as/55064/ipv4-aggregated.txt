@@ -1,0 +1,5 @@
+# AS55064 (ARISTAASN1)
+# Arista Networks Inc.
+#
+74.123.29.0/24
+162.210.128.0/22

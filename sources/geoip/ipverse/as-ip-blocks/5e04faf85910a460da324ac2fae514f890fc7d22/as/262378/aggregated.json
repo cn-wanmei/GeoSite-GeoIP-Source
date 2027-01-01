@@ -1,0 +1,16 @@
+{
+  "asn": 262378,
+  "metadata": {
+    "handle": "COMPUSERVICE-EMPREENDIMENTOS",
+    "description": "Compuservice Empreendimentos Ltda",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "access_provider"
+  },
+  "prefixes": {
+    "ipv4": [ "170.79.192.0/22", "177.131.16.0/20" ],
+    "ipv6": [ "2804:2d80::/32" ]
+  }
+}

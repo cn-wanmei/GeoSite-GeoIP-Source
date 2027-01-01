@@ -1,0 +1,16 @@
+{
+  "asn": 47637,
+  "metadata": {
+    "handle": "INFERNA",
+    "description": "INFERNA UG (haftungsbeschraenkt)",
+    "countryCode": "DE",
+    "country": "Germany",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "43.251.162.0/24" ],
+    "ipv6": [ "2a00:ccc6::/32" ]
+  }
+}

@@ -1,0 +1,5 @@
+# AS11708 (LINKCITY)
+# City of North Kansas City MO
+#
+2605:b080::/32
+2620:8b:6000::/48

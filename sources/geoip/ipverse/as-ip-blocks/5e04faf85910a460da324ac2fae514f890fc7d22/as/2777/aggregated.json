@@ -1,0 +1,16 @@
+{
+  "asn": 2777,
+  "metadata": {
+    "handle": "TGI",
+    "description": "Deutsche Telekom AG",
+    "countryCode": "DE",
+    "country": "Germany",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

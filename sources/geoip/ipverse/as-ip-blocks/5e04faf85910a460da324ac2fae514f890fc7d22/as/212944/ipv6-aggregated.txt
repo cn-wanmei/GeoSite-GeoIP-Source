@@ -1,0 +1,4 @@
+# AS212944 (THUR-AS)
+# ThurData IT GmbH
+#
+2a07:dfc0::/32

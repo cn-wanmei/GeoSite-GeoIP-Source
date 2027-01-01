@@ -1,0 +1,16 @@
+{
+  "asn": 203639,
+  "metadata": {
+    "handle": "TEKNOLOGY",
+    "description": "Teknology SA",
+    "countryCode": "CH",
+    "country": "Switzerland",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "46.21.23.0/24", "46.21.28.0/24", "46.21.30.0/23", "185.155.184.0/22" ],
+    "ipv6": [ ]
+  }
+}

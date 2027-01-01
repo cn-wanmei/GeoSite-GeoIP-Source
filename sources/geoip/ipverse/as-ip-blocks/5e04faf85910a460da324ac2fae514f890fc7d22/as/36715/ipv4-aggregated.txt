@@ -1,0 +1,4 @@
+# AS36715 (BOLD-DYOUVILLE)
+# Boldyn Networks Higher Ed LLC
+#
+76.78.3.0/24

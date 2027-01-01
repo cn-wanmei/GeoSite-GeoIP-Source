@@ -1,0 +1,16 @@
+{
+  "asn": 198942,
+  "metadata": {
+    "handle": "MTURS-AS",
+    "description": "Mykola Turskyi",
+    "countryCode": "UA",
+    "country": "Ukraine",
+    "origin": "authoritative",
+    "category": "education_research",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

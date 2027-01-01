@@ -1,0 +1,16 @@
+{
+  "asn": 18254,
+  "metadata": {
+    "handle": "KLAY-AS-AP",
+    "description": "KLAYER LLC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "103.213.244.0/23" ],
+    "ipv6": [ ]
+  }
+}

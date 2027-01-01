@@ -1,0 +1,16 @@
+{
+  "asn": 400384,
+  "metadata": {
+    "handle": "HOSTINGS-HOUSE-US",
+    "description": "Hostings House",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "103.181.98.0/23", "162.221.148.0/22" ],
+    "ipv6": [ ]
+  }
+}

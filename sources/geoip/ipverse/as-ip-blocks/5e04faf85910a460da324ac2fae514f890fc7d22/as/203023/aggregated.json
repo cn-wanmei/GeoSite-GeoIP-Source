@@ -1,0 +1,16 @@
+{
+  "asn": 203023,
+  "metadata": {
+    "handle": "KNL-23-203023",
+    "description": "Kawaii Networks LLC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "131.143.240.0/22" ],
+    "ipv6": [ "2a13:a5c2::/32" ]
+  }
+}

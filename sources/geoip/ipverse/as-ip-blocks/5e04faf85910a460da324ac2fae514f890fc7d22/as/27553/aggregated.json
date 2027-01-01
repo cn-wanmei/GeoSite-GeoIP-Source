@@ -1,0 +1,16 @@
+{
+  "asn": 27553,
+  "metadata": {
+    "handle": "TELNET",
+    "description": "Telnet Worldwide Inc.",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "access_provider"
+  },
+  "prefixes": {
+    "ipv4": [ "64.27.192.0/19", "64.255.64.0/20", "209.142.192.0/18" ],
+    "ipv6": [ "2604:e000::/32" ]
+  }
+}

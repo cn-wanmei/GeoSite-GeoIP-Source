@@ -1,0 +1,16 @@
+{
+  "asn": 273974,
+  "metadata": {
+    "handle": "KILLA-COMUNICACIONES-S-R-L",
+    "description": "KILLA COMUNICACIONES S. R. L.",
+    "countryCode": "AR",
+    "country": "Argentina",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "186.125.218.0/24", "190.109.61.0/24", "190.109.63.0/24" ],
+    "ipv6": [ "2803:3d30::/33" ]
+  }
+}

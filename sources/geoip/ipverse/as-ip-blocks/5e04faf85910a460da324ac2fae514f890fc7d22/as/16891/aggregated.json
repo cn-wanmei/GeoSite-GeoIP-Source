@@ -1,0 +1,16 @@
+{
+  "asn": 16891,
+  "metadata": {
+    "handle": "SOCIEDADE-MINEIRA-CULTURA",
+    "description": "Sociedade Mineira de Cultura",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "education_research",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "200.229.32.0/24", "200.229.34.0/24", "200.229.44.0/24" ],
+    "ipv6": [ ]
+  }
+}

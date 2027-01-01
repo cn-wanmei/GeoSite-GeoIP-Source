@@ -1,0 +1,16 @@
+{
+  "asn": 141255,
+  "metadata": {
+    "handle": "VECC-AS-IN",
+    "description": "Variable Energy Cyclotron Centre",
+    "countryCode": "IN",
+    "country": "India",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

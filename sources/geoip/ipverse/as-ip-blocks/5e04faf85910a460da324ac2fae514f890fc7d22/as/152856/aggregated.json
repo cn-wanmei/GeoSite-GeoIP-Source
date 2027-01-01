@@ -1,0 +1,16 @@
+{
+  "asn": 152856,
+  "metadata": {
+    "handle": "GENEX-AS-AP",
+    "description": "Genex Infosys Limited",
+    "countryCode": "BD",
+    "country": "Bangladesh",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "103.159.210.0/23" ],
+    "ipv6": [ ]
+  }
+}

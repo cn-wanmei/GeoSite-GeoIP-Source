@@ -1,0 +1,16 @@
+{
+  "asn": 206304,
+  "metadata": {
+    "handle": "KROL",
+    "description": "Onyshchenko Mykola Mykolayovych",
+    "countryCode": "UA",
+    "country": "Ukraine",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

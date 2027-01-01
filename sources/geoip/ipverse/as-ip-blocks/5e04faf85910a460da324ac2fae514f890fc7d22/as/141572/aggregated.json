@@ -1,0 +1,16 @@
+{
+  "asn": 141572,
+  "metadata": {
+    "handle": "INETBROD-AS",
+    "description": "I-net Broadband Solution",
+    "countryCode": "IN",
+    "country": "India",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

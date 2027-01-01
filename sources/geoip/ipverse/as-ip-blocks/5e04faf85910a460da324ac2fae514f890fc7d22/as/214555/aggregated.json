@@ -1,0 +1,16 @@
+{
+  "asn": 214555,
+  "metadata": {
+    "handle": "TREASURY",
+    "description": "Treasury Limited",
+    "countryCode": "GB",
+    "country": "United Kingdom",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "212.56.56.0/24" ],
+    "ipv6": [ "2a14:7640::/32", "2a14:7642::/31", "2a14:7644::/30" ]
+  }
+}

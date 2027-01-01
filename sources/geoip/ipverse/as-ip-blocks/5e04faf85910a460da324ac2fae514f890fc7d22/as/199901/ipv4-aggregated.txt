@@ -1,0 +1,4 @@
+# AS199901 (GEPARD-AS)
+# LLC Telecommunication company GEPARD
+#
+195.62.34.0/24

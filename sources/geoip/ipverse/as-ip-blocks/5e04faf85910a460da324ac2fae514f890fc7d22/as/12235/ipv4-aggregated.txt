@@ -1,0 +1,4 @@
+# AS12235 (SEN-1)
+# SmartEdgeNet LLC
+#
+162.217.13.0/24

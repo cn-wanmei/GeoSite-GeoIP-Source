@@ -1,0 +1,4 @@
+# AS402249 (BOLD-UWM-HED)
+# Boldyn Networks Higher Ed LLC
+#
+69.80.152.0/24

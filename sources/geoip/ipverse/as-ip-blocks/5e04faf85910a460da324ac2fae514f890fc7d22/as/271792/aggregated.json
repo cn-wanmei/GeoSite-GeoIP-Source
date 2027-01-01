@@ -1,0 +1,16 @@
+{
+  "asn": 271792,
+  "metadata": {
+    "handle": "ONRED-SOLUCIONES-CONECTIVIDAD",
+    "description": "ONRED SOLUCIONES DE CONECTIVIDAD S.A.S.",
+    "countryCode": "CO",
+    "country": "Colombia",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "152.234.148.0/22", "190.171.76.0/22" ],
+    "ipv6": [ "2801:1a:4400::/48", "2803:ffe0::/32" ]
+  }
+}

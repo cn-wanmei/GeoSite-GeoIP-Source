@@ -1,0 +1,16 @@
+{
+  "asn": 131331,
+  "metadata": {
+    "handle": "LIGHTWINGS-AS-AP",
+    "description": "Light Wings Company Limited",
+    "countryCode": "MM",
+    "country": "Myanmar (Burma)",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "157.20.40.0/23" ],
+    "ipv6": [ ]
+  }
+}

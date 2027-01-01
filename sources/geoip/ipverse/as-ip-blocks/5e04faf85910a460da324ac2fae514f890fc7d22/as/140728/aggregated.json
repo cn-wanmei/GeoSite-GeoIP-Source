@@ -1,0 +1,16 @@
+{
+  "asn": 140728,
+  "metadata": {
+    "handle": "LEAP-AS-AP",
+    "description": "Leaptel",
+    "countryCode": "AU",
+    "country": "Australia",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "103.79.159.0/24" ],
+    "ipv6": [ ]
+  }
+}

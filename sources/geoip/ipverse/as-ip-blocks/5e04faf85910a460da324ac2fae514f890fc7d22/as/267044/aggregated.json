@@ -1,0 +1,16 @@
+{
+  "asn": 267044,
+  "metadata": {
+    "handle": "REDENET-SOLUCOES-TECNOLOGICAS",
+    "description": "REDENET SOLUCOES TECNOLOGICAS",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "45.227.240.0/22" ],
+    "ipv6": [ ]
+  }
+}

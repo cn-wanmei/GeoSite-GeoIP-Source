@@ -1,0 +1,16 @@
+{
+  "asn": 43314,
+  "metadata": {
+    "handle": "DIANET-AS",
+    "description": "JSC ER-Telecom Holding",
+    "countryCode": "RU",
+    "country": "Russia",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "78.109.128.0/24" ],
+    "ipv6": [ ]
+  }
+}

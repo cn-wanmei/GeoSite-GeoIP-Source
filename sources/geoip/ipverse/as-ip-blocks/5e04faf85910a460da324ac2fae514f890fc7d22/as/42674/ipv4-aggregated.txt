@@ -1,0 +1,4 @@
+# AS42674 (BANKSOYUZ-AS)
+# JSC Bank Ingo
+#
+194.110.18.0/24

@@ -1,0 +1,16 @@
+{
+  "asn": 34437,
+  "metadata": {
+    "handle": "COVERTHART-AS-34437",
+    "description": "Planet Networks",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "209.46.0.0/24" ],
+    "ipv6": [ ]
+  }
+}

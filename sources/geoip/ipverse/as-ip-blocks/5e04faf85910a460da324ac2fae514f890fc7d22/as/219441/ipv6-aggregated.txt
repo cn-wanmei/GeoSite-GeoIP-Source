@@ -1,0 +1,5 @@
+# AS219441 (NEKONODE)
+# NEKONODE LTD
+#
+2a0c:b641:dd0::/47
+2a0c:b641:dd2::/48

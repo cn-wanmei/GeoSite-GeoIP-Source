@@ -1,0 +1,16 @@
+{
+  "asn": 138932,
+  "metadata": {
+    "handle": "IDNIC-HOTNET-ID",
+    "description": "PT BAGUS CITRA PERSADA UTAMA",
+    "countryCode": "ID",
+    "country": "Indonesia",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "165.99.150.0/24" ],
+    "ipv6": [ ]
+  }
+}

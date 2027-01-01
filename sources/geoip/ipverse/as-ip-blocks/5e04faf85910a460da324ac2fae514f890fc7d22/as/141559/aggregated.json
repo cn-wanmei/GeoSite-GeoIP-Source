@@ -1,0 +1,16 @@
+{
+  "asn": 141559,
+  "metadata": {
+    "handle": "LBSINFO-AS",
+    "description": "Lbs Infoway India Pvt Ltd",
+    "countryCode": "IN",
+    "country": "India",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

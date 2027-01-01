@@ -1,0 +1,16 @@
+{
+  "asn": 397366,
+  "metadata": {
+    "handle": "SCHMC-ASN",
+    "description": "Silver Cross Hospital",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "12.216.153.0/24" ],
+    "ipv6": [ ]
+  }
+}

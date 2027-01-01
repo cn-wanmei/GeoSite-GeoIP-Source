@@ -1,0 +1,16 @@
+{
+  "asn": 270519,
+  "metadata": {
+    "handle": "P-B-COMERCIO",
+    "description": "P & B COMERCIO E SERVICOS EM TELECOMUNICACOES LTDA",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "24.152.104.0/22", "200.36.196.0/22" ],
+    "ipv6": [ "2804:6d3c:7500::/40" ]
+  }
+}

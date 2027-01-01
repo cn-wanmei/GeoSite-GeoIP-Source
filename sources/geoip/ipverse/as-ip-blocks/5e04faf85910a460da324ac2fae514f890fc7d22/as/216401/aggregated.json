@@ -1,0 +1,16 @@
+{
+  "asn": 216401,
+  "metadata": {
+    "handle": "MARCEL-NET",
+    "description": "Marcel Koeppel",
+    "countryCode": "DE",
+    "country": "Germany",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

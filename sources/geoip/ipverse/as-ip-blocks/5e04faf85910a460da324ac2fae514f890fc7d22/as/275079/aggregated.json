@@ -1,0 +1,16 @@
+{
+  "asn": 275079,
+  "metadata": {
+    "handle": "NUNES-SOUZA-EDSON",
+    "description": "NUNES DE SOUZA EDSON (DS TELECOM)",
+    "countryCode": "PY",
+    "country": "Paraguay",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "177.72.152.0/24" ],
+    "ipv6": [ "2803:50b0::/32" ]
+  }
+}

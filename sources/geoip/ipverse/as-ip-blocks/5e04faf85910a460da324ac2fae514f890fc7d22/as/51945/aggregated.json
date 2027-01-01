@@ -1,0 +1,16 @@
+{
+  "asn": 51945,
+  "metadata": {
+    "handle": "ENLINK",
+    "description": "ENLINK LTD",
+    "countryCode": "GB",
+    "country": "United Kingdom",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "midsize_transit"
+  },
+  "prefixes": {
+    "ipv4": [ "37.122.248.0/21", "91.221.152.0/23", "185.190.37.0/24" ],
+    "ipv6": [ "2a00:7a40::/32" ]
+  }
+}

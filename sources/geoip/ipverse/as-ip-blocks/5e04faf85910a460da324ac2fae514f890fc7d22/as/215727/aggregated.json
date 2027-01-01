@@ -1,0 +1,16 @@
+{
+  "asn": 215727,
+  "metadata": {
+    "handle": "ASNSWORLDWIDE",
+    "description": "NS Worldwide SA",
+    "countryCode": "FR",
+    "country": "France",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "access_provider"
+  },
+  "prefixes": {
+    "ipv4": [ "45.136.0.0/24", "103.179.168.0/23", "150.241.199.0/24", "185.211.49.0/24", "194.124.66.0/24" ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 48700,
+  "metadata": {
+    "handle": "AREXICO",
+    "description": "Julian Lang trading as Arexico",
+    "countryCode": "DE",
+    "country": "Germany",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2a01:b40::/29" ]
+  }
+}

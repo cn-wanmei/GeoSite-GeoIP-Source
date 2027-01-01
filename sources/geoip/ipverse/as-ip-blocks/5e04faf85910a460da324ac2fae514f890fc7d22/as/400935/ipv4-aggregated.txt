@@ -1,0 +1,4 @@
+# AS400935 (APOG-BEREACOLLEGE)
+# Boldyn Networks Higher Ed LLC
+#
+76.78.177.0/24

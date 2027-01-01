@@ -1,0 +1,16 @@
+{
+  "asn": 208368,
+  "metadata": {
+    "handle": "BUDGETTHUIS",
+    "description": "Fiber Crew B.V.",
+    "countryCode": "NL",
+    "country": "Netherlands",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "content_network"
+  },
+  "prefixes": {
+    "ipv4": [ "82.158.160.0/20" ],
+    "ipv6": [ "2a01:90a1::/32" ]
+  }
+}

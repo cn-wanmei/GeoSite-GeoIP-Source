@@ -1,0 +1,5 @@
+# AS22348 (COGNITION)
+# Cognition AI Inc.
+#
+40.183.80.0/22
+140.232.64.0/24

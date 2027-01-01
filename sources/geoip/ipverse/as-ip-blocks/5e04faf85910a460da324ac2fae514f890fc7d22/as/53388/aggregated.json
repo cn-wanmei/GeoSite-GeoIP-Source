@@ -1,0 +1,16 @@
+{
+  "asn": 53388,
+  "metadata": {
+    "handle": "TEFEXIA",
+    "description": "Tefexia LC",
+    "countryCode": "KR",
+    "country": "South Korea",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "access_provider"
+  },
+  "prefixes": {
+    "ipv4": [ "23.128.236.0/24", "169.128.226.0/24" ],
+    "ipv6": [ ]
+  }
+}

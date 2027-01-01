@@ -1,0 +1,4 @@
+# AS268811 (GFA-TELECOMUNICACOES)
+# GFA Telecomunicações LTDA
+#
+45.173.124.0/22

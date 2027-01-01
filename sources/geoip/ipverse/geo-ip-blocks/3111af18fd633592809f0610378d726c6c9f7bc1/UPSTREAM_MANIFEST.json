@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0.0",
+  "source_id": "geoip.ipverse.geo-ip-blocks",
+  "product": "geo-ip-blocks",
+  "upstream_repository": "ipverse/geo-ip-blocks",
+  "commit_sha": "3111af18fd633592809f0610378d726c6c9f7bc1",
+  "tree_sha": "df45ca9d82425fd28d10986e5eba9921086e220e",
+  "captured_at": "2027-01-01T07:39:43.270875+00:00",
+  "data_file_count": 759,
+  "data_total_bytes": 25317274,
+  "validation_record_count": 698008,
+  "metadata_warning_file_count": 0,
+  "metadata_warning_count": 0,
+  "metadata_warning_samples": [],
+  "manifest_jsonl": "manifests/generated/geoip/ipverse/geo-ip-blocks/3111af18fd633592809f0610378d726c6c9f7bc1.jsonl",
+  "license": "CC0-1.0",
+  "license_scope": "repository",
+  "license_file_sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+  "license_file_blob_sha": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+  "readme_sha256": "c232b06c274492fe90710a21dbb537459feacbdd3eedb35848a8c74eafc9271d",
+  "readme_blob_sha": "c4e96e0ffbd2dcda3bab78b7b1b023294922995d",
+  "semantic_scope": "Network registration country; not actual traffic geolocation",
+  "public_distribution_allowed": true,
+  "manifest_record_schema": [
+    "path",
+    "git_blob_sha",
+    "sha256",
+    "size_bytes"
+  ],
+  "manifest_record_count": 759,
+  "manifest_bytes": 140222,
+  "data_file_counts_by_extension": {
+    ".txt": 506,
+    ".json": 253
+  },
+  "manifest_compacted": true
+}

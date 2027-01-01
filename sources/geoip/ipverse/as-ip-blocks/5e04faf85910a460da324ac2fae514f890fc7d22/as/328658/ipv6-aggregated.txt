@@ -1,0 +1,5 @@
+# AS328658 (DE-CHOICETECH-INTEGRATED)
+# De Choicetech Integrated Ltd
+#
+2c0f:920::/32
+2c0f:5820::/35

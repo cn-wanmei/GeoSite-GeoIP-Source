@@ -1,0 +1,16 @@
+{
+  "asn": 219067,
+  "metadata": {
+    "handle": "EGGYWALL",
+    "description": "Chiara Conti",
+    "countryCode": "IT",
+    "country": "Italy",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "5.175.169.0/24", "202.170.75.0/24" ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,4 @@
+# AS400102 (LYONC)
+# Boldyn Networks Higher Ed LLC
+#
+76.78.186.0/24

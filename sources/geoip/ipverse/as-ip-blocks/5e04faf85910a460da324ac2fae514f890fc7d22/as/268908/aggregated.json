@@ -1,0 +1,16 @@
+{
+  "asn": 268908,
+  "metadata": {
+    "handle": "L-SOUZA-OLIVEIRA",
+    "description": "L DE SOUZA OLIVEIRA LTDA",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "45.174.232.0/22" ],
+    "ipv6": [ ]
+  }
+}

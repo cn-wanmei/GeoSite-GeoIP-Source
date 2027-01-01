@@ -1,0 +1,5 @@
+# AS263434 (AKTO-TECNOLOGIA)
+# Akto Tecnologia LTDA
+#
+177.53.236.0/22
+206.85.4.0/22

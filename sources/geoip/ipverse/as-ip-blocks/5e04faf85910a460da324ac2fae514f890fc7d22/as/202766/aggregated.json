@@ -1,0 +1,16 @@
+{
+  "asn": 202766,
+  "metadata": {
+    "handle": "AS-FORMER-CODINET",
+    "description": "LYNTIA NETWORKS S.A.",
+    "countryCode": "ES",
+    "country": "Spain",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "midsize_transit"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2001:ac0::/32", "2a0d:59c0::/48" ]
+  }
+}

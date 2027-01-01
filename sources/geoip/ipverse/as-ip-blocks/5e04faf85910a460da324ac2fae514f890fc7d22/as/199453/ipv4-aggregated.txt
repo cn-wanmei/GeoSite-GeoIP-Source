@@ -1,0 +1,4 @@
+# AS199453 (NEONET)
+# Oncu Bilgi Teknolojileri Iletisim Bilisim Hizmetleri Ltd. Sti.
+#
+45.10.150.0/24

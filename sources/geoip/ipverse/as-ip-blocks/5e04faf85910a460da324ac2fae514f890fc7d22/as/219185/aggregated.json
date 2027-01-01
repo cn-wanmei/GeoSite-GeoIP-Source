@@ -1,0 +1,16 @@
+{
+  "asn": 219185,
+  "metadata": {
+    "handle": "NARWHAL-NETTECH",
+    "description": "NARWHAL NETTECH LIMITED",
+    "countryCode": "GB",
+    "country": "United Kingdom",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "82.110.112.0/24", "164.37.208.0/24", "167.148.225.0/24" ],
+    "ipv6": [ "2a06:9801:f1c::/48", "2a0f:6280:1001::/48", "2a13:9500:1ab::/48" ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 271336,
+  "metadata": {
+    "handle": "GOLDEN-LINK-BENFICA",
+    "description": "GOLDEN LINK BENFICA",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "177.71.100.0/22" ],
+    "ipv6": [ ]
+  }
+}

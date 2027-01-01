@@ -1,0 +1,16 @@
+{
+  "asn": 198549,
+  "metadata": {
+    "handle": "LANASSISTANS-AS",
+    "description": "ECIT Solutions AB",
+    "countryCode": "SE",
+    "country": "Sweden",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

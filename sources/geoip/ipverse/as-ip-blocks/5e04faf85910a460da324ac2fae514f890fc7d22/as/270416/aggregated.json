@@ -1,0 +1,16 @@
+{
+  "asn": 270416,
+  "metadata": {
+    "handle": "T2-FIBRA-PROVEDOR",
+    "description": "T2 FIBRA PROVEDOR DE INTERNET LTDA",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "190.111.104.0/22" ],
+    "ipv6": [ ]
+  }
+}

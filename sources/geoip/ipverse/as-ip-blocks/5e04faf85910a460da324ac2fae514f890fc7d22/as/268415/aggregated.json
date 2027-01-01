@@ -1,0 +1,16 @@
+{
+  "asn": 268415,
+  "metadata": {
+    "handle": "QNETFACIL-INTERNET-ARU",
+    "description": "QNETFACIL INTERNET ARU",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "45.160.92.0/22" ],
+    "ipv6": [ "2804:50dc::/32" ]
+  }
+}

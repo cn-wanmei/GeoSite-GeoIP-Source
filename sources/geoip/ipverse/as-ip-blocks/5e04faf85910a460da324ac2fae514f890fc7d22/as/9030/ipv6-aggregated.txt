@@ -1,0 +1,4 @@
+# AS9030 (TEUTONET-FFM)
+# teuto.net Netzdienste GmbH
+#
+2001:ae1:100::/48

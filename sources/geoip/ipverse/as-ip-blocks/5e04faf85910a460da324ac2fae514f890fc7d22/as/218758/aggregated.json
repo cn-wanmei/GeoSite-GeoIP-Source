@@ -1,0 +1,16 @@
+{
+  "asn": 218758,
+  "metadata": {
+    "handle": "AZZURRI",
+    "description": "Lewis Brown",
+    "countryCode": "GB",
+    "country": "United Kingdom",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2a09:3f00:3c90::/44", "2a09:3f00:3cc0::/44", "2a0b:4e07:8c::/48", "2a0d:d904:c1f0::/48" ]
+  }
+}

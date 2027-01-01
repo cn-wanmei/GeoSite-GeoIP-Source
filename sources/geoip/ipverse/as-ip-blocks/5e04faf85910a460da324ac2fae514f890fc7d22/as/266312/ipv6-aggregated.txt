@@ -1,0 +1,5 @@
+# AS266312 (ADELMO-VIEIRA-PADILHA)
+# Adelmo Vieira Padilha
+#
+2804:35e0::/35
+2804:35e0:2000::/36

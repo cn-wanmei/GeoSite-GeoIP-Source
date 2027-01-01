@@ -1,0 +1,16 @@
+{
+  "asn": 134798,
+  "metadata": {
+    "handle": "ALICONNETWORK-AS-AP",
+    "description": "Alicon Network",
+    "countryCode": "BD",
+    "country": "Bangladesh",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "49.0.6.0/23" ],
+    "ipv6": [ ]
+  }
+}

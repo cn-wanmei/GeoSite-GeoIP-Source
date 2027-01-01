@@ -1,0 +1,5 @@
+# AS50710 (EARTHLINK-AS)
+# Earthlink Telecommunications Equipment Trading & Services DMCC
+#
+23.206.0.0/22
+78.109.236.0/24

@@ -1,0 +1,4 @@
+# AS268817 (FIBER-TELECOMUNICACOES)
+# Fiber Telecomunicações LTDA
+#
+45.173.164.0/22

@@ -1,0 +1,16 @@
+{
+  "asn": 139528,
+  "metadata": {
+    "handle": "ULTR0N-AS",
+    "description": "Ultron Broadband Private Limited",
+    "countryCode": "IN",
+    "country": "India",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "103.146.108.0/23", "162.4.110.0/23", "165.99.242.0/23" ],
+    "ipv6": [ ]
+  }
+}

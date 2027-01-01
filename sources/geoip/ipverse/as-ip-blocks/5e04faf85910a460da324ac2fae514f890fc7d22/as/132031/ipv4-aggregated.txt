@@ -1,0 +1,4 @@
+# AS132031 (SUBNETSER-AS-AP)
+# M/S. Subnet Services
+#
+103.82.200.0/23

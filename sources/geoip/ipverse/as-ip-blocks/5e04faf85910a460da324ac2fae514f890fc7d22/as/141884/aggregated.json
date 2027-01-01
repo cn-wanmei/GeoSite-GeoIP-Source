@@ -1,0 +1,16 @@
+{
+  "asn": 141884,
+  "metadata": {
+    "handle": "INL-AS-AP",
+    "description": "Immerse Networks Limited",
+    "countryCode": "HK",
+    "country": "Hong Kong SAR China",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "103.163.252.0/23" ],
+    "ipv6": [ ]
+  }
+}

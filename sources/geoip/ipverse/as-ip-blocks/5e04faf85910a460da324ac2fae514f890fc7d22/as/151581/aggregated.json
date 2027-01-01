@@ -1,0 +1,16 @@
+{
+  "asn": 151581,
+  "metadata": {
+    "handle": "IDNIC-POWERNET-AS-ID",
+    "description": "PT Power Networking Indonesia",
+    "countryCode": "ID",
+    "country": "Indonesia",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

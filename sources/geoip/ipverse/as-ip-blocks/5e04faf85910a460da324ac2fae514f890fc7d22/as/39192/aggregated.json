@@ -1,0 +1,16 @@
+{
+  "asn": 39192,
+  "metadata": {
+    "handle": "JACKNET",
+    "description": "John Hadrill",
+    "countryCode": "GB",
+    "country": "United Kingdom",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2a0e:b107:400::/47", "2a12:ab45:b000::/47", "2a12:ab45:b002::/48" ]
+  }
+}

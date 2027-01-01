@@ -1,0 +1,16 @@
+{
+  "asn": 32400,
+  "metadata": {
+    "handle": "HWSERVICES-32400",
+    "description": "HDC/HW Enterprise LLC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

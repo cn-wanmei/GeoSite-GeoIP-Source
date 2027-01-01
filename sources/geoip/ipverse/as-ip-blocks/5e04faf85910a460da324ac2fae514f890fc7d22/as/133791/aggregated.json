@@ -1,0 +1,16 @@
+{
+  "asn": 133791,
+  "metadata": {
+    "handle": "TELEDIRECT-AS-AP",
+    "description": "Teledirect Telecommerce",
+    "countryCode": "TH",
+    "country": "Thailand",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 396989,
+  "metadata": {
+    "handle": "LCS-01",
+    "description": "LookingGlass Cyber Solutions Inc.",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

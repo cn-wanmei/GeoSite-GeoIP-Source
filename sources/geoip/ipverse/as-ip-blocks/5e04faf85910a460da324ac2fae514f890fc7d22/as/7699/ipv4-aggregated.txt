@@ -1,0 +1,4 @@
+# AS7699 (CTL-AS-AP)
+# Cabos de Timor-Leste E.P.
+#
+163.128.48.0/23

@@ -1,0 +1,16 @@
+{
+  "asn": 218899,
+  "metadata": {
+    "handle": "LOGINS-PT",
+    "description": "LOGICO & INSUPERAVEL UNIPESSOAL LDA",
+    "countryCode": "PT",
+    "country": "Portugal",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 197169,
+  "metadata": {
+    "handle": "TAXNET-AS",
+    "description": "SKB Kontur Production JSC",
+    "countryCode": "RU",
+    "country": "Russia",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

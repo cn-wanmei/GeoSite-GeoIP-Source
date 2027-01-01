@@ -1,0 +1,4 @@
+# AS34997 (INWX-ANYCAST)
+# InterNetworX Management GmbH
+#
+2a02:d500:88b5::/48

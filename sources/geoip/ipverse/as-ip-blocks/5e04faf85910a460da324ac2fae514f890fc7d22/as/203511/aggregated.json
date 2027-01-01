@@ -1,0 +1,16 @@
+{
+  "asn": 203511,
+  "metadata": {
+    "handle": "AS-OZBAY",
+    "description": "OZBAY BILISIM INTERNET HIZMETLERI LIMITED SIRKETI",
+    "countryCode": "TR",
+    "country": "Türkiye",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

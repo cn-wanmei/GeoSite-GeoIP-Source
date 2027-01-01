@@ -1,0 +1,16 @@
+{
+  "asn": 272840,
+  "metadata": {
+    "handle": "EMPRESA-SERVICIOS-DAN",
+    "description": "EMPRESA DE SERVICIOS DAN SOLUTIONS S.R.L.",
+    "countryCode": "BO",
+    "country": "Bolivia",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

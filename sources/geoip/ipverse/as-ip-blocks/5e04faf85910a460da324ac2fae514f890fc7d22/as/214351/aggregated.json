@@ -1,0 +1,16 @@
+{
+  "asn": 214351,
+  "metadata": {
+    "handle": "DEAVAU",
+    "description": "Artur Vovk",
+    "countryCode": "UA",
+    "country": "Ukraine",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "62.60.226.0/24", "192.162.199.0/24", "196.251.107.0/24", "196.251.122.0/24" ],
+    "ipv6": [ ]
+  }
+}

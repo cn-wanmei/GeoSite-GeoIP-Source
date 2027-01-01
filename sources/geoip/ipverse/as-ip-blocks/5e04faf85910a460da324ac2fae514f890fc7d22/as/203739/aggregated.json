@@ -1,0 +1,16 @@
+{
+  "asn": 203739,
+  "metadata": {
+    "handle": "REGIKA",
+    "description": "Sajad Charipour",
+    "countryCode": "AM",
+    "country": "Armenia",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "185.255.68.0/22" ],
+    "ipv6": [ ]
+  }
+}

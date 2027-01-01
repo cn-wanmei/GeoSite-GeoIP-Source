@@ -1,0 +1,16 @@
+{
+  "asn": 196620,
+  "metadata": {
+    "handle": "EASY7",
+    "description": "Init7 (Switzerland) Ltd.",
+    "countryCode": "CH",
+    "country": "Switzerland",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "45.80.136.0/24", "217.118.206.0/23" ],
+    "ipv6": [ "2001:1620:7000::/37", "2001:1621::/32", "2a07:600::/32" ]
+  }
+}

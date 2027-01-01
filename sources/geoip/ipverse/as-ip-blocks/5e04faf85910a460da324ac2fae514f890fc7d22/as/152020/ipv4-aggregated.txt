@@ -1,0 +1,5 @@
+# AS152020 (IDNIC-KTGNET-AS-ID)
+# PT Kotanet Jaringan Telekomunikasi
+#
+27.124.79.0/24
+103.151.13.0/24

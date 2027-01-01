@@ -1,0 +1,16 @@
+{
+  "asn": 212621,
+  "metadata": {
+    "handle": "YOTA-NET-AS",
+    "description": "INTERNET YOTA-NET LLC",
+    "countryCode": "UA",
+    "country": "Ukraine",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,4 @@
+# AS132100 (MSN-AS-AP)
+# Myanmar Speed Net Co. Ltd
+#
+103.70.216.0/22

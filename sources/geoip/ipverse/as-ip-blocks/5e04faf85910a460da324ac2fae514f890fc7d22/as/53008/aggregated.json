@@ -1,0 +1,16 @@
+{
+  "asn": 53008,
+  "metadata": {
+    "handle": "CABONNET-INTERNET",
+    "description": "CABONNET INTERNET LTDA",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "177.185.160.0/20" ],
+    "ipv6": [ ]
+  }
+}

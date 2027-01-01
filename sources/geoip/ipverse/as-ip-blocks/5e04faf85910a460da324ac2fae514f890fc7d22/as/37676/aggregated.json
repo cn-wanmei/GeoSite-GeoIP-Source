@@ -1,0 +1,16 @@
+{
+  "asn": 37676,
+  "metadata": {
+    "handle": "OYE-EKITI",
+    "description": "Federal University Oye-EKiti",
+    "countryCode": "NG",
+    "country": "Nigeria",
+    "origin": "authoritative",
+    "category": "education_research",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "196.47.96.0/19" ],
+    "ipv6": [ ]
+  }
+}

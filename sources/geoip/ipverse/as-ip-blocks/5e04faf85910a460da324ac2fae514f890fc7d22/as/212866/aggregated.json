@@ -1,0 +1,16 @@
+{
+  "asn": 212866,
+  "metadata": {
+    "handle": "ROSA",
+    "description": "Redes Opticas Salmantinas SL",
+    "countryCode": "ES",
+    "country": "Spain",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

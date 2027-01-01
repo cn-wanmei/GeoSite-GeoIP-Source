@@ -1,0 +1,16 @@
+{
+  "asn": 403191,
+  "metadata": {
+    "handle": "YUGNET-CORE",
+    "description": "Yugandhar Veeramachaneni",
+    "countryCode": "CA",
+    "country": "Canada",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "23.141.152.0/24" ],
+    "ipv6": [ "2602:81a:1001::/48", "2602:81a:1002::/48", "2602:f86e:c04::/48", "2602:fb09::/48" ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 60584,
+  "metadata": {
+    "handle": "IN8INITY-AS",
+    "description": "IN8INITY GLOBAL LIMITED",
+    "countryCode": "GB",
+    "country": "United Kingdom",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "content_network"
+  },
+  "prefixes": {
+    "ipv4": [ "5.180.102.0/24", "193.200.243.0/24", "217.179.228.0/23", "217.179.230.0/24" ],
+    "ipv6": [ "2a04:e9c0::/47", "2a04:e9c0:2::/48" ]
+  }
+}

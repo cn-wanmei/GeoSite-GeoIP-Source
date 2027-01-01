@@ -1,0 +1,16 @@
+{
+  "asn": 17315,
+  "metadata": {
+    "handle": "OTELCO-CORP",
+    "description": "GoNetSpeed",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "216.220.235.0/24" ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 205590,
+  "metadata": {
+    "handle": "COS",
+    "description": "Mallory Caldera",
+    "countryCode": "FR",
+    "country": "France",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "195.110.30.0/23" ],
+    "ipv6": [ ]
+  }
+}

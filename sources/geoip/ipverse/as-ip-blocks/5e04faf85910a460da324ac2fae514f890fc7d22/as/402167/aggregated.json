@@ -1,0 +1,16 @@
+{
+  "asn": 402167,
+  "metadata": {
+    "handle": "AS-NEBIUS-CENTRAL",
+    "description": "Nebius Inc.",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "204.12.174.0/23", "204.12.176.0/21" ],
+    "ipv6": [ "2607:e840:220::/44", "2a13:5947:139::/48" ]
+  }
+}

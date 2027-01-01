@@ -1,0 +1,16 @@
+{
+  "asn": 144704,
+  "metadata": {
+    "handle": "CERNET",
+    "description": "China Education and Research Network",
+    "countryCode": "CN",
+    "country": "China",
+    "origin": "inferred",
+    "category": null,
+    "networkRole": null
+  },
+  "prefixes": {
+    "ipv4": [ "118.228.33.0/24" ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 22665,
+  "metadata": {
+    "handle": "SWIFTLET",
+    "description": "Swiftlet Labs Ltd",
+    "countryCode": "GB",
+    "country": "United Kingdom",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "149.245.253.0/24" ],
+    "ipv6": [ "2a04:d840::/32", "2a04:d841:a0::/44" ]
+  }
+}

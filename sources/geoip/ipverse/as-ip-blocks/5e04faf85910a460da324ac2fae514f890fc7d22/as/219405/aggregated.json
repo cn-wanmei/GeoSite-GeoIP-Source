@@ -1,0 +1,16 @@
+{
+  "asn": 219405,
+  "metadata": {
+    "handle": "BKGARANT-AS",
+    "description": "LLC BK GARANTIYA",
+    "countryCode": "RU",
+    "country": "Russia",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 141738,
+  "metadata": {
+    "handle": "NOORHOSTCOMBD-AS-AP",
+    "description": "noorhost.com.bd",
+    "countryCode": "BD",
+    "country": "Bangladesh",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "64.69.100.0/23", "64.69.102.0/24", "64.69.122.0/24", "64.69.126.0/24" ],
+    "ipv6": [ ]
+  }
+}

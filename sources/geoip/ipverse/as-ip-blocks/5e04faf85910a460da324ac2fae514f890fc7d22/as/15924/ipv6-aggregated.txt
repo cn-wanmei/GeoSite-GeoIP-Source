@@ -1,0 +1,5 @@
+# AS15924 (BORUSANTELEKOM-AS)
+# Vodafone Net Iletisim Hizmetler AS
+#
+2001:930::/32
+2a03:c00:2::/47

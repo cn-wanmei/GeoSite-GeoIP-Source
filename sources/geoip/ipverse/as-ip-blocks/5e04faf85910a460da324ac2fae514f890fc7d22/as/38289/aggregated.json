@@ -1,0 +1,16 @@
+{
+  "asn": 38289,
+  "metadata": {
+    "handle": "PIVIT-AS-AU-AP",
+    "description": "Pivit",
+    "countryCode": "AU",
+    "country": "Australia",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "123.100.128.0/24", "123.100.132.0/24" ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 262745,
+  "metadata": {
+    "handle": "AGIL-COMERCIAL-DO",
+    "description": "AGIL COMERCIAL DO BRASIL INF. E COM. LTDA",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "inferred",
+    "category": null,
+    "networkRole": null
+  },
+  "prefixes": {
+    "ipv4": [ "186.209.159.0/24" ],
+    "ipv6": [ ]
+  }
+}

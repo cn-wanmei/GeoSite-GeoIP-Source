@@ -1,0 +1,16 @@
+{
+  "asn": 402170,
+  "metadata": {
+    "handle": "VALORNODE-NYC",
+    "description": "Valor Holdings LLC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

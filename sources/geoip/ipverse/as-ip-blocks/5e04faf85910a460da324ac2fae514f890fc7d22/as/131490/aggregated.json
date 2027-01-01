@@ -1,0 +1,16 @@
+{
+  "asn": 131490,
+  "metadata": {
+    "handle": "CERT-COR",
+    "description": "CERNET Corporation",
+    "countryCode": "CN",
+    "country": "China",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "240c:c0a1::/32" ]
+  }
+}

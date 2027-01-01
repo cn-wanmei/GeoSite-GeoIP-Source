@@ -1,0 +1,16 @@
+{
+  "asn": 270445,
+  "metadata": {
+    "handle": "STAR-NET-FLEX-MULTIMIDIA",
+    "description": "STAR NET FLEX MULTIMIDIA - LTDA",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "200.50.192.0/23", "200.50.194.0/24" ],
+    "ipv6": [ ]
+  }
+}

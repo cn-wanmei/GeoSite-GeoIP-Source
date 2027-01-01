@@ -1,0 +1,4 @@
+# AS218694 (TERMRATNETWORKLIMITED)
+# TermRat Network Limited
+#
+82.109.224.0/22

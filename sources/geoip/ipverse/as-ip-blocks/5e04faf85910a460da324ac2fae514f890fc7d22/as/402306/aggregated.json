@@ -1,0 +1,16 @@
+{
+  "asn": 402306,
+  "metadata": {
+    "handle": "AS-DATAFORGE",
+    "description": "DataForge Technologies LLC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "2.27.216.0/23", "109.66.8.0/24", "109.66.11.0/24" ],
+    "ipv6": [ ]
+  }
+}

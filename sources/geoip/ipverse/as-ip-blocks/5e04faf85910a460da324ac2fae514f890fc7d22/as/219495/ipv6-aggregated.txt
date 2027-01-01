@@ -1,0 +1,5 @@
+# AS219495 (BENNETGALLEIN)
+# Bennet Gallein IT Solutions UG haftungsbeschraenkt
+#
+2a10:ccc0:154::/46
+2a10:ccc0:158::/46

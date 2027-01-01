@@ -1,0 +1,16 @@
+{
+  "asn": 218147,
+  "metadata": {
+    "handle": "MARTINS-AS",
+    "description": "Martins Kramins",
+    "countryCode": "LV",
+    "country": "Latvia",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "132.243.76.0/24", "195.226.89.0/24", "195.226.90.0/24" ],
+    "ipv6": [ ]
+  }
+}

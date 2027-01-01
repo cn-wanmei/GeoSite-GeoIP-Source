@@ -1,0 +1,16 @@
+{
+  "asn": 36050,
+  "metadata": {
+    "handle": "FLOKY",
+    "description": "Fifth Third Bank National Association",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "170.228.180.0/22", "170.228.184.0/22", "192.152.100.0/24", "216.82.176.0/20", "216.131.48.0/20" ],
+    "ipv6": [ ]
+  }
+}

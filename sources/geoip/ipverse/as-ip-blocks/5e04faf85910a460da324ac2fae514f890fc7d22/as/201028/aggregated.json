@@ -1,0 +1,16 @@
+{
+  "asn": 201028,
+  "metadata": {
+    "handle": "VEXSHIELD",
+    "description": "Vexura UG (Haftungsbeschraenkt)",
+    "countryCode": "DE",
+    "country": "Germany",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

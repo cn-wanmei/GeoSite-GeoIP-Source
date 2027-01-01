@@ -1,0 +1,4 @@
+# AS396010 (FTC-ASN1)
+# Franklin Telephone Company Inc
+#
+66.175.133.0/24

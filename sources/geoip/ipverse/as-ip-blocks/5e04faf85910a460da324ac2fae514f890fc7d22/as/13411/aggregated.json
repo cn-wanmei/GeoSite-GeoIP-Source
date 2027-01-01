@@ -1,0 +1,16 @@
+{
+  "asn": 13411,
+  "metadata": {
+    "handle": "W3D",
+    "description": "W3D Trading Inc",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "143.203.248.0/22" ],
+    "ipv6": [ "2602:fb96::/36" ]
+  }
+}

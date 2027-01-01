@@ -1,0 +1,16 @@
+{
+  "asn": 394235,
+  "metadata": {
+    "handle": "SKYNETII2",
+    "description": "Two Squared LLC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "38.65.239.0/24" ],
+    "ipv6": [ ]
+  }
+}

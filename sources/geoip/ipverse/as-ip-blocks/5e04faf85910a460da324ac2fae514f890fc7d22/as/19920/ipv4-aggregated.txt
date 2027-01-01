@@ -1,0 +1,4 @@
+# AS19920 (AKINBGP)
+# Akin Gump Strauss Hauer & Feld
+#
+68.65.212.0/23

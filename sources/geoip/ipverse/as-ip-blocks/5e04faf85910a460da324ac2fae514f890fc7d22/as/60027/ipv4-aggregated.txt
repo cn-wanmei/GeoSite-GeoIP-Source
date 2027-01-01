@@ -1,0 +1,5 @@
+# AS60027 (DTV-AS)
+# Demiroren TV Radyo Yayincilik Yapimcilik Anonim Sirketi
+#
+91.93.50.0/24
+195.214.154.0/24

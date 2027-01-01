@@ -1,0 +1,16 @@
+{
+  "asn": 6732,
+  "metadata": {
+    "handle": "ZWIEBELRING-AS",
+    "description": "Patrick Velder",
+    "countryCode": "CH",
+    "country": "Switzerland",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "193.247.146.0/24" ],
+    "ipv6": [ "2001:67c:47c::/48" ]
+  }
+}

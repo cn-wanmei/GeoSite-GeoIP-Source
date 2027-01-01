@@ -1,0 +1,16 @@
+{
+  "asn": 209030,
+  "metadata": {
+    "handle": "KL-KDP",
+    "description": "AO Kaspersky Lab",
+    "countryCode": "RU",
+    "country": "Russia",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "midsize_transit"
+  },
+  "prefixes": {
+    "ipv4": [ "82.202.186.0/23", "82.202.188.0/22", "168.113.251.0/24" ],
+    "ipv6": [ ]
+  }
+}

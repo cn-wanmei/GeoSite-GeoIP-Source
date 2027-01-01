@@ -1,0 +1,16 @@
+{
+  "asn": 63432,
+  "metadata": {
+    "handle": "PSRFA-ANS",
+    "description": "Puget Sound Regional Fire Authority",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "government_admin",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "198.202.30.0/24" ],
+    "ipv6": [ ]
+  }
+}

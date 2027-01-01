@@ -1,0 +1,4 @@
+# AS201146 (LOPNET)
+# Internet.se Svenska AB
+#
+2a03:6f20::/32

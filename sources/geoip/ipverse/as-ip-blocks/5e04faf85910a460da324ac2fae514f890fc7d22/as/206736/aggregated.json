@@ -1,0 +1,16 @@
+{
+  "asn": 206736,
+  "metadata": {
+    "handle": "ASL-ALUROBA",
+    "description": "Asl-Aluroba for General Trading and Contracting Ltd",
+    "countryCode": "IQ",
+    "country": "Iraq",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "194.62.14.0/24" ],
+    "ipv6": [ ]
+  }
+}

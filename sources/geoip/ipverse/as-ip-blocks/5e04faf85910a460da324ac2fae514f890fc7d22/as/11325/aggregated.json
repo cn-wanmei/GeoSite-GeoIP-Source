@@ -1,0 +1,16 @@
+{
+  "asn": 11325,
+  "metadata": {
+    "handle": "AS11325",
+    "description": "Altus Communications Inc.",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "45.80.96.0/22", "64.79.224.0/19", "142.228.124.0/23", "142.228.128.0/23", "198.33.108.0/22", "198.33.124.0/22" ],
+    "ipv6": [ ]
+  }
+}

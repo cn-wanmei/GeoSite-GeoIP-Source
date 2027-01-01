@@ -1,0 +1,16 @@
+{
+  "asn": 219182,
+  "metadata": {
+    "handle": "ADPASSWORD",
+    "description": "AdPassword Limited",
+    "countryCode": "HK",
+    "country": "Hong Kong SAR China",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

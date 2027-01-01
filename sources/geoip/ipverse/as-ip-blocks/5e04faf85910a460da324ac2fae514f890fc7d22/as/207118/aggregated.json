@@ -1,0 +1,16 @@
+{
+  "asn": 207118,
+  "metadata": {
+    "handle": "DIOGO",
+    "description": "Diogo Castro",
+    "countryCode": "PT",
+    "country": "Portugal",
+    "origin": "authoritative",
+    "category": "education_research",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "199.16.241.0/24" ],
+    "ipv6": [ "2a14:6f44:11::/48", "2a14:6f44:12::/47", "2a14:6f44:1e::/48" ]
+  }
+}

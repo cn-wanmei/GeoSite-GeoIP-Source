@@ -1,0 +1,16 @@
+{
+  "asn": 275333,
+  "metadata": {
+    "handle": "OCTORLINK-TELECOM",
+    "description": "OCTORLINK TELECOM LTDA",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2804:9b5c::/32" ]
+  }
+}

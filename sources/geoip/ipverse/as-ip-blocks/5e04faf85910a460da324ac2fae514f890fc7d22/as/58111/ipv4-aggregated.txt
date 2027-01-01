@@ -1,0 +1,4 @@
+# AS58111 (VESTASDK-AS)
+# Vestas Wind Systems A/S
+#
+193.47.71.0/24

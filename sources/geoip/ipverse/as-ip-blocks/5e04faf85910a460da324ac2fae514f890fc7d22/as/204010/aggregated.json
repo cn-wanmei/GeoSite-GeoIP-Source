@@ -1,0 +1,16 @@
+{
+  "asn": 204010,
+  "metadata": {
+    "handle": "CSNIX-ROUTE-SERVERS",
+    "description": "Stephan Rakowski trading as CSN-Solutions GmbH",
+    "countryCode": "DE",
+    "country": "Germany",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2a05:907:5000::/36" ]
+  }
+}

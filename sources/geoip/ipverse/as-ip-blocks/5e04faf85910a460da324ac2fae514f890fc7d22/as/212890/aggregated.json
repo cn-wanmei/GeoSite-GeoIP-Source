@@ -1,0 +1,16 @@
+{
+  "asn": 212890,
+  "metadata": {
+    "handle": "AETHERCLOUD",
+    "description": "ONEMAN NETWORK LIMITED",
+    "countryCode": "GB",
+    "country": "United Kingdom",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2602:faa8:502::/48", "2a14:67c3:13::/48", "2a14:67c3:14::/48" ]
+  }
+}

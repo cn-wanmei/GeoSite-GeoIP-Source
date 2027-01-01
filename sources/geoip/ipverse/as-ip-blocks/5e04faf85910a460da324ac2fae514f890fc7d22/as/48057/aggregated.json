@@ -1,0 +1,16 @@
+{
+  "asn": 48057,
+  "metadata": {
+    "handle": "IP-SISTEMS-DOOEL-KUMANOVO",
+    "description": "INTERSPACE DOOEL Skopje",
+    "countryCode": "MK",
+    "country": "North Macedonia",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "93.95.65.0/24", "93.95.66.0/23", "93.95.70.0/24" ],
+    "ipv6": [ ]
+  }
+}

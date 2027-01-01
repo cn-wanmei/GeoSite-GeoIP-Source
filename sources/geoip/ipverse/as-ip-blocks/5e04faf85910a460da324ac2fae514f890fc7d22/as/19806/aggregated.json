@@ -1,0 +1,16 @@
+{
+  "asn": 19806,
+  "metadata": {
+    "handle": "ASNBLK-VTLA2",
+    "description": "NTT Global Networks Incorporated",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "64.254.119.0/24", "69.26.46.0/24", "69.26.53.0/24", "77.247.9.0/24", "77.247.10.0/23" ],
+    "ipv6": [ ]
+  }
+}

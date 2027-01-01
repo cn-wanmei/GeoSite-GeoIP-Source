@@ -1,0 +1,16 @@
+{
+  "asn": 64091,
+  "metadata": {
+    "handle": "SYSTAILOR-SAS",
+    "description": "SYSTAILOR SAS",
+    "countryCode": "FR",
+    "country": "France",
+    "origin": "inferred",
+    "category": null,
+    "networkRole": null
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

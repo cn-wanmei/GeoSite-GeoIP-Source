@@ -1,0 +1,16 @@
+{
+  "asn": 199406,
+  "metadata": {
+    "handle": "JINHAN-NET",
+    "description": "Jin Han Shen trading as Yinyun Network Technology Studio",
+    "countryCode": "CN",
+    "country": "China",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2602:f2dc:b1::/48", "2a12:bec0:1a0::/44", "2a14:67c3:1000::/44" ]
+  }
+}

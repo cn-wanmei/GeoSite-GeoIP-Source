@@ -1,0 +1,5 @@
+# AS139928 (TWTL-AS-AP)
+# Third Wave Technologies Ltd
+#
+103.147.110.0/23
+115.127.219.0/24

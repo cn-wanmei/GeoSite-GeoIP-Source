@@ -1,0 +1,16 @@
+{
+  "asn": 17542,
+  "metadata": {
+    "handle": "NZIBSL-AS-AP",
+    "description": "New Zealand Institute for Bioeconomy Science Limited",
+    "countryCode": "NZ",
+    "country": "New Zealand",
+    "origin": "authoritative",
+    "category": "education_research",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "202.36.134.0/23" ],
+    "ipv6": [ ]
+  }
+}

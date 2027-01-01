@@ -1,0 +1,16 @@
+{
+  "asn": 328920,
+  "metadata": {
+    "handle": "ADCS-AS",
+    "description": "AFRICA DATA CENTER SA",
+    "countryCode": "CM",
+    "country": "Cameroon",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "102.219.68.0/24" ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,5 @@
+# AS46639 (HUGHES-TELEMATICS)
+# Verizon Business
+#
+8.17.66.0/24
+65.212.67.0/24

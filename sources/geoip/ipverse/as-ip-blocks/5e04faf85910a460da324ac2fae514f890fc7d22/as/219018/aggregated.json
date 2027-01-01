@@ -1,0 +1,16 @@
+{
+  "asn": 219018,
+  "metadata": {
+    "handle": "GB-DUCKY",
+    "description": "Droidhub LTD",
+    "countryCode": "GB",
+    "country": "United Kingdom",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

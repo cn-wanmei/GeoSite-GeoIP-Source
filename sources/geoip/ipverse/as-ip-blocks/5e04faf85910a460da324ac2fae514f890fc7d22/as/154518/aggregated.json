@@ -1,0 +1,16 @@
+{
+  "asn": 154518,
+  "metadata": {
+    "handle": "IRINN-SSGRS-AS-IN",
+    "description": "SHREE SWAMINARAYAN GURUKUL",
+    "countryCode": "IN",
+    "country": "India",
+    "origin": "authoritative",
+    "category": "education_research",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "151.158.242.0/23" ],
+    "ipv6": [ "2001:df6:c4c0::/48" ]
+  }
+}

@@ -1,0 +1,4 @@
+# AS4766 (KIXS-AS)
+# Korea Telecom
+#
+2400::/20

@@ -1,0 +1,6 @@
+# AS23686 (ASN-EQIX-MELBOURNE-AP)
+# Equinix Asia Pacific Pte Ltd
+#
+103.73.83.0/24
+129.192.211.0/24
+203.3.137.0/24

@@ -1,0 +1,16 @@
+{
+  "asn": 265258,
+  "metadata": {
+    "handle": "RMAGALHAES-SERVICOS-EM",
+    "description": "RMAGALHAES SERVICOS EM TELECOMUNICACOES LTDA",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "168.0.152.0/22" ],
+    "ipv6": [ "2804:2d08::/32" ]
+  }
+}

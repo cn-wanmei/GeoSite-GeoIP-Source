@@ -1,0 +1,16 @@
+{
+  "asn": 213341,
+  "metadata": {
+    "handle": "SWAGSPACE-AS",
+    "description": "Johannes Erwerle",
+    "countryCode": "DE",
+    "country": "Germany",
+    "origin": "authoritative",
+    "category": "education_research",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

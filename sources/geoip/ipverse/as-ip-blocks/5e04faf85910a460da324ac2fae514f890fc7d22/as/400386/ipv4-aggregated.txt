@@ -1,0 +1,4 @@
+# AS400386 (APOG-MHMC)
+# Boldyn Networks Higher Ed LLC
+#
+64.189.144.0/24

@@ -1,0 +1,5 @@
+# AS269616 (MALUGAINFOR-COMERCIO-PRODUTOS)
+# Malugainfor Comércio de Produtos de Informática Lt
+#
+45.190.4.0/24
+45.190.6.0/23

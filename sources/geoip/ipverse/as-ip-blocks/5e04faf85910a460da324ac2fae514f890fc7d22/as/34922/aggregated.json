@@ -1,0 +1,16 @@
+{
+  "asn": 34922,
+  "metadata": {
+    "handle": "NETNAMES",
+    "description": "CSC Administrative Services Limited",
+    "countryCode": "GB",
+    "country": "United Kingdom",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

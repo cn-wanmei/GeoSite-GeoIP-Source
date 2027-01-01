@@ -1,0 +1,16 @@
+{
+  "asn": 39347,
+  "metadata": {
+    "handle": "SELL-AS",
+    "description": "STYLISH BY A&L SRL",
+    "countryCode": "RO",
+    "country": "Romania",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2a14:b00:18::/48" ]
+  }
+}

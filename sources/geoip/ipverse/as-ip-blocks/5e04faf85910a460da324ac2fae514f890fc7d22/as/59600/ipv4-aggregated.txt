@@ -1,0 +1,5 @@
+# AS59600 (NET68-RU-AS)
+# United Communication Systems Tambov LLC
+#
+91.244.168.0/21
+91.244.176.0/22

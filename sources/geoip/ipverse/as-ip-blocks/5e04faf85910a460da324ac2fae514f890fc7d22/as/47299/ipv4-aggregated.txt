@@ -1,0 +1,4 @@
+# AS47299 (REYL-AS)
+# Intesa Sanpaolo Wealth Management SA
+#
+195.65.37.0/24

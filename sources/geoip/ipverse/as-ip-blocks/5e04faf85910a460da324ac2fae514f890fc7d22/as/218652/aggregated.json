@@ -1,0 +1,16 @@
+{
+  "asn": 218652,
+  "metadata": {
+    "handle": "NIGHTCOIL-NETWORKS",
+    "description": "Nightcoil Networks LLC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "153.76.14.0/23" ],
+    "ipv6": [ "2a06:9801:1561::/48" ]
+  }
+}

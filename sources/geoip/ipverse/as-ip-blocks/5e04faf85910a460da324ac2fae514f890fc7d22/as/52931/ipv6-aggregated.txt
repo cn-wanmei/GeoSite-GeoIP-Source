@@ -1,0 +1,8 @@
+# AS52931 (NETVIP-TELECOMUNICACOES)
+# Netvip Telecomunicações Ltda
+#
+2804:af8::/33
+2804:af8:8000::/45
+2804:af8:8008::/46
+2804:af8:8010::/44
+2804:af8:8040::/42

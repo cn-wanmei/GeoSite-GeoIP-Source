@@ -1,0 +1,16 @@
+{
+  "asn": 275837,
+  "metadata": {
+    "handle": "UPGRADE-SERVICOS-TECNOLOGIA",
+    "description": "UPGRADE SERVIÇOS DE TECNOLOGIA LTDA",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "access_provider"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2804:9a4c::/32" ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 204902,
+  "metadata": {
+    "handle": "MARITIK",
+    "description": "MARITIK SASU",
+    "countryCode": "FR",
+    "country": "France",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "162.12.217.0/24" ],
+    "ipv6": [ "2001:978:1b08::/48" ]
+  }
+}

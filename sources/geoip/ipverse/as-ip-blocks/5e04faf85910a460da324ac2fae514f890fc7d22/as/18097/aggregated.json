@@ -1,0 +1,16 @@
+{
+  "asn": 18097,
+  "metadata": {
+    "handle": "DCN",
+    "description": "D.C.N. Corporation",
+    "countryCode": "JP",
+    "country": "Japan",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "27.109.120.0/22", "103.36.140.0/22", "103.83.24.0/22", "119.15.144.0/21", "123.108.84.0/22", "219.105.32.0/20" ],
+    "ipv6": [ "2402:c400::/32" ]
+  }
+}

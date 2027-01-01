@@ -1,0 +1,4 @@
+# AS22980 (APOGEE-TELECOM-RESERVED)
+# Boldyn Networks Higher Ed LLC
+#
+76.78.107.0/24

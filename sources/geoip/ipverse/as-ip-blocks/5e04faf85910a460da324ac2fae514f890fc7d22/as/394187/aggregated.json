@@ -1,0 +1,16 @@
+{
+  "asn": 394187,
+  "metadata": {
+    "handle": "DATA-PROCESSING-INC",
+    "description": "DATA PROCESSING INC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "inferred",
+    "category": null,
+    "networkRole": null
+  },
+  "prefixes": {
+    "ipv4": [ "38.123.247.0/24" ],
+    "ipv6": [ ]
+  }
+}

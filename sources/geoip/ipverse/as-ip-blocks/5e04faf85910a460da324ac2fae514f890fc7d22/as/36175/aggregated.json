@@ -1,0 +1,16 @@
+{
+  "asn": 36175,
+  "metadata": {
+    "handle": "MYFAM-DC1",
+    "description": "Myfamily.com Inc.",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "66.43.24.0/22" ],
+    "ipv6": [ ]
+  }
+}

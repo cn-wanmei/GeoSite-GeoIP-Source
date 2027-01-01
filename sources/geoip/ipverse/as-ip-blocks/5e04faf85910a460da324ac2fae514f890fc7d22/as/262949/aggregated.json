@@ -1,0 +1,16 @@
+{
+  "asn": 262949,
+  "metadata": {
+    "handle": "ICONE-SERVICOS",
+    "description": "Icone Serviços",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "177.154.80.0/24", "177.154.82.0/23", "177.154.84.0/22" ],
+    "ipv6": [ "2804:e48::/32" ]
+  }
+}

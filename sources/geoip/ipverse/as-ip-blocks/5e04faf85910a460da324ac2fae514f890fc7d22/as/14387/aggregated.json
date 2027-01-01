@@ -1,0 +1,16 @@
+{
+  "asn": 14387,
+  "metadata": {
+    "handle": "WHIP",
+    "description": "SwitchWorks Technologies Inc.",
+    "countryCode": "CA",
+    "country": "Canada",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "204.15.184.0/21", "209.222.48.0/20" ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,4 @@
+# AS6149 (TENET-2)
+# Tertiary Education and Research Network of South Africa
+#
+154.115.0.0/24

@@ -1,0 +1,16 @@
+{
+  "asn": 207613,
+  "metadata": {
+    "handle": "NULLL",
+    "description": "Steffen Vogel",
+    "countryCode": "DE",
+    "country": "Germany",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2a09:11c0:201::/48" ]
+  }
+}

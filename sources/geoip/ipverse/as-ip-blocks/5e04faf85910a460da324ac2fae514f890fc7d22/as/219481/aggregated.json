@@ -1,0 +1,16 @@
+{
+  "asn": 219481,
+  "metadata": {
+    "handle": "SINLEGE",
+    "description": "Sinlege sp. z o.o.",
+    "countryCode": "PL",
+    "country": "Poland",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "201.7.22.0/24" ],
+    "ipv6": [ "2a06:9801:79c::/48", "2a06:9801:1562::/48", "2a06:9801:1e00::/40" ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 41710,
+  "metadata": {
+    "handle": "MIITLTD-AS",
+    "description": "MIIT LLC",
+    "countryCode": "UA",
+    "country": "Ukraine",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "45.158.128.0/22", "62.216.32.0/19" ],
+    "ipv6": [ ]
+  }
+}

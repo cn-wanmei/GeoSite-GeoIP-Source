@@ -1,0 +1,4 @@
+# AS144704 (CERNET)
+# China Education and Research Network
+#
+118.228.33.0/24

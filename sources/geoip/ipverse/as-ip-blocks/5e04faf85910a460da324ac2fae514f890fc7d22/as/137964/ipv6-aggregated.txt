@@ -1,0 +1,5 @@
+# AS137964 (NEXTGENONLINE-AS-AP)
+# Next Gen Online
+#
+2001:df5:cf00::/48
+2400:62a0::/32

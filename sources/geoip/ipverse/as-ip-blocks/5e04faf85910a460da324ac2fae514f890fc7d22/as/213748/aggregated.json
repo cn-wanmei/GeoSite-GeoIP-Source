@@ -1,0 +1,16 @@
+{
+  "asn": 213748,
+  "metadata": {
+    "handle": "MQNG-AS",
+    "description": "Minh Nguyen",
+    "countryCode": "DE",
+    "country": "Germany",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "149.245.243.0/24" ],
+    "ipv6": [ "2001:67c:f70::/48" ]
+  }
+}

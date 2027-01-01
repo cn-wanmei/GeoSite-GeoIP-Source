@@ -1,0 +1,16 @@
+{
+  "asn": 51126,
+  "metadata": {
+    "handle": "KEWAIICLOUD",
+    "description": "Kew Solutions Unipessoal Lda",
+    "countryCode": "PT",
+    "country": "Portugal",
+    "origin": "authoritative",
+    "category": null,
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

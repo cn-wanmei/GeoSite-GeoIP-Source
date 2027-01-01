@@ -1,0 +1,16 @@
+{
+  "asn": 204915,
+  "metadata": {
+    "handle": "AWEX",
+    "description": "Hostinger Operations UAB",
+    "countryCode": "LT",
+    "country": "Lithuania",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "147.93.76.0/24", "187.124.122.0/24" ],
+    "ipv6": [ "2a02:4780:dead::/48" ]
+  }
+}

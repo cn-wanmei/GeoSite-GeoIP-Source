@@ -1,0 +1,16 @@
+{
+  "asn": 274468,
+  "metadata": {
+    "handle": "ENTEC-SERVICOS-TELECOMUNICACOES",
+    "description": "ENTEC SERVICOS DE TELECOMUNICACOES LTDA",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "104.234.237.0/24" ],
+    "ipv6": [ ]
+  }
+}

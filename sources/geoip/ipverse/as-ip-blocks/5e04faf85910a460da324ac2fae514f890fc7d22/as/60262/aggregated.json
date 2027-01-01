@@ -1,0 +1,16 @@
+{
+  "asn": 60262,
+  "metadata": {
+    "handle": "PANQ",
+    "description": "Panq B.V.",
+    "countryCode": "NL",
+    "country": "Netherlands",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2a0f:a40::/29", "2a0f:fc0::/29" ]
+  }
+}

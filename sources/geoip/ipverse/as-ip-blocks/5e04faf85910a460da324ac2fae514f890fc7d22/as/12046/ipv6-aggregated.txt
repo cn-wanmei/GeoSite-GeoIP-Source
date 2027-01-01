@@ -1,0 +1,4 @@
+# AS12046 (ASN-CSC-UOM)
+# University of Malta
+#
+2001:1a70::/32

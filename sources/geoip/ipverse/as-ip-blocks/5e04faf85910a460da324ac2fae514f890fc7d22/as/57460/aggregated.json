@@ -1,0 +1,16 @@
+{
+  "asn": 57460,
+  "metadata": {
+    "handle": "ASLINKNET",
+    "description": "Scherban Evgeniy Aleksandrovich",
+    "countryCode": "RU",
+    "country": "Russia",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "176.100.56.0/21" ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 60728,
+  "metadata": {
+    "handle": "FINK",
+    "description": "Andreas Fink",
+    "countryCode": "CH",
+    "country": "Switzerland",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "185.22.52.0/22" ],
+    "ipv6": [ "2a04:1d40::/29" ]
+  }
+}

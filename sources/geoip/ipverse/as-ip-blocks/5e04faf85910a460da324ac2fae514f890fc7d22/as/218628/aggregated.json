@@ -1,0 +1,16 @@
+{
+  "asn": 218628,
+  "metadata": {
+    "handle": "CODEBY",
+    "description": "Mariusz Mikolajczak trading as CodeBy",
+    "countryCode": "PL",
+    "country": "Poland",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "44.30.222.0/24" ],
+    "ipv6": [ "2a06:9801:1565::/48" ]
+  }
+}

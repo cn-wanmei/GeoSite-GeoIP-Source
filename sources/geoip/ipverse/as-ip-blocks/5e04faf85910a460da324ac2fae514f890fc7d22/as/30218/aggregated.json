@@ -1,0 +1,16 @@
+{
+  "asn": 30218,
+  "metadata": {
+    "handle": "ACE-ISP",
+    "description": "Ace Data Centers II L.L.C.",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "2.26.214.0/24" ],
+    "ipv6": [ ]
+  }
+}

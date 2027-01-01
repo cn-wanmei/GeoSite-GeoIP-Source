@@ -1,0 +1,16 @@
+{
+  "asn": 402542,
+  "metadata": {
+    "handle": "CLOUDFLARENET",
+    "description": "Cloudflare Inc.",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "8.45.47.0/24" ],
+    "ipv6": [ "2606:54c2:1f::/48" ]
+  }
+}

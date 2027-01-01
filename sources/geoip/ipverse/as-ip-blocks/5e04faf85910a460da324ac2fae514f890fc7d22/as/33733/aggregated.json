@@ -1,0 +1,16 @@
+{
+  "asn": 33733,
+  "metadata": {
+    "handle": "CASTRO-TELECOM",
+    "description": "CASTRO TELECOM LLC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "23.150.204.0/24", "64.93.80.0/22", "206.125.160.0/22" ],
+    "ipv6": [ ]
+  }
+}

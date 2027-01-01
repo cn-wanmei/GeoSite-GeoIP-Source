@@ -1,0 +1,16 @@
+{
+  "asn": 47973,
+  "metadata": {
+    "handle": "DIGITAL-REALTY-NL",
+    "description": "Digital Realty Netherlands B.V.",
+    "countryCode": "NL",
+    "country": "Netherlands",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "access_provider"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 273166,
+  "metadata": {
+    "handle": "GIGANAV-CONNECTIONS",
+    "description": "GIGANAV CONNECTIONS SAS",
+    "countryCode": "CO",
+    "country": "Colombia",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

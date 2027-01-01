@@ -1,0 +1,16 @@
+{
+  "asn": 15008,
+  "metadata": {
+    "handle": "AISG",
+    "description": "AISG",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "access_provider"
+  },
+  "prefixes": {
+    "ipv4": [ "208.64.108.0/22", "216.238.16.0/22", "216.238.20.0/23", "216.238.23.0/24", "216.238.24.0/21" ],
+    "ipv6": [ ]
+  }
+}

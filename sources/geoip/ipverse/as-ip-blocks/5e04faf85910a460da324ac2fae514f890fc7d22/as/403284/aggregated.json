@@ -1,0 +1,16 @@
+{
+  "asn": 403284,
+  "metadata": {
+    "handle": "ETHRYN",
+    "description": "Ethryn LLC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "23.168.204.0/24" ],
+    "ipv6": [ "2602:f242::/40" ]
+  }
+}

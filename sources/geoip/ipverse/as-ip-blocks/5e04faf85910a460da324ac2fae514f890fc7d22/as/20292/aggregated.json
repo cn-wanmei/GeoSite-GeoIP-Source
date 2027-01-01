@@ -1,0 +1,16 @@
+{
+  "asn": 20292,
+  "metadata": {
+    "handle": "AS-MRQDNTWRKS",
+    "description": "miriquidi networks GmbH",
+    "countryCode": "DE",
+    "country": "Germany",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "access_provider"
+  },
+  "prefixes": {
+    "ipv4": [ "176.113.115.0/24" ],
+    "ipv6": [ "2a06:6fc1::/32", "2a06:6fc2::/32" ]
+  }
+}

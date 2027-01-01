@@ -1,0 +1,16 @@
+{
+  "asn": 135411,
+  "metadata": {
+    "handle": "SSDTL-BD",
+    "description": "Systems Solutions & development Technologies Limited",
+    "countryCode": "BD",
+    "country": "Bangladesh",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "45.249.100.0/23" ],
+    "ipv6": [ ]
+  }
+}

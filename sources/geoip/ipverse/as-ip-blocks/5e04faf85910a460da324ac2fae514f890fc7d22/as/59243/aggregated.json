@@ -1,0 +1,16 @@
+{
+  "asn": 59243,
+  "metadata": {
+    "handle": "CISL-AS-AP",
+    "description": "CROSS IT SOLUTIONS LIMITED",
+    "countryCode": "HK",
+    "country": "Hong Kong SAR China",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "103.246.21.0/24", "103.246.22.0/23", "103.254.36.0/23", "146.88.88.0/23", "146.88.91.0/24", "146.88.93.0/24" ],
+    "ipv6": [ ]
+  }
+}

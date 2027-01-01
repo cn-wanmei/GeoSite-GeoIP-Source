@@ -1,0 +1,7 @@
+# AS209862 (SKBKI-AS)
+# Michal Skibicki trading as skibicki.net
+#
+2a06:9801:1800::/48
+2a06:9801:180a::/48
+2a06:9801:181e::/48
+2a0b:b87:ff17::/48

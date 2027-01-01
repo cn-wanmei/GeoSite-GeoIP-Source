@@ -1,0 +1,16 @@
+{
+  "asn": 200179,
+  "metadata": {
+    "handle": "AGS",
+    "description": "Abbas Ghanim Saddam",
+    "countryCode": "IQ",
+    "country": "Iraq",
+    "origin": "authoritative",
+    "category": "education_research",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

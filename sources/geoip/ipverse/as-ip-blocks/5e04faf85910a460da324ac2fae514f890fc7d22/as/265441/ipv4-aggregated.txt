@@ -1,0 +1,4 @@
+# AS265441 (OPTIMO-TELECOMUNICACOES-LTDA)
+# Optimo Telecomunicacoes LTDA
+#
+168.196.12.0/22

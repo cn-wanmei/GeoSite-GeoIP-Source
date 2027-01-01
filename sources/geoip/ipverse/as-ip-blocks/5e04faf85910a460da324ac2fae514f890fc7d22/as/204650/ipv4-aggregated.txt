@@ -1,0 +1,6 @@
+# AS204650 (ERTEBATATESABETEAVAARVAND)
+# Toloe Rayaneh Loghman Educational and Cultural Co. LTD
+#
+2.189.96.0/19
+185.119.164.0/24
+185.243.50.0/24

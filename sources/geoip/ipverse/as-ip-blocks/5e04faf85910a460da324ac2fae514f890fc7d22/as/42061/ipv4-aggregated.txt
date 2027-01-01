@@ -1,0 +1,4 @@
+# AS42061 (LINZAG-AS)
+# LINZ STROM GAS WAERME GmbH fuer Energiedienstleistungen und Telekommunikation
+#
+195.8.212.0/23

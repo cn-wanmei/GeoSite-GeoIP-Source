@@ -1,0 +1,16 @@
+{
+  "asn": 202969,
+  "metadata": {
+    "handle": "TEBSHA",
+    "description": "TEB SH.A",
+    "countryCode": "AL",
+    "country": "Albania",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "45.195.92.0/24" ],
+    "ipv6": [ ]
+  }
+}

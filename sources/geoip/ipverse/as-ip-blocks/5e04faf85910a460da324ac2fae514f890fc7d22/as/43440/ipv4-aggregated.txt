@@ -1,0 +1,4 @@
+# AS43440 (DIGITALESUISSE)
+# Digitale Suisse AG
+#
+185.227.148.0/22

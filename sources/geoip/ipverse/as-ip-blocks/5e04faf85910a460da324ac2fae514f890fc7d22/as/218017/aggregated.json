@@ -1,0 +1,16 @@
+{
+  "asn": 218017,
+  "metadata": {
+    "handle": "GUPTA-AS",
+    "description": "Chandra Gupta",
+    "countryCode": "IN",
+    "country": "India",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "151.247.55.0/24" ],
+    "ipv6": [ ]
+  }
+}

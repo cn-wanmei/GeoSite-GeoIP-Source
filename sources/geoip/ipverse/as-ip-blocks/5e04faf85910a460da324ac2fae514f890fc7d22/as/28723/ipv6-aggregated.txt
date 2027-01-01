@@ -1,0 +1,5 @@
+# AS28723 (NOKIA-INDIA)
+# Nokia Oyj
+#
+2a00:8a00:a000::/36
+2a00:8a03::/44

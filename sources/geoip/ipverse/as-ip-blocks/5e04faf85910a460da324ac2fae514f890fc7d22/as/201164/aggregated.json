@@ -1,0 +1,16 @@
+{
+  "asn": 201164,
+  "metadata": {
+    "handle": "COOL-STUDIO",
+    "description": "Cool Studio Limited",
+    "countryCode": "GB",
+    "country": "United Kingdom",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

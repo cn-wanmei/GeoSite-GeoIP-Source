@@ -1,0 +1,16 @@
+{
+  "asn": 26558,
+  "metadata": {
+    "handle": "FREEWHEEL",
+    "description": "Freewheel Media Inc.",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "75.98.70.0/24" ],
+    "ipv6": [ ]
+  }
+}

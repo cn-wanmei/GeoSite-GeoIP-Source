@@ -1,0 +1,16 @@
+{
+  "asn": 273734,
+  "metadata": {
+    "handle": "F-C-LIMA",
+    "description": "F. E. C. DE LIMA",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

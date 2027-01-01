@@ -1,0 +1,4 @@
+# AS58082 (AS-MESSAGENET)
+# Messagenet S.p.A.
+#
+109.233.128.0/21

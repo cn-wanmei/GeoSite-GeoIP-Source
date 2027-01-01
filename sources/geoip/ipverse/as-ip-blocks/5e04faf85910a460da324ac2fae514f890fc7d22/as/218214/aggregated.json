@@ -1,0 +1,16 @@
+{
+  "asn": 218214,
+  "metadata": {
+    "handle": "HUBS-AS",
+    "description": "Hubs B.V.",
+    "countryCode": "NL",
+    "country": "Netherlands",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "149.245.217.0/24" ],
+    "ipv6": [ "2001:678:13c0::/48" ]
+  }
+}

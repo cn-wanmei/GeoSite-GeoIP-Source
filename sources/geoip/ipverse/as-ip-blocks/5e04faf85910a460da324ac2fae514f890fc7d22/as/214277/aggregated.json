@@ -1,0 +1,16 @@
+{
+  "asn": 214277,
+  "metadata": {
+    "handle": "EMOFID",
+    "description": "Mofid Brokerage PJSC",
+    "countryCode": "IR",
+    "country": "Iran",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "45.156.200.0/22", "85.209.41.0/24" ],
+    "ipv6": [ ]
+  }
+}

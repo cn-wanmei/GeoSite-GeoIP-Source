@@ -1,0 +1,16 @@
+{
+  "asn": 269425,
+  "metadata": {
+    "handle": "RBN-TELECOM",
+    "description": "RBN TELECOM LTDA",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

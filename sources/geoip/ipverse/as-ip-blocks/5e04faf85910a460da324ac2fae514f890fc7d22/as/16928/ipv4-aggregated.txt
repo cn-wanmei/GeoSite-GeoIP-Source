@@ -1,0 +1,4 @@
+# AS16928 (UTCNET)
+# RTX Corporation
+#
+192.249.44.0/24

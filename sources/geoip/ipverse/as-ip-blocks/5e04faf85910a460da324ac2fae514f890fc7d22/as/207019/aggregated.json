@@ -1,0 +1,16 @@
+{
+  "asn": 207019,
+  "metadata": {
+    "handle": "TNCL",
+    "description": "Clouvider Limited",
+    "countryCode": "GB",
+    "country": "United Kingdom",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "92.112.164.0/24", "178.92.94.0/24", "179.69.121.0/24", "179.69.123.0/24" ],
+    "ipv6": [ ]
+  }
+}

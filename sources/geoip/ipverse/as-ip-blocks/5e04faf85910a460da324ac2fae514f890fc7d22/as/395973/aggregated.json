@@ -1,0 +1,16 @@
+{
+  "asn": 395973,
+  "metadata": {
+    "handle": "GOOGLE-2",
+    "description": "Google LLC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ "2a00:79e1:f3e::/48", "2a00:79e1:fc1::/48", "2a00:79e1:fc2::/48", "2a00:79e1:fc4::/46", "2a00:79e1:fc8::/45", "2a00:79e1:fd0::/47", "2a00:79e1:fd2::/48" ]
+  }
+}

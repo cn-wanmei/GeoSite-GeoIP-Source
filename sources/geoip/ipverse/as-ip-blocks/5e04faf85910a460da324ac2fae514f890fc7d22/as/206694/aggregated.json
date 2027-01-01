@@ -1,0 +1,16 @@
+{
+  "asn": 206694,
+  "metadata": {
+    "handle": "AMAZENET-AS",
+    "description": "Mohamad Mazen Auf",
+    "countryCode": "SA",
+    "country": "Saudi Arabia",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "185.122.120.0/22", "193.53.86.0/24" ],
+    "ipv6": [ ]
+  }
+}

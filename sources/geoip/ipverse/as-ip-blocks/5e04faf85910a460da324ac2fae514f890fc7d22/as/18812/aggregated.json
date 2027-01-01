@@ -1,0 +1,16 @@
+{
+  "asn": 18812,
+  "metadata": {
+    "handle": "NEWWAVECOMM",
+    "description": "New Wave Communications",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 217803,
+  "metadata": {
+    "handle": "ZAVRI-AS",
+    "description": "ZAVRI LTD",
+    "countryCode": "GB",
+    "country": "United Kingdom",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "31.77.32.0/24", "45.61.42.0/24", "167.67.1.0/24", "167.67.2.0/24", "167.67.5.0/24", "179.253.147.0/24", "179.253.182.0/24" ],
+    "ipv6": [ ]
+  }
+}

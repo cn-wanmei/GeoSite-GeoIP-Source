@@ -1,0 +1,16 @@
+{
+  "asn": 200104,
+  "metadata": {
+    "handle": "WHISTLE-FEDERATION",
+    "description": "Petaldata Ltd.",
+    "countryCode": "GB",
+    "country": "United Kingdom",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "217.147.168.0/24" ],
+    "ipv6": [ "2a06:9801:284::/48" ]
+  }
+}

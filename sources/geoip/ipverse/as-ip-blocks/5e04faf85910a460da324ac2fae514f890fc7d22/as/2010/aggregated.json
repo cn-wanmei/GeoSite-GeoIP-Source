@@ -1,0 +1,16 @@
+{
+  "asn": 2010,
+  "metadata": {
+    "handle": "INFONET6",
+    "description": "INFONET Services Corporation",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

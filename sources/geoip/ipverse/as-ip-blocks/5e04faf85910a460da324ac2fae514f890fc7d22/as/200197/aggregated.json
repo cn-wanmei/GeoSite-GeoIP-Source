@@ -1,0 +1,16 @@
+{
+  "asn": 200197,
+  "metadata": {
+    "handle": "HYBRID-POLAND",
+    "description": "HYBRID ADTECH SP.Z.O.O.",
+    "countryCode": "PL",
+    "country": "Poland",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "37.230.131.0/24", "37.230.171.0/24" ],
+    "ipv6": [ ]
+  }
+}

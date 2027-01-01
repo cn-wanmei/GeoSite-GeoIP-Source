@@ -1,0 +1,16 @@
+{
+  "asn": 211318,
+  "metadata": {
+    "handle": "NEBIUS-UK",
+    "description": "Nebius B.V.",
+    "countryCode": "NL",
+    "country": "Netherlands",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "81.85.0.0/20", "87.58.0.0/20", "89.124.32.0/21" ],
+    "ipv6": [ "2a13:5942:420::/44", "2a13:5942:1020::/44", "2a13:5946:20::/44", "2a13:5947:136::/48", "2a13:5947:13c::/48" ]
+  }
+}

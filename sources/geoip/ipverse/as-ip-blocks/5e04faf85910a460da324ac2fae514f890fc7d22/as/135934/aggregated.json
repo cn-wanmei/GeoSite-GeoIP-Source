@@ -1,0 +1,16 @@
+{
+  "asn": 135934,
+  "metadata": {
+    "handle": "ICTDONGTHAP-AS-VN",
+    "description": "Dong Thap Center for Innovation Entrepreneurship and Digital Transformation",
+    "countryCode": "VN",
+    "country": "Vietnam",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "103.107.200.0/22" ],
+    "ipv6": [ "2001:df3:e500::/48" ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 46378,
+  "metadata": {
+    "handle": "FSX-350",
+    "description": "FSX HOLDINGS LLC",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "8.10.14.0/23", "8.27.110.0/23", "170.62.64.0/23", "185.148.32.0/24", "195.167.160.0/22", "195.167.169.0/24", "195.167.171.0/24", "195.167.173.0/24", "195.167.175.0/24", "208.73.160.0/22" ],
+    "ipv6": [ ]
+  }
+}

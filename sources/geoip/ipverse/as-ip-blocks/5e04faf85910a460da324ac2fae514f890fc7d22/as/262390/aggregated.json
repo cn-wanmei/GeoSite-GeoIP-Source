@@ -1,0 +1,16 @@
+{
+  "asn": 262390,
+  "metadata": {
+    "handle": "UNIVERSIDADE-UNICESUMAR-UNICESUMAR",
+    "description": "UNIVERSIDADE UNICESUMAR - UNICESUMAR",
+    "countryCode": "BR",
+    "country": "Brazil",
+    "origin": "authoritative",
+    "category": "education_research",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "177.129.72.0/23" ],
+    "ipv6": [ ]
+  }
+}

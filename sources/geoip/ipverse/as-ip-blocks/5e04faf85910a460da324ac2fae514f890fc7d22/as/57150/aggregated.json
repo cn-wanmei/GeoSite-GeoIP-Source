@@ -1,0 +1,16 @@
+{
+  "asn": 57150,
+  "metadata": {
+    "handle": "TRANSACTIUM",
+    "description": "Transactium Ltd.",
+    "countryCode": "MT",
+    "country": "Malta",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asn": 39707,
+  "metadata": {
+    "handle": "SINFORM-AS",
+    "description": "LLC POWERNET",
+    "countryCode": "RU",
+    "country": "Russia",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "92.39.96.0/21", "213.234.24.0/21" ],
+    "ipv6": [ ]
+  }
+}

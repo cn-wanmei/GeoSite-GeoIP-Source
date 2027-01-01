@@ -1,0 +1,4 @@
+# AS9621 (II-OKINAWA)
+# OTNet Co. Inc.
+#
+2001:d28::/32

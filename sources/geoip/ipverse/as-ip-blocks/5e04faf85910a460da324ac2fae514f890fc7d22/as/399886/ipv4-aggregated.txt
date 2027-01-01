@@ -1,0 +1,4 @@
+# AS399886 (APOG-LYCOMING)
+# Boldyn Networks Higher Ed LLC
+#
+64.189.222.0/23

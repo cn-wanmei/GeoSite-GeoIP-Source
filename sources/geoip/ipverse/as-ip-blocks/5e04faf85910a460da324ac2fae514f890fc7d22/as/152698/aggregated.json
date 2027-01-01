@@ -1,0 +1,16 @@
+{
+  "asn": 152698,
+  "metadata": {
+    "handle": "ZORN-AS-AP",
+    "description": "Zorn Technologies",
+    "countryCode": "BD",
+    "country": "Bangladesh",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "151.240.226.0/24" ],
+    "ipv6": [ ]
+  }
+}

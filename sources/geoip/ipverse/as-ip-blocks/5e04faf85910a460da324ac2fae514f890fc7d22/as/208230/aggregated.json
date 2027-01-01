@@ -1,0 +1,16 @@
+{
+  "asn": 208230,
+  "metadata": {
+    "handle": "ANNINET",
+    "description": "Annika Hannig",
+    "countryCode": "DE",
+    "country": "Germany",
+    "origin": "authoritative",
+    "category": "hosting",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ "45.152.108.0/24" ],
+    "ipv6": [ "2a0f:5300::/48" ]
+  }
+}

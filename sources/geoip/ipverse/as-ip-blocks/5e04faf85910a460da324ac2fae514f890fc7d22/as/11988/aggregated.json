@@ -1,0 +1,16 @@
+{
+  "asn": 11988,
+  "metadata": {
+    "handle": "CEVA-US-MV",
+    "description": "CEVA INC.",
+    "countryCode": "US",
+    "country": "United States",
+    "origin": "authoritative",
+    "category": "business",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}

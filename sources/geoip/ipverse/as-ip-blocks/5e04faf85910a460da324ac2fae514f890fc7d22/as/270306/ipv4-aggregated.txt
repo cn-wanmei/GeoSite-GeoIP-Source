@@ -1,0 +1,4 @@
+# AS270306 (AS-INFORMATICA)
+# As Informática LTDA
+#
+190.112.164.0/22

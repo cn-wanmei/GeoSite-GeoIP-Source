@@ -1,0 +1,16 @@
+{
+  "asn": 51818,
+  "metadata": {
+    "handle": "HYSP-51818",
+    "description": "August Internet",
+    "countryCode": "CA",
+    "country": "Canada",
+    "origin": "authoritative",
+    "category": "isp",
+    "networkRole": "stub"
+  },
+  "prefixes": {
+    "ipv4": [ ],
+    "ipv6": [ ]
+  }
+}
