@@ -342,3 +342,12 @@ Source Actions 最新总量：238 次，142 success、96 historical failure；So
 - [ ] 建立 GeoIP 独立采集 workflow、全量质量门禁和 `manifests/generated/geoip/` 不可变发布。
 
 **当前结论：GeoIP 全量采集未完成。** 来源登记、样本、dry-run、Git tree/blob SHA 均不等于完整原始文件归档。不得向 Database 交接未完成或未获许可的数据。
+
+
+## 2027-01-01：ipverse 四项 CC0 GeoIP 产品并行采集
+- [x] 固定四项上游 commit、CC0 scope 与数据语义；明确 as-ip-blocks tree API truncated 的限制。
+- [x] 新增固定 commit collector、逐文件 SHA256/Git blob SHA/大小校验、JSON/CSV/TXT parser 门禁。
+- [x] 新增四产品并行 matrix workflow 与 artifact 汇总提交步骤。
+- [ ] 尚未执行 workflow；当前本地归档仍为 3 个样本 JSON，不得标记全量采集完成。
+- [ ] 执行后逐项验收四产品文件数、总字节、manifest、解析结果、许可证文件与最终提交回读。
+- [ ] as-metadata 大文件若无法纳入 Git，须保留不可变外部 artifact 与 manifest，并明确记录未归档，不得降格为“完成”。
