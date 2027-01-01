@@ -31,12 +31,12 @@ def verify_product(root,product,commit):
  summary=json.loads(summary_path.read_text(encoding="utf-8"))
  if summary.get("product")!=product or summary.get("commit_sha")!=commit:
   raise ValueError(f"{product}: summary identity mismatch")
- if summary.get("license")!="CC0-1.0" or summary.get("license_scope")!="dataset":
-  raise ValueError(f"{product}: unexpected dataset license gate")
+ if summary.get("license")!="CC0-1.0" or summary.get("license_scope") not in {"dataset","repository"}:
+  raise ValueError(f"{product}: unexpected license gate")
  if summary.get("manifest_compacted") is not True:
   raise ValueError(f"{product}: manifest is not compacted")
  up=json.loads((snapshot/"UPSTREAM_MANIFEST.json").read_text(encoding="utf-8"))
- for key in ("product","commit_sha","tree_sha","data_file_count","data_total_bytes","manifest_record_count","manifest_bytes"):
+ for key in ("product","commit_sha","tree_sha","data_file_count","data_total_bytes","manifest_record_count","manifest_bytes","license","license_scope"):
   if up.get(key)!=summary.get(key):
    raise ValueError(f"{product}: UPSTREAM_MANIFEST mismatch for {key}")
  lic=(snapshot/"LICENSE").read_bytes()
