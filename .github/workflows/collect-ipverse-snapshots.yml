@@ -1,0 +1,76 @@
+name: Collect pinned ipverse GeoIP products in parallel
+on:
+  push:
+    branches: [main]
+    paths:
+      - "tools/collect_ipverse_snapshot.py"
+      - ".github/workflows/collect-ipverse-snapshots.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ipverse-pinned-snapshots-main
+  cancel-in-progress: false
+jobs:
+  collect:
+    name: Collect \${{ matrix.product }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - product: as-ip-blocks
+            repository: ipverse/as-ip-blocks
+            commit: 5e04faf85910a460da324ac2fae514f890fc7d22
+          - product: as-metadata
+            repository: ipverse/as-metadata
+            commit: 88e788704a02e73521e64e092fc576ba3fd24787
+          - product: country-ip-blocks
+            repository: ipverse/country-ip-blocks
+            commit: 69be18f77c1e71c7875682ed4cd3702bb324109a
+          - product: geo-ip-blocks
+            repository: ipverse/geo-ip-blocks
+            commit: 3111af18fd633592809f0610378d726c6c9f7bc1
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch exact upstream commit
+        run: |
+          git clone --filter=blob:none --no-checkout https://github.com/\${{ matrix.repository }}.git /tmp/ipverse
+          git -C /tmp/ipverse fetch --depth=1 origin \${{ matrix.commit }}
+          git -C /tmp/ipverse checkout --detach \${{ matrix.commit }}
+      - name: Collect, validate and hash every product file
+        run: |
+          python tools/collect_ipverse_snapshot.py \
+            --product "\${{ matrix.product }}" \
+            --upstream-dir /tmp/ipverse \
+            --repo-root .
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ipverse-snapshot-\${{ matrix.product }}
+          path: |
+            sources/geoip/ipverse/\${{ matrix.product }}
+            manifests/generated/geoip/ipverse/\${{ matrix.product }}
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 30
+  publish:
+    needs: collect
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: ipverse-snapshot-*
+          merge-multiple: true
+          path: .
+      - name: Commit four immutable GeoIP snapshots
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sources/geoip/ipverse manifests/generated/geoip/ipverse
+          git commit -m "data(geoip): collect pinned ipverse CC0 snapshots"
+          git push origin HEAD:main
