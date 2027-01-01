@@ -69,7 +69,7 @@ jobs:
       - name: Record full collection result in Chinese development documents
         run: |
           python - <<'PY'
-          import json
+          import json, os
           from pathlib import Path
           files=sorted(Path('manifests/generated/geoip/ipverse').glob('*/*.json'))
           if len(files)!=4:
@@ -78,8 +78,8 @@ jobs:
           lines=['','## 2027-01-01：ipverse 四项 CC0 GeoIP 产品并行全量采集','']
           for x in rows:
               lines.append(f"- {x['product']}：commit {x['commit_sha']}；文件 {x['data_file_count']} 个；数据字节 {x['data_total_bytes']}；校验记录 {x['validation_record_count']}；tree {x['tree_sha']}；manifest {x['manifest_jsonl']}。")
-          lines += ['- 四个产品分别固定 commit、独立保留语义、LICENSE、README、逐文件 Git blob SHA、SHA256 与大小。','- 本批只覆盖 ipverse 发布的 CC0 编译产品，不扩展许可至底层 RIR/BGP/WHOIS/geofeed 原始输入。','- 完整结果以本轮 GitHub Actions run 和 file-level JSONL 为准。','']
-          block='\\n'.join(lines)
+          lines += ['- 四个产品分别固定 commit、独立保留语义、LICENSE、README、逐文件 Git blob SHA、SHA256 与大小。','- 本批只覆盖 ipverse 发布的 CC0 编译产品，不扩展许可至底层 RIR/BGP/WHOIS/geofeed 原始输入。','- GitHub Actions Run：'+os.environ.get('GITHUB_RUN_ID','unknown'),'']
+          block='\n'.join(lines)
           for name in ('DEVELOPMENT_LOG.md','DEVELOPMENT_PLAN.md'):
               p=Path(name); p.write_text(p.read_text(encoding='utf-8')+block,encoding='utf-8')
           PY
@@ -88,6 +88,6 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add sources/geoip/ipverse manifests/generated/geoip/ipverse
+          git add sources/geoip/ipverse manifests/generated/geoip/ipverse DEVELOPMENT_LOG.md DEVELOPMENT_PLAN.md
           git commit -m "data(geoip): collect pinned ipverse CC0 snapshots"
           git push origin HEAD:main
