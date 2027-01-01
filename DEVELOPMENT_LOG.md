@@ -2294,3 +2294,10 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 1. 用户批准 Workflows 权限后，按方案第 5 节逐仓钉版（Rules→Source→Database），重点实测 Database 5 处 `artifact-ids` 下载路径，逐仓 CI success 后合并并记录。
 2. 上游升级作为独立批次决策：批准后全链复核（采集→canonical→evidence/mapping→snapshot→Rules 产物），未批准前维持现有 pin。
 3. sing-geosite 许可证适用范围继续审查，未确认前保持 review 隔离；全程不开启公开导出。
+
+## 2027-01-02 决策简报摘要（存储五项）
+
+- Source 存储五项与 Database pending 45 已整理为一页中文决策简报（每项选项/推荐/影响），存内部存储，公开树只记本摘要。
+- 推荐要点：采纳分层方案（B+E 为主、A 维持小体量、C/D 不作主方案）；大体量 approved 接受公开 Release（限 approved、含 review 严禁）；私有对象存储暂缓、review/restricted 继续 metadata-only/本地内部；manifest storage 扩展字段先行落地；Git 大体量副本默认只停新增、不删不改写历史。
+- 当前进度：只决策不迁移，未搬字节、未删数据、未改 manifest schema；公开导出关闭。是否成功：简报完成，无失败。本记录仅文档变更，未改代码，CI 以 PR checks 为准。
+- 后续：待用户对五项决策；获批后按决策包迁移六步执行（manifest 先行、试点双读对账），每批独立 PR。
