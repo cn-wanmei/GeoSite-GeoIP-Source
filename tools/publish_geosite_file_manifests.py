@@ -88,7 +88,7 @@ def publish_snapshots(catalog:dict[str,Any],input_dir:Path,output_dir:Path,sourc
    print(f"PUBLISHED {target}: {len(rows)} rows; commit={commit}; policy_revision={revision}")
  index={"schema_version":"1.0.0","index_type":"mutable-current-license-policy-pointer","sources":sorted(policy_index,key=lambda x:x["source_id"])}
  index_path=output_dir/"license-policy-index.json"
- index_path.write_text(json.dumps(index,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+ index_path.write_text(json.dumps(index,ensure_ascii=False,indent=2)+chr(10),encoding="utf-8")
  print(f"UPDATED {index_path}: {len(policy_index)} current source policy pointers")
  return {"created_files":created,"unchanged_files":unchanged,"record_count":total,"policy_index_sources":len(policy_index)}
 
