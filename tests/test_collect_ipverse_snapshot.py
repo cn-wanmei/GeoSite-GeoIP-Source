@@ -1,6 +1,6 @@
 import unittest
 
-from tools.collect_ipverse_snapshot import PRODUCTS, validate_as_json, validate_text_prefixes
+from tools.collect_ipverse_snapshot import PRODUCTS, parse_git_tree, validate_as_json, validate_text_prefixes
 
 
 class TestIpverseSnapshotHelpers(unittest.TestCase):
@@ -8,6 +8,11 @@ class TestIpverseSnapshotHelpers(unittest.TestCase):
         self.assertEqual(len(PRODUCTS), 4)
         for spec in PRODUCTS.values():
             self.assertRegex(spec["commit"], r"^[0-9a-f]{40}$")
+
+    def test_git_tree_nul_delimited_blob_paths(self):
+        blob = "0123456789abcdef0123456789abcdef01234567"
+        raw = f"100644 blob {blob}\\tdata/example.json".encode() + bytes([0])
+        self.assertEqual(parse_git_tree(raw), {"data/example.json": blob})
 
     def test_ipv4_plaintext_with_comments(self):
         data = b"# AS1234 IPv4\n\n192.0.2.0/24\n198.51.100.0/24\n"
