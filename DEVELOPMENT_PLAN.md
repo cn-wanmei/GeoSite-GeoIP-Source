@@ -467,3 +467,10 @@ Source Actions 最新总量：238 次，142 success、96 historical failure；So
 - 下游 Database mapping active 1,987、pending 45，内部合并 snapshot 190,553 条（public_export=false）；Rules 阶段 3/4 九客户端内部适配已完成，产物不公开。
 - 根目录 MIT LICENSE 已落地（仅自有代码/文档，不重新许可上游数据）；sing-geosite 继续 review 隔离，公开导出关闭。
 - 存储决策包已成文待用户决策（docs/STORAGE_DECISION_PACK.md），批准前不迁移、不删数据。
+
+
+## 2026-12-31：v2fly GeoSite MIT 数据直接采集
+- 上游：v2fly/domain-list-community；项目名 Domain List Community。
+- 固定 commit：a54b319844636541ebe75d7b0d35cf390cd631a6；许可证 MIT，完整 LICENSE 随数据归档。
+- 采集文件：1572 个；总字节数：835107。
+- 每个文件均记录 Git blob SHA、SHA256 和大小；manifest、README、LICENSE、来源链接及鸣谢已入库。
