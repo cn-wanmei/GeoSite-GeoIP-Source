@@ -1972,3 +1972,15 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 目前四项全量文件归档仍未完成；实际归档仍是三个样本 JSON。需通过 Actions 的 Run workflow 启动四项 matrix，随后核对 4 个产品 summary、每个 JSONL manifest、文件数、总字节、SHA256、Git blob SHA、解析错误与最终 Git commit。
 - as-ip-blocks 的完整文件数以本地固定 commit 的 `git ls-tree -r` 结果为准，不能使用 GitHub recursive tree 的 truncated 统计。
 - 如 as-metadata 的 72.7MB JSON 或 6.3MB CSV 导致 push/存储限制，保留 artifact 与 SHA256 manifest，记录失败并单独评估 Git LFS 或外部不可变对象存储；不得伪称已归档。
+
+
+## 2027-01-01：ipverse collector 首轮 CI 失败与修复记录（第二轮仍在执行）
+
+1. Run `53107098205`：四产品 matrix 的 helper tests 通过；as-metadata、country-ip-blocks、geo-ip-blocks 在 collector import 阶段失败，根因是脚本以文件路径执行时 repository root 未加入 `sys.path`，`from tools...` 找不到本地模块。修复：将仓库根目录显式加入 `sys.path`；补充 Git tree parser 与 Git blob SHA 回归测试。
+2. Run `53107232960`：country-ip-blocks、geo-ip-blocks、as-metadata 的采集/校验/Artifact 上传成功；as-ip-blocks 的 JSON validator 将可选 metadata.handle/description 错误地设为强制字段，导致部分有效 ASN 前缀数据被拒绝。上游 README 将 as-ip-blocks 定义为公告前缀数据，完整元数据另由 as-metadata 产品提供。修复：ASN 与前缀仍严格校验；缺失/空 metadata 改记 warning，不丢弃前缀，不伪造元数据。
+3. Run `53107657607`：新增 8 项 helper tests 全部通过；country-ip-blocks（708 文件）、geo-ip-blocks（759 文件）、as-metadata（2 文件）采集、校验和 Artifact 上传成功；as-ip-blocks 仍处于固定 commit checkout/fetch 阶段，尚未完成，不将其标记为成功。
+
+### 当前执行门禁
+- 本次成功上传的三个产品 Artifact 已可从 Run 53107657607 读取；尚未执行最终 publish job，因为 as-ip-blocks 未成功。
+- Source main 仍未写入四产品完整 snapshot；现有样本文件不代表全量完成。
+- 下一步等待 as-ip-blocks 完成全量 JSON/TXT 校验与 Artifact 上传；若失败，按真实日志修复。只有四个 matrix job 全部 success，才允许 publish job 一次性提交四产品 snapshot、file-level manifests 和中文开发记录。
