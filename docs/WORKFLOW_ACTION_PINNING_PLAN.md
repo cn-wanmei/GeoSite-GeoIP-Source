@@ -1,6 +1,6 @@
 # Workflow Action 钉版方案（2027-01-02 审计）
 
-> 状态：**Source 已落地（2027-01-02，PR 待填）；Database / Rules 待逐仓落地。** Source 12 个 workflow 文件共 24 处 `uses:` 已按本表替换为 commit SHA 钉版（只改 `uses:` 行）；本文件仍是三仓库统一的钉版依据，后续逐仓按本表替换并逐仓验证 CI。未被 PR 触发的 workflow 不得宣称已验证。
+> 状态：**Source 已落地（2027-01-02，PR #9，合并提交 `03540e2186c047bec8d26ae5efe278e0fbabc52c`）；Database / Rules 待逐仓落地。** Source 12 个 workflow 文件共 24 处 `uses:` 已按本表替换为 commit SHA 钉版（只改 `uses:` 行）；本文件仍是三仓库统一的钉版依据，后续逐仓按本表替换并逐仓验证 CI。未被 PR 触发的 workflow 不得宣称已验证。
 >
 > 底线不变：公开导出保持关闭；sing-geosite 保持 review 隔离。本方案不改变任何数据、pin、许可证或分发状态。
 
@@ -135,4 +135,4 @@
 ## 7. 结论
 
 - 72 处引用涉及 5 个官方 action，目标版本与 SHA 已逐个核实（第 2 节），兼容性风险集中在 download-artifact `artifact-ids` 路径一处，其余为无影响或期望的 fail-closed 变化。
-- Source 已于 2027-01-02 按本方案落地 24 处钉版（PR 待填，合并后回填 PR 号与合并 SHA）；Database 46 处、Rules 2 处待按第 5 节逐仓执行与验证。未被 PR 触发的 workflow 不得宣称已验证，须待其实际运行成功后另行记录。
+- Source 已于 2027-01-02 按本方案落地 24 处钉版（PR #9，合并提交 `03540e2186c047bec8d26ae5efe278e0fbabc52c`）；Database 46 处、Rules 2 处待按第 5 节逐仓执行与验证。未被 PR 触发的 workflow 不得宣称已验证，须待其实际运行成功后另行记录。
