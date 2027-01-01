@@ -2154,3 +2154,11 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - index blob SHA `b9afe6ac6ada075772c19e6e62146fe6f8b29fc6`；stable policy revision `05e673bb494e52b7`，unstable `7afdaa793e43f02c`。
 - 旧无 policy revision manifest 仍保留作历史证据；当前消费者必须严格使用 index 的 manifest_path，不得按 commit 直接读取旧文件。
 - Database 已新增在线下载并验证 Source current policy index 的 CI 步骤（Run 53118458473）；截至本日志提交时仍在执行下载/校验，等待其最终结论。
+
+## 2027-01-01：Database 已在线消费并校验 current license-policy index
+
+- Database 新增的跨仓库 CI 步骤从 Source main Raw 下载 `license-policy-index.json` 与其指向的 7 个不可变 manifest，并执行完整 revision / commit / status / public flag 校验。
+- Database Run `53118615942` completed/success：Source policy index 与 7 个 manifest 全部下载并校验通过。
+- Database Run `53118954493` 再次 completed/success：在 GeoIP parser 新增后，单元测试 115/115、Source current index download 和 validation 均通过。
+- Source 当前 index blob SHA `b9afe6ac6ada075772c19e6e62146fe6f8b29fc6`；sing stable/unstable 当前均为 review / public=false；Database 消费端已通过在线验证，不再仅依赖静态文档约定。
+- 此在线校验是 Database CI 门禁，尚未接入生产 canonical importer；不能据此宣称 GeoSite canonical 数据已批准或生产导入完成。
