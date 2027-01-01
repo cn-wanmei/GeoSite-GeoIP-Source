@@ -2432,3 +2432,31 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - PR CI：Validate source manifests Run 53195032726 success。
 - 合并 push main 验证（head `74b6dea0…`）：仅触发 Validate source manifests 53195279443 success、Live Potaroo 53195279482 success；其后 workflow_run Publish immutable GeoSite file-level manifests 53195395357 success。6 个已归档一次性 workflow 均未被 push 触发，无新增 failure——治理目标达成。
 - 本回填仅 DEVELOPMENT_LOG.md，预计无 CI check，如实记录。public_export=false、sing review 隔离不变。
+
+## 2027-01-02：存储五项按推荐采纳落地（分层/Release 限 approved/manifest storage/Git 停新增）
+
+### 推进详情
+- 用户按决策简报 B1–B5 推荐批准，Source 仓落地登记与门禁（不迁移存量字节、不删数据、不改写历史、不开启公开导出）：
+  1. B1 分层采纳记录：新增 `docs/STORAGE_POLICY.md`（五项采纳表、分层表、后续独立批准项）；`docs/STORAGE_DECISION_PACK.md` 状态与 §8 更新为已采纳，保留量化依据。
+  2. B2 Release 限 approved 策略：公开 Release/artifact 仅限 `license_status=approved`，approved-with-obligations/review/restricted/blocked 及含 review 成分混合包严禁；资产不可变、manifest SHA256 兜底、locator `<tag>#<asset-name>`。Release 试点本身未执行，独立 PR。
+  3. B3 私有对象存储暂缓：review/restricted 继续 metadata-only + 本地内部存储；`object-storage` 只许 private 登记，选型/费用另行批准。
+  4. B4 manifest `storage` 字段落地：schema 1.0.0→1.1.0（向后兼容，1.0.0 无 storage 仍合法，1.1.0 必须带 storage），字段 kind/locator/visibility/retention（+legacy 存量标记）；catalog 同步 1.1.0，38 个来源全登记——存量 11 个（7 GeoSite 快照含 sing stable/unstable review + ipverse 四产品 CC0）如实 `kind=git`/`visibility=public`/`legacy=true`，其余 27 个 metadata-only/private/locator=null。校验门禁：review/restricted/blocked 必须 private 或 metadata-only，唯一例外为政策前 review 存量 Git 登记（kind=git+legacy，不延伸 Release/artifact/对象存储，restricted/blocked 无例外）；locator 禁密钥/签名/查询串/URL/绝对路径。
+  5. B5 Git 只停新增：新增 `tools/check_git_large_additions.py` 门禁（新单文件 >10 MiB、PR 向 sources/ 新增 >1,000 文件或 >50 MiB 拒绝），validate-manifest workflow PR 触发（含 sources/** 路径）对 base diff 强制；当前树与历史不动，既有 pin 有效，删除/改写须单独批准。
+- `docs/MANIFEST_SPECIFICATION.md` 同步 v1.1.0 与 storage 章节。公开树只摘要计数，明细不入公开树；sing 继续 review 隔离，public_export=false 不变。
+
+### 当前进度
+- 登记与门禁随本 PR 提交；PR 号、CI run、合并 SHA 于合并后回填核对，不预先宣称通过。
+- 未执行：Release 试点迁移、私有对象存储选型、Git 瘦身——均须独立批准/PR。
+
+### 是否成功、失败与修复
+- 本地实现与测试成功（见测试结果）。本地部分树缺 sources/ 数据文件，test_validate_manifest 中 3 项读 UPSTREAM_MANIFEST.json 的用例在本地部分树报错（文件不存在），非本次变更引入；全量以 CI checkout 为准。
+
+### 测试结果
+- 新增 `tests/test_storage_policy.py` 17 项全过（向后兼容、review→private 门禁、legacy 例外边界、Release 限 approved、locator 卫生、新大文件拒绝、catalog 38 来源登记、Git 门禁三阈值）。
+- `validate_manifest.py` 对 catalog（38 条）与存量 18 个 file-level manifest（1.0.0）校验全 OK；dynamic snapshot 校验 OK；workflow YAML 解析 OK；门禁工具在临时 Git 仓实测小文件放行、11 MB 新增文件拒绝（exit 1）。
+- PR CI 结果待回填。
+
+### 后续安排
+1. 合并后核对 CI 与 main runs，回填 PR/CI/合并 SHA。
+2. Release 试点（单 ipverse 产品 + Database 双读对账）独立立项批准后执行。
+3. 公开导出仍关闭，须单独批准。
