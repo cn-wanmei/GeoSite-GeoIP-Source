@@ -459,3 +459,11 @@ Source Actions 最新总量：238 次，142 success、96 historical failure；So
 - [x] 记录四个 ipverse 产品 JSON 与 plaintext 文件路径差异，防止下游重复解析。
 - [x] 明确 Database 只从 JSON/CSV 生成规范化记录，TXT 与 as.json 仍逐文件校验并留存。
 - [ ] Database 全量导入需验证 file counts、bytes、JSON prefix counts 和 56 metadata warnings。
+
+## 2027-01-02：文档治理与当前状态（取代上方过期「当前」表述）
+
+上方各节为按日期追加的历史计划与当时状态，其中「Database/Rules 尚未完成、LICENSE 待决策」等下游表述已被后续推进取代；当前真值以 README「当前状态（2027-01-02，单一事实源）」为准，要点：
+
+- 下游 Database mapping active 1,987、pending 45，内部合并 snapshot 190,553 条（public_export=false）；Rules 阶段 3/4 九客户端内部适配已完成，产物不公开。
+- 根目录 MIT LICENSE 已落地（仅自有代码/文档，不重新许可上游数据）；sing-geosite 继续 review 隔离，公开导出关闭。
+- 存储决策包已成文待用户决策（docs/STORAGE_DECISION_PACK.md），批准前不迁移、不删数据。
