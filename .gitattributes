@@ -1,0 +1,4 @@
+# DEVELOPMENT_LOG.md / DEVELOPMENT_PLAN.md 为追加式记录：并发回推 rebase 时用 union 合并，
+# 保留双方追加内容，避免整文件冲突导致 workflow failure（2027-01-02 workflow failure 治理）。
+DEVELOPMENT_LOG.md merge=union
+DEVELOPMENT_PLAN.md merge=union
