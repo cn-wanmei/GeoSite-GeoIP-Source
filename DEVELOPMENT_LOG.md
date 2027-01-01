@@ -2532,3 +2532,11 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 同时校验 LICENSE/README 的 SHA256 与 Git blob SHA、manifest 路径唯一性、文件集合、扩展名计数、总文件数和总字节。
 - 校验通过后才记录本项为完成；文件总数以验证器输出与各产品 summary 为准。
 - 本验证只覆盖 ipverse 四个固定 CC0 产品，不代表其他 GeoIP 上游来源授权审查完成。
+
+## 2027-01-02：pin 升级批次回填（Source 收口）
+
+- PR #17（三上游 pin 升级采集形态改造）已合并，合并提交 `8fd8d509f2796a0c30cc4eb8bbc7fdf25ee5364f`，head `cdb6c60c251f0b1d5771f8c2d91c2d6df7342be2`；PR CI Validate source manifests Run 53199578193 success；合并后 main：Validate 53199808145、Audit label coverage 53199808100、Validate licensed external 53199808182、Publish file manifests 53199884203 均 success。
+- 采集：collect-ipverse 首批 Run 53199824976 success（r1 资产 manifest 未压缩缺陷，见上节）；collect-sing Run 53199829198 success（metadata-only 回推计数/哈希，review 内容不入公开树）。
+- PR #18（manifest 压缩修复 + r2 超越 + legacy publish 归档）已合并，合并提交 `30ab50cf0591ca5d7862897e7c3150eaf859da2b`，head `fc20356d104eca61a692f413305bb7d08edcda55`，CI Run 53201640844 success。r2 采集 Run 53201775431 success（summary 回推 `477a118e…`），独立复核 verify-ipverse Run 53202657514 success。失败记录：legacy publish Run 53200282797 failure、首批 verify Run 53200707633 failure，均已修复并如实记录，r1 资产保留不删不覆盖、不得引用。
+- 下游真值：Database active 2,005、pending 30，base snapshot `20270101-ee51cd50a5cb7881`、merged snapshot 185,655 条（`20270101-ad617660e628d81f`），跨仓勾稽 43/43 pass；Rules 九客户端重生成对账全过。README 计数同步更新。
+- public_export=false、sing review 隔离不变；后续周 cadence pin 检查按升级包执行。

@@ -38,7 +38,7 @@
 - [x] P2：ipverse 四个 CC0 GeoIP 产品已完成固定版本全量采集与 file-level manifest（294,806 个数据文件）；[ ] 其余 GeoIP 来源许可审查、独立采集与下游署名仍在推进。
 - [x] P3：固定 commit 的不可变 file-level JSONL manifest 已发布；Database 已消费主干清单并导入 5,636 条标签元数据（metadata-only）；随后完成 v2fly/sing 规则全量解析、include 展开、stable/unstable 差异、canonical candidates 和 2,032 条映射候选（均未批准公开）。
 
-GeoSite 已完成 v2fly、sing-geosite stable/unstable，以及 MetaCubeX 三个可许可外部输入源的固定版本归档；目前共 5,646 个原始文件、7,243,170 bytes，包含逐文件 SHA256、Git blob SHA、许可证文本和来源鸣谢。GeoIP 方面，ipverse 四个 CC0 产品已完成固定 commit 全量采集（294,806 个数据文件，见下表；此前「仅为小样本」的旧结论已作废），但这不代表所有 GeoIP 来源均已完成，其余来源仍按许可状态隔离推进。下游已消费本仓库固定版本：Database 以 Source 数据 commit `750735a81f13f42cc97d17de410604e6f332dc0e` 构建基础内部 snapshot（build_id `20270101-4e4359531611fc91`，public_export=false，仅 v2fly+ipverse）；其后 mapping 治理批准 active 1,987 项、pending 45 项，内部合并 snapshot 190,553 条（public_export=false，只存内部），已批准项的 sing 侧规则仅以合并结果进入该内部 snapshot，license_status=review 与公开隔离不变。Rules 阶段 3/4 多客户端内部适配已完成并全量对账，产物未公开、无订阅地址。
+GeoSite 已完成 v2fly、sing-geosite stable/unstable，以及 MetaCubeX 三个可许可外部输入源的固定版本归档；目前共 5,646 个原始文件、7,243,170 bytes，包含逐文件 SHA256、Git blob SHA、许可证文本和来源鸣谢。GeoIP 方面，ipverse 四个 CC0 产品已完成固定 commit 全量采集（新 pin 294,767 个数据文件，Release r2 资产存储，见下表；此前「仅为小样本」的旧结论已作废），但这不代表所有 GeoIP 来源均已完成，其余来源仍按许可状态隔离推进。下游已消费本仓库固定版本：Database 以 Source commit `477a118e52442c645a323eee95131cb1728d2cd8` 构建基础内部 snapshot（build_id `20270101-ee51cd50a5cb7881`，public_export=false，仅 v2fly+ipverse）；mapping 治理批准 active 2,005 项、pending 30 项，内部合并 snapshot 185,655 条（public_export=false，只存内部），已批准项的 sing 侧规则仅以合并结果进入该内部 snapshot，license_status=review 与公开隔离不变。Rules 阶段 3/4 多客户端内部适配已完成并全量对账，产物未公开、无订阅地址。
 
 
 ## GeoSite 新增第三方原始来源（2026-12-31）
@@ -83,7 +83,7 @@ GeoSite 已完成 v2fly、sing-geosite stable/unstable，以及 MetaCubeX 三个
 ## 当前状态（2027-01-02，单一事实源）
 
 - **本仓库职责不变**：上游原始数据采集与归档。v2fly 1,572 文件（MIT）、sing-geosite stable/unstable 新 pin 各 2,035 SRS（license_status=review，metadata-only 登记+内部归档，legacy Git 快照保留旧 pin；2027-01-02 三上游同批次 pin 升级执行中，ipverse 新快照走 Release 资产待 CI 发布）、ipverse 四产品 294,806 文件（CC0 发布产品口径）等固定版本归档与 file-level manifest 已完成；其余 GeoIP 来源按许可状态隔离推进，未完成者不冒充完成。
-- **下游实测状态**：Database mapping active **1,987**、pending **45**，内部合并 snapshot **190,553** 条（public_export=false）；Rules 阶段 3（Mihomo/sing-box/Egern）与阶段 4（Surge/Shadowrocket/Quantumult X/Loon/V2Ray/Xray）内部适配已完成。全部产物只在内部，未公开导出、无订阅地址。
+- **下游实测状态**：Database mapping active **2,005**、pending **30**，内部合并 snapshot **185,655** 条（public_export=false）；Rules 阶段 3（Mihomo/sing-box/Egern）与阶段 4（Surge/Shadowrocket/Quantumult X/Loon/V2Ray/Xray）内部适配已完成。全部产物只在内部，未公开导出、无订阅地址。
 - **许可证**：根目录 `LICENSE` 为 MIT（Copyright cn-wanmei），仅覆盖本仓库自有代码与文档，不重新许可归档的上游数据；review/restricted 数据不因该文件获得额外权利，sing-geosite 继续 review 隔离。
 - **存储**：存储决策包已成文（docs/STORAGE_DECISION_PACK.md，只决策不迁移），待用户决策；批准前不迁移、不删数据。
 - **底线**：公开导出保持关闭，开启须用户单独批准；RIR 注册国家不冒充真实 IP 地理位置。
