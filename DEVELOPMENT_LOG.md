@@ -2507,3 +2507,10 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - rule-set UPSTREAM_MANIFEST.json sha256 1b41216b870f6923657054adfd6a38184312605858e39c261943fc24096729fb（明细内部归档，公开树只记哈希）。
 - rule-set-unstable UPSTREAM_MANIFEST.json sha256 ed2fdd0c42746cd608f40ea6fc1b695744490760db7bf62985e82f50e36814d2（明细内部归档，公开树只记哈希）。
 - 存储政策：sing license_status=review，新快照内容只内部归档 + metadata-only 登记，不入公开 Git/Release/artifact；政策前 legacy Git 快照（旧 pin）保留不动。stable 与 unstable 独立核验，逐文件 Git blob SHA、SHA256、大小与 GPL LICENSE 证据均已校验。
+
+## 2027-01-02：ipverse manifest 压缩格式缺陷修复与 r2 资产超越（pin 升级批次）
+
+- 失败事实：pin 升级首批采集（Run 53199824976）发布的 Release 资产内逐文件 manifest 为未压缩全字段格式，summary 缺 `manifest_compacted` 等字段；旧流程的压缩步骤位于 legacy `publish-ipverse-snapshots.yml`（workflow_run），该 workflow 在新 Release 存储流程下失败（Run 53200282797），独立复核亦失败（Run 53200707633）。Database `parse_ipverse_geoip.py` 按压缩格式（`path/git_blob_sha/sha256/size_bytes`）消费，本地 snapshot 构建因此失败（KeyError: path），未强推、未改下游契约迁就缺陷。
+- 修复：`tools/collect_ipverse_snapshot.py` 直接写压缩 manifest 并在 summary 补 `manifest_record_schema/manifest_record_count/manifest_bytes/data_file_counts_by_extension/manifest_compacted=true`；legacy publish workflow 归档（仅 workflow_dispatch 且 job 永不运行，保留历史）；钉版方案行号同步。
+- 资产处置：r1 资产（tag `geoip-ipverse-<product>-<commit>`）不删除、不覆盖（不可变原则），以 r2 tag `geoip-ipverse-<product>-<commit>-r2` 重新发布超越；catalog locator 与 verify workflow 同步指向 r2。r1 资产为缺陷格式，不得被任何下游引用。
+- 后续：本 PR 合并后重新 dispatch collect-ipverse 与 verify-ipverse，以 CI 结果为准回填；public_export=false、sing review 隔离不变。

@@ -384,7 +384,7 @@
       "license_blob_sha": "0e259d42c996742e9e3cba14c677129b2c1b6311",
       "storage": {
         "kind": "github-release",
-        "locator": "geoip-ipverse-as-ip-blocks-40ffa5748c259b53601693136b2c0c2edeab875e#as-ip-blocks-40ffa5748c259b53601693136b2c0c2edeab875e.tar.gz",
+        "locator": "geoip-ipverse-as-ip-blocks-40ffa5748c259b53601693136b2c0c2edeab875e-r2#as-ip-blocks-40ffa5748c259b53601693136b2c0c2edeab875e.tar.gz",
         "visibility": "public",
         "retention": "retain-immutable"
       }
@@ -410,7 +410,7 @@
       "license_blob_sha": "0e259d42c996742e9e3cba14c677129b2c1b6311",
       "storage": {
         "kind": "github-release",
-        "locator": "geoip-ipverse-as-metadata-9559136c58f952ffdb49409b60df0b61d646746a#as-metadata-9559136c58f952ffdb49409b60df0b61d646746a.tar.gz",
+        "locator": "geoip-ipverse-as-metadata-9559136c58f952ffdb49409b60df0b61d646746a-r2#as-metadata-9559136c58f952ffdb49409b60df0b61d646746a.tar.gz",
         "visibility": "public",
         "retention": "retain-immutable"
       }
@@ -436,7 +436,7 @@
       "license_blob_sha": "0e259d42c996742e9e3cba14c677129b2c1b6311",
       "storage": {
         "kind": "github-release",
-        "locator": "geoip-ipverse-country-ip-blocks-fb7e0ec0b31775074eb1c5c6e663561a657ce99c#country-ip-blocks-fb7e0ec0b31775074eb1c5c6e663561a657ce99c.tar.gz",
+        "locator": "geoip-ipverse-country-ip-blocks-fb7e0ec0b31775074eb1c5c6e663561a657ce99c-r2#country-ip-blocks-fb7e0ec0b31775074eb1c5c6e663561a657ce99c.tar.gz",
         "visibility": "public",
         "retention": "retain-immutable"
       }
@@ -462,7 +462,7 @@
       "license_blob_sha": "0e259d42c996742e9e3cba14c677129b2c1b6311",
       "storage": {
         "kind": "github-release",
-        "locator": "geoip-ipverse-geo-ip-blocks-30183ebfa7696511c2cb0f0516def6d171176695#geo-ip-blocks-30183ebfa7696511c2cb0f0516def6d171176695.tar.gz",
+        "locator": "geoip-ipverse-geo-ip-blocks-30183ebfa7696511c2cb0f0516def6d171176695-r2#geo-ip-blocks-30183ebfa7696511c2cb0f0516def6d171176695.tar.gz",
         "visibility": "public",
         "retention": "retain-immutable"
       }

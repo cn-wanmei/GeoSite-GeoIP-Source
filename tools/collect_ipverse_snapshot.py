@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Collect one pinned ipverse CC0 product into an immutable Source snapshot."""
 from __future__ import annotations
-import argparse, hashlib, ipaddress, json, shutil, subprocess
+import argparse,pathlib, hashlib, ipaddress, json, shutil, subprocess
 from datetime import datetime, timezone
 from pathlib import Path
 import sys
@@ -119,10 +119,20 @@ def main():
   out=target/rel; out.parent.mkdir(parents=True,exist_ok=True); shutil.copyfile(source,out)
   records.append({"schema_version":"1.0.0","source_id":"geoip.ipverse."+a.product,"dataset_kind":spec["kind"],"upstream_repository":spec["repo"],"upstream_commit":commit,"upstream_tree_sha":tree,"source_path":rel,"git_blob_sha":expected_blob,"sha256":sha256(raw),"size_bytes":len(raw),"captured_at":a.captured_at,"license":"CC0-1.0","license_scope":spec["license_scope"],"license_status":"approved","fetch_allowed":True,"retain_allowed":True,"public_distribution_allowed":True,"semantic_scope":spec["semantic"]})
   total+=len(raw)
+ # Compact per-file manifest (path/git_blob_sha/sha256/size_bytes), the
+ # format Database parse + verify consume; previously a separate publish
+ # workflow compacted it, which the Release-asset flow replaced (2027-01-02).
+ extensions={}
  with jsonl_path.open("w",encoding="utf-8",newline="\n") as f:
-  for rec in records: f.write(json.dumps(rec,ensure_ascii=False,sort_keys=True)+"\n")
+  for rec in records:
+   compact={"path":rec["source_path"],"git_blob_sha":rec["git_blob_sha"],"sha256":rec["sha256"],"size_bytes":rec["size_bytes"]}
+   f.write(json.dumps(compact,separators=(",",":"))+"\n")
+   suffix=pathlib.Path(rec["source_path"]).suffix
+   extensions[suffix]=extensions.get(suffix,0)+1
+ manifest_bytes=jsonl_path.stat().st_size
+ if manifest_bytes>=90*1024*1024: raise SystemExit("compacted manifest approaches GitHub single-file limit")
  license_raw=(repo/"LICENSE").read_bytes(); readme_raw=(repo/"README.md").read_bytes()
- summary={"schema_version":"1.0.0","source_id":"geoip.ipverse."+a.product,"product":a.product,"upstream_repository":spec["repo"],"commit_sha":commit,"tree_sha":tree,"captured_at":a.captured_at,"data_file_count":len(records),"data_total_bytes":total,"validation_record_count":validation,"metadata_warning_file_count":len(metadata_warnings),"metadata_warning_count":sum(len(x["warnings"]) for x in metadata_warnings),"metadata_warning_samples":metadata_warnings[:20],"manifest_jsonl":str(jsonl_path),"license":"CC0-1.0","license_scope":spec["license_scope"],"license_file_sha256":sha256(license_raw),"license_file_blob_sha":blob_map["LICENSE"],"readme_sha256":sha256(readme_raw),"readme_blob_sha":blob_map["README.md"],"semantic_scope":spec["semantic"],"public_distribution_allowed":True}
+ summary={"schema_version":"1.0.0","source_id":"geoip.ipverse."+a.product,"product":a.product,"upstream_repository":spec["repo"],"commit_sha":commit,"tree_sha":tree,"captured_at":a.captured_at,"data_file_count":len(records),"data_total_bytes":total,"validation_record_count":validation,"metadata_warning_file_count":len(metadata_warnings),"metadata_warning_count":sum(len(x["warnings"]) for x in metadata_warnings),"metadata_warning_samples":metadata_warnings[:20],"manifest_jsonl":str(jsonl_path),"manifest_record_schema":["path","git_blob_sha","sha256","size_bytes"],"manifest_record_count":len(records),"manifest_bytes":manifest_bytes,"data_file_counts_by_extension":extensions,"manifest_compacted":True,"license":"CC0-1.0","license_scope":spec["license_scope"],"license_file_sha256":sha256(license_raw),"license_file_blob_sha":blob_map["LICENSE"],"readme_sha256":sha256(readme_raw),"readme_blob_sha":blob_map["README.md"],"semantic_scope":spec["semantic"],"public_distribution_allowed":True}
  summary_path.write_text(json.dumps(summary,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
  (target/"UPSTREAM_MANIFEST.json").write_text(json.dumps(summary,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
  print(json.dumps(summary,ensure_ascii=False))
