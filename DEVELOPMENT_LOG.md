@@ -2046,3 +2046,23 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 首轮验证 Run `53109846753` 失败：验证器错误地要求四产品 license_scope 必须全部为 dataset；实际 geo-ip-blocks 在其固定上游快照中声明的是 repository scope。该差异是合法的来源许可范围差异，不应被验证器误判为数据错误。
 - 修复：验证器允许 CC0-1.0 的 dataset / repository 两种范围，并逐产品要求 summary 与 UPSTREAM_MANIFEST 的 license、license_scope 完全一致；仍独立核验 LICENSE 文件 SHA256 和 Git blob SHA。
 - 修复后 Run `53110010979` success：as-ip-blocks 293,337、as-metadata 2、country-ip-blocks 708、geo-ip-blocks 759，合计 294,806 个文件；全部重新计算 SHA256 与 Git blob SHA，文件集合、大小、扩展名、LICENSE/README 和 manifest 均通过。
+
+
+## 2027-01-01：纠正 sing-geosite GPL 授权状态误标
+
+### 核验发现
+- Source catalog 曾将 sing-geosite stable/unstable 的 GPL-3.0-or-later 标记为 approved，并使用“Per user-confirmed GeoSite policy”作为理由。
+- 回查既有用户上下文：用户明确接受“按上游开源许可证分发”的总体原则，但没有找到对“将 main 分支 repository-level GPL-3.0-or-later 追溯应用到 rule-set / rule-set-unstable 两个固定分支快照”的明确单独确认。此前的 approved 状态及其理由超出了可验证授权。
+- GitHub API 核验：LICENSE 所在 main commit `dd64ae0ebf2ee69166c0510042b3e96c085f27df` 日期为 2024-09-12，有父提交 `f51c57d77a13119fc5fe70b9a69faad53e959093`；stable 数据快照 `5bc9041258ec02e28d4a92d26524bdb3cbb3097f` 与 unstable 快照 `8faf00604aab4e74f42767c5d8a221d75e1c47c6` 均为 root commit（无 parents），固定快照本身不含 LICENSE。
+- 因此，LICENSE 文本可以作为独立仓库级证据保留，但不能声称它存在于两个固定数据快照，也不能据此直接认定历史快照授权适用。
+
+### 修复
+- `manifests/upstream-sources.json` 中 stable/unstable 的 `license_status` 均由 approved 改为 review。
+- 两份 branch `UPSTREAM_MANIFEST.json` 同步增加 `license_status=review`、`license_review_reason` 和 `license_scope_evidence`，明确区分数据 commit 与 LICENSE commit。
+- 保留完整 LICENSE 副本、SHA256、Git blob SHA、license commit URL 与原始数据快照，不删除来源证据。
+- 这是一项审计状态纠正，不改变原始 SRS 文件、固定 commit、文件 SHA256 或 Source 数据内容。
+
+### 影响与后续
+- sing-geosite 规则仍可作为内部审查数据解析，但必须携带 `license_status=review`，不得作为已批准可公开分发数据。
+- Database 的 sing SRS parser/schema/canonical artifact 必须同步传播 review 状态，并重新生成包含正确 license provenance 的 canonical artifact 与 mapping evidence。
+- Rules public export 继续关闭；不得把本次总体开源许可接受解释为特定 GPL 适用范围的明确批准。
