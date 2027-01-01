@@ -61,6 +61,47 @@ jobs:
                   raise SystemExit(f"snapshot file count mismatch for {s['product']}: {actual}")
               print(json.dumps({"product":s["product"],"files":actual,"bytes":s["data_total_bytes"],"validated":s["validation_record_count"],"metadata_warning_files":s.get("metadata_warning_file_count",0),"metadata_warnings":s.get("metadata_warning_count",0)},ensure_ascii=False))
           PY
+      - name: Compact per-file manifests before Git commit
+        run: |
+          python - <<'PY'
+          import json
+          from collections import Counter
+          from pathlib import Path
+          summaries=sorted(Path('manifests/generated/geoip/ipverse').glob('*/*.json'))
+          if len(summaries)!=4:
+              raise SystemExit('expected four summaries before manifest compaction')
+          for summary_path in summaries:
+              summary=json.loads(summary_path.read_text(encoding='utf-8'))
+              manifest=Path(summary['manifest_jsonl'])
+              tmp=manifest.with_suffix(manifest.suffix+'.compact')
+              root=Path('sources/geoip/ipverse')/summary['product']/summary['commit_sha']
+              count=0
+              extensions=Counter()
+              with manifest.open(encoding='utf-8') as source, tmp.open('w',encoding='utf-8',newline='\\n') as output:
+                  for line in source:
+                      rec=json.loads(line)
+                      rel=rec['source_path']
+                      target=root/rel
+                      if not target.is_file() or target.stat().st_size!=rec['size_bytes']:
+                          raise SystemExit('snapshot file missing or size mismatch: '+str(target))
+                      compact={'path':rel,'git_blob_sha':rec['git_blob_sha'],'sha256':rec['sha256'],'size_bytes':rec['size_bytes']}
+                      output.write(json.dumps(compact,separators=(',',':'))+'\\n')
+                      extensions[Path(rel).suffix]+=1
+                      count+=1
+              if count!=summary['data_file_count']:
+                  raise SystemExit('manifest record count mismatch: '+summary['product'])
+              tmp.replace(manifest)
+              summary['manifest_record_schema']=['path','git_blob_sha','sha256','size_bytes']
+              summary['manifest_record_count']=count
+              summary['manifest_bytes']=manifest.stat().st_size
+              summary['data_file_counts_by_extension']=dict(extensions)
+              summary['manifest_compacted']=True
+              if summary['manifest_bytes']>=90*1024*1024:
+                  raise SystemExit('compacted manifest still approaches GitHub single-file limit: '+summary['product'])
+              summary_path.write_text(json.dumps(summary,ensure_ascii=False,indent=2)+'\\n',encoding='utf-8')
+              (root/'UPSTREAM_MANIFEST.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2)+'\\n',encoding='utf-8')
+              print(json.dumps({'product':summary['product'],'records':count,'manifest_bytes':summary['manifest_bytes'],'extensions':dict(extensions)},ensure_ascii=False))
+          PY
       - name: Record collection and publisher run in Chinese development documents
         run: |
           python - <<'PY'
