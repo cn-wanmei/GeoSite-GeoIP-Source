@@ -1867,3 +1867,12 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - Source Actions 全量复核 238 次：142 success、96 historical failure；本轮 publisher 新增 2 次 success，Source manifest validation 新增 2 次 success。
 - Database Actions 全量 17 次：15 success、2 historical failure；最新全量导入 Run 52976238093 success，26/26 tests。
 - 完整分类见 Source 根目录 `CI_FAILURE_AUDIT.md`。
+
+
+## 2027-01-01：中断恢复后三仓库进度与 CI 对账
+- Source main HEAD：\`01ee1ce13b483a5b9c0458e11b367379bab6fc39\`；Actions 238 次，142 success、96 historical failure；八个 workflow 最新 run 均 success。
+- Database main HEAD：\`8f3a0a132c576eb30fbf457e4ae584344d6aa65c\`；63 次，45 success、18 historical failure。最新 canonical pipeline Run 52990324520 success，92/92 tests，2,032 mapping candidates；详细结果见 Database 报告。
+- Rules main HEAD：\`383e9fb2443684f62b0005c80c51d804f397e0b2\`；2 次，1 success、1 historical failure。
+- 发现本仓库 CI_FAILURE_AUDIT.md 的关联仓库段落仍引用 Database 仅 1 次运行的旧统计；已按 Actions API 全部 63 次运行及各 workflow 分类更新。
+- GeoIP 全量采集仍未完成；Potaroo / 五大 RIR 仅做临时技术验证，许可继续 review；DB-IP Lite 仅完成校验和验证，分发署名门禁仍需贯通。
+- 本轮未改写任何历史 CI conclusion；所有统计以 GitHub Actions API 为准。

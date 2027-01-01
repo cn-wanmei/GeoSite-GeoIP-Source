@@ -83,10 +83,10 @@
 - Artifact 18329532016，613 bytes，为验证证据，不是数据库文件。
 - 原始数据库在 runner 临时目录使用后清理；公开分发仍关闭，CC BY 4.0 attribution obligations 仍须在所有目标渠道落实。
 
-## 三、关联仓库 CI 核验
+## 三、关联仓库 CI 核验（2027-01-01 复核）
 
-- Database：全部 1 次运行成功。Run 52958429164 / Job 163965054983，10/10 tests；internal 与 public 合成 fixture 校验通过。没有发现失败 run。
-- Rules：共 2 次运行，1 次失败、1 次成功。失败 Run 52959052498 的合成 fixture 漏登记 web/geoip-lookup-page target；生成器正确失败关闭。修复后 Run 52959293437 / Job 163967912994 success，7/7 tests，sidecar 生成成功。
+- Database：共 63 次 Actions runs，45 success / 18 historical failure。Build canonical GeoSite candidate snapshot 9（5/4）；Validate Database manifest 31（24/7）；Audit MetaCubeX GeoSite generator config dependencies 4（3/1）；Parse pinned v2fly GeoSite rules 8（4/4）；Parse pinned sing-geosite SRS snapshots 4（3/1）；Validate GeoSite label index 7（6/1）。最新候选构建 Run 52990324520 / Job 164070984277 success，92/92 tests；最新 manifest Run 52990324486 success。同步前 Database main HEAD 为 8f3a0a132c576eb30fbf457e4ae584344d6aa65c；全量代码 pipeline 成功运行基于 e232195d42fab75c9ae90b49e1e32308a27eed07，随后仅文档同步。18 次失败均已记录根因和修复闭环。
+- Rules：共 2 次运行，1 次失败、1 次成功。失败 Run 52959052498 的合成 fixture 漏登记 web/geoip-lookup-page target；生成器正确失败关闭。修复后 Run 52959293437 / Job 163967912994 success，7/7 tests，sidecar 生成成功。当前 Rules main HEAD 383e9fb2443684f62b0005c80c51d804f397e0b2。
 - Rules 的通过仅覆盖合成 fixture 和 attribution sidecar，不代表真实 DB-IP 署名已注入客户端产物，也不代表 Egern 适配器或 Raw 分发已实现。
 
 ## 四、当前状态与剩余风险
@@ -152,3 +152,11 @@ MetaCubeX geosite.yaml 有 12 个键、geosite-lite.yaml 有 24 个键，去重�
 - Database 已通过 Raw URL 消费其中三份主干标签清单，完成 5,636 条 metadata-only 标签索引导入，详见 Database DEVELOPMENT_LOG.md 与 Run 52976238093。
 
 本轮 Source 新增 4 次 Actions runs（2 次 Validate source manifests、2 次 publisher），全部 success；Source 总量更新为 238 次，142 success、96 historical failure。当前 Source main HEAD 在文档同步前为 c6ea9d6c10ac55e71b1a3b2e2e0dbab33131f80b；后续文档提交会继续推进 HEAD，CI head SHA 与 main HEAD 不应混淆。
+
+
+## 2027-01-01 三仓库复核补充
+- Source main HEAD：\`01ee1ce13b483a5b9c0458e11b367379bab6fc39\`；238 total / 142 success / 96 historical failure。八个 workflow 各自最新 run 均 success。
+- Database main HEAD（本轮同步前）：\`8f3a0a132c576eb30fbf457e4ae584344d6aa65c\`；63 total / 45 success / 18 historical failure。最新 Build canonical GeoSite candidate Run 52990324520 success，latest manifest Run 52990324486 success。
+- Rules main HEAD：\`383e9fb2443684f62b0005c80c51d804f397e0b2\`；2 total / 1 success / 1 historical failure。最新 attribution workflow Run 52959293437 success。
+- Database 最新 pipeline：383,330 inputs -> 251,107 canonical candidates；102,193 cross-source exact candidate groups；2,032 mapping candidates，全部待审，approved=0、public export=false。
+- 本报告此前“Database 仅 1 次运行”的旧统计已替换为 63 次完整统计；早期数字不再代表当前总量。

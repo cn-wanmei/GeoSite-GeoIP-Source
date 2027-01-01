@@ -301,3 +301,12 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 - [ ] 规则内容 parser、跨源语义归一化、冲突审查和 Rules 分发仍未完成。
 
 Source Actions 最新总量：238 次，142 success、96 historical failure；Source 八个 workflow 的最新运行均成功。详情见根目录 CI_FAILURE_AUDIT.md。
+
+
+## 2027-01-01：当前三仓库状态对账
+- [x] 复核 Source main HEAD 与全部 238 次 Actions runs：142 success / 96 historical failure；八个 workflow 最新运行均成功。
+- [x] 复核 Database 全部 63 次 Actions runs：45 success / 18 historical failure；最新 canonical build Run 52990324520 success。
+- [x] 复核 Rules 全部 2 次 Actions runs：1 success / 1 historical failure；最新 Run 52959293437 success。
+- [x] 修正本仓库 CI_FAILURE_AUDIT.md 中关联 Database 旧统计（原误留 1 次运行，现改为 63 次完整统计）。
+- [ ] GeoIP 全量采集、许可审查和长期归档策略仍待完成；不得将临时 RIR/Potaroo 技术验证视为许可批准。
+- [ ] 后续升级 Node.js 24 兼容 GitHub Actions，消除非阻断弃用警告。
