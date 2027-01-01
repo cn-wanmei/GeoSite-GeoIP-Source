@@ -2066,3 +2066,6 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - sing-geosite 规则仍可作为内部审查数据解析，但必须携带 `license_status=review`，不得作为已批准可公开分发数据。
 - Database 的 sing SRS parser/schema/canonical artifact 必须同步传播 review 状态，并重新生成包含正确 license provenance 的 canonical artifact 与 mapping evidence。
 - Rules public export 继续关闭；不得把本次总体开源许可接受解释为特定 GPL 适用范围的明确批准。
+
+
+- 补充 `docs/LICENSE_POLICY.md`：明确 sing-geosite 两个无父提交分支快照的 GPL 适用范围仍为 review，区分复制许可证文本与实际授权适用性。
