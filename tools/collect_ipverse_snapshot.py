@@ -13,7 +13,15 @@ PRODUCTS = {
 }
 def run(args,cwd=None): return subprocess.check_output(args,cwd=cwd,text=True).strip()
 def sha256(data): return hashlib.sha256(data).hexdigest()
-def git_blob_sha(data): return hashlib.sha1(b"blob "+str(len(data)).encode("ascii")+b"\0"+data).hexdigest()
+def git_blob_sha(data): return hashlib.sha1(b"blob "+str(len(data)).encode("ascii")+b"\\0"+data).hexdigest()
+def parse_git_tree(tree_raw):
+ result={}
+ for entry in tree_raw.split(bytes([0])):
+  if not entry: continue
+  meta,path=entry.split(bytes([9]),1)
+  mode,obj_type,oid=meta.decode("ascii").split()
+  if obj_type=="blob": result[path.decode("utf-8")]=oid
+ return result
 def validate_text_prefixes(data,path):
  text=data.decode("utf-8"); expected=4 if "ipv4" in path else 6 if "ipv6" in path else None
  if expected is None: raise ValueError("cannot infer IP family: "+path)
@@ -59,12 +67,7 @@ def main():
  tree=run(["git","rev-parse",commit+"^{tree}"],repo)
  if tree!=spec["tree_sha"]: raise SystemExit("upstream tree SHA mismatch")
  tree_raw=subprocess.check_output(["git","ls-tree","-r","-z",commit],cwd=repo)
- blob_map={}
- for entry in tree_raw.split(bytes([0])):
-  if not entry: continue
-  meta,path=entry.split(bytes([9]),1)
-  mode,obj_type,oid=meta.decode("ascii").split()
-  if obj_type=="blob": blob_map[path.decode("utf-8")]=oid
+ blob_map=parse_git_tree(tree_raw)
  names=list(blob_map)
  if not names: raise SystemExit("empty upstream tree")
  if a.product=="as-metadata": data_names=[x for x in names if x in ("as.csv","as.json")]
