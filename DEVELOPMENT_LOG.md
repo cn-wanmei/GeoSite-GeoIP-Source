@@ -2201,3 +2201,27 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 2. 清理 README 旧结论、建立单一状态事实源；补 .gitignore；Actions 逐步 pin SHA 并统一版本。
 3. Source 存储策略（30 万文件 Git 膨胀）在下一次全量更新前提出方案，待用户决策；根目录 LICENSE 待用户决定自身代码许可证。
 4. sing-geosite 许可证适用范围继续审查，未确认前保持 review 隔离。
+
+## 2027-01-01：阶段 1 收口记录——固定版本被消费与完成情况（Source）
+
+### 推进详情
+- 本 PR 仅追加本记录并修正 README 一处过时结论，不修改任何数据、代码与 manifest：README 中「现有 ipverse 内容仅为小样本」旧结论标注作废，改为 ipverse 四产品已全量采集（294,806 文件）且阶段 1 已消费固定版本。
+- 阶段 1 被消费的固定版本：Database 以 Source 数据 commit `750735a81f13f42cc97d17de410604e6f332dc0e` 构建内部 snapshot（远端 Source main `be285244dd2e0f2c11e313818887d075cd610da1` 仅多接管日志文档提交，v2fly/ipverse 数据与 pin 不变）。五来源 upstream pin：v2fly/domain-list-community `a54b319844636541ebe75d7b0d35cf390cd631a6`（MIT，1,572 文件）；ipverse/as-ip-blocks `5e04faf85910a460da324ac2fae514f890fc7d22`、as-metadata `88e788704a02e73521e64e092fc576ba3fd24787`、country-ip-blocks `69be18f77c1e71c7875682ed4cd3702bb324109a`、geo-ip-blocks `3111af18fd633592809f0610378d726c6c9f7bc1`（均 CC0-1.0，合计 294,806 文件、172,032,760 bytes）。
+- 下游完成情况：Database 内部 snapshot build_id `20270101-4e4359531611fc91`（public_export=false，数据不进 Git），计数零偏差——v2fly canonical 122,085、ipverse 规范化 1,701,814（校验记录 1,828,696 = 1,701,814 + 126,882，差为 as.json 未规范化口径差，as.json 仅 hash 校验保留 inventory，待 CSV parity review）。Rules 已对该 snapshot 全量生成 internal Egern 产物并对账：3,433 个 YAML、excluded asn-origin-prefix 528,156 / country-metadata 491、无 geoip_set、两次生成逐文件 sha256 一致、独立复算精确匹配。产物本地 internal、不公开、无订阅地址，未做 Egern App 真机实测（仍 research）。
+- sing-geosite stable/unstable 保持 license_status=review、public_distribution_allowed=false 隔离，未进入阶段 1 snapshot 与任何客户端产物；mapping 队列真值 exact-set 1,654 / partial-overlap 354 / disjoint 24 全部 pending，未批量批准。
+
+### 当前进度
+- 阶段 1（v2fly + ipverse 最小闭环）下游已完成并收口；Source 数据未变，本仓库无代码变更。遗留：Database CI snapshot artifact（设计 PR-4）因 GitHub App 缺 workflows 写权限（403）未完成；Egern 真机抽查未做；as.json/as.csv parity review 未做。
+
+### 是否成功、失败与修复
+- 本次推进成功：记录与 README 修正完成，数字与下游实测一致。
+- 失败记录：本仓库无新增失败。跨仓失败（Rules 首跑拒绝 manifest auxiliary 文件 source_id=null）已在 Rules 侧修复并记录于 Rules DEVELOPMENT_LOG；PR-4 workflow 权限阻塞见上，未重试写 workflow 文件。
+
+### 测试结果
+- 本地：Source 克隆（数据 commit 750735a）`python -m unittest discover -s tests`，136 tests OK，Python 3.12.3；此后 main 仅多文档提交，代码与数据未变。
+- CI：本 PR 仅改 README/DEVELOPMENT_LOG，预计不触发 workflow check runs；不得宣称 CI 通过，以 PR 页面实际 checks 为准。提交 SHA 以 PR head 为准，合并后下一次记录回填。
+
+### 后续安排
+1. 阶段 2 配合 Database：mapping 治理证据、as.json/as.csv parity、workflow Source pin 统一、存储策略方案（30 万文件 Git 膨胀）待用户决策。
+2. sing-geosite 许可证适用范围继续审查，未确认前保持 review 隔离；其余 GeoIP 来源按许可状态推进。
+3. 全程不开启公开导出、不批量批准 pending mapping、review/restricted 数据不进入公开分发。
