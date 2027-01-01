@@ -2587,3 +2587,10 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 ### 后续安排
 1. dispatch validate-external-geosite 独立复核四来源不可变归档；publish-geosite-file-manifests 发布新 pin generated manifest 并核对 license-policy-index。
 2. Database 阶段新增 china-list 类别并消费本 pin；Rules 适配随后，公开导出仍须用户单独批准。
+
+### 回填（2027-01-02，china-list 采集收口）
+- PR #20（采集工具/workflow/钉版清单/日志）已合并，合并提交 `65e97bdd79b64ed1426f4e30d03dc291e2d2491d`，head `82064e6fb7a4a3648455e1518073ca98ccffbcd1`；PR CI Validate source manifests Run 53211378672 success，合并后 main Validate Run 53211552642 success。
+- 采集：dispatch collect-china-list Run 53211569128 success，CI 回推提交 `80d1014789dec0d153d2e1f03ef8fba788f72dd1`。pin `cec9ce1eb38bc8feced1282cf494a82e4e8b1e5f` → `1353593db277f38fc4fad54ead95b9671183c342`；accelerated-domains 107,645 条/3,940,289 bytes（blob `18662c48e4d7c04e273375c6701a0337c515d42e`，sha256 `9b6fd0a07c79aaa0bb22bd34478a39cdd4d2424790d6eb0c9c635e172c47002b`），google 112 条、apple 165 条（blob 与旧 pin 相同）；合计 107,922 条目行、跨文件唯一域名 107,921、3,953,563 bytes。LICENSE blob `e1d98509456e841f4cd793b21f14aac2c370f9e9` 与旧 pin 逐字节相同（WTFPL v2 原文不变，证据锚点更新至新 pin）。
+- generated manifest：publish-geosite-file-manifests Run 53211635585 success，发布 `geosite.felixonmars.dnsmasq-china-list@1353593db277f38fc4fad54ead95b9671183c342.policy-4f688443406181f7.jsonl`，license-policy-index 指针已更新至新 pin（approved，public_distribution_allowed=true），回推后 main `67f601a66348ddda35ffd1157bd5603cd034daa1`；旧 pin generated manifest 保留不删。
+- 独立复核：dispatch validate-external-geosite Run 53211800724 success（四来源不可变归档逐文件核对）、validate-manifest Run 53211803209 success，其后 publish Run 53211899999 success（无新版本）。
+- Source 阶段完成；public_export=false 不变。Database 新增 china-list 类别消费本 pin 为下一阶段，Rules 适配随后，公开导出仍须用户单独批准。
