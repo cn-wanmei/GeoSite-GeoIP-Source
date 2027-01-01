@@ -563,8 +563,8 @@
       "path": "*.srs",
       "observed_file_count": 2032,
       "license": "GPL-3.0-or-later",
-      "license_status": "approved",
-      "reason": "Per user-confirmed GeoSite policy, the SagerNet/sing-geosite repository GPL-3.0-or-later license is applied to the pinned rule-set branch snapshot. The complete LICENSE from pinned repository main commit dd64ae0ebf2ee69166c0510042b3e96c085f27df is copied with each branch snapshot. Stable and unstable are independent and never overwrite each other.",
+      "license_status": "review",
+      "reason": "Repository main LICENSE at commit dd64ae0ebf2ee69166c0510042b3e96c085f27df declares GPL-3.0-or-later and is copied as separate license evidence. The pinned rule-set snapshot commit 5bc9041258ec02e28d4a92d26524bdb3cbb3097f and rule-set-unstable snapshot commit 8faf00604aab4e74f42767c5d8a221d75e1c47c6 are root commits with no parents and contain no LICENSE file. The user accepted distribution under upstream open-source licenses generally, but did not explicitly confirm applying this repository-level GPL license to these two orphan branch snapshots. Keep license_status=review until applicability is established; copying the separate LICENSE is provenance, not proof of retroactive applicability.",
       "collection_mode": "immutable-git-snapshot",
       "license_scope": "repository",
       "evidence_urls": [
@@ -582,8 +582,8 @@
       "path": "*.srs",
       "observed_file_count": 2032,
       "license": "GPL-3.0-or-later",
-      "license_status": "approved",
-      "reason": "Per user-confirmed GeoSite policy, the SagerNet/sing-geosite repository GPL-3.0-or-later license is applied to the pinned rule-set branch snapshot. The complete LICENSE from pinned repository main commit dd64ae0ebf2ee69166c0510042b3e96c085f27df is copied with each branch snapshot. Stable and unstable are independent and never overwrite each other.",
+      "license_status": "review",
+      "reason": "Repository main LICENSE at commit dd64ae0ebf2ee69166c0510042b3e96c085f27df declares GPL-3.0-or-later and is copied as separate license evidence. The pinned rule-set snapshot commit 5bc9041258ec02e28d4a92d26524bdb3cbb3097f and rule-set-unstable snapshot commit 8faf00604aab4e74f42767c5d8a221d75e1c47c6 are root commits with no parents and contain no LICENSE file. The user accepted distribution under upstream open-source licenses generally, but did not explicitly confirm applying this repository-level GPL license to these two orphan branch snapshots. Keep license_status=review until applicability is established; copying the separate LICENSE is provenance, not proof of retroactive applicability.",
       "collection_mode": "immutable-git-snapshot",
       "license_scope": "repository",
       "evidence_urls": [
