@@ -65,6 +65,9 @@ jobs:
         with:
           fetch-depth: 0
       - uses: actions/download-artifact@v4
+      - name: Sync latest main before applying collection artifacts
+        run: git pull --rebase origin main
+      - uses: actions/download-artifact@v4
         with:
           pattern: ipverse-snapshot-*
           merge-multiple: true
@@ -91,7 +94,6 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git pull --rebase origin main
           git add sources/geoip/ipverse manifests/generated/geoip/ipverse DEVELOPMENT_LOG.md DEVELOPMENT_PLAN.md
           git commit -m "data(geoip): collect pinned ipverse CC0 snapshots"
           git push origin HEAD:main
