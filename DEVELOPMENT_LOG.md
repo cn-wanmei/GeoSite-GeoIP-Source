@@ -2002,3 +2002,33 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - geo-ip-blocks：759 files；25317274 bytes；validation records 698008；manifest 140222 bytes；metadata warning files 0。
 - 已保留固定 commit、tree SHA、README/LICENSE、逐文件 Git blob SHA、SHA256、size 和压缩后的 JSONL manifest。
 - CC0 许可只覆盖 ipverse 发布产品，不扩展至底层数据提供方。
+
+
+## 2027-01-01：GeoIP 四产品全量归档最终回读与恢复发布验收
+
+### 执行结果
+- Collection Run：`53108117954`。四个 matrix 产品的 collector、数据校验和 tar Artifact 均已完成；四个 Artifact 均从该 Run 成功读取。
+- 首次 Publisher Run：`53108496404`。下载、解包、文件数/大小校验和开发文档生成成功；最后 push 因远端 main 在执行期间前进而被拒绝（non-fast-forward）。没有强推，没有覆盖主分支。
+- Recovery Publisher Run：`53108667541`，最终结论 success。重新 checkout 最新 main，重新下载四个原始 Artifact，解包、压缩逐文件 manifest、验证后提交成功。
+- Source main 最终 commit：`dcbe407889604fc6e49588889550cc90f21eb74f`，提交信息 `data(geoip): recover and publish four pinned ipverse snapshots`。已从 GitHub API 回读 main 和四个产品 summary JSON。
+
+### 四产品固定快照与回读统计
+| 产品 | 固定上游 commit | 数据文件 | 数据字节 | 校验记录 | manifest 记录 | manifest 字节 |
+|---|---|---:|---:|---:|---:|---:|
+| as-ip-blocks | `5e04faf85910a460da324ac2fae514f890fc7d22` | 293,337 | 58,982,501 | 625,935 | 293,337 | 55,626,688 |
+| as-metadata | `88e788704a02e73521e64e092fc576ba3fd24787` | 2 | 78,996,337 | 253,764 | 2 | 348 |
+| country-ip-blocks | `69be18f77c1e71c7875682ed4cd3702bb324109a` | 708 | 8,736,648 | 250,989 | 708 | 136,217 |
+| geo-ip-blocks | `3111af18fd633592809f0610378d726c6c9f7bc1` | 759 | 25,317,274 | 698,008 | 759 | 140,222 |
+| **合计** | 4 个固定快照 | **294,806** | **172,032,760** | **1,828,696** | **294,806** | **55,903,475** |
+
+### 完整性与边界
+- 四个 summary JSON 已回读；每个 summary 的 manifest_record_count 与 data_file_count 相等；manifest_compacted=true。每个 manifest 记录 path、Git blob SHA、SHA256、size_bytes。
+- 四个产品的 LICENSE、README、UPSTREAM_MANIFEST.json 随固定 commit 快照保留；产品许可证标记 CC0-1.0，仅适用于 ipverse 发布产品，不扩展至底层 RIR/BGP/WHOIS/geofeed 原始输入。
+- as-ip-blocks 有 56 个文件的 handle/description 元数据 warning；有效 ASN/前缀数据均保留，warning 不作为数据丢弃条件。
+- 本次完成的是 ipverse 四个产品的固定快照归档，不等于 GeoIP 26 个上游来源的全部许可证审查完成，也不等于所有 GeoIP 来源已批准。
+- 原 workflow Run `53108117954` 的 publish job 因旧的单 workflow 发布实现失败；独立 Recovery Publisher Run `53108667541` 成功完成归档。不得把旧失败隐藏，也不得把它误报为最终归档失败。
+
+### 后续安排
+1. 对四份 JSONL manifest 执行独立的全量 SHA256/Git blob/文件存在性复核，并建立可重复的仓库级验证 workflow。
+2. 将 GeoIP 采集从一次性固定快照升级为定期更新、差异检测和新增版本保留流程。
+3. 继续完成 GeoIP 其余上游来源许可证审查；只有逐来源授权边界清楚后，才扩大 Source 收集范围及下游分发。
