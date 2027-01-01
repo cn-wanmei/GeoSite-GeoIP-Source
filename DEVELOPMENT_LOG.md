@@ -2162,3 +2162,10 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - Database Run `53118954493` 再次 completed/success：在 GeoIP parser 新增后，单元测试 115/115、Source current index download 和 validation 均通过。
 - Source 当前 index blob SHA `b9afe6ac6ada075772c19e6e62146fe6f8b29fc6`；sing stable/unstable 当前均为 review / public=false；Database 消费端已通过在线验证，不再仅依赖静态文档约定。
 - 此在线校验是 Database CI 门禁，尚未接入生产 canonical importer；不能据此宣称 GeoSite canonical 数据已批准或生产导入完成。
+
+## 2027-01-01：ipverse 双格式数据布局补充
+
+- 根据上游官方 README 核实四个产品的实际文件结构：as-ip-blocks 的 aggregated.json + ipv4/ipv6-aggregated.txt；country-ip-blocks 同样使用 aggregated.json + ipv4/ipv6-aggregated.txt；geo-ip-blocks 使用 <cc>.json + <cc>-ipv4.txt / <cc>-ipv6.txt；as-metadata 提供 CSV 和 JSON。
+- 更新 docs/DATA_SPECIFICATION.md，明确 JSON 是结构化解析输入，TXT 是替代导出，只做 hash verification 与 file inventory，不重复生成 prefix records。
+- 此差异导致 Database 首次全量导入 Run 53119692827 失败；Database 已按此修正，修复后全量 Run 53120070785 正在执行。
+- Source 原始归档未改变，四产品文件总数、bytes 和 file-level manifests 仍保持原样。
