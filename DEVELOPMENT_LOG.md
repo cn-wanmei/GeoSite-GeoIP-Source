@@ -2426,3 +2426,9 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 1. 合并后核对 main runs：确认无一次性 workflow 被 push 触发、无新增 failure；必要时 dispatch validate-manifest 验证。
 2. 后续更新上游 pin 时：先合并 pin 变更，再手动 dispatch 对应采集 workflow，并记录 run 结果。
 3. 公开导出仍须单独批准，未开启。
+
+### 回填（2027-01-02，治理合并核对）
+- 治理 PR #13（原 PR #12 因 main 并发推进 #11 合并致 DEVELOPMENT_LOG 冲突，基于最新 main `bba3b132ddb93fcf8118a0ad0915f6850cea04a7` 重建分支重开）已合并，合并提交 `74b6dea069f0a7f144ac04d4f915feaaf8614ba7`，head `2c021b077e5705aeab5e065fbdb9b7260476203c`。
+- PR CI：Validate source manifests Run 53195032726 success。
+- 合并 push main 验证（head `74b6dea0…`）：仅触发 Validate source manifests 53195279443 success、Live Potaroo 53195279482 success；其后 workflow_run Publish immutable GeoSite file-level manifests 53195395357 success。6 个已归档一次性 workflow 均未被 push 触发，无新增 failure——治理目标达成。
+- 本回填仅 DEVELOPMENT_LOG.md，预计无 CI check，如实记录。public_export=false、sing review 隔离不变。
