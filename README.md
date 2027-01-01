@@ -62,4 +62,20 @@ GeoSite 已完成 v2fly、sing-geosite stable/unstable，以及 MetaCubeX 三个
 
 ## GeoIP 当前真实状态（2027-01-01）
 
-**GeoIP 全量采集尚未完成。** 当前已登记 26 个 GeoIP 来源：4 个 ipverse CC0 产品、1 个需署名的 DB-IP Country Lite、20 个授权待审来源、1 个受限来源。Source 实际 GeoIP 目录目前仅有 ipverse 的少量样本（ASN 1234 与 AD 国家），尚无四个 ipverse 产品全量归档、GeoIP generated manifest 或 RIR/BGP/云/CDN/ISP 完整快照。详见 [GeoIP 完整性审计](reports/GEOIP_COLLECTION_COMPLETENESS_AUDIT.md)。
+**ipverse 四个 CC0 产品已完成固定 commit 全量采集、归档和 file-level manifest；这不等于所有 GeoIP 来源均已完成。**
+
+| 产品 | 固定 commit | 数据文件数 | 数据字节数 | 校验记录数 |
+|---|---|---:|---:|---:|
+| as-ip-blocks | 5e04faf85910a460da324ac2fae514f890fc7d22 | 293,337 | 58,982,501 | 625,935 |
+| as-metadata | 88e788704a02e73521e64e092fc576ba3fd24787 | 2 | 78,996,337 | 253,764 |
+| country-ip-blocks | 69be18f77c1e71c7875682ed4cd3702bb324109a | 708 | 8,736,648 | 250,989 |
+| geo-ip-blocks | 3111af18fd633592809f0610378d726c6c9f7bc1 | 759 | 25,317,274 | 698,008 |
+| **合计** | 4 个独立固定快照 | **294,806** | **172,032,760** | **1,828,696** |
+
+- 四个产品均有独立 UPSTREAM_MANIFEST.json、JSONL 文件清单、LICENSE/README 证据、Git blob SHA、逐文件 SHA256 和大小。
+- as-ip-blocks 的 56 个文件存在上游 metadata 字段缺失警告（handle/description），不代表文件完整性失败；需保留 warning 并在下游模型中允许字段缺失。
+- as-metadata 包含完整 CSV/JSON 原始文件；不能将它们与逐 ASN prefix 列表混为一类。
+- country-ip-blocks 表示 RIR 注册国家，不是实际地理位置；geo-ip-blocks 表示注册国家网络范围，也不等于流量定位。
+- 四个产品的 CC0 许可范围仅按各自发布产品登记，不向底层 BGP/RIR/第三方数据源扩张。
+
+**其他 GeoIP 来源仍未全部完成。** DB-IP Country Lite 2026-12 已完成官方校验和 SHA256 证据采集，但仍需确保所有下游格式履行 CC BY 4.0 署名/回链义务；Potaroo、五大 RIR、RIPE RIS、RouteViews、Cloudflare、Google、Fastly、Telegram、Tor、AWS 等来源继续按各自许可状态隔离。MaxMind GeoLite2 仍 restricted。GeoIP 公开分发须逐来源、逐产物通过 Database 与 Rules 的许可门禁。
