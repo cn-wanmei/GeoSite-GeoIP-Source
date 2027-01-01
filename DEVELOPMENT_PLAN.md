@@ -360,3 +360,10 @@ Source Actions 最新总量：238 次，142 success、96 historical failure；So
 - [x] geo-ip-blocks：759 文件、25,317,274 bytes、698,008 条校验记录，Artifact 已上传。
 - [ ] as-ip-blocks：修复 metadata 可选字段门禁后仍在 checkout/fetch 阶段，尚未完成 21,652 JSON / 43,302 TXT 全量校验。
 - [ ] 四个产品全部成功前，不执行最终 publish；不把三个 Artifact 计作四产品全量入库。
+
+
+## as-ip-blocks 全量规模纠正（2027-01-01）
+- [x] 完整本地 Git tree 枚举确认 as-ip-blocks 有 293,337 个数据文件、58,982,501 bytes、625,935 条校验记录。
+- [x] 56 个 ASN metadata 缺失/空字段作为 warning 保留，不阻断有效前缀归档。
+- [ ] Run 53107657607 的 artifact upload 被 supersede；需等待 tar 传输 Run 53108117954 的 artifact 与最终 publish commit。
+- 旧的 GitHub recursive tree 可见 64,957 blobs 是 truncated 子集，不能再作为完整总数引用。
