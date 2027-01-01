@@ -59,9 +59,9 @@ def main():
  tree=run(["git","rev-parse",commit+"^{tree}"],repo)
  tree_raw=subprocess.check_output(["git","ls-tree","-r","-z",commit],cwd=repo)
  blob_map={}
- for entry in tree_raw.split(b"\\0"):
+ for entry in tree_raw.split(bytes([0])):
   if not entry: continue
-  meta,path=entry.split(b"\t",1)
+  meta,path=entry.split(bytes([9]),1)
   mode,obj_type,oid=meta.decode("ascii").split()
   if obj_type=="blob": blob_map[path.decode("utf-8")]=oid
  names=list(blob_map)
