@@ -18,6 +18,11 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: validate-potaroo-rir-live-${{ github.ref }}
+  cancel-in-progress: false
+  queue: max
+
 jobs:
   validate-live-asn-association:
     runs-on: ubuntu-latest
