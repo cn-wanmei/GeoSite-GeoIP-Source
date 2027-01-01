@@ -13,7 +13,7 @@ PRODUCTS = {
 }
 def run(args,cwd=None): return subprocess.check_output(args,cwd=cwd,text=True).strip()
 def sha256(data): return hashlib.sha256(data).hexdigest()
-def git_blob_sha(data): return hashlib.sha1(b"blob "+str(len(data)).encode("ascii")+b"\\0"+data).hexdigest()
+def git_blob_sha(data): return hashlib.sha1(b"blob "+str(len(data)).encode("ascii")+b"\0"+data).hexdigest()
 def validate_text_prefixes(data,path):
  text=data.decode("utf-8"); expected=4 if "ipv4" in path else 6 if "ipv6" in path else None
  if expected is None: raise ValueError("cannot infer IP family: "+path)
@@ -61,7 +61,7 @@ def main():
  blob_map={}
  for entry in tree_raw.split(b"\\0"):
   if not entry: continue
-  meta,path=entry.split(b"\\t",1)
+  meta,path=entry.split(b"\t",1)
   mode,obj_type,oid=meta.decode("ascii").split()
   if obj_type=="blob": blob_map[path.decode("utf-8")]=oid
  names=list(blob_map)
