@@ -22,7 +22,7 @@ class PublishGeoSiteManifestTests(unittest.TestCase):
    c,i,o,sid,commit=self.fixture(Path(tmp))
    result=publish_snapshots(c,i,o,[sid])
    self.assertEqual(result,{"created_files":1,"unchanged_files":0,"record_count":1})
-   self.assertTrue((o/f"{sid}@{commit}.jsonl").is_file())
+   self.assertEqual(len(list(o.glob(f"{sid}@{commit}.policy-*.jsonl"))),1)
  def test_same_version_is_not_rewritten_when_capture_time_changes(self):
   with tempfile.TemporaryDirectory() as tmp:
    root=Path(tmp); c,i,o,sid,commit=self.fixture(root)
@@ -51,5 +51,24 @@ class PublishGeoSiteManifestTests(unittest.TestCase):
    (i/f"{sid}.jsonl").unlink()
    with self.assertRaisesRegex(ValueError,"missing generated file-level JSONL"):
     publish_snapshots(c,i,o,[sid])
+
+ def test_policy_revision_creates_new_immutable_version_without_overwriting_old(self):
+  with tempfile.TemporaryDirectory() as tmp:
+   root=Path(tmp); c,i,o,sid,commit=self.fixture(root)
+   row=json.loads((i/f"{sid}.jsonl").read_text())
+   row["license_review"]={"status":"approved"}
+   row["collection_policy"]={"public_distribution_allowed":True}
+   (i/f"{sid}.jsonl").write_text(json.dumps(row)+"\\n",encoding="utf-8")
+   publish_snapshots(c,i,o,[sid])
+   first=list(o.glob(f"{sid}@{commit}.policy-*.jsonl"))[0]
+   row["license_review"]={"status":"review"}
+   row["collection_policy"]={"public_distribution_allowed":False}
+   (i/f"{sid}.jsonl").write_text(json.dumps(row)+"\\n",encoding="utf-8")
+   result=publish_snapshots(c,i,o,[sid])
+   versions=list(o.glob(f"{sid}@{commit}.policy-*.jsonl"))
+   self.assertEqual(result["created_files"],1)
+   self.assertEqual(len(versions),2)
+   self.assertEqual(json.loads(first.read_text())["license_review"]["status"],"approved")
+   self.assertTrue(any(json.loads(x.read_text())["license_review"]["status"]=="review" for x in versions))
 
 if __name__=="__main__": unittest.main()
