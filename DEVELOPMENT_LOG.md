@@ -2376,3 +2376,20 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 ### 后续安排
 1. 排查上述 2 个 failure 与 collect-ipverse 最终结论、两个 publish workflow 的后续运行，另行记录。
 2. Database、Rules 逐仓钉版并逐仓验证；公开导出仍须单独批准。
+
+## 2027-01-02：上游 pin 升级批次准备（只准备不升级）
+
+### 推进详情
+- 基于 `docs/UPSTREAM_UPDATE_CHECK_20270102.md` 做 diff 分析与影响评估，产出 `docs/UPSTREAM_PIN_UPGRADE_PLAN_20270102.md`：v2fly +2 提交（3 文件 +5/−0 行纯增补）、ipverse 四产品各 +1 轮（as-ip-blocks ≥536 文件变更为 API 截断下限、as-metadata as.csv 净 +14 行、country 净 0、geo 净 −3,500 行）、sing 两分支各新增 3 标签（kingdee/nfnews/xinhua）变更 29 个 .srs。
+- 许可证：v2fly/ipverse 的 LICENSE 与 README blob 与 pin 相同，无变化；sing 新 tree 仍无 LICENSE，继续 review 隔离。换 pin 须更新证据锚点并使下游 canonical/evidence/mapping 批准以新输入重跑复核（实质变化标签约 ≤32 个）。
+- 给出 snapshot 计数预期、回滚方案、升级步骤清单与决策选项（推荐三上游同批升级+周 cadence）。
+
+### 当前进度
+- 仅文档准备，待用户决策；未改任何 pin、manifest 或数据，未采集。
+
+### 是否成功、失败与修复
+- diff 分析成功；as-ip-blocks 递归 tree 被 GitHub API 截断，文件级计数只能给下限，已在文档标注，精确计数留待升级批次全量复核。
+
+### 后续安排
+1. 用户批准批次范围后按文档清单执行 Source→Database→Rules 全链升级与对账。
+2. 公开导出保持关闭，sing-geosite 继续 review 隔离。
