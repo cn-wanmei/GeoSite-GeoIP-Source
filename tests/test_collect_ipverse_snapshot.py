@@ -11,7 +11,7 @@ class TestIpverseSnapshotHelpers(unittest.TestCase):
 
     def test_git_tree_nul_delimited_blob_paths(self):
         blob = "0123456789abcdef0123456789abcdef01234567"
-        raw = f"100644 blob {blob}\\tdata/example.json".encode() + bytes([0])
+        raw = f"100644 blob {blob}".encode() + bytes([9]) + b"data/example.json" + bytes([0])
         self.assertEqual(parse_git_tree(raw), {"data/example.json": blob})
 
     def test_ipv4_plaintext_with_comments(self):
