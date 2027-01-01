@@ -39,7 +39,7 @@ def policy_revision(rows:list[dict[str,Any]])->str:
 def publish_snapshots(catalog:dict[str,Any],input_dir:Path,output_dir:Path,source_ids:list[str]|None=None)->dict[str,int]:
  selected=source_ids or GEOsite_IDS
  sources={x["source_id"]:x for x in catalog.get("sources",[])}
- created=0; unchanged=0; total=0
+ created=0; unchanged=0; total=0; policy_index=[]
  output_dir.mkdir(parents=True,exist_ok=True)
  for source_id in selected:
   source=sources.get(source_id)
@@ -62,7 +62,20 @@ def publish_snapshots(catalog:dict[str,Any],input_dir:Path,output_dir:Path,sourc
    seen.add(path)
   total+=len(rows)
   revision=policy_revision(rows)
-  target=output_dir/f"{source_id}@{commit}.policy-{revision}.jsonl"
+  statuses=sorted({row.get("license_review",{}).get("status","review") for row in rows})
+  public_values=sorted({bool(row.get("collection_policy",{}).get("public_distribution_allowed",False)) for row in rows})
+  if len(statuses)!=1 or len(public_values)!=1:
+   raise ValueError(f"{source_id}: mixed license policy within one source snapshot")
+  filename=f"{source_id}@{commit}.policy-{revision}.jsonl"
+  target=output_dir/filename
+  policy_index.append({
+   "source_id":source_id,
+   "upstream_commit":commit,
+   "policy_revision":revision,
+   "manifest_path":filename,
+   "license_status":statuses[0],
+   "public_distribution_allowed":public_values[0],
+  })
   if target.exists():
    old_rows=read_jsonl(target)
    if stable_rows(old_rows)!=stable_rows(rows):
@@ -73,7 +86,11 @@ def publish_snapshots(catalog:dict[str,Any],input_dir:Path,output_dir:Path,sourc
    target.write_text(source_file.read_text(encoding="utf-8"),encoding="utf-8",newline="\n")
    created+=1
    print(f"PUBLISHED {target}: {len(rows)} rows; commit={commit}; policy_revision={revision}")
- return {"created_files":created,"unchanged_files":unchanged,"record_count":total}
+ index={"schema_version":"1.0.0","index_type":"mutable-current-license-policy-pointer","sources":sorted(policy_index,key=lambda x:x["source_id"])}
+ index_path=output_dir/"license-policy-index.json"
+ index_path.write_text(json.dumps(index,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+ print(f"UPDATED {index_path}: {len(policy_index)} current source policy pointers")
+ return {"created_files":created,"unchanged_files":unchanged,"record_count":total,"policy_index_sources":len(policy_index)}
 
 def main()->int:
  parser=argparse.ArgumentParser(description=__doc__)
