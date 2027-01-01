@@ -21,7 +21,10 @@ class PublishGeoSiteManifestTests(unittest.TestCase):
   with tempfile.TemporaryDirectory() as tmp:
    c,i,o,sid,commit=self.fixture(Path(tmp))
    result=publish_snapshots(c,i,o,[sid])
-   self.assertEqual(result,{"created_files":1,"unchanged_files":0,"record_count":1})
+   self.assertEqual(result["created_files"],1)
+   self.assertEqual(result["unchanged_files"],0)
+   self.assertEqual(result["record_count"],1)
+   self.assertEqual(result["policy_index_sources"],1)
    self.assertEqual(len(list(o.glob(f"{sid}@{commit}.policy-*.jsonl"))),1)
  def test_same_version_is_not_rewritten_when_capture_time_changes(self):
   with tempfile.TemporaryDirectory() as tmp:
