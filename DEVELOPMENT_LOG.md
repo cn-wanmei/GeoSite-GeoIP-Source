@@ -2247,3 +2247,24 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 ### 后续安排
 1. 阶段 2 配合 Database mapping 治理与 parity 门禁；Source 存储策略方案待用户决策。
 2. sing-geosite 许可证适用范围继续审查，未确认前保持 review 隔离；全程不开启公开导出。
+## 2027-01-02：Source 存储决策包（只决策，不迁移）
+
+### 推进详情
+- 回填：根目录 MIT LICENSE PR #3 已合并（合并提交 c58065a），无 CI check runs（文档路径未触发 workflow），未宣称 CI 通过。远端 main 现为 c58065a，与本地记录一致；本次以连接器读取远端 main 的 DEVELOPMENT_LOG 全文为基线组装，未使用陈旧克隆。
+- 新增 `docs/STORAGE_DECISION_PACK.md`：存储决策包，只决策不迁移、不删数据、不开启公开导出。现状量化（远端核对）：v2fly 1,572 文件/835,107 bytes；sing-geosite stable/unstable 各 2,032 个 SRS（1,150,310 / 1,150,309 bytes，license_status=review 隔离）；GeoSite 小计 5,646 文件/7,243,170 bytes；ipverse 四产品 294,806 文件/172,032,760 bytes（as-ip-blocks 293,337、as-metadata 2、country-ip-blocks 708、geo-ip-blocks 759），其中 as.json 72,698,436 bytes 已超 GitHub 50 MiB 警告线；file-level manifests 约 55,903,475 bytes。原始归档合计 300,452 文件、约 171 MiB，历史只增不减，增长情景估算已标注为估算。
+- 方案对比六项：A 维持 Git、B manifest+外部存储（GitHub Releases 资产）、C Git LFS、D 分仓归档、E 私有对象存储、F Actions artifact（仅短期传递），逐项给出成本/风险/回滚。推荐分层（待用户决策）：公开仓只留代码/schema/manifest/小体量 approved；大体量 approved 走 Releases 不可变资产包+manifest SHA256；review/restricted 与内部 snapshot 走私有对象存储或维持 metadata-only；不推荐 LFS 作主归档与分仓搬家。含 manifest `storage` 扩展字段提案（未落地）、对 Database pin/CI 的影响（pin 语义不变、载体变 manifest 版本 pin+取回层双读+fail-closed 校验）、迁移六步（决策→manifest 先行→试点→扩围→私有存储→Git 瘦身单独决策，默认不改写历史）。
+- 本 PR 不修改任何数据、代码、manifest 与采集状态；sing-geosite 继续 review 隔离，公开导出保持关闭；存储迁移属用户保留决策，未批准前不执行。
+
+### 当前进度
+- 决策包已成文，待用户决策五项：是否采纳分层推荐、大体量 approved 是否接受公开 Release、私有对象存储选型与费用上限（或继续 metadata-only）、manifest storage 字段是否落地、Git 大体量副本与历史默认只停新增不删不改写是否认可。
+
+### 是否成功、失败与修复
+- 本次推进成功：决策包与本记录完成。无失败；此前草稿阶段因本地工作副本执行风险检查暂停组装，用户已确认运行本地脚本并推送 PR，本次以远端 main 新鲜内容为基线完成。
+
+### 测试结果
+- 本地：本 PR 仅新增决策文档与本记录，无代码/数据变更，未运行测试套件（阶段 1 收口时 136 tests OK，代码未变）。
+- CI：以本 PR checks 为准（docs/DEVELOPMENT_LOG 路径预计无 check runs），不宣称 CI 通过。提交 SHA 以 PR head 为准，合并后下一次记录回填。
+
+### 后续安排
+1. 等用户对决策包五项作出决策；批准前不迁移、不删数据、不改 manifest schema。
+2. sing-geosite 许可证适用范围继续审查，未确认前保持 review 隔离；全程不开启公开导出。
