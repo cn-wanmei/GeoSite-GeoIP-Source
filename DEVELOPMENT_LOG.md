@@ -1926,3 +1926,8 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 2. 为 DB-IP 2026-12 实施受控下载、官方校验和/格式验证及 CC BY 4.0 署名链路，避免受控二进制被误公开。
 3. 对 RIR/BGP/服务商 feed 逐源解决授权与保存/再分发范围；无授权的来源保持 review。
 4. 建立 GeoIP 独立 workflow、完整性测试、失败隔离和不可变 manifest 发布；全部门禁通过后再更新为完成。
+
+
+### GeoIP 完整性审计提交核验补充
+- 最终审计文档提交：`1bfee78f75b17556f6cd49f677eb3c103a61bf91`。查询该 commit 的 Actions push event，API 返回空 `workflow_runs`；该文档提交未触发 push workflow，本次没有 CI 通过/失败结论。
+- GitHub Contents API 回读验证成功：审计报告 blob `1accc81c7bcdf14f1c4d34e66d5753ef41e680d4`、计划文档 blob `706247969cb11ee90e319894dee12df0392c1c5d`、README blob `dc080e7f46ac71ce6b080daedffa59339a2f7bfa`、本日志 blob `f1a9b3af2eea9fbc2fbdce000e0badea94a3f1d6`。上述文件均已回读并确认包含 GeoIP 未完成状态和审计说明。
