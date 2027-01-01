@@ -32,7 +32,10 @@ class PublishGeoSiteManifestTests(unittest.TestCase):
    publish_snapshots(c,i,o,[sid])
    c,i,o,sid,commit=self.fixture(root,captured="2027-01-01T00:00:00Z")
    result=publish_snapshots(c,i,o,[sid])
-   self.assertEqual(result,{"created_files":0,"unchanged_files":1,"record_count":1})
+   self.assertEqual(result["created_files"],0)
+   self.assertEqual(result["unchanged_files"],1)
+   self.assertEqual(result["record_count"],1)
+   self.assertEqual(result["policy_index_sources"],1)
  def test_immutable_version_rejects_changed_blob(self):
   with tempfile.TemporaryDirectory() as tmp:
    root=Path(tmp); c,i,o,sid,commit=self.fixture(root)
