@@ -6,10 +6,10 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 PRODUCTS = {
- "as-ip-blocks": {"repo":"ipverse/as-ip-blocks","commit":"5e04faf85910a460da324ac2fae514f890fc7d22","prefix":"as/","kind":"asn-prefix","license_scope":"dataset","semantic":"BGP announced AS prefixes observed within the upstream 90-day window"},
- "as-metadata": {"repo":"ipverse/as-metadata","commit":"88e788704a02e73521e64e092fc576ba3fd24787","prefix":None,"kind":"asn-metadata","license_scope":"dataset","semantic":"ASN handle, organization and registration metadata; derived connectivity fields remain source-labelled"},
- "country-ip-blocks": {"repo":"ipverse/country-ip-blocks","commit":"69be18f77c1e71c7875682ed4cd3702bb324109a","prefix":"country/","kind":"rir-registration-country-prefix","license_scope":"dataset","semantic":"RIR delegation country; not physical geolocation"},
- "geo-ip-blocks": {"repo":"ipverse/geo-ip-blocks","commit":"3111af18fd633592809f0610378d726c6c9f7bc1","prefix":"country/","kind":"network-registration-country-prefix","license_scope":"repository","semantic":"Network registration country; not actual traffic geolocation"},
+ "as-ip-blocks": {"repo":"ipverse/as-ip-blocks","commit":"5e04faf85910a460da324ac2fae514f890fc7d22","prefix":"as/","kind":"asn-prefix","license_scope":"dataset","semantic":"BGP announced AS prefixes observed within the upstream 90-day window","tree_sha":"2203da170367cd3ed7aace2b1dab2baea54db006","readme_blob":"1e81501f1d7b8f43030d4eb17e3685ada0ba0cbe","license_blob":"0e259d42c996742e9e3cba14c677129b2c1b6311"},
+ "as-metadata": {"repo":"ipverse/as-metadata","commit":"88e788704a02e73521e64e092fc576ba3fd24787","prefix":None,"kind":"asn-metadata","license_scope":"dataset","semantic":"ASN handle, organization and registration metadata; derived connectivity fields remain source-labelled","tree_sha":"8bdb49255c9e9f46d4589014c0efe99f4c07dd67","readme_blob":"9c9c866c75f0e51fb440e5d8274b3c000b6f5783","license_blob":"0e259d42c996742e9e3cba14c677129b2c1b6311"},
+ "country-ip-blocks": {"repo":"ipverse/country-ip-blocks","commit":"69be18f77c1e71c7875682ed4cd3702bb324109a","prefix":"country/","kind":"rir-registration-country-prefix","license_scope":"dataset","semantic":"RIR delegation country; not physical geolocation","tree_sha":"fb2e43c4e761297c9f437128281e774060c5e55f","readme_blob":"2380abded22eeb69b46147ffc4cff1d25538b411","license_blob":"0e259d42c996742e9e3cba14c677129b2c1b6311"},
+ "geo-ip-blocks": {"repo":"ipverse/geo-ip-blocks","commit":"3111af18fd633592809f0610378d726c6c9f7bc1","prefix":"country/","kind":"network-registration-country-prefix","license_scope":"repository","semantic":"Network registration country; not actual traffic geolocation","tree_sha":"df45ca9d82425fd28d10986e5eba9921086e220e","readme_blob":"c4e96e0ffbd2dcda3bab78b7b1b023294922995d","license_blob":"0e259d42c996742e9e3cba14c677129b2c1b6311"},
 }
 def run(args,cwd=None): return subprocess.check_output(args,cwd=cwd,text=True).strip()
 def sha256(data): return hashlib.sha256(data).hexdigest()
@@ -57,6 +57,7 @@ def main():
  commit=run(["git","rev-parse","HEAD"],repo)
  if commit!=spec["commit"]: raise SystemExit(f"wrong upstream commit {commit}, expected {spec['commit']}")
  tree=run(["git","rev-parse",commit+"^{tree}"],repo)
+ if tree!=spec["tree_sha"]: raise SystemExit("upstream tree SHA mismatch")
  tree_raw=subprocess.check_output(["git","ls-tree","-r","-z",commit],cwd=repo)
  blob_map={}
  for entry in tree_raw.split(bytes([0])):
@@ -71,6 +72,7 @@ def main():
  if not data_names: raise SystemExit("no data files matched product scope")
  for required in ("README.md","LICENSE"):
   if required not in names: raise SystemExit("missing "+required)
+ if blob_map["README.md"]!=spec["readme_blob"] or blob_map["LICENSE"]!=spec["license_blob"]: raise SystemExit("README/LICENSE blob SHA mismatch")
  license_text=(repo/"LICENSE").read_text(encoding="utf-8",errors="replace")
  if "CC0" not in license_text: raise SystemExit("pinned LICENSE does not contain CC0")
  readme=(repo/"README.md").read_text(encoding="utf-8",errors="replace")
@@ -103,7 +105,7 @@ def main():
  with jsonl_path.open("w",encoding="utf-8",newline="\n") as f:
   for rec in records: f.write(json.dumps(rec,ensure_ascii=False,sort_keys=True)+"\n")
  license_raw=(repo/"LICENSE").read_bytes(); readme_raw=(repo/"README.md").read_bytes()
- summary={"schema_version":"1.0.0","source_id":"geoip.ipverse."+a.product,"product":a.product,"upstream_repository":spec["repo"],"commit_sha":commit,"tree_sha":tree,"captured_at":a.captured_at,"data_file_count":len(records),"data_total_bytes":total,"validation_record_count":validation,"manifest_jsonl":str(jsonl_path),"license":"CC0-1.0","license_scope":spec["license_scope"],"license_file_sha256":sha256(license_raw),"readme_sha256":sha256(readme_raw),"semantic_scope":spec["semantic"],"public_distribution_allowed":True}
+ summary={"schema_version":"1.0.0","source_id":"geoip.ipverse."+a.product,"product":a.product,"upstream_repository":spec["repo"],"commit_sha":commit,"tree_sha":tree,"captured_at":a.captured_at,"data_file_count":len(records),"data_total_bytes":total,"validation_record_count":validation,"manifest_jsonl":str(jsonl_path),"license":"CC0-1.0","license_scope":spec["license_scope"],"license_file_sha256":sha256(license_raw),"license_file_blob_sha":blob_map["LICENSE"],"readme_sha256":sha256(readme_raw),"readme_blob_sha":blob_map["README.md"],"semantic_scope":spec["semantic"],"public_distribution_allowed":True}
  summary_path.write_text(json.dumps(summary,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
  (target/"UPSTREAM_MANIFEST.json").write_text(json.dumps(summary,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
  print(json.dumps(summary,ensure_ascii=False))
