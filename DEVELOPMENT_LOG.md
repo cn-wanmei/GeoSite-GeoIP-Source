@@ -1984,3 +1984,11 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 本次成功上传的三个产品 Artifact 已可从 Run 53107657607 读取；尚未执行最终 publish job，因为 as-ip-blocks 未成功。
 - Source main 仍未写入四产品完整 snapshot；现有样本文件不代表全量完成。
 - 下一步等待 as-ip-blocks 完成全量 JSON/TXT 校验与 Artifact 上传；若失败，按真实日志修复。只有四个 matrix job 全部 success，才允许 publish job 一次性提交四产品 snapshot、file-level manifests 和中文开发记录。
+
+
+## 2027-01-01：as-ip-blocks 完整 Git tree 数量纠正
+- Run `53107657607` 的 as-ip-blocks collector 已完成采集与校验步骤，runner 输出 summary：data_file_count `293337`，data_total_bytes `58982501`，validation_record_count `625935`，metadata_warning_file_count `56`，metadata_warning_count `56`。
+- 固定 commit `5e04faf85910a460da324ac2fae514f890fc7d22`，完整 tree SHA `2203da170367cd3ed7aace2b1dab2baea54db006`；LICENSE blob SHA `0e259d42c996742e9e3cba14c677129b2c1b6311`，README blob SHA `1e81501f1d7b8f43030d4eb17e3685ada0ba0cbe`。
+- 重要纠正：此前 GitHub recursive tree API 的 `truncated=true` 结果仅显示 64,957 个可见 blobs，绝非全量；本次固定 commit 的本地 `git ls-tree -r` 实际枚举到 293,337 个数据文件。后续一律使用完整本地 Git tree 统计，不引用 truncated API 的可见数量作为总量。
+- 56 个文件缺少 handle/description，作为 metadata warning 保留；ASN 与 prefix 校验仍通过，不丢弃这些有效前缀文件。
+- Run 53107657607 在 as-ip 数据校验成功后，artifact 上传阶段因切换 tar 打包传输策略而被 supersede/cancel；上述数字是 runner 已成功生成的 summary，不代表已上传或入库。Run 53108117954 正在以 tar artifact 方式重新执行四产品并行采集。
