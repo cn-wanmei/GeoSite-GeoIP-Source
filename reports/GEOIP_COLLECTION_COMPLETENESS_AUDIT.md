@@ -90,3 +90,17 @@
 - 已批准来源不代表已下载完整：4 个 ipverse 产品仍需全量归档；DB-IP 需受控下载与署名验证。
 - 20 个 review 来源继续隔离；1 个 restricted 来源禁止永久归档。
 - 本报告不改变任何来源的许可证状态，不开放任何公开分发。
+
+
+## 七、上游固定快照规模补充核验
+
+本轮读取 catalog 中登记的四个 ipverse 固定 commit，并调用对应 Git tree API：
+
+| 产品 | 固定 commit | Tree 结果 | 文件概况 |
+|---|---|---|---|
+| as-ip-blocks | `5e04faf85910a460da324ac2fae514f890fc7d22` | 返回 86,610 entries，`truncated=true`，不能当作完整树统计 | 当前可见 64,957 blobs，其中 JSON 21,652、TXT 43,302；需按子树/完整 clone 补全枚举 |
+| as-metadata | `88e788704a02e73521e64e092fc576ba3fd24787` | 完整，5 entries | `as.csv` 6,297,901 bytes；`as.json` 72,698,436 bytes，另含 README/LICENSE/.gitignore |
+| country-ip-blocks | `69be18f77c1e71c7875682ed4cd3702bb324109a` | 完整，950 entries | 711 blobs：238 JSON、470 TXT，另含 README/LICENSE/.gitignore |
+| geo-ip-blocks | `3111af18fd633592809f0610378d726c6c9f7bc1` | 完整，1,016 entries | 762 blobs：253 JSON、506 TXT，另含 README/LICENSE/.gitignore |
+
+说明：上述是上游 Git tree 的固定版本规模，不是本仓库已采集文件数。特别是 as-ip-blocks tree API 返回 truncated，64,957 只是当前 API 响应可见数，不是最终文件总数。当前 Source 仓库仍只有 3 个样本 JSON，不可把上游规模误计为本地归档规模。
