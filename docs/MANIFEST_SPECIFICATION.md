@@ -1,4 +1,4 @@
-# Source Manifest 规范（v1.0.0）
+# Source Manifest 规范（v1.1.0）
 
 ## 1. 目的
 
@@ -11,7 +11,11 @@
 - JSON Schema：`schemas/source-manifest.schema.json`，采用 JSON Schema Draft 2020-12。
 - 上游登记快照：`manifests/upstream-sources.json`。
 - 单文件清单：每个实际采集文件生成一条 manifest entry；不能只登记仓库级 LICENSE。
-- schema 版本当前为 `1.0.0`；字段变更必须更新版本并保留迁移说明。
+- schema 版本当前为 `1.1.0`；字段变更必须更新版本并保留迁移说明。
+- 向后兼容：`1.0.0` 条目无 `storage` 仍合法；`1.1.0` 条目必须
+  带 `storage` 登记；带 `storage` 的条目必须是 `1.1.0`。
+  catalog（`manifests/upstream-sources.json`）同步为 1.1.0，
+  全部来源均已登记 `storage`。
 
 ## 3. 必需字段
 
@@ -26,6 +30,7 @@
 | provenance | 该文件从哪些输入派生、合并或转换 |
 | license_review | 许可状态、证据 URL、义务和审核备注 |
 | collection_policy | 是否允许获取、留存、公开分发及期限 |
+| storage（1.1.0） | 存储登记：kind/locator/visibility/retention（+legacy 存量标记），见 §10 |
 
 ## 4. 许可状态与门禁
 
@@ -70,3 +75,28 @@ GeoLite2 的 EULA 与普通永久快照机制不兼容。当前 source catalog �
 5. `review` / `restricted` / `blocked` 不得声明公开分发许可。
 6. `approved-with-obligations` 必须列出非空 obligations 和 required_attribution（若署名适用）。
 7. 任何数据源更新时重新检查 LICENSE、NOTICE、README、配置依赖和文件头。
+
+## 10. storage 存储登记（1.1.0，2027-01-02 采纳）
+
+分层存储政策见 `docs/STORAGE_POLICY.md`。`storage` 只登记
+字节存在哪里，不改变数据身份、不授予分发权、不开启公开导出：
+
+- `kind`：`git` / `github-release` / `actions-artifact` /
+  `object-storage` / `metadata-only`。
+- `locator`：仓库相对路径、`<tag>#<asset-name>`、artifact 名
+  或对象键；metadata-only 时为 `null`；不得含密钥、签名参数、
+  查询串、URL 或内部绝对路径。
+- `visibility`：`public` / `private`，按真实可达性如实登记
+  （公开仓 Git/Release/artifact 均为 public）。
+- `retention`：保留与删除义务，如 `retain-immutable`、
+  `metadata-only`、`delete-per-obligations`。
+- `legacy`：仅政策前存量 Git 登记可为 `true`（存量 11 个
+  来源 kind=git、legacy=true，含 sing review 如实登记；
+  其余 27 个来源 metadata-only/private）。
+
+门禁（`tools/validate_manifest.py` 强制）：review/restricted/
+blocked 必须 private 或 metadata-only，唯一例外是政策前
+review 存量 Git 登记（kind=git + legacy=true）；公开 Release
+与 artifact 限 `license_status=approved`；object-storage 只许
+private；blocked 只许 metadata-only；新 Git 文件 >10 MiB
+拒绝登记。Git 停新增大体量门禁见 STORAGE_POLICY.md §5。
