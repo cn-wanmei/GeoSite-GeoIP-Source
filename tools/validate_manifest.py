@@ -24,6 +24,142 @@ PUBLIC_BLOCKING_STATES = {"restricted", "review", "blocked"}
 LICENSE_SEVERITY = {"approved": 0, "approved-with-obligations": 1, "review": 2, "restricted": 3, "blocked": 4}
 SHA40 = re.compile(r"^[0-9a-f]{40}$")
 
+# --- Storage policy (docs/STORAGE_POLICY.md, adopted 2027-01-02) ---
+STORAGE_KINDS = {"git", "github-release", "actions-artifact", "object-storage", "metadata-only"}
+STORAGE_VISIBILITIES = {"public", "private"}
+STORAGE_RETENTIONS = {
+    "retain-immutable",
+    "metadata-only",
+    "temporary-processing-only",
+    "reference-only",
+    "delete-per-obligations",
+    "artifact-expiring",
+}
+# New single files at or above this size must not enter the Git tree;
+# large approved archives belong in GitHub Releases (approved only).
+GIT_NEW_FILE_MAX_BYTES = 10 * 1024 * 1024
+LOCATOR_SECRET_MARKERS = (
+    "token", "signature", "x-amz", "password", "secret",
+    "credential", "api_key", "access_key", "signed=",
+)
+RELEASE_LOCATOR = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*#[A-Za-z0-9][A-Za-z0-9._-]*$")
+
+
+def validate_storage(
+    storage: Any,
+    license_status: Any,
+    *,
+    size_bytes: Any = None,
+) -> list[str]:
+    """Validate one storage registration against the adopted policy.
+
+    Rules (docs/STORAGE_POLICY.md): public Release/artifact storage is
+    limited to license_status == "approved"; review/restricted/blocked
+    content must be private or metadata-only, with the single truthful
+    exception of pre-policy stock already in the public Git tree
+    (kind=git + legacy=true, review only); object storage is private
+    only while private-storage selection is deferred; locators never
+    carry secrets, signed parameters, URLs, or absolute paths.
+    """
+    errors: list[str] = []
+    if not isinstance(storage, dict):
+        return ["storage must be an object"]
+    kind = storage.get("kind")
+    locator = storage.get("locator")
+    visibility = storage.get("visibility")
+    retention = storage.get("retention")
+    legacy = storage.get("legacy", False)
+    if kind not in STORAGE_KINDS:
+        errors.append(f"storage.kind is invalid: {kind!r}")
+    if visibility not in STORAGE_VISIBILITIES:
+        errors.append(f"storage.visibility is invalid: {visibility!r}")
+    if retention not in STORAGE_RETENTIONS:
+        errors.append(f"storage.retention is invalid: {retention!r}")
+    if not isinstance(legacy, bool):
+        errors.append("storage.legacy must be a boolean")
+        legacy = False
+    if legacy and kind != "git":
+        errors.append("storage.legacy is only for pre-policy stock in the Git tree (kind=git)")
+
+    # Locator hygiene: no secrets, signed URLs, URLs, or absolute paths.
+    if kind == "metadata-only":
+        if locator is not None:
+            errors.append("storage.locator must be null for kind=metadata-only")
+        if visibility != "private":
+            errors.append("metadata-only storage must have visibility=private")
+        if retention not in {"metadata-only", "temporary-processing-only", "reference-only", "delete-per-obligations"}:
+            errors.append(f"metadata-only storage cannot use retention={retention!r}")
+    elif kind in STORAGE_KINDS:
+        if not isinstance(locator, str) or not locator:
+            errors.append(f"storage.locator must be a non-empty string for kind={kind}")
+        else:
+            lowered = locator.lower()
+            if any(marker in lowered for marker in LOCATOR_SECRET_MARKERS):
+                errors.append("storage.locator must not contain secrets or signed parameters")
+            if "://" in locator or locator.startswith("/") or "\\" in locator or any(ch.isspace() for ch in locator):
+                errors.append("storage.locator must be a relative locator, not a URL or absolute path")
+            if "?" in locator:
+                errors.append("storage.locator must not contain a query string")
+            if kind == "github-release":
+                if not RELEASE_LOCATOR.fullmatch(locator):
+                    errors.append("github-release storage.locator must be '<tag>#<asset-name>'")
+            elif "#" in locator:
+                errors.append("storage.locator must not contain '#' except for github-release")
+            if kind in {"git", "object-storage"} and ".." in locator.split("/"):
+                errors.append("storage.locator must not contain '..' path segments")
+
+    # Visibility / license gates.
+    if kind == "github-release":
+        if license_status != "approved":
+            errors.append(
+                "public GitHub Release storage is limited to license_status=approved "
+                f"(got {license_status!r}); review/restricted/blocked and "
+                "approved-with-obligations content must never use a public Release"
+            )
+        if visibility != "public":
+            errors.append("github-release storage in this public repository must declare visibility=public")
+        if retention not in {"retain-immutable", "delete-per-obligations"}:
+            errors.append(f"github-release storage cannot use retention={retention!r}")
+    if kind == "actions-artifact":
+        # Artifacts of a public repository are publicly downloadable.
+        if license_status != "approved":
+            errors.append("actions-artifact storage is limited to license_status=approved")
+        if visibility != "public":
+            errors.append("actions-artifact storage must declare visibility=public (public repository)")
+        if retention != "artifact-expiring":
+            errors.append("actions-artifact storage must use retention=artifact-expiring")
+    if kind == "object-storage":
+        if visibility != "private":
+            errors.append("object-storage must be visibility=private (public object storage is not adopted)")
+        if retention not in {"retain-immutable", "delete-per-obligations"}:
+            errors.append(f"object-storage cannot use retention={retention!r}")
+    if kind == "git":
+        if visibility != "public":
+            errors.append("git storage in this public repository must declare visibility=public")
+        if retention not in {"retain-immutable", "delete-per-obligations"}:
+            errors.append(f"git storage cannot use retention={retention!r}")
+        if isinstance(size_bytes, int) and size_bytes > GIT_NEW_FILE_MAX_BYTES and not legacy:
+            errors.append(
+                f"new Git file of {size_bytes} bytes exceeds the "
+                f"{GIT_NEW_FILE_MAX_BYTES}-byte stop-new-large-files gate; "
+                "use approved-only Release storage or obtain a policy exception"
+            )
+    if license_status in PUBLIC_BLOCKING_STATES and visibility == "public":
+        # Sole exception: truthful registration of pre-policy review stock
+        # already in the public Git tree. This never authorizes new public
+        # storage, distribution, or public export.
+        if not (license_status == "review" and kind == "git" and legacy):
+            errors.append(
+                f"license status {license_status!r} requires private or metadata-only storage; "
+                "public storage is forbidden (only pre-policy review stock in Git may be "
+                "registered with kind=git and legacy=true)"
+            )
+    if license_status == "blocked" and kind != "metadata-only":
+        errors.append("blocked sources must use metadata-only storage (no retained content)")
+    if license_status == "restricted" and kind == "object-storage" and retention != "delete-per-obligations":
+        errors.append("restricted object-storage must use retention=delete-per-obligations")
+    return errors
+
 
 def load_json(path: Path) -> Any:
     with path.open("r", encoding="utf-8") as stream:
@@ -49,6 +185,13 @@ def validate_manifest_entry(entry: dict[str, Any], schema: dict[str, Any]) -> li
 
     if status == "restricted" and policy.get("public_distribution_allowed") is True:
         errors.append("restricted sources must be excluded from public distribution")
+
+    if "storage" in entry:
+        artifact = entry.get("artifact", {})
+        size = artifact.get("size_bytes") if isinstance(artifact, dict) else None
+        errors.extend(validate_storage(entry.get("storage"), status, size_bytes=size))
+    elif entry.get("schema_version") == "1.1.0":
+        errors.append("schema_version 1.1.0 requires a storage registration")
 
     provenance = entry.get("provenance", [])
     seen: set[tuple[str, str, str]] = set()
@@ -107,6 +250,14 @@ def validate_catalog(catalog: dict[str, Any]) -> list[str]:
 
         if state == "approved-with-obligations" and not source.get("reason"):
             errors.append(f"{prefix} must document obligations/conditions in reason")
+
+        if "storage" in source:
+            errors.extend(
+                f"{prefix}.{error}"
+                for error in validate_storage(source.get("storage"), state)
+            )
+        elif catalog.get("catalog_version") == "1.1.0":
+            errors.append(f"{prefix}.storage is required from catalog_version 1.1.0")
 
         if isinstance(source_id, str) and source_id:
             source_by_id[source_id] = source

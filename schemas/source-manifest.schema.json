@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/cn-wanmei/GeoSite-GeoIP-Source/main/schemas/source-manifest.schema.json",
   "title": "GeoSite-GeoIP Source Manifest",
-  "description": "A provenance-preserving manifest entry for an upstream dataset, immutable source snapshot, file artifact, and license obligations.",
+  "description": "A provenance-preserving manifest entry for an upstream dataset, immutable source snapshot, file artifact, and license obligations. Schema 1.1.0 adds the optional-in-1.0.0 storage object (kind/locator/visibility/retention); 1.0.0 entries without storage remain valid.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -17,7 +17,10 @@
   ],
   "properties": {
     "schema_version": {
-      "const": "1.0.0"
+      "enum": [
+        "1.0.0",
+        "1.1.0"
+      ]
     },
     "source_id": {
       "type": "string",
@@ -379,11 +382,92 @@
         }
       }
     },
+    "storage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "locator",
+        "visibility",
+        "retention"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "git",
+            "github-release",
+            "actions-artifact",
+            "object-storage",
+            "metadata-only"
+          ]
+        },
+        "locator": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "visibility": {
+          "enum": [
+            "public",
+            "private"
+          ]
+        },
+        "retention": {
+          "enum": [
+            "retain-immutable",
+            "metadata-only",
+            "temporary-processing-only",
+            "reference-only",
+            "delete-per-obligations",
+            "artifact-expiring"
+          ]
+        },
+        "legacy": {
+          "type": "boolean",
+          "description": "Pre-2027-01-02 stock registration only; never for new storage. Allows truthful registration of stock review data already in the public Git tree."
+        }
+      }
+    },
     "tags": {
       "type": "array",
       "items": {
         "type": "string"
       }
     }
-  }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "schema_version": {
+            "const": "1.1.0"
+          }
+        },
+        "required": [
+          "schema_version"
+        ]
+      },
+      "then": {
+        "required": [
+          "storage"
+        ]
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "storage"
+        ]
+      },
+      "then": {
+        "properties": {
+          "schema_version": {
+            "const": "1.1.0"
+          }
+        }
+      }
+    }
+  ]
 }
