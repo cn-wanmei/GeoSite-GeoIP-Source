@@ -2323,3 +2323,27 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 ### 后续安排
 1. pending 45 决策、Snapshot CI Workflows 403、真机抽查、存储决策等遗留不变，待用户决策/配合。
 2. 公开导出仍须单独批准；真值变更时同步 README 当前状态段与守卫测试。
+
+## 2027-01-02：Workflow Action SHA 钉版落地（Source）
+
+### 推进详情
+- 基线：main `3305f248ee35fca7bd6ba23a43da0acf0c666490`（开工前复核一致）；分支 `muse/workflow-pin-sha-20270102`。
+- 按 `docs/WORKFLOW_ACTION_PINNING_PLAN.md` 目标表，Source 12 个 workflow 文件共 24 处 `uses:` 全部由可变标签替换为 commit SHA 钉版（只改 `uses:` 行，其余内容不变）：`actions/checkout` 12 处 → `3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1`；`actions/setup-python` 5 处 → `6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0`；`actions/upload-artifact` 4 处 → `cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2`；`actions/download-artifact` 3 处 → `9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2`。Source 无 `actions/setup-go` 引用（该目标 SHA 适用于 Database）。
+- 同步更新方案文档状态行与结论为「Source 已落地（2027-01-02，PR 待填）」，Database 46 处、Rules 2 处待逐仓落地；`tests/test_workflow_action_pinning_plan.py` 由旧清单断言升级为全量 SHA 断言（每处 uses 须钉目标 SHA 并带版本注释，共 24 处，防回退到可变标签）。
+- 底线不变：公开导出保持关闭；sing-geosite 继续 review 隔离；本次未改任何数据、pin、许可证或分发状态。
+
+### 当前进度
+- Source 24 处钉版已提交 PR 待 CI 与合并（PR 号、CI 结果与合并 SHA 于合并后小 PR 回填）。
+- Database / Rules 钉版未在本 PR 范围内，待逐仓执行。
+
+### 是否成功、失败与修复
+- 本地替换与核对成功：24 处与预期一致，逐文件 diff 仅 `uses:` 行变化。无失败。
+
+### 测试结果
+- 本地：`python3 -m unittest tests.test_workflow_action_pinning_plan -v` 4 项 OK（以新 workflow/方案/上游报告副本组装验证）。
+- PR CI 以 PR checks 为准（预期仅 validate-manifest 被 PR 触发）；未被 PR 触发的 workflow 不得宣称已验证，须待其实际运行（push/schedule/dispatch/workflow_run）成功后另行记录。
+
+### 后续安排
+1. PR CI success 后合并，合并后小 PR 回填 PR 号、CI 结果与合并 SHA，并回填方案文档 PR 号。
+2. Database、Rules 按方案逐仓钉版并逐仓验证；Database 重点实测 download-artifact `artifact-ids` 路径。
+3. 公开导出仍须单独批准，未开启。

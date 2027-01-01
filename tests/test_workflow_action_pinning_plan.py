@@ -1,10 +1,11 @@
 """守卫 workflow action 钉版方案与 Source 实际清单一致。
 
-方案文档 docs/WORKFLOW_ACTION_PINNING_PLAN.md 是三仓库 72 处 uses 的钉版依据
-（workflow 文件写入受 Workflows 权限 403 阻塞，只出方案）。本测试在 Source CI
-中验证：Source 自身每处 uses 都登记在方案清单中、五 action 目标版本/SHA 齐全。
-落地钉版或新增 workflow 后本测试会失败，提示同步更新方案（届时升级为全量
-SHA 断言）。上游检查报告只报告不升级 pin，同样做关键 pin 登记断言。
+方案文档 docs/WORKFLOW_ACTION_PINNING_PLAN.md 是三仓库 72 处 uses 的钉版依据。
+Source 已于 2027-01-02 落地 24 处 commit SHA 钉版；本测试在 Source CI 中做
+全量 SHA 断言：Source 每处 uses 必须钉到目标 SHA 并带版本注释、方案清单
+登记该文件与行号、五 action 目标版本/SHA 齐全。新增 workflow 或回退到
+可变标签会使本测试失败，提示同步更新方案。上游检查报告只报告不升级
+pin，同样做关键 pin 登记断言。
 """
 
 import re
@@ -40,9 +41,10 @@ class WorkflowActionPinningPlanTest(unittest.TestCase):
 
     def test_total_count_documented(self):
         self.assertIn("72 处", self.plan)
-        self.assertIn("0 处钉 commit SHA", self.plan)
+        self.assertIn("Source 已落地", self.plan)
+        self.assertIn("24 处", self.plan)
 
-    def test_source_uses_all_inventoried(self):
+    def test_source_uses_all_pinned_to_target_sha(self):
         workflows = sorted((ROOT / ".github" / "workflows").glob("*.yml"))
         self.assertTrue(workflows)
         found = 0
@@ -56,7 +58,14 @@ class WorkflowActionPinningPlanTest(unittest.TestCase):
                 found += 1
                 action, ref = match.groups()
                 self.assertIn(action, TARGETS, f"未登记 action: {action}")
-                row = f"| GeoSite-GeoIP-Source | `{workflow.name}` | {lineno} | `{action}@{ref}` |"
+                version, sha = TARGETS[action]
+                self.assertEqual(
+                    ref, sha, f"{workflow.name}:{lineno} 未钉目标 SHA: {action}@{ref}"
+                )
+                self.assertIn(
+                    f"# {version}", line, f"{workflow.name}:{lineno} 缺版本注释"
+                )
+                row = f"| GeoSite-GeoIP-Source | `{workflow.name}` | {lineno} |"
                 self.assertIn(row, self.plan, f"方案清单缺行: {row}")
         self.assertEqual(found, 24)
 
