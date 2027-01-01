@@ -1,6 +1,6 @@
 import unittest
 
-from tools.collect_ipverse_snapshot import PRODUCTS, git_blob_sha, parse_git_tree, validate_as_json, validate_text_prefixes
+from tools.collect_ipverse_snapshot import PRODUCTS, git_blob_sha, parse_git_tree, validate_as_json, validate_json_product, validate_text_prefixes
 
 
 class TestIpverseSnapshotHelpers(unittest.TestCase):
@@ -31,6 +31,17 @@ class TestIpverseSnapshotHelpers(unittest.TestCase):
     def test_plaintext_rejects_noncanonical_network(self):
         with self.assertRaises(ValueError):
             validate_text_prefixes(b"192.0.2.1/24\n", "ipv4-aggregated.txt")
+
+    def test_as_prefix_record_allows_missing_optional_metadata_with_warning(self):
+        data = b'{"asn":1234,"metadata":{},"prefixes":{"ipv4":["192.0.2.0/24"],"ipv6":[]}}'
+        count, warnings = validate_json_product("as-ip-blocks", data)
+        self.assertEqual(count, 1)
+        self.assertTrue(warnings)
+
+    def test_as_prefix_record_rejects_invalid_prefixes(self):
+        data = b'{"asn":1234,"metadata":null,"prefixes":{"ipv4":["192.0.2.1/24"],"ipv6":[]}}'
+        with self.assertRaises(ValueError):
+            validate_json_product("as-ip-blocks", data)
 
     def test_as_json_checks_duplicate_asn(self):
         data = b'[{"asn":1,"metadata":{"handle":"A","description":"Alpha"}},{"asn":1,"metadata":{"handle":"B","description":"Beta"}}]'
