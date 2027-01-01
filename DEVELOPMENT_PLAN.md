@@ -425,3 +425,11 @@ Source Actions 最新总量：238 次，142 success、96 historical failure；So
 - [ ] DB-IP Country Lite 署名贯通；其余 GeoIP review 来源的许可审查与独立采集仍未完成。
 - [ ] Database 尚需建立 GeoIP 专属 importer、语义模型、冲突/覆盖报告与 snapshot；Rules 尚需客户端适配和 Raw 发布。
 - **边界：** 本里程碑只完成 ipverse 四个 CC0 发布产品的采集与 Source 归档，不代表 GeoIP 全来源审查、Database 处理或 Rules 分发完成。
+
+## 2027-01-01：不可变 GeoSite manifest 引入许可证政策修订版本
+
+- [x] 分离数据 commit 与 license-policy revision：manifest 文件名包含 commit 与 policy revision SHA256 前缀。
+- [x] 增加 `license-policy-index.json` 作为当前有效政策指针，记录状态、分发许可与对应不可变 manifest 路径。
+- [x] 增加 policy revision 回归测试，确保 approved -> review 生成新版本且旧版本不被覆盖。
+- [ ] 修复后的 Source CI 尚待完成；只有 CI 成功并回读 main 后才能验收此项。
+- [ ] Database 消费端必须读取并校验 current policy index，禁止使用旧的 sing approved manifest；此项未完成前，相关公开导出继续关闭。
