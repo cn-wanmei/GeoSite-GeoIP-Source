@@ -1931,3 +1931,13 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 ### GeoIP 完整性审计提交核验补充
 - 最终审计文档提交：`1bfee78f75b17556f6cd49f677eb3c103a61bf91`。查询该 commit 的 Actions push event，API 返回空 `workflow_runs`；该文档提交未触发 push workflow，本次没有 CI 通过/失败结论。
 - GitHub Contents API 回读验证成功：审计报告 blob `1accc81c7bcdf14f1c4d34e66d5753ef41e680d4`、计划文档 blob `706247969cb11ee90e319894dee12df0392c1c5d`、README blob `dc080e7f46ac71ce6b080daedffa59339a2f7bfa`、本日志 blob `f1a9b3af2eea9fbc2fbdce000e0badea94a3f1d6`。上述文件均已回读并确认包含 GeoIP 未完成状态和审计说明。
+
+
+### GeoIP 上游固定版本规模补充核验
+- 为确定全量采集体量，读取 upstream catalog 中四个 ipverse commit 对应 Git tree。
+- as-ip-blocks commit `5e04faf85910a460da324ac2fae514f890fc7d22`：GitHub recursive tree 返回 86,610 entries 且 `truncated=true`，当前响应可见 64,957 blobs（21,652 JSON、43,302 TXT），不能把此截断响应当成完整清单。
+- as-metadata commit `88e788704a02e73521e64e092fc576ba3fd24787`：完整 5 entries，`as.csv` 6,297,901 bytes、`as.json` 72,698,436 bytes。
+- country-ip-blocks commit `69be18f77c1e71c7875682ed4cd3702bb324109a`：完整 950 entries、711 blobs（238 JSON、470 TXT）。
+- geo-ip-blocks commit `3111af18fd633592809f0610378d726c6c9f7bc1`：完整 1,016 entries、762 blobs（253 JSON、506 TXT）。
+- 上述仅为上游规模核验，绝非本地采集成功；Source 仍只有三个样本 JSON。as-ip-blocks 必须通过完整 clone 或分层遍历取得无截断文件列表，再生成 manifest。
+- 本补充已追加至 `reports/GEOIP_COLLECTION_COMPLETENESS_AUDIT.md`；GeoIP 状态继续未完成。
