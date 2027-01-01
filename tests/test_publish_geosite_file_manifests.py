@@ -61,12 +61,12 @@ class PublishGeoSiteManifestTests(unittest.TestCase):
    row=json.loads((i/f"{sid}.jsonl").read_text())
    row["license_review"]={"status":"approved"}
    row["collection_policy"]={"public_distribution_allowed":True}
-   (i/f"{sid}.jsonl").write_text(json.dumps(row)+"\\n",encoding="utf-8")
+   (i/f"{sid}.jsonl").write_text(json.dumps(row)+"\n",encoding="utf-8")
    publish_snapshots(c,i,o,[sid])
    first=list(o.glob(f"{sid}@{commit}.policy-*.jsonl"))[0]
    row["license_review"]={"status":"review"}
    row["collection_policy"]={"public_distribution_allowed":False}
-   (i/f"{sid}.jsonl").write_text(json.dumps(row)+"\\n",encoding="utf-8")
+   (i/f"{sid}.jsonl").write_text(json.dumps(row)+"\n",encoding="utf-8")
    result=publish_snapshots(c,i,o,[sid])
    versions=list(o.glob(f"{sid}@{commit}.policy-*.jsonl"))
    self.assertEqual(result["created_files"],1)
