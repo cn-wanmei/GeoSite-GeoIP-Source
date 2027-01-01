@@ -38,7 +38,7 @@
 - [x] P2：ipverse 四个 CC0 GeoIP 产品已完成固定版本全量采集与 file-level manifest（294,806 个数据文件）；[ ] 其余 GeoIP 来源许可审查、独立采集与下游署名仍在推进。
 - [x] P3：固定 commit 的不可变 file-level JSONL manifest 已发布；Database 已消费主干清单并导入 5,636 条标签元数据（metadata-only）；随后完成 v2fly/sing 规则全量解析、include 展开、stable/unstable 差异、canonical candidates 和 2,032 条映射候选（均未批准公开）。
 
-GeoSite 已完成 v2fly、sing-geosite stable/unstable，以及 MetaCubeX 三个可许可外部输入源的固定版本归档；目前共 5,646 个原始文件、7,243,170 bytes，包含逐文件 SHA256、Git blob SHA、许可证文本和来源鸣谢。GeoIP 仍处于独立采集阶段，现有 ipverse 内容仅为小样本，不代表完整 GeoIP 数据集。
+GeoSite 已完成 v2fly、sing-geosite stable/unstable，以及 MetaCubeX 三个可许可外部输入源的固定版本归档；目前共 5,646 个原始文件、7,243,170 bytes，包含逐文件 SHA256、Git blob SHA、许可证文本和来源鸣谢。GeoIP 方面，ipverse 四个 CC0 产品已完成固定 commit 全量采集（294,806 个数据文件，见下表；此前「仅为小样本」的旧结论已作废），但这不代表所有 GeoIP 来源均已完成，其余来源仍按许可状态隔离推进。阶段 1 已消费本仓库固定版本：Database 以 Source 数据 commit `750735a81f13f42cc97d17de410604e6f332dc0e` 构建内部 snapshot（build_id `20270101-4e4359531611fc91`，public_export=false），Rules 已生成 internal Egern 产物并全量对账；产物未公开，sing-geosite 保持 review 隔离、未进入 snapshot。
 
 
 ## GeoSite 新增第三方原始来源（2026-12-31）
