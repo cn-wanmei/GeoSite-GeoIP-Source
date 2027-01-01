@@ -323,3 +323,9 @@ Source Actions 最新总量：238 次，142 success、96 historical failure；So
 - [x] Run 53088664433 success，99/99 tests；2,032 条 mapping review queue 全量生成。
 - [x] exact-set 1,401 / partial-overlap 521 / disjoint 110；全部待审，批准数 0。
 - [x] Artifact 18380389283 上传成功；公开导出门禁关闭。
+
+
+## 2027-01-01 最终计数校正
+- [x] 重新读取 Database Actions 全部 67 次 runs：49 success / 18 historical failure / 0 in_progress。
+- [x] Build canonical workflow 11 次（7 success / 4 failure）；Validate Database manifest 33 次（26 success / 7 failure）。
+- [x] 最新全量构建 Run 53088664433 success，99/99 tests；2,032 mapping review queue 已验收。

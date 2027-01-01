@@ -1893,3 +1893,9 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - Review queue 分类：exact-set 1,401、partial-overlap 521、disjoint 110；approved=0，public export=false。
 - Artifact 18380389283，22,730,087 bytes，SHA256 \`e56de6e26540abff2ea341cc3e73c84e0d89744d28e49760f4d650eb6b029aa5\`。
 - 本次 review queue workflow 全步骤成功；Source 采集仓库未发生代码或数据文件变更，仅同步三仓库审计记录。
+
+
+### 2027-01-01 最终计数校正
+- 复核全部 Database Actions 后确认总数为 67（49 success / 18 historical failure），此前 65 是两个新 run 中只计入一个阶段时的中间快照。
+- 新增成功 runs：53087818447、53087818452、53088664322、53088664433；四次均 success。
+- 最新 canonical build Run 53088664433 success，99/99 tests；mapping review queue 2,032 项完整生成。

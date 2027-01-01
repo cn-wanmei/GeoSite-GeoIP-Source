@@ -85,7 +85,7 @@
 
 ## 三、关联仓库 CI 核验（2027-01-01 复核）
 
-- Database：共 65 次 Actions runs：47 success / 18 historical failure / 0 in_progress。Build canonical GeoSite candidate snapshot 10（6/4）；Validate Database manifest 32（25/7）；Audit MetaCubeX GeoSite generator config dependencies 4（3/1）；Parse pinned v2fly GeoSite rules 8（4/4）；Parse pinned sing-geosite SRS snapshots 4（3/1）；Validate GeoSite label index 7（6/1）。最新全量候选构建 Run 53088664433 / Job 164394881169 completed / success，99/99 tests；最新 manifest Run 53088664322 success。Database main HEAD（文档同步前）为 49f3f17f462483793ebfa51f5c8e6069ee46c920。Run 53088664433 生成 2,032 条 mapping review queue，exact-set 1,401 / partial 521 / disjoint 110，全部 pending，approved=0。18 次历史失败均已记录根因和修复闭环。
+- Database：共 67 次 Actions runs：49 success / 18 historical failure / 0 in_progress。Build canonical GeoSite candidate snapshot 11（7/4）；Validate Database manifest 33（26/7）；Audit MetaCubeX GeoSite generator config dependencies 4（3/1）；Parse pinned v2fly GeoSite rules 8（4/4）；Parse pinned sing-geosite SRS snapshots 4（3/1）；Validate GeoSite label index 7（6/1）。最新全量候选构建 Run 53088664433 / Job 164394881169 completed / success，99/99 tests；最新 manifest Run 53088664322 success。Database main HEAD（文档同步前）为 49f3f17f462483793ebfa51f5c8e6069ee46c920。Run 53088664433 生成 2,032 条 mapping review queue，exact-set 1,401 / partial 521 / disjoint 110，全部 pending，approved=0。18 次历史失败均已记录根因和修复闭环。
 - Rules：共 2 次运行，1 次失败、1 次成功。失败 Run 52959052498 的合成 fixture 漏登记 web/geoip-lookup-page target；生成器正确失败关闭。修复后 Run 52959293437 / Job 163967912994 success，7/7 tests，sidecar 生成成功。当前 Rules main HEAD 383e9fb2443684f62b0005c80c51d804f397e0b2。
 - Rules 的通过仅覆盖合成 fixture 和 attribution sidecar，不代表真实 DB-IP 署名已注入客户端产物，也不代表 Egern 适配器或 Raw 分发已实现。
 
@@ -159,12 +159,19 @@ MetaCubeX geosite.yaml 有 12 个键、geosite-lite.yaml 有 24 个键，去重�
 - Database main HEAD（本轮同步前）：\`8f3a0a132c576eb30fbf457e4ae584344d6aa65c\`；63 total / 45 success / 18 historical failure。最新 Build canonical GeoSite candidate Run 52990324520 success，latest manifest Run 52990324486 success。
 - Rules main HEAD：\`383e9fb2443684f62b0005c80c51d804f397e0b2\`；2 total / 1 success / 1 historical failure。最新 attribution workflow Run 52959293437 success。
 - Database 最新 pipeline：383,330 inputs -> 251,107 canonical candidates；102,193 cross-source exact candidate groups；2,032 mapping candidates，全部待审，approved=0、public export=false。
-- 本报告此前“Database 仅 1 次运行”的旧统计已替换为 63 次完整统计；早期数字不再代表当前总量。
+- 本报告此前“Database 仅 1 次运行”的旧统计已由后续 67 次完整统计替代；早期数字不再代表当前总量。
 
 
 ### 2027-01-01 追加：mapping review queue CI 当前状态
 - Database main HEAD：\`49f3f17f462483793ebfa51f5c8e6069ee46c920\`。
-- Database Actions 当前 65 次：47 success / 18 historical failure / 0 in_progress。
+- Database Actions 当前 67 次：49 success / 18 historical failure / 0 in_progress。
 - Validate Database manifest Run 53088664322 success。
 - Build canonical GeoSite candidate Run 53088664433 / Job 164394881169 completed / success；99/99 tests，完整 v2fly / sing / canonicalization / mapping / review queue pipeline 全部成功；Artifact 18380389283，22,730,087 bytes。
-- 所有 65 次 run 均已完成；历史 18 次失败保留，最新两个 run 均 success。
+- 所有 67 次 run 均已完成；历史 18 次失败保留，最新两个 run 均 success。
+
+
+### 2027-01-01 最终计数复核修正
+- Database 在本轮 mapping review queue CI 后的总 Actions 数为 67，而非中间运行快照中的 65：新增 53087818447 / 53087818452 和 53088664322 / 53088664433 共 4 次 success。
+- 最终 Database 计数：67 total / 49 success / 18 historical failure / 0 in_progress。
+- Build canonical workflow：11 total / 7 success / 4 failure；Validate Database manifest：33 total / 26 success / 7 failure；其他四个 workflow 的历史计数不变。
+- 最新 Build Run 53088664433 success，99/99 tests；最新 manifest Run 53088664322 success。
