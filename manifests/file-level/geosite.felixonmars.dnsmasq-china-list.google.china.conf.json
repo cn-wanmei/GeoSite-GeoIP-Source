@@ -5,17 +5,17 @@
   "upstream": {
     "repository": "felixonmars/dnsmasq-china-list",
     "web_url": "https://github.com/felixonmars/dnsmasq-china-list",
-    "web_file_url": "https://github.com/felixonmars/dnsmasq-china-list/blob/cec9ce1eb38bc8feced1282cf494a82e4e8b1e5f/google.china.conf",
+    "web_file_url": "https://github.com/felixonmars/dnsmasq-china-list/blob/1353593db277f38fc4fad54ead95b9671183c342/google.china.conf",
     "ref_type": "commit",
-    "ref_name": "cec9ce1eb38bc8feced1282cf494a82e4e8b1e5f",
-    "commit_sha": "cec9ce1eb38bc8feced1282cf494a82e4e8b1e5f",
+    "ref_name": "1353593db277f38fc4fad54ead95b9671183c342",
+    "commit_sha": "1353593db277f38fc4fad54ead95b9671183c342",
     "source_path": "google.china.conf",
     "content_format": "dnsmasq",
     "upstream_license_file": "LICENSE"
   },
   "snapshot": {
     "immutable": true,
-    "captured_at": "2026-12-31T00:00:00Z",
+    "captured_at": "2027-01-01T22:47:30Z",
     "tree_or_blob_sha": "7d0ccfef6ec78db50b0a7e612e18d6a4f59270d2"
   },
   "artifact": {
@@ -32,14 +32,14 @@
     "declared_license": "WTFPL",
     "license_scope": "repository",
     "evidence_urls": [
-      "https://github.com/felixonmars/dnsmasq-china-list/blob/cec9ce1eb38bc8feced1282cf494a82e4e8b1e5f/LICENSE",
+      "https://github.com/felixonmars/dnsmasq-china-list/blob/1353593db277f38fc4fad54ead95b9671183c342/LICENSE",
       "https://github.com/felixonmars/dnsmasq-china-list"
     ],
     "obligations": [
       "保留 WTFPL v2 许可文本及上游版权声明"
     ],
-    "review_notes": "上游仓库许可证、README 声明和具体数据路径已核验；此结论仅覆盖列明固定版本文件。",
-    "reviewed_at": "2026-12-31"
+    "review_notes": "2027-01-02 复核：上游 LICENSE 原文与 README 声明均为 WTFPL v2，用户已批准 WTFPL 放行与 china-list 类别；此结论仅覆盖列明固定版本文件，公开导出仍关闭。",
+    "reviewed_at": "2027-01-01"
   },
   "collection_policy": {
     "fetch_allowed": true,

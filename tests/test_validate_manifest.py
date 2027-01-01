@@ -218,7 +218,7 @@ class MetaCubeXExternalGeositeSourceTests(unittest.TestCase):
         sources = {item["source_id"]: item for item in catalog["sources"]}
         expected = {
             "geosite.felixonmars.dnsmasq-china-list": {
-                "commit": "cec9ce1eb38bc8feced1282cf494a82e4e8b1e5f",
+                "commit": "1353593db277f38fc4fad54ead95b9671183c342",
                 "license": "WTFPL",
                 "files": [
                     "accelerated-domains.china.conf",

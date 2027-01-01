@@ -2561,3 +2561,29 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 ### 后续安排
 1. 合并后 dispatch collect-china-list 采集回推；核对 validate-manifest / validate-external / publish-geosite-file-manifests 在 main 的运行与 license-policy-index 新 pin 指针。
 2. 回填 PR 记录采集条数、PR/CI/合并 SHA；Database 阶段再新增 china-list 类别消费本 pin。
+
+## 2027-01-02：dnsmasq-china-list 采集（Source 阶段，china-list 类别 / WTFPL 放行）
+
+### 推进详情
+- 用户批准增加 china-list 类别并放行 WTFPL；本阶段只做 Source 采集与登记，不改 Database/Rules，公开导出仍关闭（public_export=false）。
+- 上游 `felixonmars/dnsmasq-china-list`（master）固定 commit：`cec9ce1eb38bc8feced1282cf494a82e4e8b1e5f` → `1353593db277f38fc4fad54ead95b9671183c342`。仓库结构核查：主数据文件为 accelerated-domains/google/apple 三个 `.china.conf`；`bogus-nxdomain.china.conf`（NXDOMAIN 劫持地址）与 `ns-*.txt`、上游脚本不属于域名类别数据，未采集。
+- 许可证证据：pin 处 LICENSE 原文为 WTFPL Version 2（December 2004，Copyright © 2013 Felix Yan），README License 节同声明 WTFPL v2；完整 LICENSE 随数据归档，attribution 保留于 catalog、file-level manifest 与 UPSTREAM_NOTICE。
+- 登记同步：catalog（1.1.0，storage=git/public/legacy retain-immutable 不变）、UPSTREAM_MANIFEST/NOTICE、三份 file-level manifest、tests 期望 pin；generated 不可变 metadata manifest 由 publish workflow 按新 pin 发布。
+
+| 文件 | 条目行 | 唯一域名 | 字节 | Git blob SHA | SHA256 |
+|---|---:|---:|---:|---|---|
+| `accelerated-domains.china.conf` | 107645 | 107645 | 3940289 | `18662c48e4d7c04e273375c6701a0337c515d42e` | `9b6fd0a07c79aaa0bb22bd34478a39cdd4d2424790d6eb0c9c635e172c47002b` |
+| `google.china.conf` | 112 | 112 | 5219 | `7d0ccfef6ec78db50b0a7e612e18d6a4f59270d2` | `ac6d5a7f6c034694bcb81dde0350bbed940e47d03a87da0a318afc99780bb7c6` |
+| `apple.china.conf` | 165 | 165 | 8055 | `21c50b97989caf0a2d74c4966d5aec3b7b4a07d0` | `5b85e3febd8067233d86483299f257806428b5d520c65e3da3c0ce9465568f64` |
+
+- 合计：3 文件、107922 条目行、跨文件唯一域名 107921、3953563 bytes；采集时间 2027-01-01T22:47:30Z（CI）。
+
+### 当前进度
+- Source 采集由 collect-china-list workflow 在 CI 执行并回推；PR/CI/合并 SHA 于回填节核对，不预先宣称通过。
+
+### 是否成功、失败与修复
+- 采集工具 fail-closed：上游 HEAD 与 pin 不一致、LICENSE/README 证据缺失、域名条目为零均拒绝；同 pin 重跑幂等跳过。
+
+### 后续安排
+1. dispatch validate-external-geosite 独立复核四来源不可变归档；publish-geosite-file-manifests 发布新 pin generated manifest 并核对 license-policy-index。
+2. Database 阶段新增 china-list 类别并消费本 pin；Rules 适配随后，公开导出仍须用户单独批准。

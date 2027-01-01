@@ -1,6 +1,6 @@
 {
   "catalog_version": "1.1.0",
-  "generated_at": "2026-12-31T00:00:00Z",
+  "generated_at": "2027-01-01T22:47:30Z",
   "status": "provisional-audit-snapshot",
   "notice": "Source-level registry only. It is not a file-level provenance manifest and does not grant redistribution rights. Every upstream file must receive its own immutable commit/path/blob SHA/SHA256/license decision before collection or publication. dependency_source_ids records explicit source-to-input dependency edges; dynamic inputs remain metadata-only until immutable snapshots and license decisions are complete. Catalog 1.1.0 (2027-01-02) adds a storage registration (kind/locator/visibility/retention) to every source per docs/STORAGE_POLICY.md; stock bytes already in this public Git tree are registered truthfully as kind=git with legacy=true, all other sources as metadata-only/private. Registration does not move bytes, does not grant redistribution rights, and public export remains closed.",
   "sources": [
@@ -613,17 +613,17 @@
       "dataset_kind": "geosite",
       "repository": "felixonmars/dnsmasq-china-list",
       "ref": "master",
-      "commit_sha": "cec9ce1eb38bc8feced1282cf494a82e4e8b1e5f",
+      "commit_sha": "1353593db277f38fc4fad54ead95b9671183c342",
       "path": "accelerated-domains.china.conf;google.china.conf;apple.china.conf",
       "observed_file_count": 3,
       "license": "WTFPL",
       "license_status": "approved",
       "license_scope": "repository",
-      "reason": "README explicitly states the project data is released under WTFPL v2; complete LICENSE, fixed commit, three source files and attribution are archived.",
+      "reason": "README and LICENSE explicitly release the project under WTFPL v2 (re-verified 2027-01-02 at the pinned commit; user approved WTFPL release and the china-list category); complete LICENSE, fixed commit, three source files and attribution are archived. Storage registration unchanged (catalog 1.1.0): git/public/legacy retain-immutable; public export remains closed.",
       "collection_mode": "immutable-git-snapshot",
       "evidence_urls": [
-        "https://github.com/felixonmars/dnsmasq-china-list/blob/cec9ce1eb38bc8feced1282cf494a82e4e8b1e5f/LICENSE",
-        "https://github.com/felixonmars/dnsmasq-china-list/blob/cec9ce1eb38bc8feced1282cf494a82e4e8b1e5f/README.md"
+        "https://github.com/felixonmars/dnsmasq-china-list/blob/1353593db277f38fc4fad54ead95b9671183c342/LICENSE",
+        "https://github.com/felixonmars/dnsmasq-china-list/blob/1353593db277f38fc4fad54ead95b9671183c342/README.md"
       ],
       "required_attribution": "dnsmasq-china-list by Felix Yan (https://github.com/felixonmars/dnsmasq-china-list), WTFPL v2. Thanks to Felix Yan and contributors.",
       "license_file": "LICENSE",
@@ -880,3 +880,4 @@
     }
   ]
 }
+

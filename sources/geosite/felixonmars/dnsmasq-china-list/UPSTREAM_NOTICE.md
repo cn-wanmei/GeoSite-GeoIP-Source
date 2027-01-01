@@ -2,7 +2,7 @@
 
 - 项目：dnsmasq-china-list
 - 仓库：https://github.com/felixonmars/dnsmasq-china-list
-- 固定 commit：cec9ce1eb38bc8feced1282cf494a82e4e8b1e5f
+- 固定 commit：1353593db277f38fc4fad54ead95b9671183c342
 - 原始数据路径：accelerated-domains.china.conf、google.china.conf、apple.china.conf
 - 许可证：WTFPL（完整原文见 LICENSE）
 - 鸣谢：感谢 Felix Yan 及 dnsmasq-china-list 项目维护者和贡献者。
