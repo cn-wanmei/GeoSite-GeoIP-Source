@@ -2040,3 +2040,9 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 同时校验 LICENSE/README 的 SHA256 与 Git blob SHA、manifest 路径唯一性、文件集合、扩展名计数、总文件数和总字节。
 - 四产品总计 294,806 个文件；校验通过后才记录本项为完成。
 - 本验证只覆盖 ipverse 四个固定 CC0 产品，不代表其他 GeoIP 上游来源授权审查完成。
+
+
+### 独立复核验证器失败与修复补记
+- 首轮验证 Run `53109846753` 失败：验证器错误地要求四产品 license_scope 必须全部为 dataset；实际 geo-ip-blocks 在其固定上游快照中声明的是 repository scope。该差异是合法的来源许可范围差异，不应被验证器误判为数据错误。
+- 修复：验证器允许 CC0-1.0 的 dataset / repository 两种范围，并逐产品要求 summary 与 UPSTREAM_MANIFEST 的 license、license_scope 完全一致；仍独立核验 LICENSE 文件 SHA256 和 Git blob SHA。
+- 修复后 Run `53110010979` success：as-ip-blocks 293,337、as-metadata 2、country-ip-blocks 708、geo-ip-blocks 759，合计 294,806 个文件；全部重新计算 SHA256 与 Git blob SHA，文件集合、大小、扩展名、LICENSE/README 和 manifest 均通过。
