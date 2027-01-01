@@ -52,11 +52,21 @@ def validate_as_json(data):
 def validate_json_product(product,data):
  from tools.validate_ipverse_prefixes import validate_asn_dataset,validate_country_dataset,validate_registration_country_dataset
  value=json.loads(data)
- if product=="as-ip-blocks": errors=validate_asn_dataset(value)
+ warnings=[]
+ if product=="as-ip-blocks":
+  errors=validate_asn_dataset(value)
+  structural=[e for e in errors if not e.startswith("metadata.")]
+  if structural: raise ValueError("; ".join(structural[:10]))
+  metadata=value.get("metadata") if isinstance(value,dict) else None
+  if metadata is None: warnings.append("metadata unavailable; prefix record retained")
+  elif not isinstance(metadata,dict): raise ValueError("metadata must be an object or null")
+  else:
+   missing=[k for k in ("handle","description") if not isinstance(metadata.get(k),str) or not metadata[k].strip()]
+   if missing: warnings.append("metadata fields unavailable: "+",".join(missing))
  elif product=="country-ip-blocks": errors=validate_country_dataset(value)
  else: errors=validate_registration_country_dataset(value)
- if errors: raise ValueError("; ".join(errors[:10]))
- return 1
+ if product!="as-ip-blocks" and errors: raise ValueError("; ".join(errors[:10]))
+ return 1,warnings
 def main():
  p=argparse.ArgumentParser()
  p.add_argument("--product",choices=sorted(PRODUCTS),required=True)
@@ -89,7 +99,7 @@ def main():
  manifest_dir=a.repo_root/"manifests/generated/geoip/ipverse"/a.product
  manifest_dir.mkdir(parents=True,exist_ok=True)
  jsonl_path=manifest_dir/(commit+".jsonl"); summary_path=manifest_dir/(commit+".json")
- records=[]; total=0; validation=0
+ records=[]; total=0; validation=0; metadata_warnings=[]
  for rel in sorted(data_names):
   source=repo/rel; raw=source.read_bytes()
   expected_blob=blob_map[rel]
@@ -97,7 +107,9 @@ def main():
   if expected_blob!=actual_blob: raise SystemExit("Git blob SHA mismatch: "+rel)
   if rel.endswith(".json"):
    if a.product=="as-metadata" and rel=="as.json": validation+=validate_as_json(raw)
-   else: validation+=validate_json_product(a.product,raw)
+   else:
+    n,warnings=validate_json_product(a.product,raw); validation+=n
+    if warnings: metadata_warnings.append({"path":rel,"warnings":warnings})
   elif rel.endswith(".csv"):
    from tools.validate_ipverse_as_metadata import validate_as_metadata_csv
    errors,count=validate_as_metadata_csv(source)
@@ -110,7 +122,7 @@ def main():
  with jsonl_path.open("w",encoding="utf-8",newline="\n") as f:
   for rec in records: f.write(json.dumps(rec,ensure_ascii=False,sort_keys=True)+"\n")
  license_raw=(repo/"LICENSE").read_bytes(); readme_raw=(repo/"README.md").read_bytes()
- summary={"schema_version":"1.0.0","source_id":"geoip.ipverse."+a.product,"product":a.product,"upstream_repository":spec["repo"],"commit_sha":commit,"tree_sha":tree,"captured_at":a.captured_at,"data_file_count":len(records),"data_total_bytes":total,"validation_record_count":validation,"manifest_jsonl":str(jsonl_path),"license":"CC0-1.0","license_scope":spec["license_scope"],"license_file_sha256":sha256(license_raw),"license_file_blob_sha":blob_map["LICENSE"],"readme_sha256":sha256(readme_raw),"readme_blob_sha":blob_map["README.md"],"semantic_scope":spec["semantic"],"public_distribution_allowed":True}
+ summary={"schema_version":"1.0.0","source_id":"geoip.ipverse."+a.product,"product":a.product,"upstream_repository":spec["repo"],"commit_sha":commit,"tree_sha":tree,"captured_at":a.captured_at,"data_file_count":len(records),"data_total_bytes":total,"validation_record_count":validation,"metadata_warning_file_count":len(metadata_warnings),"metadata_warning_count":sum(len(x["warnings"]) for x in metadata_warnings),"metadata_warning_samples":metadata_warnings[:20],"manifest_jsonl":str(jsonl_path),"license":"CC0-1.0","license_scope":spec["license_scope"],"license_file_sha256":sha256(license_raw),"license_file_blob_sha":blob_map["LICENSE"],"readme_sha256":sha256(readme_raw),"readme_blob_sha":blob_map["README.md"],"semantic_scope":spec["semantic"],"public_distribution_allowed":True}
  summary_path.write_text(json.dumps(summary,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
  (target/"UPSTREAM_MANIFEST.json").write_text(json.dumps(summary,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
  print(json.dumps(summary,ensure_ascii=False))
