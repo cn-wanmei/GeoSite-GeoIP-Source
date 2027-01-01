@@ -2111,3 +2111,27 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 更新 DEVELOPMENT_PLAN.md：将四产品全量采集/归档标记完成，并明确剩余 GeoIP 许可、Database、Rules 工作。
 - 更新 DEVELOPMENT_LOG.md：记录固定 commit/tree、规模、历史失败与恢复、publisher immutable conflict 和后续方案。
 - 本轮变更均为文档状态同步；原始归档和生成 manifest 未修改。
+
+## 2027-01-01：GeoSite Manifest 数据快照与许可证政策版本拆分
+
+### 背景与根因
+- Source publisher 原先以 `source_id@upstream_commit.jsonl` 为唯一不可变文件名，但 JSONL 同时包含 Git 数据快照身份和可变的 license_review / collection_policy。
+- sing-geosite 两个固定历史快照的许可证结论从旧的 approved 更正为 review；同一数据 commit 的许可状态发生变化，旧 publisher 因不可变内容变化而拒绝覆盖。这是数据身份与政策状态耦合造成的版本冲突，不应通过删除 immutable guard 或覆写旧文件解决。
+
+### 本轮实现
+- `tools/publish_geosite_file_manifests.py` 新增 `policy_revision()`：对 license_review、collection_policy 和 license 状态 tag 做 canonical JSON SHA256，取前16位作为政策修订标识。
+- 新版不可变文件名为 `source_id@upstream_commit.policy-<revision>.jsonl`；相同数据 commit 的不同许可政策生成并存的独立版本，原有历史 manifest 不覆盖、不删除。
+- 新增可变指针 `manifests/generated/geosite/license-policy-index.json`，记录每个 source 当前有效的 commit、policy_revision、manifest_path、license_status 和 public_distribution_allowed；下游必须按此指针选取当前政策版本，不能仅按 commit 选旧 manifest。
+- 新增测试覆盖：同一 commit 的许可状态由 approved 变为 review 时产生新 immutable revision，旧版保留，current policy index 指向 review 且 public_distribution_allowed=false。
+
+### CI 失败与修复
+- Run 53117837661：新增测试第一次失败，原因是测试 fixture 将 JSONL 换行写成字面量反斜杠+n，导致 JSONL Extra data；不是 publisher 逻辑失败。
+- Run 53117833887：旧断言仍检查无 policy suffix 的旧文件名，导致断言失败；随后将断言改为匹配带 policy revision 的 immutable 文件名。
+- 修复 fixture 的 JSONL 换行转义并更新断言，最终测试由 Run 53117957494 触发；截至本日志提交时该 Run 尚在排队/执行，未宣称通过。
+- Run 53117899800 的 publisher 被 workflow_run 条件正确跳过，因为上游 validation 未成功；未产生不合格发布。
+
+### 重要限制
+- 新增 index 仅在 publisher workflow 成功后发布；在最新 CI 成功并完成 Source main 回读前，旧版 manifest 仍是仓库当前可见版本。
+- Database 必须读取 `license-policy-index.json` 并校验 manifest_path 与 policy_revision；否则旧的 sing approved manifest 仍可能被误读。该消费端改造尚未完成。
+- sing stable / unstable 继续 review；GPL-3.0-or-later 对两个无 LICENSE、无 parent 的历史 root snapshots 的适用性仍未解决。
+- 本轮未将 sing 内容改为 approved，未删除旧历史文件，也未打开公开分发。
