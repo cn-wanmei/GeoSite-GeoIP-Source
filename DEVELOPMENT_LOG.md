@@ -2135,3 +2135,12 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - Database 必须读取 `license-policy-index.json` 并校验 manifest_path 与 policy_revision；否则旧的 sing approved manifest 仍可能被误读。该消费端改造尚未完成。
 - sing stable / unstable 继续 review；GPL-3.0-or-later 对两个无 LICENSE、无 parent 的历史 root snapshots 的适用性仍未解决。
 - 本轮未将 sing 内容改为 approved，未删除旧历史文件，也未打开公开分发。
+
+## 2027-01-01：政策指针首次发布成功与 JSON 换行缺陷修复
+
+- Source Validate run `53118145299` completed/success：catalog/schema、dynamic snapshot schema、ipverse pilot、全部单元测试、GeoSite metadata dry-run、GeoIP metadata dry-run、artifact upload 全部成功。
+- Publisher run `53118234037` completed/success，提交 `ff64ccd69a15db7b3b099be7ed34ad89dff9a369`；已首次生成 7 个 policy revision 不可变 manifest 和 `manifests/generated/geosite/license-policy-index.json`。
+- 首次回读 index 发现末尾换行被写成字面量 `\\n`，不是实际 LF，导致 JSON 文件尾部包含非法字符。该问题来自 Python 源码转义层级错误，虽 publisher job exit success，但产物格式未满足 JSON 合法性。
+- 修复 `tools/publish_geosite_file_manifests.py`：index 写入改用 `chr(10)`，避免跨 JavaScript / Python / YAML 多层转义歧义；提交 `a8883bf8ad04f6511d61810a698d470da58776ce`，已触发新 Validate CI Run `53118331373`。
+- 当前 index 中 sing stable / unstable 已明确为 review 且 public_distribution_allowed=false；其余 5 个来源按各自 catalog 状态记录。待本轮修复后重新发布并回读验证有效 JSON。
+- 新增 index 不是许可批准，只是当前政策状态指针；历史无 policy suffix 的文件保留作为旧版本证据，Database 必须以 index 指向的 manifest 为准。
