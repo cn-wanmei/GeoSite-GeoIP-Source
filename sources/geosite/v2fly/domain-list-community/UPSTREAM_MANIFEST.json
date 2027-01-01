@@ -9448,5 +9448,10 @@
     }
   ],
   "acknowledgement": "感谢 v2fly 项目维护者及所有贡献者维护 Domain List Community。",
-  "notice": "原始上游快照；MIT 完整许可文本随附；本项目不代表上游背书。"
+  "notice": "原始上游快照；MIT 完整许可文本随附；本项目不代表上游背书。",
+  "license_status": "approved",
+  "license_evidence_url": "https://github.com/v2fly/domain-list-community/blob/a54b319844636541ebe75d7b0d35cf390cd631a6/LICENSE",
+  "license_commit_sha": "a54b319844636541ebe75d7b0d35cf390cd631a6",
+  "license_file_blob_sha": "1f086538ba3a1d26f46ec44cfda12c2a0c4753a6",
+  "license_review_reason": "MIT LICENSE is present in the same pinned v2fly/domain-list-community snapshot commit; the Source P0 review approved this repository-scoped license for the captured dataset."
 }
