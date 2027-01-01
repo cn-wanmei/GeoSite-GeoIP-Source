@@ -1,0 +1,59 @@
+name: Collect pinned dnsmasq-china-list (WTFPL)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: source-main-writeback
+  cancel-in-progress: false
+  queue: max
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Source repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Install validator dependency
+        run: python -m pip install -r requirements.txt
+      - name: Checkout pinned dnsmasq-china-list upstream
+        run: |
+          git clone --filter=blob:none --no-checkout https://github.com/felixonmars/dnsmasq-china-list.git /tmp/dnsmasq-china-list
+          git -C /tmp/dnsmasq-china-list fetch --depth=1 origin 1353593db277f38fc4fad54ead95b9671183c342
+          git -C /tmp/dnsmasq-china-list checkout --detach 1353593db277f38fc4fad54ead95b9671183c342
+      - name: Collect pinned snapshot and update registration
+        run: python tools/collect_china_list.py --upstream-dir /tmp/dnsmasq-china-list --repo-root .
+      - name: Validate catalog, file-level manifests and unit tests
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python tools/validate_manifest.py --schema schemas/source-manifest.schema.json --catalog manifests/upstream-sources.json manifests/file-level/*.json
+          python tools/validate_dynamic_snapshot.py --schema schemas/dynamic-input-snapshot.schema.json --catalog manifests/upstream-sources.json
+          python -m unittest discover -s tests -v
+          python tools/build_file_manifest.py --scope geosite
+      - name: Verify immutable archives against pinned upstreams
+        run: python tools/validate_external_geosite_snapshots.py --upstream-root /tmp/external-geosite-upstreams --check-updates
+      - name: Commit collected snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sources/geosite/felixonmars/dnsmasq-china-list manifests/upstream-sources.json manifests/file-level/geosite.felixonmars.dnsmasq-china-list.accelerated-domains.china.conf.json manifests/file-level/geosite.felixonmars.dnsmasq-china-list.google.china.conf.json manifests/file-level/geosite.felixonmars.dnsmasq-china-list.apple.china.conf.json tests/test_validate_manifest.py DEVELOPMENT_LOG.md
+          if git diff --cached --quiet; then echo "No changes to commit; already collected."; exit 0; fi
+          git commit -m "data(geosite): collect pinned dnsmasq-china-list (WTFPL)"
+          for attempt in 1 2 3 4 5; do
+            if git pull --rebase -X union origin main && git push origin HEAD:main; then break; fi
+            git rebase --abort 2>/dev/null || true
+            if [ "$attempt" = 5 ]; then echo "::error::push to main failed after 5 attempts (concurrent writeback)"; exit 1; fi
+            echo "push attempt $attempt failed; retrying after backoff"
+            sleep $((attempt * 10))
+          done
