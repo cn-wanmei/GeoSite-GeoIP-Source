@@ -453,3 +453,9 @@ Source Actions 最新总量：238 次，142 success、96 historical failure；So
 - [x] Database Run 53118615942 与 53118954493 均成功下载 Source current policy index 及 7 个当前 manifest，并通过 revision、commit、许可证状态和公开分发标记验证。
 - [ ] 将该校验门禁接入生产 canonical importer；当前仍为 CI 验证步骤。
 - sing stable/unstable 继续 review，public=false；旧 approved manifests 仅保留历史证据。
+
+## 2027-01-01：Source ipverse 双格式布局文档
+
+- [x] 记录四个 ipverse 产品 JSON 与 plaintext 文件路径差异，防止下游重复解析。
+- [x] 明确 Database 只从 JSON/CSV 生成规范化记录，TXT 与 as.json 仍逐文件校验并留存。
+- [ ] Database 全量导入需验证 file counts、bytes、JSON prefix counts 和 56 metadata warnings。
