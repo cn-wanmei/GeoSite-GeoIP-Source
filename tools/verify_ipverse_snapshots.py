@@ -5,10 +5,10 @@ from collections import Counter
 from pathlib import Path, PurePosixPath
 
 PRODUCTS={
- "as-ip-blocks":"5e04faf85910a460da324ac2fae514f890fc7d22",
- "as-metadata":"88e788704a02e73521e64e092fc576ba3fd24787",
- "country-ip-blocks":"69be18f77c1e71c7875682ed4cd3702bb324109a",
- "geo-ip-blocks":"3111af18fd633592809f0610378d726c6c9f7bc1",
+ "as-ip-blocks":"40ffa5748c259b53601693136b2c0c2edeab875e",
+ "as-metadata":"9559136c58f952ffdb49409b60df0b61d646746a",
+ "country-ip-blocks":"fb7e0ec0b31775074eb1c5c6e663561a657ce99c",
+ "geo-ip-blocks":"30183ebfa7696511c2cb0f0516def6d171176695",
 }
 EXCLUDED={"LICENSE","README.md","UPSTREAM_MANIFEST.json"}
 

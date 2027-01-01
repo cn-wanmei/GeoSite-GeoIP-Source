@@ -23,16 +23,16 @@ jobs:
         include:
           - product: as-ip-blocks
             repository: ipverse/as-ip-blocks
-            commit: 5e04faf85910a460da324ac2fae514f890fc7d22
+            commit: 40ffa5748c259b53601693136b2c0c2edeab875e
           - product: as-metadata
             repository: ipverse/as-metadata
-            commit: 88e788704a02e73521e64e092fc576ba3fd24787
+            commit: 9559136c58f952ffdb49409b60df0b61d646746a
           - product: country-ip-blocks
             repository: ipverse/country-ip-blocks
-            commit: 69be18f77c1e71c7875682ed4cd3702bb324109a
+            commit: fb7e0ec0b31775074eb1c5c6e663561a657ce99c
           - product: geo-ip-blocks
             repository: ipverse/geo-ip-blocks
-            commit: 3111af18fd633592809f0610378d726c6c9f7bc1
+            commit: 30183ebfa7696511c2cb0f0516def6d171176695
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Run collector helper tests
@@ -50,13 +50,14 @@ jobs:
             --repo-root .
       - name: Package product snapshot for artifact transport
         run: |
-          tar -cf /tmp/ipverse-${{ matrix.product }}.tar \
-            sources/geoip/ipverse/${{ matrix.product }} \
-            manifests/generated/geoip/ipverse/${{ matrix.product }}
+          tar -czf /tmp/${{ matrix.product }}-${{ matrix.commit }}.tar.gz \
+            sources/geoip/ipverse/${{ matrix.product }}/${{ matrix.commit }} \
+            manifests/generated/geoip/ipverse/${{ matrix.product }}/${{ matrix.commit }}.json \
+            manifests/generated/geoip/ipverse/${{ matrix.product }}/${{ matrix.commit }}.jsonl
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: ipverse-snapshot-${{ matrix.product }}
-          path: /tmp/ipverse-${{ matrix.product }}.tar
+          path: /tmp/${{ matrix.product }}-${{ matrix.commit }}.tar.gz
           if-no-files-found: error
           compression-level: 0
           retention-days: 30
@@ -74,38 +75,69 @@ jobs:
           pattern: ipverse-snapshot-*
           merge-multiple: true
           path: /tmp/ipverse-artifacts
-      - name: Extract four product snapshot archives
+      # Storage policy (2027-01-02, B1/B2/B5): large approved archives go to
+      # immutable GitHub Release assets, never new Git tree additions. Only
+      # the small per-product summary JSON and logs are committed to Git.
+      - name: Publish immutable Release assets (approved CC0 only)
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          for archive in /tmp/ipverse-artifacts/ipverse-snapshot-*.tar; do
-            test -f "$archive"
-            tar -xf "$archive" -C .
+          declare -A PINS=( [as-ip-blocks]=40ffa5748c259b53601693136b2c0c2edeab875e [as-metadata]=9559136c58f952ffdb49409b60df0b61d646746a [country-ip-blocks]=fb7e0ec0b31775074eb1c5c6e663561a657ce99c [geo-ip-blocks]=30183ebfa7696511c2cb0f0516def6d171176695 )
+          for product in "${!PINS[@]}"; do
+            commit="${PINS[$product]}"
+            asset="${product}-${commit}.tar.gz"
+            tag="geoip-ipverse-${product}-${commit}"
+            test -f "/tmp/ipverse-artifacts/${asset}"
+            if ! gh release view "$tag" >/dev/null 2>&1; then
+              gh release create "$tag" --title "ipverse ${product} @ ${commit}" \
+                --notes "Immutable approved (CC0-1.0) ipverse ${product} snapshot at upstream commit ${commit}. Storage policy 2027-01-02: large approved archive in Release asset; per-file SHA256 manifest inside the asset; summary JSON in Git manifests/generated/geoip/ipverse/${product}/${commit}.json. public_export remains false; this is storage, not public distribution approval."
+            fi
+            if gh release view "$tag" --json assets --jq '.assets[].name' | grep -qx "$asset"; then
+              mkdir -p /tmp/existing-asset
+              gh release download "$tag" --pattern "$asset" --dir /tmp/existing-asset --clobber
+              if ! cmp -s "/tmp/existing-asset/${asset}" "/tmp/ipverse-artifacts/${asset}"; then
+                echo "::error::Release asset ${tag}#${asset} already exists with different bytes; immutable asset refused"
+                exit 1
+              fi
+              echo "Release asset ${tag}#${asset} already published with identical bytes; keeping"
+            else
+              gh release upload "$tag" "/tmp/ipverse-artifacts/${asset}"
+            fi
+          done
+      - name: Extract summary JSON files into Git tree
+        run: |
+          set -euo pipefail
+          for archive in /tmp/ipverse-artifacts/*.tar.gz; do
+            tar -xzf "$archive" -C . --wildcards 'manifests/generated/geoip/ipverse/*/*.json'
           done
       - name: Record full collection result in Chinese development documents
         run: |
           python - <<'PY'
-          import json, os
+          import datetime, json, os
           from pathlib import Path
-          files=sorted(Path('manifests/generated/geoip/ipverse').glob('*/*.json'))
-          if len(files)!=4:
-              raise SystemExit(f'expected 4 product summaries, got {len(files)}')
+          pins={'as-ip-blocks':'40ffa5748c259b53601693136b2c0c2edeab875e','as-metadata':'9559136c58f952ffdb49409b60df0b61d646746a','country-ip-blocks':'fb7e0ec0b31775074eb1c5c6e663561a657ce99c','geo-ip-blocks':'30183ebfa7696511c2cb0f0516def6d171176695'}
+          files=[Path('manifests/generated/geoip/ipverse')/prod/(sha+'.json') for prod,sha in sorted(pins.items())]
+          missing=[str(f) for f in files if not f.is_file()]
+          if missing:
+              raise SystemExit(f'pinned product summaries missing: {missing}')
           rows=[json.loads(p.read_text(encoding='utf-8')) for p in files]
-          lines=['','## 2027-01-01：ipverse 四项 CC0 GeoIP 产品并行全量采集','']
+          lines=['','## '+datetime.date.today().isoformat()+'：ipverse 四项 CC0 GeoIP 产品并行全量采集（pin 升级，Release 存储）','']
           for x in rows:
-              lines.append(f"- {x['product']}：commit {x['commit_sha']}；文件 {x['data_file_count']} 个；数据字节 {x['data_total_bytes']}；校验记录 {x['validation_record_count']}；tree {x['tree_sha']}；manifest {x['manifest_jsonl']}。")
-          lines += ['- 四个产品分别固定 commit、独立保留语义、LICENSE、README、逐文件 Git blob SHA、SHA256 与大小。','- 本批只覆盖 ipverse 发布的 CC0 编译产品，不扩展许可至底层 RIR/BGP/WHOIS/geofeed 原始输入。','- GitHub Actions Run：'+os.environ.get('GITHUB_RUN_ID','unknown'),'']
+              lines.append(f"- {x['product']}：commit {x['commit_sha']}；文件 {x['data_file_count']} 个；数据字节 {x['data_total_bytes']}；校验记录 {x['validation_record_count']}；tree {x['tree_sha']}；Release 资产 geoip-ipverse-{x['product']}-{x['commit_sha']}#{x['product']}-{x['commit_sha']}.tar.gz；summary 入 Git，数据与逐文件 manifest 在资产内。")
+          lines += ['- 存储政策（2027-01-02 B1/B2/B5）：大体量 approved 归档走不可变 Release 资产，Git 只停新增不删旧快照；旧 pin Git 快照保留。','- 本批只覆盖 ipverse 发布的 CC0 编译产品，不扩展许可至底层 RIR/BGP/WHOIS/geofeed 原始输入；public_export=false 不变，Release 存储不等于公开导出批准。','- GitHub Actions Run：'+os.environ.get('GITHUB_RUN_ID','unknown'),'']
           block='\n'.join(lines)
           for name in ('DEVELOPMENT_LOG.md','DEVELOPMENT_PLAN.md'):
               p=Path(name); p.write_text(p.read_text(encoding='utf-8')+block,encoding='utf-8')
           PY
-      - name: Commit four immutable GeoIP snapshots
+      - name: Commit summary JSON and logs only
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add sources/geoip/ipverse manifests/generated/geoip/ipverse DEVELOPMENT_LOG.md DEVELOPMENT_PLAN.md
+          git add manifests/generated/geoip/ipverse DEVELOPMENT_LOG.md DEVELOPMENT_PLAN.md
           if git diff --cached --quiet; then echo "No changes to commit; skipping writeback."; exit 0; fi
-          git commit -m "data(geoip): collect pinned ipverse CC0 snapshots"
+          git commit -m "data(geoip): ipverse pin upgrade summaries (Release assets published)"
           for attempt in 1 2 3 4 5; do
             if git pull --rebase -X union origin main && git push origin HEAD:main; then break; fi
             git rebase --abort 2>/dev/null || true

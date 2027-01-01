@@ -5,13 +5,13 @@
   "upstream_repository": "v2fly/domain-list-community",
   "upstream_url": "https://github.com/v2fly/domain-list-community",
   "source_path": "data/",
-  "commit_sha": "a54b319844636541ebe75d7b0d35cf390cd631a6",
+  "commit_sha": "6b562c47662274fd1c274e0ff6add469d31e3d14",
   "license": "MIT",
   "license_scope": "repository",
   "license_file": "LICENSE",
-  "license_url": "https://github.com/v2fly/domain-list-community/blob/a54b319844636541ebe75d7b0d35cf390cd631a6/LICENSE",
-  "readme_url": "https://github.com/v2fly/domain-list-community/blob/a54b319844636541ebe75d7b0d35cf390cd631a6/README.md",
-  "captured_at": "2027-01-01T19:51:30Z",
+  "license_url": "https://github.com/v2fly/domain-list-community/blob/6b562c47662274fd1c274e0ff6add469d31e3d14/LICENSE",
+  "readme_url": "https://github.com/v2fly/domain-list-community/blob/6b562c47662274fd1c274e0ff6add469d31e3d14/README.md",
+  "captured_at": "2027-01-01T21:04:12Z",
   "file_count": 1572,
   "files": [
     {
@@ -1366,9 +1366,9 @@
     },
     {
       "path": "data/category-bank-ru",
-      "git_blob_sha": "900e726278050735772040379c3a4f199c245ed4",
-      "sha256": "691b7e287f43e3e1bfcf2e01e35fdcf7c99dda4dd63aca7b4a056cbd2657192e",
-      "size_bytes": 10117
+      "git_blob_sha": "890bcabf084b3c82d988893a101442e166fda2b9",
+      "sha256": "56c56494eaac5357f005d40be122ec659e69a0abe70be854c20e1d084920d58b",
+      "size_bytes": 10156
     },
     {
       "path": "data/category-betting-ru",
@@ -1834,9 +1834,9 @@
     },
     {
       "path": "data/category-public-tracker",
-      "git_blob_sha": "cfac02003ef725a8d9efc5b5b60910921daee6ee",
-      "sha256": "cae39079107a7a5fd2b2e3457b099495c9cd76a731fc38f9baae8403c63dd5ab",
-      "size_bytes": 5916
+      "git_blob_sha": "bfd8f5dc4e4d43ebd2e05ee4c46fcdbab1c550d1",
+      "sha256": "0cacb38ec6ff5a374b1b76b66baf3ba99cbfd6f2b1878f416f5a2237570dc37c",
+      "size_bytes": 5928
     },
     {
       "path": "data/category-remote-control",
@@ -1852,9 +1852,9 @@
     },
     {
       "path": "data/category-ru",
-      "git_blob_sha": "0ec76c23acebcbecf3604e84f5229acd7b0f8461",
-      "sha256": "d05b8a5a28b79d868cd3316e3885c271ed8cb4ded46c5fbe3cd4918f1ba894b7",
-      "size_bytes": 5841
+      "git_blob_sha": "bf81b588f2b29d9779c640147e034fd17e560030",
+      "sha256": "89aff8eee5bddfc3a5b98ae7d8de55a09594adb8a3c71a64e58ca1531546f90b",
+      "size_bytes": 5959
     },
     {
       "path": "data/category-scholar-!cn",
@@ -9448,5 +9448,10 @@
     }
   ],
   "acknowledgement": "感谢 v2fly 项目维护者及所有贡献者维护 Domain List Community。",
-  "notice": "原始上游快照；MIT 完整许可文本随附；本项目不代表上游背书。"
+  "notice": "原始上游快照；MIT 完整许可文本随附；本项目不代表上游背书。",
+  "license_status": "approved",
+  "license_evidence_url": "https://github.com/v2fly/domain-list-community/blob/6b562c47662274fd1c274e0ff6add469d31e3d14/LICENSE",
+  "license_commit_sha": "6b562c47662274fd1c274e0ff6add469d31e3d14",
+  "license_file_blob_sha": "1f086538ba3a1d26f46ec44cfda12c2a0c4753a6",
+  "license_review_reason": "MIT LICENSE is present in the same pinned v2fly/domain-list-community snapshot commit (LICENSE blob unchanged across the 2027-01-02 pin upgrade); the Source P0 review approved this repository-scoped license for the captured dataset."
 }

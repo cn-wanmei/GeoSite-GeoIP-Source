@@ -9,9 +9,9 @@ from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
 UPSTREAMS = {
- "v2fly": {"repository":"v2fly/domain-list-community","commit":"a54b319844636541ebe75d7b0d35cf390cd631a6","branch":"master"},
- "sing_stable": {"repository":"SagerNet/sing-geosite","commit":"5bc9041258ec02e28d4a92d26524bdb3cbb3097f","branch":"rule-set"},
- "sing_unstable": {"repository":"SagerNet/sing-geosite","commit":"8faf00604aab4e74f42767c5d8a221d75e1c47c6","branch":"rule-set-unstable"},
+ "v2fly": {"repository":"v2fly/domain-list-community","commit":"6b562c47662274fd1c274e0ff6add469d31e3d14","branch":"master"},
+ "sing_stable": {"repository":"SagerNet/sing-geosite","commit":"7eae2783c9cbb5e1e8fbf69e65f13f8935583ec9","branch":"rule-set"},
+ "sing_unstable": {"repository":"SagerNet/sing-geosite","commit":"2d2ed8f6def9c5f8b125098806f66ead18343435","branch":"rule-set-unstable"},
  "metacubex": {"repository":"MetaCubeX/meta-rules-dat","commit":"1c2632157e3aa3e80c66d0ac74a9bc620a61e18d","branch":"master"},
 }
 YAML_FILES=("configs/geosite.yaml","configs/geosite-lite.yaml")

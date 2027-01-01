@@ -172,10 +172,10 @@ class IpverseCc0DatasetRegressionTests(unittest.TestCase):
         catalog = json.loads((ROOT / "manifests" / "upstream-sources.json").read_text(encoding="utf-8"))
         sources = {item["source_id"]: item for item in catalog["sources"]}
         expected = {
-            "geoip.ipverse.country-ip-blocks": "69be18f77c1e71c7875682ed4cd3702bb324109a",
-            "geoip.ipverse.geo-ip-blocks": "3111af18fd633592809f0610378d726c6c9f7bc1",
-            "geoip.ipverse.as-ip-blocks": "5e04faf85910a460da324ac2fae514f890fc7d22",
-            "geoip.ipverse.as-metadata": "88e788704a02e73521e64e092fc576ba3fd24787",
+            "geoip.ipverse.country-ip-blocks": "fb7e0ec0b31775074eb1c5c6e663561a657ce99c",
+            "geoip.ipverse.geo-ip-blocks": "30183ebfa7696511c2cb0f0516def6d171176695",
+            "geoip.ipverse.as-ip-blocks": "40ffa5748c259b53601693136b2c0c2edeab875e",
+            "geoip.ipverse.as-metadata": "9559136c58f952ffdb49409b60df0b61d646746a",
         }
         for source_id, commit_sha in expected.items():
             with self.subTest(source_id=source_id):
@@ -200,7 +200,7 @@ class GeositeUpstreamLicenseRegressionTests(unittest.TestCase):
         import json
         catalog = json.loads((ROOT / "manifests" / "upstream-sources.json").read_text(encoding="utf-8"))
         source = next(x for x in catalog["sources"] if x["source_id"] == "geosite.v2fly.domain-list-community")
-        self.assertEqual(source["commit_sha"], "a54b319844636541ebe75d7b0d35cf390cd631a6")
+        self.assertEqual(source["commit_sha"], "6b562c47662274fd1c274e0ff6add469d31e3d14")
         self.assertEqual(source["license"], "MIT")
         self.assertEqual(source["license_status"], "approved")
         self.assertEqual(source["license_scope"], "repository")

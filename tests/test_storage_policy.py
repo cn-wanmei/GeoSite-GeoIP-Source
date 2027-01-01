@@ -154,22 +154,42 @@ class CatalogRegistrationTests(unittest.TestCase):
 
     def test_stock_git_registered_truthfully(self):
         git_sources = [s for s in CATALOG["sources"] if s["storage"]["kind"] == "git"]
-        # 7 geosite snapshots (incl. 2 sing review) + 4 ipverse CC0 products.
-        self.assertEqual(len(git_sources), 11)
+        # 2027-01-02 pin upgrade: sing (review) re-registered metadata-only
+        # and ipverse (large approved) re-registered github-release; the
+        # remaining Git registrations are the 5 small approved geosite
+        # snapshots. Legacy Git bytes of sing/ipverse old pins are retained
+        # untouched (stop-new, never delete/rewrite).
+        self.assertEqual(len(git_sources), 5)
         for source in git_sources:
             self.assertTrue(source["storage"]["legacy"], source["source_id"])
             self.assertEqual(source["storage"]["visibility"], "public")
             self.assertTrue(source["storage"]["locator"].startswith("sources/"))
         review_git = {s["source_id"] for s in git_sources
                       if s["license_status"] == "review"}
-        self.assertEqual(review_git, {
-            "geosite.sagernet.sing-geosite-stable",
-            "geosite.sagernet.sing-geosite-unstable",
-        })
+        self.assertEqual(review_git, set())
+        sing = [s for s in CATALOG["sources"]
+                if s["source_id"].startswith("geosite.sagernet.")]
+        self.assertEqual(len(sing), 2)
+        for source in sing:
+            self.assertEqual(source["storage"]["kind"], "metadata-only")
+            self.assertEqual(source["storage"]["visibility"], "private")
+            self.assertIsNone(source["storage"]["locator"])
+        ipverse = [s for s in CATALOG["sources"]
+                   if s["source_id"].startswith("geoip.ipverse.")]
+        self.assertEqual(len(ipverse), 4)
+        for source in ipverse:
+            self.assertEqual(source["license_status"], "approved")
+            self.assertEqual(source["storage"]["kind"], "github-release")
+            self.assertEqual(source["storage"]["visibility"], "public")
+            self.assertIn(source["commit_sha"], source["storage"]["locator"])
 
     def test_non_stock_sources_are_metadata_only_private(self):
         for source in CATALOG["sources"]:
-            if source["storage"]["kind"] != "git":
+            if source["storage"]["kind"] == "github-release":
+                # Large approved archives only (ipverse CC0 pin upgrade).
+                self.assertEqual(source["license_status"], "approved")
+                self.assertEqual(source["storage"]["visibility"], "public")
+            elif source["storage"]["kind"] != "git":
                 self.assertEqual(source["storage"]["kind"], "metadata-only")
                 self.assertEqual(source["storage"]["visibility"], "private")
                 self.assertIsNone(source["storage"]["locator"])
