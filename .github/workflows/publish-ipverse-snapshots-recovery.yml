@@ -1,0 +1,121 @@
+
+name: Recover and publish ipverse snapshots from collection artifacts
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/publish-ipverse-snapshots-recovery.yml"
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: write
+concurrency:
+  group: ipverse-publish-main
+  cancel-in-progress: false
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    env:
+      SOURCE_RUN_ID: "53108117954"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Sync latest main before recovery
+        run: git pull --rebase origin main
+      - name: Check whether all four snapshots are already published
+        id: check
+        run: |
+          if test -f manifests/generated/geoip/ipverse/as-ip-blocks/5e04faf85910a460da324ac2fae514f890fc7d22.json; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Download artifacts from collection run
+        if: steps.check.outputs.skip != 'true'
+        uses: actions/download-artifact@v4
+        with:
+          repository: cn-wanmei/GeoSite-GeoIP-Source
+          run-id: 53108117954
+          github-token: ${{ github.token }}
+          pattern: ipverse-snapshot-*
+          merge-multiple: true
+          path: /tmp/ipverse-artifacts
+      - name: Extract and verify four product archives
+        if: steps.check.outputs.skip != 'true'
+        run: |
+          set -euo pipefail
+          for product in as-ip-blocks as-metadata country-ip-blocks geo-ip-blocks; do
+            archive="/tmp/ipverse-artifacts/ipverse-$product.tar"
+            test -s "$archive"
+            tar -xf "$archive" -C .
+          done
+      - name: Compact and verify all file-level manifests
+        if: steps.check.outputs.skip != 'true'
+        run: |
+          python - <<'PY'
+          import json
+          from collections import Counter
+          from pathlib import Path
+          expected={"as-ip-blocks","as-metadata","country-ip-blocks","geo-ip-blocks"}
+          summaries=sorted(Path('manifests/generated/geoip/ipverse').glob('*/*.json'))
+          if {p.parent.name for p in summaries} != expected or len(summaries)!=4:
+              raise SystemExit('expected four product summaries')
+          for summary_path in summaries:
+              summary=json.loads(summary_path.read_text(encoding='utf-8'))
+              manifest=Path(summary['manifest_jsonl'])
+              tmp=manifest.with_suffix(manifest.suffix+'.compact')
+              root=Path('sources/geoip/ipverse')/summary['product']/summary['commit_sha']
+              count=0
+              extensions=Counter()
+              with manifest.open(encoding='utf-8') as source, tmp.open('w',encoding='utf-8',newline=chr(10)) as output:
+                  for line in source:
+                      rec=json.loads(line)
+                      rel=rec.get('source_path',rec.get('path'))
+                      blob=rec['git_blob_sha']; digest=rec['sha256']; size=rec['size_bytes']
+                      target=root/rel
+                      if not target.is_file() or target.stat().st_size!=size:
+                          raise SystemExit('snapshot file missing or size mismatch: '+str(target))
+                      compact={'path':rel,'git_blob_sha':blob,'sha256':digest,'size_bytes':size}
+                      output.write(json.dumps(compact,separators=(',',':'))+chr(10))
+                      extensions[Path(rel).suffix]+=1
+                      count+=1
+              if count!=summary['data_file_count']:
+                  raise SystemExit('manifest record count mismatch: '+summary['product'])
+              tmp.replace(manifest)
+              summary['manifest_record_schema']=['path','git_blob_sha','sha256','size_bytes']
+              summary['manifest_record_count']=count
+              summary['manifest_bytes']=manifest.stat().st_size
+              summary['data_file_counts_by_extension']=dict(extensions)
+              summary['manifest_compacted']=True
+              if summary['manifest_bytes']>=90*1024*1024:
+                  raise SystemExit('compacted manifest exceeds safe single-file threshold: '+summary['product'])
+              summary_path.write_text(json.dumps(summary,ensure_ascii=False,indent=2)+chr(10),encoding='utf-8')
+              (root/'UPSTREAM_MANIFEST.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2)+chr(10),encoding='utf-8')
+              print(json.dumps({'product':summary['product'],'files':count,'bytes':summary['data_total_bytes'],'manifest_bytes':summary['manifest_bytes'],'extensions':dict(extensions),'metadata_warning_files':summary.get('metadata_warning_file_count',0)},ensure_ascii=False))
+          PY
+      - name: Record successful GeoIP publication in Chinese documents
+        if: steps.check.outputs.skip != 'true'
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          files=sorted(Path('manifests/generated/geoip/ipverse').glob('*/*.json'))
+          rows=[json.loads(p.read_text(encoding='utf-8')) for p in files]
+          lines=['','## 2027-01-01：ipverse 四项 GeoIP 快照归档验收',f"- Collection Run：{os.environ['SOURCE_RUN_ID']}",f"- Recovery Publisher Run：{os.environ.get('GITHUB_RUN_ID','unknown')}"]
+          for x in rows:
+              lines.append(f"- {x['product']}：{x['data_file_count']} files；{x['data_total_bytes']} bytes；validation records {x['validation_record_count']}；manifest {x['manifest_bytes']} bytes；metadata warning files {x.get('metadata_warning_file_count',0)}。")
+          lines += ['- 已保留固定 commit、tree SHA、README/LICENSE、逐文件 Git blob SHA、SHA256、size 和压缩后的 JSONL manifest。','- CC0 许可只覆盖 ipverse 发布产品，不扩展至底层数据提供方。','']
+          block=chr(10).join(lines)
+          for name in ('DEVELOPMENT_LOG.md','DEVELOPMENT_PLAN.md'):
+              p=Path(name); p.write_text(p.read_text(encoding='utf-8')+block,encoding='utf-8')
+          PY
+      - name: Commit four snapshots and development records
+        if: steps.check.outputs.skip != 'true'
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sources/geoip/ipverse manifests/generated/geoip/ipverse DEVELOPMENT_LOG.md DEVELOPMENT_PLAN.md
+          git commit -m "data(geoip): recover and publish four pinned ipverse snapshots"
+          git push origin HEAD:main
