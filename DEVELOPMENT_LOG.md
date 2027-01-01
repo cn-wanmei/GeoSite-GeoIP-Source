@@ -2500,3 +2500,10 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 存储政策（2027-01-02 B1/B2/B5）：大体量 approved 归档走不可变 Release 资产，Git 只停新增不删旧快照；旧 pin Git 快照保留。
 - 本批只覆盖 ipverse 发布的 CC0 编译产品，不扩展许可至底层 RIR/BGP/WHOIS/geofeed 原始输入；public_export=false 不变，Release 存储不等于公开导出批准。
 - GitHub Actions Run：53199824976
+
+## 2027-01-01：sing-geosite pin 采集校验（review，metadata-only）
+- rule-set：2035 个 SRS 文件，1152881 bytes；数据 commit 7eae2783c9cbb5e1e8fbf69e65f13f8935583ec9；GPL LICENSE commit dd64ae0ebf2ee69166c0510042b3e96c085f27df。
+- rule-set-unstable：2035 个 SRS 文件，1152881 bytes；数据 commit 2d2ed8f6def9c5f8b125098806f66ead18343435；GPL LICENSE commit dd64ae0ebf2ee69166c0510042b3e96c085f27df。
+- rule-set UPSTREAM_MANIFEST.json sha256 1b41216b870f6923657054adfd6a38184312605858e39c261943fc24096729fb（明细内部归档，公开树只记哈希）。
+- rule-set-unstable UPSTREAM_MANIFEST.json sha256 ed2fdd0c42746cd608f40ea6fc1b695744490760db7bf62985e82f50e36814d2（明细内部归档，公开树只记哈希）。
+- 存储政策：sing license_status=review，新快照内容只内部归档 + metadata-only 登记，不入公开 Git/Release/artifact；政策前 legacy Git 快照（旧 pin）保留不动。stable 与 unstable 独立核验，逐文件 Git blob SHA、SHA256、大小与 GPL LICENSE 证据均已校验。
