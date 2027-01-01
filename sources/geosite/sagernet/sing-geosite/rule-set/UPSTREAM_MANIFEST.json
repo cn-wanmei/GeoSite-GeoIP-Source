@@ -12209,5 +12209,16 @@
     }
   ],
   "acknowledgement": "感谢 SagerNet/sing-geosite 项目维护者及所有贡献者。",
-  "notice": "原始 SRS 规则集；stable 与 unstable 独立归档，不相互覆盖。GPL-3.0-or-later 许可文本随附。"
+  "notice": "原始 SRS 规则集；stable 与 unstable 独立归档，不相互覆盖。GPL-3.0-or-later 许可文本随附。",
+  "license_status": "review",
+  "license_review_reason": "Repository main LICENSE at commit dd64ae0ebf2ee69166c0510042b3e96c085f27df declares GPL-3.0-or-later and is copied as separate license evidence. The pinned rule-set snapshot commit 5bc9041258ec02e28d4a92d26524bdb3cbb3097f and rule-set-unstable snapshot commit 8faf00604aab4e74f42767c5d8a221d75e1c47c6 are root commits with no parents and contain no LICENSE file. The user accepted distribution under upstream open-source licenses generally, but did not explicitly confirm applying this repository-level GPL license to these two orphan branch snapshots. Keep license_status=review until applicability is established; copying the separate LICENSE is provenance, not proof of retroactive applicability.",
+  "license_scope_evidence": {
+    "license_commit_sha": "dd64ae0ebf2ee69166c0510042b3e96c085f27df",
+    "license_commit_date": "2024-09-12T09:47:44Z",
+    "license_commit_parent": "f51c57d77a13119fc5fe70b9a69faad53e959093",
+    "snapshot_commit": "5bc9041258ec02e28d4a92d26524bdb3cbb3097f",
+    "snapshot_commit_has_parents": false,
+    "snapshot_commit_contains_license": false,
+    "applicability_status": "review"
+  }
 }
