@@ -13,6 +13,7 @@ PRODUCTS = {
 }
 def run(args,cwd=None): return subprocess.check_output(args,cwd=cwd,text=True).strip()
 def sha256(data): return hashlib.sha256(data).hexdigest()
+def git_blob_sha(data): return hashlib.sha1(b"blob "+str(len(data)).encode("ascii")+b"\\0"+data).hexdigest()
 def validate_text_prefixes(data,path):
  text=data.decode("utf-8"); expected=4 if "ipv4" in path else 6 if "ipv6" in path else None
  if expected is None: raise ValueError("cannot infer IP family: "+path)
@@ -56,7 +57,14 @@ def main():
  commit=run(["git","rev-parse","HEAD"],repo)
  if commit!=spec["commit"]: raise SystemExit(f"wrong upstream commit {commit}, expected {spec['commit']}")
  tree=run(["git","rev-parse",commit+"^{tree}"],repo)
- names=run(["git","ls-tree","-r","--name-only",commit],repo).splitlines()
+ tree_raw=subprocess.check_output(["git","ls-tree","-r","-z",commit],cwd=repo)
+ blob_map={}
+ for entry in tree_raw.split(b"\\0"):
+  if not entry: continue
+  meta,path=entry.split(b"\\t",1)
+  mode,obj_type,oid=meta.decode("ascii").split()
+  if obj_type=="blob": blob_map[path.decode("utf-8")]=oid
+ names=list(blob_map)
  if not names: raise SystemExit("empty upstream tree")
  if a.product=="as-metadata": data_names=[x for x in names if x in ("as.csv","as.json")]
  else: data_names=[x for x in names if x.startswith(spec["prefix"]) and x.endswith((".json",".txt"))]
@@ -77,8 +85,8 @@ def main():
  records=[]; total=0; validation=0
  for rel in sorted(data_names):
   source=repo/rel; raw=source.read_bytes()
-  expected_blob=run(["git","rev-parse",commit+":"+rel],repo)
-  actual_blob=run(["git","hash-object",str(source)],repo)
+  expected_blob=blob_map[rel]
+  actual_blob=git_blob_sha(raw)
   if expected_blob!=actual_blob: raise SystemExit("Git blob SHA mismatch: "+rel)
   if rel.endswith(".json"):
    if a.product=="as-metadata" and rel=="as.json": validation+=validate_as_json(raw)
