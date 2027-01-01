@@ -2354,3 +2354,25 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 固定 commit：a54b319844636541ebe75d7b0d35cf390cd631a6；许可证 MIT，完整 LICENSE 随数据归档。
 - 采集文件：1572 个；总字节数：835107。
 - 每个文件均记录 Git blob SHA、SHA256 和大小；manifest、README、LICENSE、来源链接及鸣谢已入库。
+
+## 2027-01-02：Workflow Action SHA 钉版回填（Source PR #9）
+
+### 推进详情
+- 钉版 PR #9（分支 `muse/workflow-pin-sha-20270102`，head `b3a09faeb0a314ac1a0865f2015e92ff2fc4c1cf`）已合并，合并提交 `03540e2186c047bec8d26ae5efe278e0fbabc52c`；方案文档状态行与结论已回填 PR 号与合并 SHA。
+- 本回填小 PR 仅改 `DEVELOPMENT_LOG.md` 与方案文档回填，不改 workflow/代码/数据；其变更路径不触发任何 workflow，预计无 CI check runs，如实记录为无 CI，不宣称 CI 通过。
+
+### 当前进度
+- Source 24 处钉版已入 main；Database 46 处、Rules 2 处待逐仓落地。
+- 公开导出保持关闭，sing-geosite 继续 review 隔离。
+
+### 是否成功、失败与修复
+- PR #9 合并成功。合并后 push 触发的运行中（截至本回填记录时）：7 个 success、2 个 failure、1 个 in_progress（详见测试结果）；failure 原因未在本回填中定性，不得宣称对应 workflow 已验证，待后续单独排查（区分钉版影响与既有/数据原因）。
+
+### 测试结果
+- PR CI：仅 `Validate source manifests`（validate-manifest.yml）被 PR 触发，run `53190519314`，conclusion=success。其余 11 个 workflow 未被 PR 触发，不得宣称已由 PR 验证。
+- 合并提交 push 触发 10 个 workflow 运行（截至本回填记录时）：success — Validate source manifests `53190638898`、Validate licensed external GeoSite snapshots `53190638866`、Audit GeoSite label coverage `53190638882`、Controlled DB-IP Country Lite verification `53190638872`、Collect licensed GeoSite upstreams `53190638892`、Recover and publish ipverse snapshots `53190638914`、Live Potaroo and five-RIR ASN validation `53190638985`；failure — Collect sing-geosite licensed branches `53190638918`、Independently verify all pinned ipverse GeoIP snapshots `53190638944`；in_progress — Collect pinned ipverse GeoIP products in parallel `53190638844`。
+- 两个 publish workflow（publish-geosite-file-manifests、publish-ipverse-snapshots）为 workflow_run 触发，截至本回填记录时未见其在合并提交上的运行结论，不得宣称已验证。
+
+### 后续安排
+1. 排查上述 2 个 failure 与 collect-ipverse 最终结论、两个 publish workflow 的后续运行，另行记录。
+2. Database、Rules 逐仓钉版并逐仓验证；公开导出仍须单独批准。
