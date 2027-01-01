@@ -85,7 +85,7 @@
 
 ## 三、关联仓库 CI 核验（2027-01-01 复核）
 
-- Database：截至本次复核共 65 次 Actions runs：46 success / 18 historical failure / 1 in_progress。Build canonical GeoSite candidate snapshot 9（5/4）；Validate Database manifest 31（24/7）；Audit MetaCubeX GeoSite generator config dependencies 4（3/1）；Parse pinned v2fly GeoSite rules 8（4/4）；Parse pinned sing-geosite SRS snapshots 4（3/1）；Validate GeoSite label index 7（6/1）。最新已完成候选构建 Run 53087818452 success，92/92 tests；最新 manifest Run 53088664322 success。最新全量候选构建 Run 53088664433 当前 in_progress（commit 49f3f17f462483793ebfa51f5c8e6069ee46c920），单元测试、v2fly 解析和 sing SRS 解码步骤均已 success，canonical candidate build 正在运行。Database main HEAD 为 49f3f17f462483793ebfa51f5c8e6069ee46c920。18 次历史失败均已记录根因和修复闭环。
+- Database：共 65 次 Actions runs：47 success / 18 historical failure / 0 in_progress。Build canonical GeoSite candidate snapshot 10（6/4）；Validate Database manifest 32（25/7）；Audit MetaCubeX GeoSite generator config dependencies 4（3/1）；Parse pinned v2fly GeoSite rules 8（4/4）；Parse pinned sing-geosite SRS snapshots 4（3/1）；Validate GeoSite label index 7（6/1）。最新全量候选构建 Run 53088664433 / Job 164394881169 completed / success，99/99 tests；最新 manifest Run 53088664322 success。Database main HEAD（文档同步前）为 49f3f17f462483793ebfa51f5c8e6069ee46c920。Run 53088664433 生成 2,032 条 mapping review queue，exact-set 1,401 / partial 521 / disjoint 110，全部 pending，approved=0。18 次历史失败均已记录根因和修复闭环。
 - Rules：共 2 次运行，1 次失败、1 次成功。失败 Run 52959052498 的合成 fixture 漏登记 web/geoip-lookup-page target；生成器正确失败关闭。修复后 Run 52959293437 / Job 163967912994 success，7/7 tests，sidecar 生成成功。当前 Rules main HEAD 383e9fb2443684f62b0005c80c51d804f397e0b2。
 - Rules 的通过仅覆盖合成 fixture 和 attribution sidecar，不代表真实 DB-IP 署名已注入客户端产物，也不代表 Egern 适配器或 Raw 分发已实现。
 
@@ -164,7 +164,7 @@ MetaCubeX geosite.yaml 有 12 个键、geosite-lite.yaml 有 24 个键，去重�
 
 ### 2027-01-01 追加：mapping review queue CI 当前状态
 - Database main HEAD：\`49f3f17f462483793ebfa51f5c8e6069ee46c920\`。
-- Database Actions 当前 65 次：46 success / 18 historical failure / 1 in_progress。
+- Database Actions 当前 65 次：47 success / 18 historical failure / 0 in_progress。
 - Validate Database manifest Run 53088664322 success。
-- Build canonical GeoSite candidate Run 53088664433 当前 in_progress；Job 164394881169 的 unit tests、v2fly 解析/include 展开、sing stable/unstable SRS 解码均 success；canonical candidate build 尚在执行，review queue 尚未开始。
-- 本状态为运行快照，不将 in_progress 计为成功；待 run 完成后再更新最终 conclusion。
+- Build canonical GeoSite candidate Run 53088664433 / Job 164394881169 completed / success；99/99 tests，完整 v2fly / sing / canonicalization / mapping / review queue pipeline 全部成功；Artifact 18380389283，22,730,087 bytes。
+- 所有 65 次 run 均已完成；历史 18 次失败保留，最新两个 run 均 success。

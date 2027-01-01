@@ -316,3 +316,10 @@ Source Actions 最新总量：238 次，142 success、96 historical failure；So
 - [x] Database mapping review queue 首版代码、Schema、测试和 workflow 已提交。
 - [x] Database manifest Run 53088664322 success。
 - [ ] Database 全量 Build Run 53088664433 当前 in_progress；已完成测试、v2fly 解析和 sing SRS 解码，等待 canonicalization、mapping review queue 和 artifact 步骤完成。
+
+
+## 2027-01-01 最终复核：Database review queue CI
+- [x] Database Actions 65 次全部完成：47 success / 18 historical failure / 0 in_progress。
+- [x] Run 53088664433 success，99/99 tests；2,032 条 mapping review queue 全量生成。
+- [x] exact-set 1,401 / partial-overlap 521 / disjoint 110；全部待审，批准数 0。
+- [x] Artifact 18380389283 上传成功；公开导出门禁关闭。

@@ -1884,3 +1884,12 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - Run 53088664322（Validate Database manifest）success。
 - Run 53088664433（Build canonical GeoSite candidate snapshot）仍 in_progress；Job 164394881169 已完成单元测试、v2fly 解析/include 展开、sing SRS 解码；canonicalizer 正在执行，尚未进入 mapping review queue。
 - 不提前标记队列 CI 成功；后续按 GitHub 最终 conclusion 补记。
+
+
+### 2027-01-01 追加：Database mapping review queue 全量 CI 最终验收
+- Database Actions 总计 65 次：47 success / 18 historical failure / 0 in_progress。
+- Run 53088664433 / Job 164394881169 completed / success；99/99 tests。
+- 全量构建 383,330 输入 -> 251,107 canonical candidates；102,193 跨源 exact candidate groups；2,032 mapping candidates 与 2,032 review queue items。
+- Review queue 分类：exact-set 1,401、partial-overlap 521、disjoint 110；approved=0，public export=false。
+- Artifact 18380389283，22,730,087 bytes，SHA256 \`e56de6e26540abff2ea341cc3e73c84e0d89744d28e49760f4d650eb6b029aa5\`。
+- 本次 review queue workflow 全步骤成功；Source 采集仓库未发生代码或数据文件变更，仅同步三仓库审计记录。
