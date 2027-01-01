@@ -13,7 +13,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   collect:
-    name: Collect \${{ matrix.product }}
+    name: Collect ${{ matrix.product }}
     runs-on: ubuntu-latest
     timeout-minutes: 120
     strategy:
@@ -36,21 +36,21 @@ jobs:
       - uses: actions/checkout@v4
       - name: Fetch exact upstream commit
         run: |
-          git clone --filter=blob:none --no-checkout https://github.com/\${{ matrix.repository }}.git /tmp/ipverse
-          git -C /tmp/ipverse fetch --depth=1 origin \${{ matrix.commit }}
-          git -C /tmp/ipverse checkout --detach \${{ matrix.commit }}
+          git clone --filter=blob:none --no-checkout https://github.com/${{ matrix.repository }}.git /tmp/ipverse
+          git -C /tmp/ipverse fetch --depth=1 origin ${{ matrix.commit }}
+          git -C /tmp/ipverse checkout --detach ${{ matrix.commit }}
       - name: Collect, validate and hash every product file
         run: |
           python tools/collect_ipverse_snapshot.py \
-            --product "\${{ matrix.product }}" \
+            --product "${{ matrix.product }}" \
             --upstream-dir /tmp/ipverse \
             --repo-root .
       - uses: actions/upload-artifact@v4
         with:
-          name: ipverse-snapshot-\${{ matrix.product }}
+          name: ipverse-snapshot-${{ matrix.product }}
           path: |
-            sources/geoip/ipverse/\${{ matrix.product }}
-            manifests/generated/geoip/ipverse/\${{ matrix.product }}
+            sources/geoip/ipverse/${{ matrix.product }}
+            manifests/generated/geoip/ipverse/${{ matrix.product }}
           if-no-files-found: error
           compression-level: 0
           retention-days: 30
