@@ -2460,3 +2460,9 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 1. 合并后核对 CI 与 main runs，回填 PR/CI/合并 SHA。
 2. Release 试点（单 ipverse 产品 + Database 双读对账）独立立项批准后执行。
 3. 公开导出仍关闭，须单独批准。
+
+### 回填（2027-01-02，存储五项合并核对）
+- PR #15（分支 `muse/storage-five-adopt-20270102`，head `155a6eaba5dc0b8bb38e893d178cd41c67425c51`，11 文件）已合并，合并提交 `99cf085fb86813ba541a1c66c382ad68fac94d28`。
+- CI：首跑 Validate source manifests Run 53197704546 failure，原因：validate-manifest.yml 新增门禁步与路径后 uses 行号移位，钉版守卫测试要求方案清单行号同步；修复 `docs/WORKFLOW_ACTION_PINNING_PLAN.md` 三行行号（38→40、40→42、62→71）后复跑 Run 53197836670 success（含存储门禁 base diff 与全量单元测试）。
+- 合并 push main（`99cf085f…`）：Validate source manifests Run 53197965018 success、Validate licensed external GeoSite snapshots Run 53197965012 success；Publish immutable GeoSite file-level manifests（workflow_run）回填时 in_progress，不宣称其结论。
+- 本回填仅 DEVELOPMENT_LOG.md，预计无 CI check，如实记录。public_export=false、sing review 隔离、未迁移/未删数据/未改写历史不变。
