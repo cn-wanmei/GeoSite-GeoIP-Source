@@ -405,3 +405,6 @@ Source Actions 最新总量：238 次，142 success、96 historical failure；So
 - [ ] 完成 repository-level GPL-3.0-or-later 对两个 orphan branch snapshot 的适用范围审查。
 - [ ] Database parser/schema/canonical pipeline 同步传递 review 状态并重建 artifact。
 - 许可证未通过前，sing 派生规则仅限内部审查，不进入公开分发。
+
+
+- [x] 在 `docs/LICENSE_POLICY.md` 固化 sing-geosite stable/unstable GPL 适用范围 review 规则。
