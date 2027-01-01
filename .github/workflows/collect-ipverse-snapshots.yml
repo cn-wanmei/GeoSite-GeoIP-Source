@@ -87,7 +87,7 @@ jobs:
           for product in "${!PINS[@]}"; do
             commit="${PINS[$product]}"
             asset="${product}-${commit}.tar.gz"
-            tag="geoip-ipverse-${product}-${commit}"
+            tag="geoip-ipverse-${product}-${commit}-r2"  # r2: r1 asset had uncompacted manifest (2027-01-02 defect); superseded, not deleted
             test -f "/tmp/ipverse-artifacts/${asset}"
             if ! gh release view "$tag" >/dev/null 2>&1; then
               gh release create "$tag" --title "ipverse ${product} @ ${commit}" \
@@ -124,7 +124,7 @@ jobs:
           rows=[json.loads(p.read_text(encoding='utf-8')) for p in files]
           lines=['','## '+datetime.date.today().isoformat()+'：ipverse 四项 CC0 GeoIP 产品并行全量采集（pin 升级，Release 存储）','']
           for x in rows:
-              lines.append(f"- {x['product']}：commit {x['commit_sha']}；文件 {x['data_file_count']} 个；数据字节 {x['data_total_bytes']}；校验记录 {x['validation_record_count']}；tree {x['tree_sha']}；Release 资产 geoip-ipverse-{x['product']}-{x['commit_sha']}#{x['product']}-{x['commit_sha']}.tar.gz；summary 入 Git，数据与逐文件 manifest 在资产内。")
+              lines.append(f"- {x['product']}：commit {x['commit_sha']}；文件 {x['data_file_count']} 个；数据字节 {x['data_total_bytes']}；校验记录 {x['validation_record_count']}；tree {x['tree_sha']}；Release 资产 geoip-ipverse-{x['product']}-{x['commit_sha']}-r2#{x['product']}-{x['commit_sha']}.tar.gz；summary 入 Git，数据与逐文件 manifest 在资产内。")
           lines += ['- 存储政策（2027-01-02 B1/B2/B5）：大体量 approved 归档走不可变 Release 资产，Git 只停新增不删旧快照；旧 pin Git 快照保留。','- 本批只覆盖 ipverse 发布的 CC0 编译产品，不扩展许可至底层 RIR/BGP/WHOIS/geofeed 原始输入；public_export=false 不变，Release 存储不等于公开导出批准。','- GitHub Actions Run：'+os.environ.get('GITHUB_RUN_ID','unknown'),'']
           block='\n'.join(lines)
           for name in ('DEVELOPMENT_LOG.md','DEVELOPMENT_PLAN.md'):

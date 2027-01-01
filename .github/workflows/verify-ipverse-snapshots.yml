@@ -30,7 +30,7 @@ jobs:
           declare -A PINS=( [as-ip-blocks]=40ffa5748c259b53601693136b2c0c2edeab875e [as-metadata]=9559136c58f952ffdb49409b60df0b61d646746a [country-ip-blocks]=fb7e0ec0b31775074eb1c5c6e663561a657ce99c [geo-ip-blocks]=30183ebfa7696511c2cb0f0516def6d171176695 )
           for product in "${!PINS[@]}"; do
             commit="${PINS[$product]}"
-            gh release download "geoip-ipverse-${product}-${commit}" --pattern "${product}-${commit}.tar.gz" --dir /tmp/ipverse-assets --clobber
+            gh release download "geoip-ipverse-${product}-${commit}-r2" --pattern "${product}-${commit}.tar.gz" --dir /tmp/ipverse-assets --clobber
             tar -xzf "/tmp/ipverse-assets/${product}-${commit}.tar.gz" -C .
           done
       - name: Compile independent verifier
