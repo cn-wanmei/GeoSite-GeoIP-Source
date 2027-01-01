@@ -11,7 +11,7 @@ permissions:
   contents: write
 concurrency:
   group: ipverse-pinned-snapshots-main
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   collect:
     name: Collect ${{ matrix.product }}
