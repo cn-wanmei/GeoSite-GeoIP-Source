@@ -2072,3 +2072,42 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 
 
 - 补齐 v2fly 固定快照 `UPSTREAM_MANIFEST.json` 的 `license_status=approved`、LICENSE evidence URL、license commit SHA 和 Git blob SHA，避免 Database audit 从缺失字段回退为 review。
+
+## 2027-01-01：从中断处恢复——ipverse 四个 GeoIP 产品全量采集归档验收
+
+### 1. 本轮真实状态核验
+- 回读 Source main 的递归 Git tree、四份产品级 summary manifest、README、开发规划与开发日志。
+- 确认四个产品的数据目录、UPSTREAM_MANIFEST.json、逐文件 JSONL manifest 均已提交到 main；不再沿用 README 中“只有少量样本”的过期状态。
+- 四份固定上游快照：
+  - as-ip-blocks：commit 5e04faf85910a460da324ac2fae514f890fc7d22，tree 2203da170367cd3ed7aace2b1dab2baea54db006。
+  - as-metadata：commit 88e788704a02e73521e64e092fc576ba3fd24787，tree 8bdb49255c9e9f46d4589014c0efe99f4c07dd67。
+  - country-ip-blocks：commit 69be18f77c1e71c7875682ed4cd3702bb324109a，tree fb2e43c4e761297c9f437128281e774060c5e55f。
+  - geo-ip-blocks：commit 3111af18fd633592809f0610378d726c6c9f7bc1，tree df45ca9d82425fd28d10986e5eba9921086e220e。
+
+### 2. 已归档规模（以已提交 summary manifest 为准）
+- as-ip-blocks：293,337 个数据文件，58,982,501 bytes，625,935 条校验记录；56 个 JSON metadata warning，原因为 handle/description 字段缺失。
+- as-metadata：2 个数据文件，78,996,337 bytes，253,764 条校验记录。
+- country-ip-blocks：708 个数据文件，8,736,648 bytes，250,989 条校验记录。
+- geo-ip-blocks：759 个数据文件，25,317,274 bytes，698,008 条校验记录。
+- 合计 294,806 个数据文件、172,032,760 bytes、1,828,696 条校验记录。
+- 每个产品 summary 记录 CC0-1.0 许可范围、LICENSE SHA256 / Git blob SHA、README SHA256 / blob SHA、固定 commit/tree、manifest JSONL 路径与逐文件校验字段。
+
+### 3. 历史失败与恢复边界
+- Run 53108117954 的四个采集 matrix jobs 均成功，失败发生在 publish job 的 Extract four product snapshot archives 步骤；不是采集/解析步骤失败。
+- 后续恢复发布 Run 53108667541 已成功；当前 main 已回读到四个产品的完整数据目录和 generated manifests。
+- 本轮只根据当前 main 已提交文件和产品 summary 更新文档，没有把失败 Run 改写成成功；保留其历史失败记录。
+- 当前另有 GeoSite manifest publisher Run 53111683710 失败：同一固定数据 commit 的既有不可变 JSONL 与新的 license review 元数据不同，publisher 按 immutable guard 拒绝覆盖。该问题尚未修复；不得删除 guard 或覆盖旧版本。需设计 license-policy revision 独立版本化，并同步 Database 消费端。
+- 本轮未改动原始 GeoIP 数据、没有重新下载上游数据，也没有将 review 来源升级为 approved。
+
+### 4. 语义与许可边界
+- ipverse 四个产品的 CC0 声明仅覆盖对应发布产品，不扩展到其底层数据来源。
+- country-ip-blocks 的国家字段是 RIR 注册国家；geo-ip-blocks 是网络注册地/注册国家范围；二者均不能被描述为真实用户位置或流量地理定位。
+- as-ip-blocks 中 56 个 metadata 字段缺失保持 warning；不补造 handle/description。
+- DB-IP Country Lite 2026-12 已有官方 checksum 与 SHA256 验证证据，但 CC BY 4.0 署名与回链仍需贯通全部客户端格式。
+- Potaroo、RIR、RIPE RIS、RouteViews、Cloudflare、Google、Fastly、Telegram、Tor、AWS 等未获明确再分发许可的来源继续 review / metadata-only；MaxMind GeoLite2 继续 restricted。
+
+### 5. 本轮文档更新与验证
+- 更新 README.md：纠正“ipverse 只有样本”的过期描述，记录四产品真实文件数、大小、校验数及警告。
+- 更新 DEVELOPMENT_PLAN.md：将四产品全量采集/归档标记完成，并明确剩余 GeoIP 许可、Database、Rules 工作。
+- 更新 DEVELOPMENT_LOG.md：记录固定 commit/tree、规模、历史失败与恢复、publisher immutable conflict 和后续方案。
+- 本轮变更均为文档状态同步；原始归档和生成 manifest 未修改。
