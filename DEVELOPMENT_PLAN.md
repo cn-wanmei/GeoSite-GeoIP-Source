@@ -351,3 +351,12 @@ Source Actions 最新总量：238 次，142 success、96 historical failure；So
 - [ ] 尚未执行 workflow；当前本地归档仍为 3 个样本 JSON，不得标记全量采集完成。
 - [ ] 执行后逐项验收四产品文件数、总字节、manifest、解析结果、许可证文件与最终提交回读。
 - [ ] as-metadata 大文件若无法纳入 Git，须保留不可变外部 artifact 与 manifest，并明确记录未归档，不得降格为“完成”。
+
+
+## ipverse 全量采集 CI 进度校准（2027-01-01）
+- [x] 四产品并行 matrix 工作流和 8 项 collector helper tests 已部署；当前 Run 53107657607 中 tests 全部通过。
+- [x] as-metadata：2 文件、78,996,337 bytes、253,764 条校验记录，Artifact 已上传。
+- [x] country-ip-blocks：708 文件、8,736,648 bytes、250,989 条校验记录，Artifact 已上传。
+- [x] geo-ip-blocks：759 文件、25,317,274 bytes、698,008 条校验记录，Artifact 已上传。
+- [ ] as-ip-blocks：修复 metadata 可选字段门禁后仍在 checkout/fetch 阶段，尚未完成 21,652 JSON / 43,302 TXT 全量校验。
+- [ ] 四个产品全部成功前，不执行最终 publish；不把三个 Artifact 计作四产品全量入库。
