@@ -48,12 +48,15 @@ jobs:
             --product "${{ matrix.product }}" \
             --upstream-dir /tmp/ipverse \
             --repo-root .
+      - name: Package product snapshot for artifact transport
+        run: |
+          tar -cf /tmp/ipverse-${{ matrix.product }}.tar \
+            sources/geoip/ipverse/${{ matrix.product }} \
+            manifests/generated/geoip/ipverse/${{ matrix.product }}
       - uses: actions/upload-artifact@v4
         with:
           name: ipverse-snapshot-${{ matrix.product }}
-          path: |
-            sources/geoip/ipverse/${{ matrix.product }}
-            manifests/generated/geoip/ipverse/${{ matrix.product }}
+          path: /tmp/ipverse-${{ matrix.product }}.tar
           if-no-files-found: error
           compression-level: 0
           retention-days: 30
@@ -70,7 +73,14 @@ jobs:
         with:
           pattern: ipverse-snapshot-*
           merge-multiple: true
-          path: .
+          path: /tmp/ipverse-artifacts
+      - name: Extract four product snapshot archives
+        run: |
+          set -euo pipefail
+          for archive in /tmp/ipverse-artifacts/ipverse-snapshot-*.tar; do
+            test -f "$archive"
+            tar -xf "$archive" -C .
+          done
       - name: Record full collection result in Chinese development documents
         run: |
           python - <<'PY'
