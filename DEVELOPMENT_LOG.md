@@ -1899,3 +1899,30 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 复核全部 Database Actions 后确认总数为 67（49 success / 18 historical failure），此前 65 是两个新 run 中只计入一个阶段时的中间快照。
 - 新增成功 runs：53087818447、53087818452、53088664322、53088664433；四次均 success。
 - 最新 canonical build Run 53088664433 success，99/99 tests；mapping review queue 2,032 项完整生成。
+
+
+## 2027-01-01：GeoIP 全量采集完整性审计与缺口登记
+
+### 执行过程
+1. 读取 Source 仓库当前 `README.md`、`DEVELOPMENT_PLAN.md`、`DEVELOPMENT_LOG.md`、`docs/DATA_SPECIFICATION.md`、`docs/LICENSE_POLICY.md`，以 GitHub main 实际内容为准。
+2. 读取 `manifests/upstream-sources.json` 并按 `source_id` 前缀 `geoip.` 过滤，得到 26 个 GeoIP 来源条目：approved 4、approved-with-obligations 1、review 20、restricted 1。
+3. 通过 GitHub Contents API 检查根目录、`sources/geoip`、`sources/geoip/ipverse` 及其各子目录。实际仅存在 ipverse 的三个产品样本路径：ASN 1234 的 `aggregated.json`、AD 国家 `aggregated.json`、AD 国家 `ad.json`；未发现 as-metadata 归档目录，也未发现其他来源的完整原始快照目录。
+4. 检查 `manifests/generated`，目前只有 `geosite`，不存在 `geoip` 生成清单目录。
+5. 检查 `reports/geoip-dry-run-summary.json`，其中明确 `content_downloaded=false`、`content_sha256_computed=false`、`raw_files_retained=false`；该 dry-run 仅有来源树/元数据检查，不构成真实采集。
+6. 对照上游清单：四个 ipverse 产品（as-ip-blocks、as-metadata、country-ip-blocks、geo-ip-blocks）登记为 CC0，但许可只覆盖相应固定编译数据产品，不扩展到底层原始输入；DB-IP Country Lite 为 CC BY 4.0 且需署名；20 项 review 来源不得未经许可进入公开归档；MaxMind GeoLite2 标记 restricted，不得永久不可变归档。
+
+### 结果与风险
+- 新增 `reports/GEOIP_COLLECTION_COMPLETENESS_AUDIT.md`，形成当前清单、目录和实际归档之间的差异证据。
+- 当前 GeoIP 只有样本，没有全量原始数据归档、完整逐文件 SHA256 manifest 或 `manifests/generated/geoip/`。
+- RIR 注册国家、BGP 宣告前缀、ASN 注册信息、云/CDN 服务前缀和真实 IP 地理定位语义不同，后续必须分数据集建模，不可混称。
+- 许可证未审来源继续 metadata-only/review；不能以公开可下载或仓库 LICENSE 推定所有输入都可再分发。
+
+### 本轮变更边界
+- 本轮仅新增审计报告并更新计划和日志；未下载大规模 GeoIP 数据、未更改来源许可证状态、未建立全量采集 workflow、未生成 GeoIP manifest，也未向 Database 交接数据。
+- **GeoIP 全量采集状态保持未完成**。本轮没有将样本或 dry-run 冒充全量完成。
+
+### 后续安排
+1. 优先实现四个 ipverse CC0 产品的固定 commit 全量递归采集，包含 as-metadata，保留 README/LICENSE、文件数、字节数、blob SHA 与独立 SHA256。
+2. 为 DB-IP 2026-12 实施受控下载、官方校验和/格式验证及 CC BY 4.0 署名链路，避免受控二进制被误公开。
+3. 对 RIR/BGP/服务商 feed 逐源解决授权与保存/再分发范围；无授权的来源保持 review。
+4. 建立 GeoIP 独立 workflow、完整性测试、失败隔离和不可变 manifest 发布；全部门禁通过后再更新为完成。
