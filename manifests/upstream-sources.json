@@ -1,8 +1,8 @@
 {
-  "catalog_version": "1.0.0",
+  "catalog_version": "1.1.0",
   "generated_at": "2026-12-31T00:00:00Z",
   "status": "provisional-audit-snapshot",
-  "notice": "Source-level registry only. It is not a file-level provenance manifest and does not grant redistribution rights. Every upstream file must receive its own immutable commit/path/blob SHA/SHA256/license decision before collection or publication. dependency_source_ids records explicit source-to-input dependency edges; dynamic inputs remain metadata-only until immutable snapshots and license decisions are complete.",
+  "notice": "Source-level registry only. It is not a file-level provenance manifest and does not grant redistribution rights. Every upstream file must receive its own immutable commit/path/blob SHA/SHA256/license decision before collection or publication. dependency_source_ids records explicit source-to-input dependency edges; dynamic inputs remain metadata-only until immutable snapshots and license decisions are complete. Catalog 1.1.0 (2027-01-02) adds a storage registration (kind/locator/visibility/retention) to every source per docs/STORAGE_POLICY.md; stock bytes already in this public Git tree are registered truthfully as kind=git with legacy=true, all other sources as metadata-only/private. Registration does not move bytes, does not grant redistribution rights, and public export remains closed.",
   "sources": [
     {
       "source_id": "geoip.aws-prefixes",
@@ -14,7 +14,13 @@
       "license": null,
       "license_status": "review",
       "reason": "Official feed identified; redistribution terms require review.",
-      "collection_mode": "metadata-only"
+      "collection_mode": "metadata-only",
+      "storage": {
+        "kind": "metadata-only",
+        "locator": null,
+        "visibility": "private",
+        "retention": "metadata-only"
+      }
     },
     {
       "source_id": "geoip.china-operator-ip",
@@ -36,7 +42,13 @@
         "geoip.china-operator-ip.rir.arin",
         "geoip.china-operator-ip.rir.lacnic",
         "geoip.china-operator-ip.rir.ripencc"
-      ]
+      ],
+      "storage": {
+        "kind": "metadata-only",
+        "locator": null,
+        "visibility": "private",
+        "retention": "metadata-only"
+      }
     },
     {
       "source_id": "geoip.china-operator-ip.asn.potaroo",
@@ -53,7 +65,13 @@
         "https://bgp.potaroo.net/cidr/autnums.html",
         "https://www.potaroo.net/papers.html",
         "https://blog.apnic.net/2026/03/24/the-why-and-what-of-the-cidr-report/"
-      ]
+      ],
+      "storage": {
+        "kind": "metadata-only",
+        "locator": null,
+        "visibility": "private",
+        "retention": "metadata-only"
+      }
     },
     {
       "source_id": "geoip.china-operator-ip.bgp.ripe-ris",
@@ -69,7 +87,13 @@
       "evidence_urls": [
         "https://www.ripe.net/analyse/internet-measurements/routing-information-service-ris/",
         "https://www.ripe.net/analyse/internet-measurements/routing-information-service-ris/commercial-use/"
-      ]
+      ],
+      "storage": {
+        "kind": "metadata-only",
+        "locator": null,
+        "visibility": "private",
+        "retention": "metadata-only"
+      }
     },
     {
       "source_id": "geoip.china-operator-ip.bgp.routeviews",
@@ -86,7 +110,13 @@
         "https://archive.routeviews.org/",
         "https://api.routeviews.org/",
         "https://assets.routeviews.org/presos/RV-AfPIF2025.pdf"
-      ]
+      ],
+      "storage": {
+        "kind": "metadata-only",
+        "locator": null,
+        "visibility": "private",
+        "retention": "metadata-only"
+      }
     },
     {
       "source_id": "geoip.china-operator-ip.rir.afrinic",
@@ -103,7 +133,13 @@
         "https://www.afrinic.net/ip-resources-management",
         "https://www.nro.net/about/rirs/statistics/",
         "https://ftp.afrinic.net/stats/afrinic/"
-      ]
+      ],
+      "storage": {
+        "kind": "metadata-only",
+        "locator": null,
+        "visibility": "private",
+        "retention": "metadata-only"
+      }
     },
     {
       "source_id": "geoip.china-operator-ip.rir.apnic",
@@ -120,7 +156,13 @@
         "https://www.apnic.net/about-apnic/corporate-documents/documents/resource-guidelines/rir-statistics-exchange-format/",
         "https://www.nro.net/about/rirs/statistics/",
         "https://ftp.apnic.net/stats/apnic/"
-      ]
+      ],
+      "storage": {
+        "kind": "metadata-only",
+        "locator": null,
+        "visibility": "private",
+        "retention": "metadata-only"
+      }
     },
     {
       "source_id": "geoip.china-operator-ip.rir.arin",
@@ -137,7 +179,13 @@
         "https://www.arin.net/reference/research/statistics/nro_stats/",
         "https://www.nro.net/about/rirs/statistics/",
         "https://ftp.arin.net/pub/stats/arin/"
-      ]
+      ],
+      "storage": {
+        "kind": "metadata-only",
+        "locator": null,
+        "visibility": "private",
+        "retention": "metadata-only"
+      }
     },
     {
       "source_id": "geoip.china-operator-ip.rir.lacnic",
@@ -154,7 +202,13 @@
         "https://ftp.lacnic.net/pub/stats/lacnic/README",
         "https://ftp.lacnic.net/pub/stats/lacnic/RIR-Statistics-Exchange-Format.txt",
         "https://ftp.lacnic.net/pub/stats/lacnic/"
-      ]
+      ],
+      "storage": {
+        "kind": "metadata-only",
+        "locator": null,
+        "visibility": "private",
+        "retention": "metadata-only"
+      }
     },
     {
       "source_id": "geoip.china-operator-ip.rir.ripencc",
@@ -171,7 +225,13 @@
         "https://www.nro.net/about/rirs/statistics/",
         "https://ftp.ripe.net/pub/stats/ripencc/",
         "https://www.ripe.net/manage-ips-and-asns/db/support/documentation/terms/"
-      ]
+      ],
+      "storage": {
+        "kind": "metadata-only",
+        "locator": null,
+        "visibility": "private",
+        "retention": "metadata-only"
+      }
     },
     {
       "source_id": "geoip.cloudflare-prefixes",
@@ -183,7 +243,13 @@
       "license": null,
       "license_status": "review",
       "reason": "Cloudflare official current IP list is scoped to shared proxy/origin-facing ranges; Cloudflare documentation explicitly notes other product ranges may not make origin connections. The list is operational guidance, not a redistribution grant; license and downstream reuse terms remain unconfirmed.",
-      "collection_mode": "metadata-only"
+      "collection_mode": "metadata-only",
+      "storage": {
+        "kind": "metadata-only",
+        "locator": null,
+        "visibility": "private",
+        "retention": "metadata-only"
+      }
     },
     {
       "source_id": "geoip.dbip.lite",
@@ -195,7 +261,13 @@
       "license": "CC-BY-4.0",
       "license_status": "approved-with-obligations",
       "reason": "Official DB-IP Country Lite December 2026 release. CC BY 4.0 permits use and redistribution with DB-IP attribution; public publication remains gated until attribution is integrated into every applicable distribution format.",
-      "collection_mode": "controlled-fetch-with-attribution"
+      "collection_mode": "controlled-fetch-with-attribution",
+      "storage": {
+        "kind": "metadata-only",
+        "locator": null,
+        "visibility": "private",
+        "retention": "temporary-processing-only"
+      }
     },
     {
       "source_id": "geoip.fastly-agent-relay-prefixes",
@@ -207,7 +279,13 @@
       "license": null,
       "license_status": "review",
       "reason": "Separate Fastly geofeed for privacy proxy and AI-agent relay prefixes, not part of Fastly CDN Public IP List. Contains prefix and geolocation fields; redistribution terms not confirmed.",
-      "collection_mode": "metadata-only"
+      "collection_mode": "metadata-only",
+      "storage": {
+        "kind": "metadata-only",
+        "locator": null,
+        "visibility": "private",
+        "retention": "metadata-only"
+      }
     },
     {
       "source_id": "geoip.fastly-prefixes",
@@ -219,7 +297,13 @@
       "license": null,
       "license_status": "review",
       "reason": "Fastly Public IP List API returns CDN/public Fastly network ranges in addresses and ipv6_addresses. Fastly documents a separate Agent Relay geofeed; do not merge it into CDN prefixes. Public documentation establishes operational purpose and feed schema, not a general third-party redistribution grant.",
-      "collection_mode": "metadata-only"
+      "collection_mode": "metadata-only",
+      "storage": {
+        "kind": "metadata-only",
+        "locator": null,
+        "visibility": "private",
+        "retention": "metadata-only"
+      }
     },
     {
       "source_id": "geoip.google-prefixes",
@@ -235,7 +319,13 @@
       "dependency_source_ids": [
         "geoip.google-prefixes.goog",
         "geoip.google-prefixes.cloud"
-      ]
+      ],
+      "storage": {
+        "kind": "metadata-only",
+        "locator": null,
+        "visibility": "private",
+        "retention": "metadata-only"
+      }
     },
     {
       "source_id": "geoip.google-prefixes.cloud",
@@ -247,7 +337,13 @@
       "license": null,
       "license_status": "review",
       "reason": "Official global/regional external IP ranges available for Google Cloud customer resources. Preserve service and scope attributes and syncToken/creationTime; not interchangeable with goog.json. Redistribution terms not confirmed.",
-      "collection_mode": "metadata-only"
+      "collection_mode": "metadata-only",
+      "storage": {
+        "kind": "metadata-only",
+        "locator": null,
+        "visibility": "private",
+        "retention": "metadata-only"
+      }
     },
     {
       "source_id": "geoip.google-prefixes.goog",
@@ -259,7 +355,13 @@
       "license": null,
       "license_status": "review",
       "reason": "Official Google-owned IP ranges feed. Preserve syncToken and creationTime; do not conflate with cloud.json customer resource ranges. Redistribution terms not confirmed.",
-      "collection_mode": "metadata-only"
+      "collection_mode": "metadata-only",
+      "storage": {
+        "kind": "metadata-only",
+        "locator": null,
+        "visibility": "private",
+        "retention": "metadata-only"
+      }
     },
     {
       "source_id": "geoip.ipverse.as-ip-blocks",
@@ -279,7 +381,14 @@
       ],
       "tree_sha": "2203da170367cd3ed7aace2b1dab2baea54db006",
       "readme_blob_sha": "1e81501f1d7b8f43030d4eb17e3685ada0ba0cbe",
-      "license_blob_sha": "0e259d42c996742e9e3cba14c677129b2c1b6311"
+      "license_blob_sha": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+      "storage": {
+        "kind": "git",
+        "locator": "sources/geoip/ipverse/as-ip-blocks",
+        "visibility": "public",
+        "retention": "retain-immutable",
+        "legacy": true
+      }
     },
     {
       "source_id": "geoip.ipverse.as-metadata",
@@ -299,7 +408,14 @@
       ],
       "tree_sha": "8bdb49255c9e9f46d4589014c0efe99f4c07dd67",
       "readme_blob_sha": "9c9c866c75f0e51fb440e5d8274b3c000b6f5783",
-      "license_blob_sha": "0e259d42c996742e9e3cba14c677129b2c1b6311"
+      "license_blob_sha": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+      "storage": {
+        "kind": "git",
+        "locator": "sources/geoip/ipverse/as-metadata",
+        "visibility": "public",
+        "retention": "retain-immutable",
+        "legacy": true
+      }
     },
     {
       "source_id": "geoip.ipverse.country-ip-blocks",
@@ -319,7 +435,14 @@
       ],
       "tree_sha": "fb2e43c4e761297c9f437128281e774060c5e55f",
       "readme_blob_sha": "2380abded22eeb69b46147ffc4cff1d25538b411",
-      "license_blob_sha": "0e259d42c996742e9e3cba14c677129b2c1b6311"
+      "license_blob_sha": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+      "storage": {
+        "kind": "git",
+        "locator": "sources/geoip/ipverse/country-ip-blocks",
+        "visibility": "public",
+        "retention": "retain-immutable",
+        "legacy": true
+      }
     },
     {
       "source_id": "geoip.ipverse.geo-ip-blocks",
@@ -339,7 +462,14 @@
       ],
       "tree_sha": "df45ca9d82425fd28d10986e5eba9921086e220e",
       "readme_blob_sha": "c4e96e0ffbd2dcda3bab78b7b1b023294922995d",
-      "license_blob_sha": "0e259d42c996742e9e3cba14c677129b2c1b6311"
+      "license_blob_sha": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+      "storage": {
+        "kind": "git",
+        "locator": "sources/geoip/ipverse/geo-ip-blocks",
+        "visibility": "public",
+        "retention": "retain-immutable",
+        "legacy": true
+      }
     },
     {
       "source_id": "geoip.loyalsoldier.geoip",
@@ -351,7 +481,13 @@
       "license": "CC-BY-SA-4.0 repository license; separate GPL license file also present",
       "license_status": "review",
       "reason": "Config mixes MaxMind GeoLite2 Country/ASN, China Operator IP, Tor, Cloudflare, Telegram, Google, Fastly, AWS CloudFront and private ranges.",
-      "collection_mode": "metadata-and-controlled-review"
+      "collection_mode": "metadata-and-controlled-review",
+      "storage": {
+        "kind": "metadata-only",
+        "locator": null,
+        "visibility": "private",
+        "retention": "metadata-only"
+      }
     },
     {
       "source_id": "geoip.maxmind.geolite2",
@@ -363,7 +499,13 @@
       "license": "MaxMind GeoLite EULA and CC-BY-SA-4.0 terms",
       "license_status": "restricted",
       "reason": "Mirror is not rights holder. EULA downstream obligations and 30-day deletion rule conflict with permanent immutable binary retention.",
-      "collection_mode": "metadata-only"
+      "collection_mode": "metadata-only",
+      "storage": {
+        "kind": "metadata-only",
+        "locator": null,
+        "visibility": "private",
+        "retention": "metadata-only"
+      }
     },
     {
       "source_id": "geoip.telegram-prefixes",
@@ -375,7 +517,13 @@
       "license": null,
       "license_status": "review",
       "reason": "The official core.telegram.org/resources/cidr.txt endpoint currently publishes a static CIDR list. Telegram API documentation separately describes help.getConfig returning dynamic DC access points that may change by load/location; do not treat either as a complete, stable inventory of all Telegram service IPs. Redistribution terms remain unconfirmed.",
-      "collection_mode": "metadata-only"
+      "collection_mode": "metadata-only",
+      "storage": {
+        "kind": "metadata-only",
+        "locator": null,
+        "visibility": "private",
+        "retention": "metadata-only"
+      }
     },
     {
       "source_id": "geoip.tor-exit-list",
@@ -387,7 +535,13 @@
       "license": null,
       "license_status": "review",
       "reason": "Official Tor Bulk Exit List endpoint returns current exit addresses for the service's port-80-oriented export use case; it is not a complete list of all Tor relays or all exits for every port. The page links the exporter software as Free Software, but that code license does not by itself establish a license for the generated live address feed or historical CollecTor data.",
-      "collection_mode": "metadata-only"
+      "collection_mode": "metadata-only",
+      "storage": {
+        "kind": "metadata-only",
+        "locator": null,
+        "visibility": "private",
+        "retention": "metadata-only"
+      }
     },
     {
       "source_id": "geoip.v2fly.geoip",
@@ -399,7 +553,13 @@
       "license": "CC-BY-SA-4.0 repository license; DB-IP Lite input CC-BY-4.0",
       "license_status": "review",
       "reason": "Config adds DB-IP Country MMDB plus private/test lists. Treat inputs independently.",
-      "collection_mode": "metadata-and-controlled-review"
+      "collection_mode": "metadata-and-controlled-review",
+      "storage": {
+        "kind": "metadata-only",
+        "locator": null,
+        "visibility": "private",
+        "retention": "metadata-only"
+      }
     },
     {
       "source_id": "geosite.cokebar.gfwlist2dnsmasq",
@@ -417,7 +577,13 @@
         "https://github.com/cokebar/gfwlist2dnsmasq/blob/202e52fb5ea2260abc9f162b3a78e58ec9187005/LICENSE",
         "https://github.com/cokebar/gfwlist2dnsmasq/blob/202e52fb5ea2260abc9f162b3a78e58ec9187005/gfwlist2dnsmasq.sh"
       ],
-      "required_attribution": "gfwlist2dnsmasq by cokebar (https://github.com/cokebar/gfwlist2dnsmasq), GPL-3.0; transformation tool reference only."
+      "required_attribution": "gfwlist2dnsmasq by cokebar (https://github.com/cokebar/gfwlist2dnsmasq), GPL-3.0; transformation tool reference only.",
+      "storage": {
+        "kind": "metadata-only",
+        "locator": null,
+        "visibility": "private",
+        "retention": "reference-only"
+      }
     },
     {
       "source_id": "geosite.crazy-max.windows-spy-blocker",
@@ -437,7 +603,14 @@
         "https://github.com/crazy-max/WindowsSpyBlocker/blob/87266541e57a5f4332d8fd939f2a03675566e17c/data/hosts/spy.txt"
       ],
       "required_attribution": "WindowsSpyBlocker by CrazyMax (https://github.com/crazy-max/WindowsSpyBlocker), MIT License; preserve copyright and permission notice.",
-      "license_file": "LICENSE"
+      "license_file": "LICENSE",
+      "storage": {
+        "kind": "git",
+        "locator": "sources/geosite/crazy-max/WindowsSpyBlocker",
+        "visibility": "public",
+        "retention": "retain-immutable",
+        "legacy": true
+      }
     },
     {
       "source_id": "geosite.felixonmars.dnsmasq-china-list",
@@ -457,7 +630,14 @@
         "https://github.com/felixonmars/dnsmasq-china-list/blob/cec9ce1eb38bc8feced1282cf494a82e4e8b1e5f/README.md"
       ],
       "required_attribution": "dnsmasq-china-list by Felix Yan (https://github.com/felixonmars/dnsmasq-china-list), WTFPL v2. Thanks to Felix Yan and contributors.",
-      "license_file": "LICENSE"
+      "license_file": "LICENSE",
+      "storage": {
+        "kind": "git",
+        "locator": "sources/geosite/felixonmars/dnsmasq-china-list",
+        "visibility": "public",
+        "retention": "retain-immutable",
+        "legacy": true
+      }
     },
     {
       "source_id": "geosite.gfwlist.gfwlist",
@@ -477,7 +657,14 @@
         "https://github.com/gfwlist/gfwlist/blob/5655e711d6ee48678d03e12865d22b0d8c908e2f/gfwlist.txt"
       ],
       "required_attribution": "GFWList (https://github.com/gfwlist/gfwlist), LGPL-2.1; preserve COPYING.txt and upstream attribution.",
-      "license_file": "COPYING.txt"
+      "license_file": "COPYING.txt",
+      "storage": {
+        "kind": "git",
+        "locator": "sources/geosite/gfwlist/gfwlist",
+        "visibility": "public",
+        "retention": "retain-immutable",
+        "legacy": true
+      }
     },
     {
       "source_id": "geosite.metacubex.meta-rules-dat-config",
@@ -510,7 +697,13 @@
       "evidence_urls": [
         "https://github.com/MetaCubeX/meta-rules-dat/blob/1c2632157e3aa3e80c66d0ac74a9bc620a61e18d/LICENSE",
         "https://github.com/MetaCubeX/meta-rules-dat/blob/1c2632157e3aa3e80c66d0ac74a9bc620a61e18d/configs/geosite.yaml"
-      ]
+      ],
+      "storage": {
+        "kind": "metadata-only",
+        "locator": null,
+        "visibility": "private",
+        "retention": "metadata-only"
+      }
     },
     {
       "source_id": "geosite.metacubex.meta-rules-dat-config-files",
@@ -530,7 +723,14 @@
         "https://github.com/MetaCubeX/meta-rules-dat/blob/1c2632157e3aa3e80c66d0ac74a9bc620a61e18d/LICENSE",
         "https://github.com/MetaCubeX/meta-rules-dat/blob/1c2632157e3aa3e80c66d0ac74a9bc620a61e18d/configs/geosite.yaml"
       ],
-      "required_attribution": "MetaCubeX/meta-rules-dat (https://github.com/MetaCubeX/meta-rules-dat), GPL-3.0; 感谢 MetaCubeX 项目维护者及所有贡献者。"
+      "required_attribution": "MetaCubeX/meta-rules-dat (https://github.com/MetaCubeX/meta-rules-dat), GPL-3.0; 感谢 MetaCubeX 项目维护者及所有贡献者。",
+      "storage": {
+        "kind": "git",
+        "locator": "sources/geosite/metacubex/meta-rules-dat",
+        "visibility": "public",
+        "retention": "retain-immutable",
+        "legacy": true
+      }
     },
     {
       "source_id": "geosite.metacubex.meta-rules-dat-release",
@@ -552,7 +752,13 @@
         "geosite.crazy-max.windows-spy-blocker",
         "geosite.xishang0128.rules",
         "geosite.xiu2.trackers-list-collection"
-      ]
+      ],
+      "storage": {
+        "kind": "metadata-only",
+        "locator": null,
+        "visibility": "private",
+        "retention": "metadata-only"
+      }
     },
     {
       "source_id": "geosite.sagernet.sing-geosite-stable",
@@ -571,7 +777,14 @@
         "https://github.com/SagerNet/sing-geosite/tree/5bc9041258ec02e28d4a92d26524bdb3cbb3097f",
         "https://github.com/SagerNet/sing-geosite/blob/dd64ae0ebf2ee69166c0510042b3e96c085f27df/LICENSE"
       ],
-      "required_attribution": "Source: SagerNet/sing-geosite (https://github.com/SagerNet/sing-geosite), GPL-3.0-or-later; branch rule-set, pinned commit 5bc9041258ec02e28d4a92d26524bdb3cbb3097f; license text pinned at dd64ae0ebf2ee69166c0510042b3e96c085f27df."
+      "required_attribution": "Source: SagerNet/sing-geosite (https://github.com/SagerNet/sing-geosite), GPL-3.0-or-later; branch rule-set, pinned commit 5bc9041258ec02e28d4a92d26524bdb3cbb3097f; license text pinned at dd64ae0ebf2ee69166c0510042b3e96c085f27df.",
+      "storage": {
+        "kind": "git",
+        "locator": "sources/geosite/sagernet/sing-geosite/rule-set",
+        "visibility": "public",
+        "retention": "retain-immutable",
+        "legacy": true
+      }
     },
     {
       "source_id": "geosite.sagernet.sing-geosite-unstable",
@@ -590,7 +803,14 @@
         "https://github.com/SagerNet/sing-geosite/tree/8faf00604aab4e74f42767c5d8a221d75e1c47c6",
         "https://github.com/SagerNet/sing-geosite/blob/dd64ae0ebf2ee69166c0510042b3e96c085f27df/LICENSE"
       ],
-      "required_attribution": "Source: SagerNet/sing-geosite (https://github.com/SagerNet/sing-geosite), GPL-3.0-or-later; branch rule-set-unstable, pinned commit 8faf00604aab4e74f42767c5d8a221d75e1c47c6; license text pinned at dd64ae0ebf2ee69166c0510042b3e96c085f27df."
+      "required_attribution": "Source: SagerNet/sing-geosite (https://github.com/SagerNet/sing-geosite), GPL-3.0-or-later; branch rule-set-unstable, pinned commit 8faf00604aab4e74f42767c5d8a221d75e1c47c6; license text pinned at dd64ae0ebf2ee69166c0510042b3e96c085f27df.",
+      "storage": {
+        "kind": "git",
+        "locator": "sources/geosite/sagernet/sing-geosite/rule-set-unstable",
+        "visibility": "public",
+        "retention": "retain-immutable",
+        "legacy": true
+      }
     },
     {
       "source_id": "geosite.v2fly.domain-list-community",
@@ -610,7 +830,14 @@
         "https://github.com/v2fly/domain-list-community/blob/a54b319844636541ebe75d7b0d35cf390cd631a6/LICENSE",
         "https://github.com/v2fly/domain-list-community/blob/a54b319844636541ebe75d7b0d35cf390cd631a6/README.md"
       ],
-      "required_attribution": "Source: v2fly/domain-list-community (https://github.com/v2fly/domain-list-community), MIT License; pinned commit a54b319844636541ebe75d7b0d35cf390cd631a6. Preserve upstream LICENSE and copyright notice."
+      "required_attribution": "Source: v2fly/domain-list-community (https://github.com/v2fly/domain-list-community), MIT License; pinned commit a54b319844636541ebe75d7b0d35cf390cd631a6. Preserve upstream LICENSE and copyright notice.",
+      "storage": {
+        "kind": "git",
+        "locator": "sources/geosite/v2fly/domain-list-community",
+        "visibility": "public",
+        "retention": "retain-immutable",
+        "legacy": true
+      }
     },
     {
       "source_id": "geosite.xishang0128.rules",
@@ -626,7 +853,13 @@
       "evidence_urls": [
         "https://github.com/xishang0128/rules/tree/8b05b32709735c98c6b2f0d3a00e8ed1fcbc7800"
       ],
-      "required_attribution": null
+      "required_attribution": null,
+      "storage": {
+        "kind": "metadata-only",
+        "locator": null,
+        "visibility": "private",
+        "retention": "metadata-only"
+      }
     },
     {
       "source_id": "geosite.xiu2.trackers-list-collection",
@@ -643,7 +876,13 @@
         "https://github.com/XIU2/TrackersListCollection/blob/81436be0ff74a024dc7823f589a52122fef78eaa/LICENSE",
         "https://github.com/XIU2/TrackersListCollection/blob/81436be0ff74a024dc7823f589a52122fef78eaa/README.md"
       ],
-      "required_attribution": null
+      "required_attribution": null,
+      "storage": {
+        "kind": "metadata-only",
+        "locator": null,
+        "visibility": "private",
+        "retention": "metadata-only"
+      }
     }
   ]
 }
