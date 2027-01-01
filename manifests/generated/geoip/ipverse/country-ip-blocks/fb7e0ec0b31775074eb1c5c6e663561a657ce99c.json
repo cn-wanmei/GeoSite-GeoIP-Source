@@ -5,7 +5,7 @@
   "upstream_repository": "ipverse/country-ip-blocks",
   "commit_sha": "fb7e0ec0b31775074eb1c5c6e663561a657ce99c",
   "tree_sha": "8e5241d13bab2e04c8963f158d19124df942be81",
-  "captured_at": "2027-01-01T21:08:08.953034+00:00",
+  "captured_at": "2027-01-01T21:24:07.946035+00:00",
   "data_file_count": 708,
   "data_total_bytes": 8736640,
   "validation_record_count": 250989,
@@ -13,6 +13,19 @@
   "metadata_warning_count": 0,
   "metadata_warning_samples": [],
   "manifest_jsonl": "manifests/generated/geoip/ipverse/country-ip-blocks/fb7e0ec0b31775074eb1c5c6e663561a657ce99c.jsonl",
+  "manifest_record_schema": [
+    "path",
+    "git_blob_sha",
+    "sha256",
+    "size_bytes"
+  ],
+  "manifest_record_count": 708,
+  "manifest_bytes": 136217,
+  "data_file_counts_by_extension": {
+    ".json": 238,
+    ".txt": 470
+  },
+  "manifest_compacted": true,
   "license": "CC0-1.0",
   "license_scope": "dataset",
   "license_file_sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",

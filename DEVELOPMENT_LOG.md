@@ -2514,3 +2514,13 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 修复：`tools/collect_ipverse_snapshot.py` 直接写压缩 manifest 并在 summary 补 `manifest_record_schema/manifest_record_count/manifest_bytes/data_file_counts_by_extension/manifest_compacted=true`；legacy publish workflow 归档（仅 workflow_dispatch 且 job 永不运行，保留历史）；钉版方案行号同步。
 - 资产处置：r1 资产（tag `geoip-ipverse-<product>-<commit>`）不删除、不覆盖（不可变原则），以 r2 tag `geoip-ipverse-<product>-<commit>-r2` 重新发布超越；catalog locator 与 verify workflow 同步指向 r2。r1 资产为缺陷格式，不得被任何下游引用。
 - 后续：本 PR 合并后重新 dispatch collect-ipverse 与 verify-ipverse，以 CI 结果为准回填；public_export=false、sing review 隔离不变。
+
+## 2027-01-01：ipverse 四项 CC0 GeoIP 产品并行全量采集（pin 升级，Release 存储）
+
+- as-ip-blocks：commit 40ffa5748c259b53601693136b2c0c2edeab875e；文件 293298 个；数据字节 58969822；校验记录 625709；tree f83a937d7fedb6af8c7c4430e32a1e18b9b4d1c3；Release 资产 geoip-ipverse-as-ip-blocks-40ffa5748c259b53601693136b2c0c2edeab875e-r2#as-ip-blocks-40ffa5748c259b53601693136b2c0c2edeab875e.tar.gz；summary 入 Git，数据与逐文件 manifest 在资产内。
+- as-metadata：commit 9559136c58f952ffdb49409b60df0b61d646746a；文件 2 个；数据字节 78936303；校验记录 253792；tree 8628c4c321a9ab1401d01ab261ee4e12e76e9a8c；Release 资产 geoip-ipverse-as-metadata-9559136c58f952ffdb49409b60df0b61d646746a-r2#as-metadata-9559136c58f952ffdb49409b60df0b61d646746a.tar.gz；summary 入 Git，数据与逐文件 manifest 在资产内。
+- country-ip-blocks：commit fb7e0ec0b31775074eb1c5c6e663561a657ce99c；文件 708 个；数据字节 8736640；校验记录 250989；tree 8e5241d13bab2e04c8963f158d19124df942be81；Release 资产 geoip-ipverse-country-ip-blocks-fb7e0ec0b31775074eb1c5c6e663561a657ce99c-r2#country-ip-blocks-fb7e0ec0b31775074eb1c5c6e663561a657ce99c.tar.gz；summary 入 Git，数据与逐文件 manifest 在资产内。
+- geo-ip-blocks：commit 30183ebfa7696511c2cb0f0516def6d171176695；文件 759 个；数据字节 25166484；校验记录 694508；tree 9496d6a30a1a37d1261aeb4e5081c4746bc8e2c1；Release 资产 geoip-ipverse-geo-ip-blocks-30183ebfa7696511c2cb0f0516def6d171176695-r2#geo-ip-blocks-30183ebfa7696511c2cb0f0516def6d171176695.tar.gz；summary 入 Git，数据与逐文件 manifest 在资产内。
+- 存储政策（2027-01-02 B1/B2/B5）：大体量 approved 归档走不可变 Release 资产，Git 只停新增不删旧快照；旧 pin Git 快照保留。
+- 本批只覆盖 ipverse 发布的 CC0 编译产品，不扩展许可至底层 RIR/BGP/WHOIS/geofeed 原始输入；public_export=false 不变，Release 存储不等于公开导出批准。
+- GitHub Actions Run：53201775431

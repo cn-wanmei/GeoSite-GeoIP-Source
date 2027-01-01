@@ -5,7 +5,7 @@
   "upstream_repository": "ipverse/as-metadata",
   "commit_sha": "9559136c58f952ffdb49409b60df0b61d646746a",
   "tree_sha": "8628c4c321a9ab1401d01ab261ee4e12e76e9a8c",
-  "captured_at": "2027-01-01T21:08:05.829512+00:00",
+  "captured_at": "2027-01-01T21:24:10.008563+00:00",
   "data_file_count": 2,
   "data_total_bytes": 78936303,
   "validation_record_count": 253792,
@@ -13,6 +13,19 @@
   "metadata_warning_count": 0,
   "metadata_warning_samples": [],
   "manifest_jsonl": "manifests/generated/geoip/ipverse/as-metadata/9559136c58f952ffdb49409b60df0b61d646746a.jsonl",
+  "manifest_record_schema": [
+    "path",
+    "git_blob_sha",
+    "sha256",
+    "size_bytes"
+  ],
+  "manifest_record_count": 2,
+  "manifest_bytes": 348,
+  "data_file_counts_by_extension": {
+    ".csv": 1,
+    ".json": 1
+  },
+  "manifest_compacted": true,
   "license": "CC0-1.0",
   "license_scope": "dataset",
   "license_file_sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
