@@ -411,3 +411,17 @@ Source Actions 最新总量：238 次，142 success、96 historical failure；So
 
 
 - [x] v2fly MIT 固定快照 manifest 已补齐 approved 状态与许可证 provenance。
+
+## 2027-01-01：ipverse 四个 GeoIP 产品全量采集验收
+
+- [x] 四个产品按固定 commit 完成并行采集、校验、打包、归档与不可变 file-level manifest 发布。
+- [x] as-ip-blocks：293,337 个数据文件、58,982,501 bytes、625,935 条校验记录；56 个 JSON metadata 文件存在 handle/description 缺失 warning，均已记录，不静默补值。
+- [x] as-metadata：2 个原始数据文件、78,996,337 bytes、253,764 条校验记录；CSV/JSON 全量归档。
+- [x] country-ip-blocks：708 个数据文件、8,736,648 bytes、250,989 条校验记录。
+- [x] geo-ip-blocks：759 个数据文件、25,317,274 bytes、698,008 条校验记录。
+- [x] 合计 294,806 个数据文件、172,032,760 bytes、1,828,696 条校验记录；每个产品有固定 commit、tree SHA、JSONL file manifest、逐文件 Git blob SHA / SHA256 / size、LICENSE 与 README 证据。
+- [x] Source tree 已回读确认四个产品的固定版本目录及生成 manifest JSON/JSONL 均存在。
+- [ ] as-ip-blocks 56 个上游 metadata 缺失 warning 需要持续保留；后续可补充外部元数据，但不得覆盖原始值或伪造字段。
+- [ ] DB-IP Country Lite 署名贯通；其余 GeoIP review 来源的许可审查与独立采集仍未完成。
+- [ ] Database 尚需建立 GeoIP 专属 importer、语义模型、冲突/覆盖报告与 snapshot；Rules 尚需客户端适配和 Raw 发布。
+- **边界：** 本里程碑只完成 ipverse 四个 CC0 发布产品的采集与 Source 归档，不代表 GeoIP 全来源审查、Database 处理或 Rules 分发完成。
