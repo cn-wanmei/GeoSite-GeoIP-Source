@@ -58,3 +58,8 @@ GeoSite 已完成 v2fly、sing-geosite stable/unstable，以及 MetaCubeX 三个
 - 当前发布 7 份清单，共 5,646 条文件级元数据：v2fly 1,572、sing stable 2,032、sing unstable 2,032、其他已批准外部输入 10。
 - Publisher 工作流：Run 52975864361 首次发布成功；Run 52975867069 重复执行 7/7 unchanged，证明幂等。
 - Database 已从三份主干清单实际导入 5,636 条标签元数据，Run 52976238093 success；尚未解析域名规则内容或生成可分发规则。
+
+
+## GeoIP 当前真实状态（2027-01-01）
+
+**GeoIP 全量采集尚未完成。** 当前已登记 26 个 GeoIP 来源：4 个 ipverse CC0 产品、1 个需署名的 DB-IP Country Lite、20 个授权待审来源、1 个受限来源。Source 实际 GeoIP 目录目前仅有 ipverse 的少量样本（ASN 1234 与 AD 国家），尚无四个 ipverse 产品全量归档、GeoIP generated manifest 或 RIR/BGP/云/CDN/ISP 完整快照。详见 [GeoIP 完整性审计](reports/GEOIP_COLLECTION_COMPLETENESS_AUDIT.md)。
