@@ -4,6 +4,8 @@ from __future__ import annotations
 import argparse, hashlib, ipaddress, json, shutil, subprocess
 from datetime import datetime, timezone
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 PRODUCTS = {
  "as-ip-blocks": {"repo":"ipverse/as-ip-blocks","commit":"5e04faf85910a460da324ac2fae514f890fc7d22","prefix":"as/","kind":"asn-prefix","license_scope":"dataset","semantic":"BGP announced AS prefixes observed within the upstream 90-day window","tree_sha":"2203da170367cd3ed7aace2b1dab2baea54db006","readme_blob":"1e81501f1d7b8f43030d4eb17e3685ada0ba0cbe","license_blob":"0e259d42c996742e9e3cba14c677129b2c1b6311"},
