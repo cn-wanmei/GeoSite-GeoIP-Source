@@ -2540,3 +2540,24 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - PR #18（manifest 压缩修复 + r2 超越 + legacy publish 归档）已合并，合并提交 `30ab50cf0591ca5d7862897e7c3150eaf859da2b`，head `fc20356d104eca61a692f413305bb7d08edcda55`，CI Run 53201640844 success。r2 采集 Run 53201775431 success（summary 回推 `477a118e…`），独立复核 verify-ipverse Run 53202657514 success。失败记录：legacy publish Run 53200282797 failure、首批 verify Run 53200707633 failure，均已修复并如实记录，r1 资产保留不删不覆盖、不得引用。
 - 下游真值：Database active 2,005、pending 30，base snapshot `20270101-ee51cd50a5cb7881`、merged snapshot 185,655 条（`20270101-ad617660e628d81f`），跨仓勾稽 43/43 pass；Rules 九客户端重生成对账全过。README 计数同步更新。
 - public_export=false、sing review 隔离不变；后续周 cadence pin 检查按升级包执行。
+
+## 2027-01-02：china-list 采集工具与 workflow（Source 阶段准备，WTFPL 放行）
+
+### 推进详情
+- 用户批准增加 china-list 类别、WTFPL 放行；本阶段只做 Source，不改 Database/Rules，公开导出仍关闭（public_export=false），review/restricted 隔离不变。
+- 现状核查：`geosite.felixonmars.dnsmasq-china-list` 已登记（catalog 1.1.0，storage=git/public/legacy retain-immutable，license_status=approved），旧 pin `cec9ce1eb38bc8feced1282cf494a82e4e8b1e5f`，归档 accelerated-domains/google/apple 三个 `.china.conf` 与 LICENSE。本次将 pin 升级至上游 master 最新 `1353593db277f38fc4fad54ead95b9671183c342`（2026-12-31，accelerated-domains: add heytapvideomode.com）并重新采集登记。
+- 上游结构与许可证核查：主数据文件为上述三个 `.china.conf`；`bogus-nxdomain.china.conf`（NXDOMAIN 劫持地址）、`ns-blacklist.txt`/`ns-whitelist.txt` 与上游脚本不属于域名类别数据，未纳入采集。pin 处 LICENSE 原文为 WTFPL Version 2（December 2004，Copyright © 2013 Felix Yan），README License 节同声明 WTFPL v2，证据 URL 锚点随 pin 更新，attribution 保留。
+- 新增 `tools/collect_china_list.py`（fail-closed + 同 pin 幂等：校验上游 HEAD=pin、LICENSE/README WTFPL 证据、逐文件 Git blob SHA/SHA256/条目与唯一域名计数；同步 catalog、UPSTREAM_MANIFEST/NOTICE、file-level manifest、tests 期望 pin 与本日志）与 `.github/workflows/collect-china-list.yml`（workflow_dispatch，采集后在 CI 内跑 manifest 校验、单元测试、generated dry-run 与四来源不可变归档校验，通过才回推 main，串行化组 source-main-writeback）。新增 workflow 的 2 处 action 创建时即 SHA 钉版，钉版方案清单与守卫测试计数同步（Source 24→26、三仓 72→74）。
+
+### 当前进度
+- 本 PR 只入工具/workflow/测试/文档；数据字节与 pin 登记由合并后 dispatch collect-china-list 在 CI 采集回推。PR 号、CI run、合并 SHA 与采集计数于回填节核对，不预先宣称通过。
+
+### 是否成功、失败与修复
+- 本地 /tmp 空间不足且克隆校验受限，未用本地克隆字节入仓；采集改走 CI 直连上游 pin，与既有 collect 形态一致，避免本地副本与登记不一致。
+
+### 测试结果
+- 新增 tests/test_collect_china_list.py（条目计数、采集登记同步、幂等、错误 pin 拒绝）；以 PR CI 为准。
+
+### 后续安排
+1. 合并后 dispatch collect-china-list 采集回推；核对 validate-manifest / validate-external / publish-geosite-file-manifests 在 main 的运行与 license-policy-index 新 pin 指针。
+2. 回填 PR 记录采集条数、PR/CI/合并 SHA；Database 阶段再新增 china-list 类别消费本 pin。
