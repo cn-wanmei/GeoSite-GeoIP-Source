@@ -386,7 +386,7 @@ Source Actions 最新总量：238 次，142 success、96 historical failure；So
 - [x] 四个产品 summary JSON 和 JSONL manifest 已从 GitHub API 回读。
 - [x] 合计 294,806 个数据文件、172,032,760 bytes、1,828,696 条校验记录；manifest 合计 294,806 条记录、55,903,475 bytes。
 - [x] as-ip-blocks 56 个 metadata warning 已保留并记录，不影响前缀数据归档。
-- [ ] 独立全量复算 manifest SHA256/Git blob 与文件存在性，补充仓库级验证 workflow。
+- [x] 独立全量复算 manifest SHA256/Git blob 与文件存在性，补充仓库级验证 workflow（Run 53110010979 success，294,806 个文件全部通过）。
 - [ ] 建立定期更新、差异检测和 immutable snapshot retention。
 - [ ] 继续 GeoIP 其余上游来源（历史审计 26 项中仍有待审/受限项）的逐来源许可证审查。
 - **范围声明：** 当前只完成 ipverse 四个 CC0 产品快照；不得宣称全部 GeoIP 上游来源审查或整个 GeoSite-GeoIP 项目完成。
