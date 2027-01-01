@@ -447,3 +447,9 @@ Source Actions 最新总量：238 次，142 success、96 historical failure；So
 - [x] Publisher Run 53118412485 success，提交 a2296df63c076bd406ef5a0d1442e60d25c00cec。
 - [x] 回读 JSON index 7 sources；sing stable/unstable 均 review、public=false；stable manifest 2,032 rows 均 review/public=false。
 - [ ] Database live policy-index validation Run 53118458473 尚在运行，待完成后验收跨仓库消费链。
+
+## 2027-01-01：Database 跨仓库 current policy index 验收
+
+- [x] Database Run 53118615942 与 53118954493 均成功下载 Source current policy index 及 7 个当前 manifest，并通过 revision、commit、许可证状态和公开分发标记验证。
+- [ ] 将该校验门禁接入生产 canonical importer；当前仍为 CI 验证步骤。
+- sing stable/unstable 继续 review，public=false；旧 approved manifests 仅保留历史证据。
