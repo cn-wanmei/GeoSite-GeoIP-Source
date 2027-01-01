@@ -368,7 +368,7 @@
       "dataset_kind": "ip-prefix",
       "repository": "ipverse/as-ip-blocks",
       "ref": "master",
-      "commit_sha": "5e04faf85910a460da324ac2fae514f890fc7d22",
+      "commit_sha": "40ffa5748c259b53601693136b2c0c2edeab875e",
       "path": "as/ (per-ASN JSON and IPv4/IPv6 aggregated TXT)",
       "license": "CC0-1.0 Universal (dataset-level declaration)",
       "license_status": "approved",
@@ -376,18 +376,17 @@
       "collection_mode": "cc0-dataset-snapshot",
       "reason": "Upstream publishes this compiled dataset under CC0 1.0 Universal. Approval is limited to the ipverse dataset product at the pinned commit, not its underlying raw RIR/BGP/WHOIS/geofeed inputs. Aggregated BGP-announced prefixes for ASNs active within 90 days; not a complete allocation registry or ownership proof.",
       "evidence_urls": [
-        "https://github.com/ipverse/as-ip-blocks/blob/5e04faf85910a460da324ac2fae514f890fc7d22/README.md",
-        "https://github.com/ipverse/as-ip-blocks/blob/5e04faf85910a460da324ac2fae514f890fc7d22/LICENSE"
+        "https://github.com/ipverse/as-ip-blocks/blob/40ffa5748c259b53601693136b2c0c2edeab875e/README.md",
+        "https://github.com/ipverse/as-ip-blocks/blob/40ffa5748c259b53601693136b2c0c2edeab875e/LICENSE"
       ],
       "tree_sha": "2203da170367cd3ed7aace2b1dab2baea54db006",
       "readme_blob_sha": "1e81501f1d7b8f43030d4eb17e3685ada0ba0cbe",
       "license_blob_sha": "0e259d42c996742e9e3cba14c677129b2c1b6311",
       "storage": {
-        "kind": "git",
-        "locator": "sources/geoip/ipverse/as-ip-blocks",
+        "kind": "github-release",
+        "locator": "geoip-ipverse-as-ip-blocks-40ffa5748c259b53601693136b2c0c2edeab875e#as-ip-blocks-40ffa5748c259b53601693136b2c0c2edeab875e.tar.gz",
         "visibility": "public",
-        "retention": "retain-immutable",
-        "legacy": true
+        "retention": "retain-immutable"
       }
     },
     {
@@ -395,7 +394,7 @@
       "dataset_kind": "metadata",
       "repository": "ipverse/as-metadata",
       "ref": "master",
-      "commit_sha": "88e788704a02e73521e64e092fc576ba3fd24787",
+      "commit_sha": "9559136c58f952ffdb49409b60df0b61d646746a",
       "path": "as.json; as.csv",
       "license": "CC0-1.0 Universal (dataset-level declaration)",
       "license_status": "approved",
@@ -403,18 +402,17 @@
       "collection_mode": "cc0-dataset-snapshot",
       "reason": "Upstream publishes this compiled dataset under CC0 1.0 Universal. Approval is limited to the ipverse dataset product at the pinned commit, not its underlying raw RIR/BGP/WHOIS/geofeed inputs. ASN organization metadata; countryCode is RIR registration country, not IP geolocation; topology metrics may be derived/heuristic.",
       "evidence_urls": [
-        "https://github.com/ipverse/as-metadata/blob/88e788704a02e73521e64e092fc576ba3fd24787/README.md",
-        "https://github.com/ipverse/as-metadata/blob/88e788704a02e73521e64e092fc576ba3fd24787/LICENSE"
+        "https://github.com/ipverse/as-metadata/blob/9559136c58f952ffdb49409b60df0b61d646746a/README.md",
+        "https://github.com/ipverse/as-metadata/blob/9559136c58f952ffdb49409b60df0b61d646746a/LICENSE"
       ],
       "tree_sha": "8bdb49255c9e9f46d4589014c0efe99f4c07dd67",
       "readme_blob_sha": "9c9c866c75f0e51fb440e5d8274b3c000b6f5783",
       "license_blob_sha": "0e259d42c996742e9e3cba14c677129b2c1b6311",
       "storage": {
-        "kind": "git",
-        "locator": "sources/geoip/ipverse/as-metadata",
+        "kind": "github-release",
+        "locator": "geoip-ipverse-as-metadata-9559136c58f952ffdb49409b60df0b61d646746a#as-metadata-9559136c58f952ffdb49409b60df0b61d646746a.tar.gz",
         "visibility": "public",
-        "retention": "retain-immutable",
-        "legacy": true
+        "retention": "retain-immutable"
       }
     },
     {
@@ -422,7 +420,7 @@
       "dataset_kind": "ip-prefix",
       "repository": "ipverse/country-ip-blocks",
       "ref": "master",
-      "commit_sha": "69be18f77c1e71c7875682ed4cd3702bb324109a",
+      "commit_sha": "fb7e0ec0b31775074eb1c5c6e663561a657ce99c",
       "path": "country/ (per-country JSON and IPv4/IPv6 aggregated TXT)",
       "license": "CC0-1.0 Universal (dataset-level declaration)",
       "license_status": "approved",
@@ -430,18 +428,17 @@
       "collection_mode": "cc0-dataset-snapshot",
       "reason": "Upstream publishes this compiled dataset under CC0 1.0 Universal. Approval is limited to the ipverse dataset product at the pinned commit, not its underlying raw RIR/BGP/WHOIS/geofeed inputs. RIR delegation country codes; administrative registration semantics only, not actual traffic geolocation.",
       "evidence_urls": [
-        "https://github.com/ipverse/country-ip-blocks/blob/69be18f77c1e71c7875682ed4cd3702bb324109a/README.md",
-        "https://github.com/ipverse/country-ip-blocks/blob/69be18f77c1e71c7875682ed4cd3702bb324109a/LICENSE"
+        "https://github.com/ipverse/country-ip-blocks/blob/fb7e0ec0b31775074eb1c5c6e663561a657ce99c/README.md",
+        "https://github.com/ipverse/country-ip-blocks/blob/fb7e0ec0b31775074eb1c5c6e663561a657ce99c/LICENSE"
       ],
       "tree_sha": "fb2e43c4e761297c9f437128281e774060c5e55f",
       "readme_blob_sha": "2380abded22eeb69b46147ffc4cff1d25538b411",
       "license_blob_sha": "0e259d42c996742e9e3cba14c677129b2c1b6311",
       "storage": {
-        "kind": "git",
-        "locator": "sources/geoip/ipverse/country-ip-blocks",
+        "kind": "github-release",
+        "locator": "geoip-ipverse-country-ip-blocks-fb7e0ec0b31775074eb1c5c6e663561a657ce99c#country-ip-blocks-fb7e0ec0b31775074eb1c5c6e663561a657ce99c.tar.gz",
         "visibility": "public",
-        "retention": "retain-immutable",
-        "legacy": true
+        "retention": "retain-immutable"
       }
     },
     {
@@ -449,7 +446,7 @@
       "dataset_kind": "ip-prefix",
       "repository": "ipverse/geo-ip-blocks",
       "ref": "master",
-      "commit_sha": "3111af18fd633592809f0610378d726c6c9f7bc1",
+      "commit_sha": "30183ebfa7696511c2cb0f0516def6d171176695",
       "path": "country/ (per-country JSON and IPv4/IPv6 aggregated TXT)",
       "license": "CC0-1.0 Universal (dataset-level declaration)",
       "license_status": "approved",
@@ -457,18 +454,17 @@
       "collection_mode": "cc0-dataset-snapshot",
       "reason": "GitHub repository metadata identifies CC0-1.0 and the pinned root LICENSE contains CC0 1.0 Universal. Unlike the other three ipverse datasets, the README does not repeat an explicit license statement; therefore the scope is recorded as repository-level rather than dataset-level. Approval is limited to the compiled files in this repository at the pinned commit, not raw underlying WHOIS/geofeed inputs. This dataset reflects network-registration country codes and sub-allocations, not actual traffic geolocation.",
       "evidence_urls": [
-        "https://github.com/ipverse/geo-ip-blocks/blob/3111af18fd633592809f0610378d726c6c9f7bc1/README.md",
-        "https://github.com/ipverse/geo-ip-blocks/blob/3111af18fd633592809f0610378d726c6c9f7bc1/LICENSE"
+        "https://github.com/ipverse/geo-ip-blocks/blob/30183ebfa7696511c2cb0f0516def6d171176695/README.md",
+        "https://github.com/ipverse/geo-ip-blocks/blob/30183ebfa7696511c2cb0f0516def6d171176695/LICENSE"
       ],
       "tree_sha": "df45ca9d82425fd28d10986e5eba9921086e220e",
       "readme_blob_sha": "c4e96e0ffbd2dcda3bab78b7b1b023294922995d",
       "license_blob_sha": "0e259d42c996742e9e3cba14c677129b2c1b6311",
       "storage": {
-        "kind": "git",
-        "locator": "sources/geoip/ipverse/geo-ip-blocks",
+        "kind": "github-release",
+        "locator": "geoip-ipverse-geo-ip-blocks-30183ebfa7696511c2cb0f0516def6d171176695#geo-ip-blocks-30183ebfa7696511c2cb0f0516def6d171176695.tar.gz",
         "visibility": "public",
-        "retention": "retain-immutable",
-        "legacy": true
+        "retention": "retain-immutable"
       }
     },
     {
@@ -765,25 +761,24 @@
       "dataset_kind": "geosite",
       "repository": "SagerNet/sing-geosite",
       "ref": "rule-set",
-      "commit_sha": "5bc9041258ec02e28d4a92d26524bdb3cbb3097f",
+      "commit_sha": "7eae2783c9cbb5e1e8fbf69e65f13f8935583ec9",
       "path": "*.srs",
       "observed_file_count": 2032,
       "license": "GPL-3.0-or-later",
       "license_status": "review",
-      "reason": "Repository main LICENSE at commit dd64ae0ebf2ee69166c0510042b3e96c085f27df declares GPL-3.0-or-later and is copied as separate license evidence. The pinned rule-set snapshot commit 5bc9041258ec02e28d4a92d26524bdb3cbb3097f and rule-set-unstable snapshot commit 8faf00604aab4e74f42767c5d8a221d75e1c47c6 are root commits with no parents and contain no LICENSE file. The user accepted distribution under upstream open-source licenses generally, but did not explicitly confirm applying this repository-level GPL license to these two orphan branch snapshots. Keep license_status=review until applicability is established; copying the separate LICENSE is provenance, not proof of retroactive applicability.",
+      "reason": "Repository main LICENSE at commit dd64ae0ebf2ee69166c0510042b3e96c085f27df declares GPL-3.0-or-later and is copied as separate license evidence. The pinned rule-set snapshot commit 7eae2783c9cbb5e1e8fbf69e65f13f8935583ec9 and rule-set-unstable snapshot commit 2d2ed8f6def9c5f8b125098806f66ead18343435 are root commits with no parents and contain no LICENSE file. The user accepted distribution under upstream open-source licenses generally, but did not explicitly confirm applying this repository-level GPL license to these two orphan branch snapshots. Keep license_status=review until applicability is established; copying the separate LICENSE is provenance, not proof of retroactive applicability. Storage (2027-01-02 adopted policy): new snapshot content is metadata-only registered here and archived in internal storage only; the pre-policy legacy Git snapshot at the previous pin is retained untouched and is not the current pin content.",
       "collection_mode": "immutable-git-snapshot",
       "license_scope": "repository",
       "evidence_urls": [
-        "https://github.com/SagerNet/sing-geosite/tree/5bc9041258ec02e28d4a92d26524bdb3cbb3097f",
+        "https://github.com/SagerNet/sing-geosite/tree/7eae2783c9cbb5e1e8fbf69e65f13f8935583ec9",
         "https://github.com/SagerNet/sing-geosite/blob/dd64ae0ebf2ee69166c0510042b3e96c085f27df/LICENSE"
       ],
-      "required_attribution": "Source: SagerNet/sing-geosite (https://github.com/SagerNet/sing-geosite), GPL-3.0-or-later; branch rule-set, pinned commit 5bc9041258ec02e28d4a92d26524bdb3cbb3097f; license text pinned at dd64ae0ebf2ee69166c0510042b3e96c085f27df.",
+      "required_attribution": "Source: SagerNet/sing-geosite (https://github.com/SagerNet/sing-geosite), GPL-3.0-or-later; branch rule-set, pinned commit 7eae2783c9cbb5e1e8fbf69e65f13f8935583ec9; license text pinned at dd64ae0ebf2ee69166c0510042b3e96c085f27df.",
       "storage": {
-        "kind": "git",
-        "locator": "sources/geosite/sagernet/sing-geosite/rule-set",
-        "visibility": "public",
-        "retention": "retain-immutable",
-        "legacy": true
+        "kind": "metadata-only",
+        "locator": null,
+        "visibility": "private",
+        "retention": "metadata-only"
       }
     },
     {
@@ -791,25 +786,24 @@
       "dataset_kind": "geosite",
       "repository": "SagerNet/sing-geosite",
       "ref": "rule-set-unstable",
-      "commit_sha": "8faf00604aab4e74f42767c5d8a221d75e1c47c6",
+      "commit_sha": "2d2ed8f6def9c5f8b125098806f66ead18343435",
       "path": "*.srs",
       "observed_file_count": 2032,
       "license": "GPL-3.0-or-later",
       "license_status": "review",
-      "reason": "Repository main LICENSE at commit dd64ae0ebf2ee69166c0510042b3e96c085f27df declares GPL-3.0-or-later and is copied as separate license evidence. The pinned rule-set snapshot commit 5bc9041258ec02e28d4a92d26524bdb3cbb3097f and rule-set-unstable snapshot commit 8faf00604aab4e74f42767c5d8a221d75e1c47c6 are root commits with no parents and contain no LICENSE file. The user accepted distribution under upstream open-source licenses generally, but did not explicitly confirm applying this repository-level GPL license to these two orphan branch snapshots. Keep license_status=review until applicability is established; copying the separate LICENSE is provenance, not proof of retroactive applicability.",
+      "reason": "Repository main LICENSE at commit dd64ae0ebf2ee69166c0510042b3e96c085f27df declares GPL-3.0-or-later and is copied as separate license evidence. The pinned rule-set snapshot commit 7eae2783c9cbb5e1e8fbf69e65f13f8935583ec9 and rule-set-unstable snapshot commit 2d2ed8f6def9c5f8b125098806f66ead18343435 are root commits with no parents and contain no LICENSE file. The user accepted distribution under upstream open-source licenses generally, but did not explicitly confirm applying this repository-level GPL license to these two orphan branch snapshots. Keep license_status=review until applicability is established; copying the separate LICENSE is provenance, not proof of retroactive applicability. Storage (2027-01-02 adopted policy): new snapshot content is metadata-only registered here and archived in internal storage only; the pre-policy legacy Git snapshot at the previous pin is retained untouched and is not the current pin content.",
       "collection_mode": "immutable-git-snapshot",
       "license_scope": "repository",
       "evidence_urls": [
-        "https://github.com/SagerNet/sing-geosite/tree/8faf00604aab4e74f42767c5d8a221d75e1c47c6",
+        "https://github.com/SagerNet/sing-geosite/tree/2d2ed8f6def9c5f8b125098806f66ead18343435",
         "https://github.com/SagerNet/sing-geosite/blob/dd64ae0ebf2ee69166c0510042b3e96c085f27df/LICENSE"
       ],
-      "required_attribution": "Source: SagerNet/sing-geosite (https://github.com/SagerNet/sing-geosite), GPL-3.0-or-later; branch rule-set-unstable, pinned commit 8faf00604aab4e74f42767c5d8a221d75e1c47c6; license text pinned at dd64ae0ebf2ee69166c0510042b3e96c085f27df.",
+      "required_attribution": "Source: SagerNet/sing-geosite (https://github.com/SagerNet/sing-geosite), GPL-3.0-or-later; branch rule-set-unstable, pinned commit 2d2ed8f6def9c5f8b125098806f66ead18343435; license text pinned at dd64ae0ebf2ee69166c0510042b3e96c085f27df.",
       "storage": {
-        "kind": "git",
-        "locator": "sources/geosite/sagernet/sing-geosite/rule-set-unstable",
-        "visibility": "public",
-        "retention": "retain-immutable",
-        "legacy": true
+        "kind": "metadata-only",
+        "locator": null,
+        "visibility": "private",
+        "retention": "metadata-only"
       }
     },
     {
@@ -817,7 +811,7 @@
       "dataset_kind": "geosite",
       "repository": "v2fly/domain-list-community",
       "ref": "master",
-      "commit_sha": "a54b319844636541ebe75d7b0d35cf390cd631a6",
+      "commit_sha": "6b562c47662274fd1c274e0ff6add469d31e3d14",
       "path": "data/",
       "observed_file_count": 1572,
       "license": "MIT",
@@ -826,11 +820,11 @@
       "collection_mode": "immutable-git-snapshot",
       "license_scope": "repository",
       "evidence_urls": [
-        "https://github.com/v2fly/domain-list-community/tree/a54b319844636541ebe75d7b0d35cf390cd631a6/data",
-        "https://github.com/v2fly/domain-list-community/blob/a54b319844636541ebe75d7b0d35cf390cd631a6/LICENSE",
-        "https://github.com/v2fly/domain-list-community/blob/a54b319844636541ebe75d7b0d35cf390cd631a6/README.md"
+        "https://github.com/v2fly/domain-list-community/tree/6b562c47662274fd1c274e0ff6add469d31e3d14/data",
+        "https://github.com/v2fly/domain-list-community/blob/6b562c47662274fd1c274e0ff6add469d31e3d14/LICENSE",
+        "https://github.com/v2fly/domain-list-community/blob/6b562c47662274fd1c274e0ff6add469d31e3d14/README.md"
       ],
-      "required_attribution": "Source: v2fly/domain-list-community (https://github.com/v2fly/domain-list-community), MIT License; pinned commit a54b319844636541ebe75d7b0d35cf390cd631a6. Preserve upstream LICENSE and copyright notice.",
+      "required_attribution": "Source: v2fly/domain-list-community (https://github.com/v2fly/domain-list-community), MIT License; pinned commit 6b562c47662274fd1c274e0ff6add469d31e3d14. Preserve upstream LICENSE and copyright notice.",
       "storage": {
         "kind": "git",
         "locator": "sources/geosite/v2fly/domain-list-community",

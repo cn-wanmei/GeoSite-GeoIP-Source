@@ -4,7 +4,7 @@
 
 仓库：https://github.com/v2fly/domain-list-community
 
-固定 commit：a54b319844636541ebe75d7b0d35cf390cd631a6
+固定 commit：6b562c47662274fd1c274e0ff6add469d31e3d14
 
 数据目录：data/
 

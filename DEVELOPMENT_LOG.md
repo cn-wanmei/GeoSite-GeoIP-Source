@@ -2466,3 +2466,27 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - CI：首跑 Validate source manifests Run 53197704546 failure，原因：validate-manifest.yml 新增门禁步与路径后 uses 行号移位，钉版守卫测试要求方案清单行号同步；修复 `docs/WORKFLOW_ACTION_PINNING_PLAN.md` 三行行号（38→40、40→42、62→71）后复跑 Run 53197836670 success（含存储门禁 base diff 与全量单元测试）。
 - 合并 push main（`99cf085f…`）：Validate source manifests Run 53197965018 success、Validate licensed external GeoSite snapshots Run 53197965012 success；Publish immutable GeoSite file-level manifests（workflow_run）回填时 in_progress，不宣称其结论。
 - 本回填仅 DEVELOPMENT_LOG.md，预计无 CI check，如实记录。public_export=false、sing review 隔离、未迁移/未删数据/未改写历史不变。
+
+## 2027-01-02：三上游同批次 pin 升级（Source 阶段，用户批准执行）
+
+### 推进详情
+- 用户批准按决策包选项 A 执行三上游同批次升级并定周 cadence；pending 45 按决策简报推荐处理（Database 阶段执行）；同批采纳的存储五项政策（PR #15/#16）同步适用。底线不变：public_export=false、sing license_status=review 隔离、公开树只摘要、append-only。
+- 新 pin（与决策包核对一致，上游 HEAD 未再移动）：v2fly `a54b3198…`→`6b562c47662274fd1c274e0ff6add469d31e3d14`；sing rule-set `5bc90412…`→`7eae2783c9cbb5e1e8fbf69e65f13f8935583ec9`、rule-set-unstable `8faf0060…`→`2d2ed8f6def9c5f8b125098806f66ead18343435`（LICENSE 证据 pin `dd64ae0e…` 不变）；ipverse as-ip-blocks `5e04faf8…`→`40ffa5748c259b53601693136b2c0c2edeab875e`、as-metadata `88e78870…`→`9559136c58f952ffdb49409b60df0b61d646746a`、country-ip-blocks `69be18f7…`→`fb7e0ec0b31775074eb1c5c6e663561a657ce99c`、geo-ip-blocks `3111af18…`→`30183ebfa7696511c2cb0f0516def6d171176695`。
+- 许可证复核：v2fly LICENSE blob `1f086538…`、ipverse 四产品 LICENSE/README blob 与旧 pin 逐字节相同，无许可证文本变化；catalog/attribution/证据 URL 锚点更新到新 pin（同文本、新锚点）。sing 新 tree 仍无 LICENSE，review 隔离不变。
+- 存储政策适配（关键）：sing 为 review，新快照内容不入公开 Git/Release/artifact——catalog 登记改为 metadata-only/private，内容内部归档（stable/unstable 各 2,035 SRS/1,152,881 bytes，新增 kingdee/nfnews/xinhua，变更 29 个，本地 collect+validate 全量通过），政策前 legacy Git 快照（旧 pin）保留不动；collect-sing workflow 改为 CI 临时采集校验、只回推计数/哈希日志。ipverse 为大体量 approved，新快照走不可变 Release 资产（`geoip-ipverse-<product>-<commit>#<product>-<commit>.tar.gz`，catalog storage=github-release），Git 只入 summary JSON 与日志、旧 Git 快照保留；collect-ipverse publish 步与 verify-ipverse 相应改造（资产已存在且字节不同则 fail-closed 拒绝覆盖）。v2fly 小体量 approved 继续 Git 归档：1,572 文件/835,276 bytes（3 文件 +5 行），validate 全量通过。
+- pin 记录处同步：catalog（1.1.0 storage 登记）、collect/validate/verify/audit 工具常量（含 ipverse tree_sha）、collect workflow、tests 期望 pin。publish-ipverse-snapshots-recovery 为旧 run 一次性恢复 workflow（已归档），保留历史 pin。
+- 修复采集工具许可证字段剥离缺陷：collect_geosite 此前不生成 license_status/证据字段（重采集曾覆盖手工修复）；collect_sing 此前不生成 license_status=review/reason/scope evidence。现两工具直接生成，validate 新增断言。
+
+### 当前进度
+- Source 阶段随本 PR 提交；PR 号、CI run、合并 SHA 于合并后核对回填，不预先宣称通过。ipverse Release 资产在本 PR 合并后 dispatch collect-ipverse-snapshots 由 CI 采集发布；Database 全链复核随后执行。当前下游真值仍为 active 1,987、pending 45、merged snapshot 190,553（旧 pin）。
+
+### 是否成功、失败与修复
+- 本地采集与校验成功。as-ip-blocks 本地浅克隆 checkout 出现大量 unable to write file（工作树不完整），git 对象完整，tree SHA/计数以 ls-tree 对象级核对（总 293,301 文件，数据 293,298，较旧净 -39）；正式采集走 CI。首版 PR 基于存储政策落地前 main 且含 sing 新数据入 Git，已按新政策重建分支纠正，未合并错误版本。
+
+### 测试结果
+- 本地单元测试与 manifest 校验见 PR checks；合并后回填。
+
+### 后续安排
+1. 合并后 dispatch collect-ipverse-snapshots 发布 Release 资产并回推 summary；dispatch verify-ipverse-snapshots 独立复核；dispatch collect-sing-geosite 做 pin 采集校验日志。
+2. publish-geosite-file-manifests 自动发布新 pin 不可变 metadata manifest，核对 license-policy-index。
+3. Database canonical/evidence/批准整批重跑+5% 抽样/pending 按推荐/snapshot 重建/勾稽，Rules 内部产物重生成，三仓日志回填最终计数。

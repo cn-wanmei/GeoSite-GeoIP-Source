@@ -27,8 +27,8 @@ jobs:
       - name: Checkout pinned v2fly upstream
         run: |
           git clone --filter=blob:none --no-checkout https://github.com/v2fly/domain-list-community.git /tmp/domain-list-community
-          git -C /tmp/domain-list-community fetch --depth=1 origin a54b319844636541ebe75d7b0d35cf390cd631a6
-          git -C /tmp/domain-list-community checkout --detach a54b319844636541ebe75d7b0d35cf390cd631a6
+          git -C /tmp/domain-list-community fetch --depth=1 origin 6b562c47662274fd1c274e0ff6add469d31e3d14
+          git -C /tmp/domain-list-community checkout --detach 6b562c47662274fd1c274e0ff6add469d31e3d14
       - name: Collect original data and provenance
         run: python tools/collect_geosite.py --upstream-dir /tmp/domain-list-community --target-dir sources/geosite/v2fly/domain-list-community
       - name: Verify upstream file set, Git blob SHA, SHA256 and attribution
@@ -39,7 +39,7 @@ jobs:
           import json
           from pathlib import Path
           m=json.loads(Path('sources/geosite/v2fly/domain-list-community/UPSTREAM_MANIFEST.json').read_text())
-          s='\n\n## 2026-12-31：v2fly GeoSite MIT 数据直接采集\n- 上游：v2fly/domain-list-community；项目名 Domain List Community。\n- 固定 commit：'+m['commit_sha']+'；许可证 MIT，完整 LICENSE 随数据归档。\n- 采集文件：'+str(m['file_count'])+' 个；总字节数：'+str(sum(x['size_bytes'] for x in m['files']))+'。\n- 每个文件均记录 Git blob SHA、SHA256 和大小；manifest、README、LICENSE、来源链接及鸣谢已入库。\n'
+          s='\n\n## v2fly GeoSite MIT 数据采集（pin 升级批次）\n- 上游：v2fly/domain-list-community；项目名 Domain List Community。\n- 固定 commit：'+m['commit_sha']+'；许可证 MIT，完整 LICENSE 随数据归档。\n- 采集文件：'+str(m['file_count'])+' 个；总字节数：'+str(sum(x['size_bytes'] for x in m['files']))+'。\n- 每个文件均记录 Git blob SHA、SHA256 和大小；manifest、README、LICENSE、来源链接及鸣谢已入库。\n'
           for n in ('DEVELOPMENT_LOG.md','DEVELOPMENT_PLAN.md'):
               p=Path(n); p.write_text(p.read_text() + s)
           PY

@@ -65,9 +65,9 @@
 | GeoSite-GeoIP-Source | `collect-dbip-country-lite.yml` | 108 | `actions/upload-artifact@v4` | `actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2` |
 | GeoSite-GeoIP-Source | `collect-geosite.yml` | 24 | `actions/checkout@v4` | `actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1` |
 | GeoSite-GeoIP-Source | `collect-ipverse-snapshots.yml` | 37 | `actions/checkout@v4` | `actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1` |
-| GeoSite-GeoIP-Source | `collect-ipverse-snapshots.yml` | 56 | `actions/upload-artifact@v4` | `actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2` |
-| GeoSite-GeoIP-Source | `collect-ipverse-snapshots.yml` | 67 | `actions/checkout@v4` | `actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1` |
-| GeoSite-GeoIP-Source | `collect-ipverse-snapshots.yml` | 72 | `actions/download-artifact@v4` | `actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2` |
+| GeoSite-GeoIP-Source | `collect-ipverse-snapshots.yml` | 57 | `actions/upload-artifact@v4` | `actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2` |
+| GeoSite-GeoIP-Source | `collect-ipverse-snapshots.yml` | 68 | `actions/checkout@v4` | `actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1` |
+| GeoSite-GeoIP-Source | `collect-ipverse-snapshots.yml` | 73 | `actions/download-artifact@v4` | `actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2` |
 | GeoSite-GeoIP-Source | `collect-sing-geosite.yml` | 24 | `actions/checkout@v4` | `actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1` |
 | GeoSite-GeoIP-Source | `publish-geosite-file-manifests.yml` | 26 | `actions/checkout@v5` | `actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1` |
 | GeoSite-GeoIP-Source | `publish-geosite-file-manifests.yml` | 30 | `actions/setup-python@v6` | `actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0` |

@@ -82,7 +82,7 @@ GeoSite 已完成 v2fly、sing-geosite stable/unstable，以及 MetaCubeX 三个
 
 ## 当前状态（2027-01-02，单一事实源）
 
-- **本仓库职责不变**：上游原始数据采集与归档。v2fly 1,572 文件（MIT）、sing-geosite stable/unstable 各 2,032 SRS（license_status=review，隔离）、ipverse 四产品 294,806 文件（CC0 发布产品口径）等固定版本归档与 file-level manifest 已完成；其余 GeoIP 来源按许可状态隔离推进，未完成者不冒充完成。
+- **本仓库职责不变**：上游原始数据采集与归档。v2fly 1,572 文件（MIT）、sing-geosite stable/unstable 新 pin 各 2,035 SRS（license_status=review，metadata-only 登记+内部归档，legacy Git 快照保留旧 pin；2027-01-02 三上游同批次 pin 升级执行中，ipverse 新快照走 Release 资产待 CI 发布）、ipverse 四产品 294,806 文件（CC0 发布产品口径）等固定版本归档与 file-level manifest 已完成；其余 GeoIP 来源按许可状态隔离推进，未完成者不冒充完成。
 - **下游实测状态**：Database mapping active **1,987**、pending **45**，内部合并 snapshot **190,553** 条（public_export=false）；Rules 阶段 3（Mihomo/sing-box/Egern）与阶段 4（Surge/Shadowrocket/Quantumult X/Loon/V2Ray/Xray）内部适配已完成。全部产物只在内部，未公开导出、无订阅地址。
 - **许可证**：根目录 `LICENSE` 为 MIT（Copyright cn-wanmei），仅覆盖本仓库自有代码与文档，不重新许可归档的上游数据；review/restricted 数据不因该文件获得额外权利，sing-geosite 继续 review 隔离。
 - **存储**：存储决策包已成文（docs/STORAGE_DECISION_PACK.md，只决策不迁移），待用户决策；批准前不迁移、不删数据。

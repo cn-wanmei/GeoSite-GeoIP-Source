@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 import argparse,hashlib,json,subprocess
 from pathlib import Path
-BRANCHES={'rule-set':('5bc9041258ec02e28d4a92d26524bdb3cbb3097f','geosite.sagernet.sing-geosite-stable'),'rule-set-unstable':('8faf00604aab4e74f42767c5d8a221d75e1c47c6','geosite.sagernet.sing-geosite-unstable')}
+BRANCHES={'rule-set':('7eae2783c9cbb5e1e8fbf69e65f13f8935583ec9','geosite.sagernet.sing-geosite-stable'),'rule-set-unstable':('2d2ed8f6def9c5f8b125098806f66ead18343435','geosite.sagernet.sing-geosite-unstable')}
 LICENSE_COMMIT='dd64ae0ebf2ee69166c0510042b3e96c085f27df'
 def out(root,*args):return subprocess.check_output(['git','-C',str(root),*args])
 def main():
@@ -22,6 +22,6 @@ def main():
   if (dest/'LICENSE').read_bytes()!=license_data:raise SystemExit(branch+' LICENSE mismatch')
   notice=(dest/'UPSTREAM_NOTICE.md').read_text(encoding='utf-8')
   if 'GPL-3.0-or-later' not in notice or 'SagerNet/sing-geosite' not in notice:raise SystemExit(branch+' attribution incomplete')
-  if m['file_count']!=len(expected) or m['commit_sha']!=commit or m['license_commit_sha']!=LICENSE_COMMIT:raise SystemExit(branch+' manifest header mismatch')
+  if m['file_count']!=len(expected) or m['commit_sha']!=commit or m['license_commit_sha']!=LICENSE_COMMIT or m.get('license_status')!='review':raise SystemExit(branch+' manifest header mismatch')
   print(f'VALIDATED {branch}: {len(expected)} files; {sum(x["size_bytes"] for x in got.values())} bytes')
 if __name__=='__main__':main()
