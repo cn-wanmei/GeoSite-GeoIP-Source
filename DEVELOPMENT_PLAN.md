@@ -390,3 +390,9 @@ Source Actions 最新总量：238 次，142 success、96 historical failure；So
 - [ ] 建立定期更新、差异检测和 immutable snapshot retention。
 - [ ] 继续 GeoIP 其余上游来源（历史审计 26 项中仍有待审/受限项）的逐来源许可证审查。
 - **范围声明：** 当前只完成 ipverse 四个 CC0 产品快照；不得宣称全部 GeoIP 上游来源审查或整个 GeoSite-GeoIP 项目完成。
+
+## ipverse 四产品独立哈希复核（2027-01-01）
+- [x] 对四产品全部 294,806 个数据文件重算 SHA256 与 Git blob SHA。
+- [x] 校验 LICENSE/README、JSONL manifest、summary 与 UPSTREAM_MANIFEST 一致。
+- [x] 校验 manifest 路径无重复/越界、实际文件集合完整、总文件数/总字节/扩展名统计一致。
+- Actions Run：53110010979；失败则保留失败状态并修复，不得标记完成。

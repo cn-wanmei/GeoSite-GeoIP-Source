@@ -2032,3 +2032,11 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 1. 对四份 JSONL manifest 执行独立的全量 SHA256/Git blob/文件存在性复核，并建立可重复的仓库级验证 workflow。
 2. 将 GeoIP 采集从一次性固定快照升级为定期更新、差异检测和新增版本保留流程。
 3. 继续完成 GeoIP 其余上游来源许可证审查；只有逐来源授权边界清楚后，才扩大 Source 收集范围及下游分发。
+
+## 2027-01-01：ipverse 四产品逐文件哈希独立复核
+
+- Actions Run：53110010979；验证器：tools/verify_ipverse_snapshots.py。
+- 对四个固定 commit 的全部数据文件逐一重算 SHA256、Git blob SHA、文件大小；与 JSONL manifest、summary、UPSTREAM_MANIFEST 三方核对。
+- 同时校验 LICENSE/README 的 SHA256 与 Git blob SHA、manifest 路径唯一性、文件集合、扩展名计数、总文件数和总字节。
+- 四产品总计 294,806 个文件；校验通过后才记录本项为完成。
+- 本验证只覆盖 ipverse 四个固定 CC0 产品，不代表其他 GeoIP 上游来源授权审查完成。
