@@ -2225,3 +2225,25 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 1. 阶段 2 配合 Database：mapping 治理证据、as.json/as.csv parity、workflow Source pin 统一、存储策略方案（30 万文件 Git 膨胀）待用户决策。
 2. sing-geosite 许可证适用范围继续审查，未确认前保持 review 隔离；其余 GeoIP 来源按许可状态推进。
 3. 全程不开启公开导出、不批量批准 pending mapping、review/restricted 数据不进入公开分发。
+
+## 2027-01-01：根目录 MIT LICENSE（自有代码）
+
+### 推进详情
+- 回填：阶段 1 收口 PR #2 已合并（合并提交 e8c62aa），无 CI check runs（文档路径未触发 workflow），未宣称 CI 通过。
+- 用户 2027-01-01 决策三仓库根目录采用 MIT LICENSE（版权人 cn-wanmei）。本 PR 为 Source 添加根目录 LICENSE：MIT 全文（Copyright (c) 2027 cn-wanmei）+ 范围附注——仅覆盖本仓库自有代码与文档；归档的上游数据文件、快照与描述上游数据的 manifest 不被重新授权，仍遵循各自上游许可证与 attribution（以 README 与各来源 manifest/许可证记录为准）；license_status=review/restricted 的数据不因本文件获得任何额外权利。
+- 冲突核对：已核对 README 全文，许可证表述均为上游数据许可证与审查状态（如 v2fly MIT、sing-geosite GPL-3.0-or-later review 隔离、ipverse CC0），无自有代码许可证的既有声明，与新增 LICENSE 无冲突；根目录此前无 LICENSE（仓库内 LICENSE 文件均为上游数据目录内文件，未改动）。
+- 本 PR 不修改任何数据、代码、manifest 与采集状态；sing-geosite 继续 review 隔离，公开导出保持关闭。
+
+### 当前进度
+- Source 自有代码许可证已明确为 MIT；数据许可证治理不变。Database/Rules 同步添加（Database 随第 1 步子集 19 项批准摘要同 PR 合并）。
+
+### 是否成功、失败与修复
+- 本次推进成功，无失败。
+
+### 测试结果
+- 本地：本 PR 仅新增 LICENSE 与本记录，无代码变更；本地最小工作副本不含 tests，未运行测试套件（阶段 1 收口时 136 tests OK，代码未变）。
+- CI：以本 PR checks 为准（LICENSE/DEVELOPMENT_LOG 路径预计无 check runs），不宣称 CI 通过。提交 SHA 以 PR head 为准，合并后下一次记录回填。
+
+### 后续安排
+1. 阶段 2 配合 Database mapping 治理与 parity 门禁；Source 存储策略方案待用户决策。
+2. sing-geosite 许可证适用范围继续审查，未确认前保持 review 隔离；全程不开启公开导出。
