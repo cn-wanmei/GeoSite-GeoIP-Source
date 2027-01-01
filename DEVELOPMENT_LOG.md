@@ -2268,3 +2268,29 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 ### 后续安排
 1. 等用户对决策包五项作出决策；批准前不迁移、不删数据、不改 manifest schema。
 2. sing-geosite 许可证适用范围继续审查，未确认前保持 review 隔离；全程不开启公开导出。
+
+## 2027-01-02：Workflow action 钉版审计方案 + 上游更新检查（只报告不升级）
+
+### 推进详情
+- 回填：存储决策包 PR #4 已合并（合并提交 515e238），无 CI check runs，未宣称 CI 通过。本次以远端 main `515e238080b0d4153f37dc01e3c5c92cbb85b5ec` 的 DEVELOPMENT_LOG 全文为基线组装，未使用陈旧克隆；Database main `0464d6182c485c8c05e019108dab5a981cd328a2`、Rules main `1a0a1ecbb4f7b9cc31de5cdc180f6ab5bf284e36`。
+- Workflow 审计：三仓库 `.github/workflows/*.yml` 共 27 个文件、72 处 `uses:`（Source 24、Database 46、Rules 2），全部为可变大版本标签、0 处钉 commit SHA；本地克隆 27 个 workflow 文件 Git blob SHA 与远端 main 逐文件一致。涉及 5 个官方 action：checkout@v4×34/@v5×2、setup-python@v5×11/@v6×2、setup-go@v6×2、upload-artifact@v4×12、download-artifact@v4×9。
+- 新增 `docs/WORKFLOW_ACTION_PINNING_PLAN.md`：逐个核查最新稳定版与 commit SHA（官方 releases + 连接器按 tag 复核）——checkout v7.0.1 `3d3c42e5aac5ba805825da76410c181273ba90b1`、setup-python v7.1.0 `6d4fd22b20465ccc0f7354476588e8df7c9ca0e0`、setup-go v7.1.0 `d8cbb8045d7f43706b9177cceb36c1f91a6644d5`、upload-artifact v7.0.2 `cf430e030ddbb5b0abf93d22962f4752f3646cd9`、download-artifact v8.0.2 `9000827ccba6bdab643e8b6fd33ac0654aef8333`；含 72 处逐行清单（仓库/文件/行号/当前引用/目标引用）、结合实际 `with:` 输入的兼容性核查与权限解锁后的逐仓落地步骤。兼容性风险集中在 download-artifact v5+ 按 `artifact-ids` 下载的落盘路径语义（Database 5 处，落地须逐一实测）；checkout v7 fork PR 拒绝不影响本项目 `workflow_run` 用法；setup-python v7 移除的 `pip-install` 未被使用；setup-go v7 仅 ESM 迁移。
+- **未改任何 workflow 文件**：GitHub App 缺 Workflows 写权限（403），只出方案不强推；权限解锁后按方案逐仓替换、逐仓验证 CI，并加全量 SHA 防回退门禁。
+- 上游更新检查（新增 `docs/UPSTREAM_UPDATE_CHECK_20270102.md`，只报告不升级 pin）：v2fly pin `a54b3198…` 后新增 2 提交，最新 `6b562c47662274fd1c274e0ff6add469d31e3d14`（2027-01-01）；ipverse 四产品各前进 1 轮 `Update 20270101-0232`（as-ip-blocks `40ffa574…`、as-metadata `9559136c…`、country-ip-blocks `fb7e0ec0…`、geo-ip-blocks `30183ebf…`）；sing-geosite rule-set 最新 `7eae2783c9cbb5e1e8fbf69e65f13f8935583ec9`、rule-set-unstable 最新 `2d2ed8f6def9c5f8b125098806f66ead18343435`（均为 2027-01-01 单提交孤儿分支），main/LICENSE 证据提交无变化。三上游均有新提交、pin 落后一轮；升级 pin 将牵动 canonical/evidence/mapping 复核，须作为独立批次由用户决策，本次不采集、不改 pin、不改数据。
+- 新增 `tests/test_workflow_action_pinning_plan.py`（4 项）：守卫方案目标版本/SHA 齐全、Source 24 处 uses 逐行登记、上游报告 pin 登记；同时使本 PR 触发 validate-manifest CI。
+- 底线不变：公开导出保持关闭；sing-geosite 继续 review 隔离，新提交不改变许可证适用范围未确认状态；Database/Rules 本次无文件变更，方案集中入 Source 仓供三仓共用。
+
+### 当前进度
+- 钉版方案与上游报告已成文待合并；实际 workflow 替换等待 Workflows 写权限解锁；上游 pin 升级等待用户批次决策。
+
+### 是否成功、失败与修复
+- 本次推进成功：审计清单、目标版本/SHA、兼容性结论、上游差距均已核实成文。无失败；未重试 403 的 workflow 写入。
+
+### 测试结果
+- 本地：新增守卫测试 4 项通过（`python3 -m unittest tests.test_workflow_action_pinning_plan -v`，以 Source workflow 副本组装验证）。全量套件由本 PR CI（validate-manifest，含 `unittest discover`）执行，结果以 PR checks 为准，合并后回填 run 号。
+- 提交 SHA 以 PR head 为准，合并后下一次记录回填。
+
+### 后续安排
+1. 用户批准 Workflows 权限后，按方案第 5 节逐仓钉版（Rules→Source→Database），重点实测 Database 5 处 `artifact-ids` 下载路径，逐仓 CI success 后合并并记录。
+2. 上游升级作为独立批次决策：批准后全链复核（采集→canonical→evidence/mapping→snapshot→Rules 产物），未批准前维持现有 pin。
+3. sing-geosite 许可证适用范围继续审查，未确认前保持 review 隔离；全程不开启公开导出。
