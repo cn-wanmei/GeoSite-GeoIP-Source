@@ -13,7 +13,7 @@ PRODUCTS = {
 }
 def run(args,cwd=None): return subprocess.check_output(args,cwd=cwd,text=True).strip()
 def sha256(data): return hashlib.sha256(data).hexdigest()
-def git_blob_sha(data): return hashlib.sha1(b"blob "+str(len(data)).encode("ascii")+b"\\0"+data).hexdigest()
+def git_blob_sha(data): return hashlib.sha1(b"blob "+str(len(data)).encode("ascii")+bytes([0])+data).hexdigest()
 def parse_git_tree(tree_raw):
  result={}
  for entry in tree_raw.split(bytes([0])):
