@@ -501,3 +501,9 @@ Source Actions 最新总量：238 次，142 success、96 historical failure；So
 - 存储政策（2027-01-02 B1/B2/B5）：大体量 approved 归档走不可变 Release 资产，Git 只停新增不删旧快照；旧 pin Git 快照保留。
 - 本批只覆盖 ipverse 发布的 CC0 编译产品，不扩展许可至底层 RIR/BGP/WHOIS/geofeed 原始输入；public_export=false 不变，Release 存储不等于公开导出批准。
 - GitHub Actions Run：53201775431
+
+## ipverse 四产品独立哈希复核（2027-01-01）
+- [x] 对四产品全部数据文件重算 SHA256 与 Git blob SHA（计数见验证器输出）。
+- [x] 校验 LICENSE/README、JSONL manifest、summary 与 UPSTREAM_MANIFEST 一致。
+- [x] 校验 manifest 路径无重复/越界、实际文件集合完整、总文件数/总字节/扩展名统计一致。
+- Actions Run：53202657514；失败则保留失败状态并修复，不得标记完成。

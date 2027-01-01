@@ -2524,3 +2524,11 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 存储政策（2027-01-02 B1/B2/B5）：大体量 approved 归档走不可变 Release 资产，Git 只停新增不删旧快照；旧 pin Git 快照保留。
 - 本批只覆盖 ipverse 发布的 CC0 编译产品，不扩展许可至底层 RIR/BGP/WHOIS/geofeed 原始输入；public_export=false 不变，Release 存储不等于公开导出批准。
 - GitHub Actions Run：53201775431
+
+## 2027-01-01：ipverse 四产品逐文件哈希独立复核（当前 pin，Release 资产）
+
+- Actions Run：53202657514；验证器：tools/verify_ipverse_snapshots.py。
+- 对四个固定 commit 的全部数据文件逐一重算 SHA256、Git blob SHA、文件大小；与 JSONL manifest、summary、UPSTREAM_MANIFEST 三方核对。
+- 同时校验 LICENSE/README 的 SHA256 与 Git blob SHA、manifest 路径唯一性、文件集合、扩展名计数、总文件数和总字节。
+- 校验通过后才记录本项为完成；文件总数以验证器输出与各产品 summary 为准。
+- 本验证只覆盖 ipverse 四个固定 CC0 产品，不代表其他 GeoIP 上游来源授权审查完成。
