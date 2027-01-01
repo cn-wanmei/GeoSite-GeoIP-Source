@@ -1876,3 +1876,11 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 发现本仓库 CI_FAILURE_AUDIT.md 的关联仓库段落仍引用 Database 仅 1 次运行的旧统计；已按 Actions API 全部 63 次运行及各 workflow 分类更新。
 - GeoIP 全量采集仍未完成；Potaroo / 五大 RIR 仅做临时技术验证，许可继续 review；DB-IP Lite 仅完成校验和验证，分发署名门禁仍需贯通。
 - 本轮未改写任何历史 CI conclusion；所有统计以 GitHub Actions API 为准。
+
+
+### 2027-01-01 追加：mapping review queue 全量 CI 正在执行
+- Database main HEAD：\`49f3f17f462483793ebfa51f5c8e6069ee46c920\`。
+- Database Actions：65 runs，46 success / 18 historical failure / 1 in_progress。
+- Run 53088664322（Validate Database manifest）success。
+- Run 53088664433（Build canonical GeoSite candidate snapshot）仍 in_progress；Job 164394881169 已完成单元测试、v2fly 解析/include 展开、sing SRS 解码；canonicalizer 正在执行，尚未进入 mapping review queue。
+- 不提前标记队列 CI 成功；后续按 GitHub 最终 conclusion 补记。

@@ -310,3 +310,9 @@ Source Actions 最新总量：238 次，142 success、96 historical failure；So
 - [x] 修正本仓库 CI_FAILURE_AUDIT.md 中关联 Database 旧统计（原误留 1 次运行，现改为 63 次完整统计）。
 - [ ] GeoIP 全量采集、许可审查和长期归档策略仍待完成；不得将临时 RIR/Potaroo 技术验证视为许可批准。
 - [ ] 后续升级 Node.js 24 兼容 GitHub Actions，消除非阻断弃用警告。
+
+
+## 2027-01-01 追加：Database mapping review queue CI
+- [x] Database mapping review queue 首版代码、Schema、测试和 workflow 已提交。
+- [x] Database manifest Run 53088664322 success。
+- [ ] Database 全量 Build Run 53088664433 当前 in_progress；已完成测试、v2fly 解析和 sing SRS 解码，等待 canonicalization、mapping review queue 和 artifact 步骤完成。
