@@ -1,0 +1,86 @@
+
+name: Publish completed ipverse GeoIP snapshots
+on:
+  workflow_run:
+    workflows: ["Collect pinned ipverse GeoIP products in parallel"]
+    types: [completed]
+permissions:
+  actions: read
+  contents: write
+concurrency:
+  group: ipverse-publish-main
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: ${{ github.event.workflow_run.head_branch == 'main' }}
+    runs-on: ubuntu-latest
+    env:
+      SOURCE_RUN_ID: ${{ github.event.workflow_run.id }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Sync latest main before applying artifacts
+        run: git pull --rebase origin main
+      - name: Download artifacts from completed collection run
+        uses: actions/download-artifact@v4
+        with:
+          repository: cn-wanmei/GeoSite-GeoIP-Source
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ github.token }}
+          pattern: ipverse-snapshot-*
+          merge-multiple: true
+          path: /tmp/ipverse-artifacts
+      - name: Extract and verify four product archives
+        run: |
+          set -euo pipefail
+          for product in as-ip-blocks as-metadata country-ip-blocks geo-ip-blocks; do
+            archive="/tmp/ipverse-artifacts/ipverse-$product.tar"
+            test -s "$archive"
+            tar -xf "$archive" -C .
+          done
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          expected={"as-ip-blocks","as-metadata","country-ip-blocks","geo-ip-blocks"}
+          files=sorted(Path("manifests/generated/geoip/ipverse").glob("*/*.json"))
+          if {p.parent.name for p in files} != expected or len(files)!=4:
+              raise SystemExit("four product summaries are not present")
+          for p in files:
+              s=json.loads(p.read_text(encoding="utf-8"))
+              manifest=Path(s["manifest_jsonl"])
+              if not manifest.is_file():
+                  raise SystemExit("missing file-level manifest: "+str(manifest))
+              if sum(1 for _ in manifest.open(encoding="utf-8")) != s["data_file_count"]:
+                  raise SystemExit("manifest line count mismatch: "+str(manifest))
+              root=Path("sources/geoip/ipverse")/s["product"]/s["commit_sha"]
+              if not (root/"LICENSE").is_file() or not (root/"README.md").is_file() or not (root/"UPSTREAM_MANIFEST.json").is_file():
+                  raise SystemExit("snapshot provenance files missing: "+str(root))
+              actual=sum(1 for x in root.rglob("*") if x.is_file() and x.name not in {"LICENSE","README.md","UPSTREAM_MANIFEST.json"})
+              if actual != s["data_file_count"]:
+                  raise SystemExit(f"snapshot file count mismatch for {s['product']}: {actual}")
+              print(json.dumps({"product":s["product"],"files":actual,"bytes":s["data_total_bytes"],"validated":s["validation_record_count"],"metadata_warning_files":s.get("metadata_warning_file_count",0),"metadata_warnings":s.get("metadata_warning_count",0)},ensure_ascii=False))
+          PY
+      - name: Record collection and publisher run in Chinese development documents
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          files=sorted(Path('manifests/generated/geoip/ipverse').glob('*/*.json'))
+          rows=[json.loads(p.read_text(encoding='utf-8')) for p in files]
+          lines=['','## 2027-01-01：ipverse 四项 CC0 GeoIP 产品并行全量归档验收','',f"- Collection Run：{os.environ.get('SOURCE_RUN_ID','unknown')}",f"- Publisher Run：{os.environ.get('GITHUB_RUN_ID','unknown')}"]
+          for x in rows:
+              lines.append(f"- {x['product']}：commit {x['commit_sha']}；文件 {x['data_file_count']} 个；数据字节 {x['data_total_bytes']}；校验记录 {x['validation_record_count']}；metadata warning 文件 {x.get('metadata_warning_file_count',0)}；tree {x['tree_sha']}；manifest {x['manifest_jsonl']}。")
+          lines += ['- 四个产品的固定 commit、LICENSE、README、逐文件 Git blob SHA、SHA256、大小和 JSONL manifest 均已归档。','- 仅采集 ipverse 发布的 CC0 编译产品，不扩展许可至底层 RIR/BGP/WHOIS/geofeed 原始输入。','']
+          block='\\n'.join(lines)
+          for name in ('DEVELOPMENT_LOG.md','DEVELOPMENT_PLAN.md'):
+              p=Path(name); p.write_text(p.read_text(encoding='utf-8')+block,encoding='utf-8')
+          PY
+      - name: Commit four immutable GeoIP snapshots and logs
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sources/geoip/ipverse manifests/generated/geoip/ipverse DEVELOPMENT_LOG.md DEVELOPMENT_PLAN.md
+          git commit -m "data(geoip): publish four pinned ipverse snapshots"
+          git push origin HEAD:main
