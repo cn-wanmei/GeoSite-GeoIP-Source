@@ -1947,3 +1947,28 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 上游树规模补充审计提交 `ac6f9761bf0d58c422b27767d06bf1d021ff95af` 的 Actions push event 返回空 `workflow_runs`；本轮审计文档未触发 push workflow，无 CI 通过/失败结论。
 - GitHub Contents API 最终回读：审计报告 blob `4e974d3ac86ff67be7011b56deaf0e32651a0148`；开发日志 blob `2f4e243b98277307f94e850c0dc8d189cfc34d17`；计划文档 blob `706247969cb11ee90e319894dee12df0392c1c5d`；README blob `dc080e7f46ac71ce6b080daedffa59339a2f7bfa`。回读内容均包含审计结论及 GeoIP 未完成状态。
 - 本轮最终审计与日志变更只涉及文档，不涉及原始 GeoIP 数据下载或生产采集代码。GeoIP 状态继续保持未完成。
+
+
+## 2027-01-01：GeoIP 四项 ipverse 全量采集并行流水线建设（待运行）
+
+### 上游与语义复核
+- 四项固定快照及许可已从专项审查报告重新核对：as-ip-blocks `5e04faf85910a460da324ac2fae514f890fc7d22`、as-metadata `88e788704a02e73521e64e092fc576ba3fd24787`、country-ip-blocks `69be18f77c1e71c7875682ed4cd3702bb324109a`、geo-ip-blocks `3111af18fd633592809f0610378d726c6c9f7bc1`。四个编译产品均按既有审查记录为 CC0-1.0 approved；geo-ip-blocks 的 license_scope 为 repository，其余为 dataset。
+- 语义分别固定为 BGP 近 90 天公告 ASN 前缀、ASN 元数据、RIR 注册/分配国家前缀、网络登记国家前缀。不得将 country code 当作实际流量地理位置，也不得将 CC0 编译产品许可扩展至底层 RIR/BGP/WHOIS/geofeed 原始输入。
+- 上游 tree 规模：as-ip-blocks GitHub recursive API 返回 truncated，不能把可见 64,957 blobs 当完整数量；country-ip-blocks 950 entries / 711 blobs；geo-ip-blocks 1,016 entries / 762 blobs；as-metadata 5 entries，其中 as.csv 6,297,901 bytes、as.json 72,698,436 bytes。
+
+### 当前 Source 仓库实际缺口
+- 当前只有三个小样本 JSON：AS1234、country AD、geo AD；没有 as-metadata 完整归档。
+- 已有 JSON CIDR/ASN validator 与 as-metadata CSV validator，但没有四产品全量 collector，也没有对应 GitHub Actions 工作流。
+- 之前经 Contents API 写入完整 as.csv/as.json 出现连接层错误，回读确认未落盘。因此本轮采集方案改为 GitHub Actions runner 在本地 checkout 上游固定 commit，验证后通过 Git push 汇总入库，不再尝试大文件 Contents API 上传。
+
+### 本轮实际变更
+- 新增 `tools/collect_ipverse_snapshot.py`，提交 `0682acee854251b2956d1da8d991a4572418f2bd`：按四个固定产品 commit 枚举完整 Git tree、校验 LICENSE/README、逐文件核对 Git blob SHA、计算 SHA256/大小；解析 JSON/CSV/TXT，并生成不可变 snapshot、summary 与 JSONL manifest。
+- 新增 `.github/workflows/collect-ipverse-snapshots.yml`，提交 `9d8f5db83855f5ee2c9f7f7c8a2a86258c05b7c5`；修正 matrix expression 提交 `ced3ad41e210222639a2bd5a25da28cd70d4dba9`；增加成功后中文日志/计划自动记录步骤提交见后续工作流修订。
+- 工作流使用 4 项 matrix 并行采集，最后汇总 artifacts 后一次性提交，避免单产品失败覆盖其他产品或造成半个全量快照。
+- 采集目标使用 commit 目录隔离，已有样本保留；每个产品有独立语义、manifest 和许可证范围。
+
+### 执行状态与未完成项
+- 本轮尚未实际运行 collector。GitHub 连接未提供 workflow_dispatch 写操作；初始提交查询没有可确认的 Actions run。不得将上游 tree 数量写成本地已采集数量。
+- 目前四项全量文件归档仍未完成；实际归档仍是三个样本 JSON。需通过 Actions 的 Run workflow 启动四项 matrix，随后核对 4 个产品 summary、每个 JSONL manifest、文件数、总字节、SHA256、Git blob SHA、解析错误与最终 Git commit。
+- as-ip-blocks 的完整文件数以本地固定 commit 的 `git ls-tree -r` 结果为准，不能使用 GitHub recursive tree 的 truncated 统计。
+- 如 as-metadata 的 72.7MB JSON 或 6.3MB CSV 导致 push/存储限制，保留 artifact 与 SHA256 manifest，记录失败并单独评估 Git LFS 或外部不可变对象存储；不得伪称已归档。
