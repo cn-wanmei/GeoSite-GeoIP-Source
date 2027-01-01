@@ -175,3 +175,12 @@ MetaCubeX geosite.yaml 有 12 个键、geosite-lite.yaml 有 24 个键，去重�
 - 最终 Database 计数：67 total / 49 success / 18 historical failure / 0 in_progress。
 - Build canonical workflow：11 total / 7 success / 4 failure；Validate Database manifest：33 total / 26 success / 7 failure；其他四个 workflow 的历史计数不变。
 - 最新 Build Run 53088664433 success，99/99 tests；最新 manifest Run 53088664322 success。
+
+## 2027-01-02：钉版合并 push failure 定性与治理（Source）
+
+- Collect sing-geosite Run 53190638918：回推 non-fast-forward 拒绝（未 pull --rebase 即 push）。
+- Verify ipverse Run 53190638944：rebase 时 DEVELOPMENT_LOG.md/DEVELOPMENT_PLAN.md 追加冲突。
+- Collect ipverse Run 53190638844：`immutable snapshot already exists; refusing overwrite`，一次性钉版采集被重跑触发不可变守卫。
+- Publish ipverse Run 53190983074：上游 collect failure 后 publish 未判 conclusion 仍运行，提取 archive 失败。
+- 共同根因：钉版合并改动全部 workflow 文件，paths 含自身文件导致全批一次性/回推 workflow 并发回推 main；既有 concurrency 组为每 workflow 独立组，跨 workflow 不串行。
+- 治理：一次性/钉版 workflow 归档为仅 workflow_dispatch（保留证据不删历史）；回推共享 `source-main-writeback` concurrency 组（queue: max）；回推 rebase/push 5 次重试；文档 merge=union；publish 增加 conclusion==success 门禁。详见 DEVELOPMENT_LOG.md 2027-01-02 条目。public_export=false、sing review 隔离不变。
