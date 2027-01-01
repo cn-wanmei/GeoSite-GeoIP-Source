@@ -2,7 +2,7 @@
 
 ## 审计结论
 
-<badge>未完成</badge>
+**审计状态：未完成**
 
 截至本次审计，GeoIP 不能标记为“全量采集完成”。本报告依据 GitHub main 分支实际目录、`manifests/upstream-sources.json`、`reports/geoip-dry-run-summary.json` 和 file-level manifest 目录核验。此审计不把来源登记、README 声明、dry-run 或样本文件误计为全量归档。
 
