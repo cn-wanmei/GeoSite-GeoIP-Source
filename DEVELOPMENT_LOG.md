@@ -2376,3 +2376,36 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 ### 后续安排
 1. 排查上述 2 个 failure 与 collect-ipverse 最终结论、两个 publish workflow 的后续运行，另行记录。
 2. Database、Rules 逐仓钉版并逐仓验证；公开导出仍须单独批准。
+
+## 2027-01-02：Workflow failure 治理（Source：一次性归档 + 回推串行化/重试）
+
+### 推进详情
+- 根因定性（已逐 run 读取 job 日志实证，非推断）：钉版 PR #9 合并提交 `03540e2186c047bec8d26ae5efe278e0fbabc52c` 同时改动全部 12 个 workflow 文件，各 workflow 的 push paths 均含自身文件，于是全批一次性/回推 workflow 被同时触发、并发回推 main：
+  - Collect sing-geosite Run 53190638918：commit 后未做 pull --rebase 即 `git push origin HEAD:main`，被 non-fast-forward 拒绝（fetch first）。sing 数据本身已采集校验通过，失败仅在回推。
+  - Independently verify ipverse Run 53190638944：逐文件哈希复核通过，commit 后 `git pull --rebase` 时 DEVELOPMENT_LOG.md/DEVELOPMENT_PLAN.md 与并发 workflow 的追加记录冲突，rebase 无法自动应用。
+  - Collect ipverse Run 53190638844（合并后最终结论 failure）：四产品 job 均在采集步失败，日志为 `immutable snapshot already exists; refusing overwrite`——钉版快照已入库，一次性采集被重跑必然触发不可变守卫（fail-closed 正确，问题在触发方式）。
+  - Publish ipverse Run 53190983074（workflow_run）：上游 collect 已 failure，但 publish job 仅判断 head_branch==main、未判断 conclusion==success，仍运行并在提取四产品 archive 步失败。
+- 治理措施：
+  1. 一次性/钉版 workflow 归档为仅 workflow_dispatch（文件头加 ARCHIVED 说明，保留文件、历史 run 与已入库证据，不删历史记录）：collect-geosite、collect-sing-geosite、collect-ipverse-snapshots、verify-ipverse-snapshots、publish-ipverse-snapshots-recovery、collect-dbip-country-lite。更新 pin 后由维护者手动 dispatch；重跑时不可变守卫拒绝覆盖属预期 fail-closed，不得绕过。
+  2. 全部回推 main 的 workflow 共享 concurrency 组 `source-main-writeback`（cancel-in-progress: false，queue: max 排队不互取消；queue: max 语法已在 Rules PR #16 CI 实测接受），跨 workflow 串行化回推。
+  3. 回推步改为重试循环：至多 5 次 `git pull --rebase -X union origin main && git push origin HEAD:main`，失败 abort rebase 后退避重试，覆盖 ref lock 竞态与瞬时 non-fast-forward。
+  4. 新增 `.gitattributes`：DEVELOPMENT_LOG.md/DEVELOPMENT_PLAN.md 使用 merge=union，追加式记录并发合并保留双方内容。
+  5. publish-ipverse-snapshots 增加 `workflow_run.conclusion == 'success'` 门禁，上游 collect 失败时不再误运行。
+  6. 回推 commit 前加无变更守卫（git diff --cached --quiet 则跳过），避免无变更时 commit 失败。
+  7. validate-manifest、validate-potaroo-rir-live 补 concurrency 组（同 ref 串行）。
+  8. workflow 行号变化同步更新 docs/WORKFLOW_ACTION_PINNING_PLAN.md 清单行号（钉版守卫测试要求）。
+- 底线不变：public_export=false，sing review 隔离，公开树只摘要；未改数据、pin、许可证、批准状态与公开门禁。
+
+### 当前进度
+- 治理随本 PR 提交；PR 号、CI run、合并 SHA 与合并后 main 运行结果于合并后核对回填，不预先宣称通过。归档后合并 push 不应再触发一次性 workflow；预期仅 validate 类与 publish-geosite-file-manifests（workflow_run）运行。
+
+### 是否成功、失败与修复
+- 日志定性成功：4 个 failure 均有 job 日志实证（见上）。本地 YAML 解析校验全部修改文件通过；触发器核对：归档 6 个仅 workflow_dispatch。CI 以本 PR checks 与合并后 main runs 为准，失败将如实记录并修复。
+
+### 测试结果
+- 本地：PyYAML 解析 10 个修改 workflow 成功，concurrency/触发器逐项核对。PR CI 与合并后验证结果待回填。
+
+### 后续安排
+1. 合并后核对 main runs：确认无一次性 workflow 被 push 触发、无新增 failure；必要时 dispatch validate-manifest 验证。
+2. 后续更新上游 pin 时：先合并 pin 变更，再手动 dispatch 对应采集 workflow，并记录 run 结果。
+3. 公开导出仍须单独批准，未开启。
