@@ -12,9 +12,9 @@
     },
     {
       "source_id": "geosite.felixonmars.dnsmasq-china-list",
-      "upstream_commit": "cec9ce1eb38bc8feced1282cf494a82e4e8b1e5f",
-      "policy_revision": "2933f01fa08edb96",
-      "manifest_path": "geosite.felixonmars.dnsmasq-china-list@cec9ce1eb38bc8feced1282cf494a82e4e8b1e5f.policy-2933f01fa08edb96.jsonl",
+      "upstream_commit": "1353593db277f38fc4fad54ead95b9671183c342",
+      "policy_revision": "4f688443406181f7",
+      "manifest_path": "geosite.felixonmars.dnsmasq-china-list@1353593db277f38fc4fad54ead95b9671183c342.policy-4f688443406181f7.jsonl",
       "license_status": "approved",
       "public_distribution_allowed": true
     },
