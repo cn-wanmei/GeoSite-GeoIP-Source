@@ -474,3 +474,13 @@ Source Actions 最新总量：238 次，142 success、96 historical failure；So
 - 固定 commit：a54b319844636541ebe75d7b0d35cf390cd631a6；许可证 MIT，完整 LICENSE 随数据归档。
 - 采集文件：1572 个；总字节数：835107。
 - 每个文件均记录 Git blob SHA、SHA256 和大小；manifest、README、LICENSE、来源链接及鸣谢已入库。
+
+## 2027-01-01：ipverse 四项 CC0 GeoIP 产品并行全量采集（pin 升级，Release 存储）
+
+- as-ip-blocks：commit 40ffa5748c259b53601693136b2c0c2edeab875e；文件 293298 个；数据字节 58969822；校验记录 625709；tree f83a937d7fedb6af8c7c4430e32a1e18b9b4d1c3；Release 资产 geoip-ipverse-as-ip-blocks-40ffa5748c259b53601693136b2c0c2edeab875e#as-ip-blocks-40ffa5748c259b53601693136b2c0c2edeab875e.tar.gz；summary 入 Git，数据与逐文件 manifest 在资产内。
+- as-metadata：commit 9559136c58f952ffdb49409b60df0b61d646746a；文件 2 个；数据字节 78936303；校验记录 253792；tree 8628c4c321a9ab1401d01ab261ee4e12e76e9a8c；Release 资产 geoip-ipverse-as-metadata-9559136c58f952ffdb49409b60df0b61d646746a#as-metadata-9559136c58f952ffdb49409b60df0b61d646746a.tar.gz；summary 入 Git，数据与逐文件 manifest 在资产内。
+- country-ip-blocks：commit fb7e0ec0b31775074eb1c5c6e663561a657ce99c；文件 708 个；数据字节 8736640；校验记录 250989；tree 8e5241d13bab2e04c8963f158d19124df942be81；Release 资产 geoip-ipverse-country-ip-blocks-fb7e0ec0b31775074eb1c5c6e663561a657ce99c#country-ip-blocks-fb7e0ec0b31775074eb1c5c6e663561a657ce99c.tar.gz；summary 入 Git，数据与逐文件 manifest 在资产内。
+- geo-ip-blocks：commit 30183ebfa7696511c2cb0f0516def6d171176695；文件 759 个；数据字节 25166484；校验记录 694508；tree 9496d6a30a1a37d1261aeb4e5081c4746bc8e2c1；Release 资产 geoip-ipverse-geo-ip-blocks-30183ebfa7696511c2cb0f0516def6d171176695#geo-ip-blocks-30183ebfa7696511c2cb0f0516def6d171176695.tar.gz；summary 入 Git，数据与逐文件 manifest 在资产内。
+- 存储政策（2027-01-02 B1/B2/B5）：大体量 approved 归档走不可变 Release 资产，Git 只停新增不删旧快照；旧 pin Git 快照保留。
+- 本批只覆盖 ipverse 发布的 CC0 编译产品，不扩展许可至底层 RIR/BGP/WHOIS/geofeed 原始输入；public_export=false 不变，Release 存储不等于公开导出批准。
+- GitHub Actions Run：53199824976
