@@ -433,3 +433,10 @@ Source Actions 最新总量：238 次，142 success、96 historical failure；So
 - [x] 增加 policy revision 回归测试，确保 approved -> review 生成新版本且旧版本不被覆盖。
 - [ ] 修复后的 Source CI 尚待完成；只有 CI 成功并回读 main 后才能验收此项。
 - [ ] Database 消费端必须读取并校验 current policy index，禁止使用旧的 sing approved manifest；此项未完成前，相关公开导出继续关闭。
+
+## 2027-01-01：Source current license-policy index 首次生成
+
+- [x] Source Validate Run 53118145299 成功；Source publisher Run 53118234037 成功，首次生成 7 个带 policy revision 的不可变 manifest 与 current index。
+- [x] 回读确认 sing stable / unstable policy status=review，public_distribution_allowed=false。
+- [ ] 首次 index 回读发现文件末尾换行转义错误，已改用 chr(10) 修复；等待 Run 53118331373 和后续 publisher 重跑后验收。
+- [ ] Database 必须下载并校验 current index；未接入生产 importer 前，不得把 index 仅当文档参考。
