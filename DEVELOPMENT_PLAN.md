@@ -329,3 +329,16 @@ Source Actions 最新总量：238 次，142 success、96 historical failure；So
 - [x] 重新读取 Database Actions 全部 67 次 runs：49 success / 18 historical failure / 0 in_progress。
 - [x] Build canonical workflow 11 次（7 success / 4 failure）；Validate Database manifest 33 次（26 success / 7 failure）。
 - [x] 最新全量构建 Run 53088664433 success，99/99 tests；2,032 mapping review queue 已验收。
+
+
+## 2027-01-01：GeoIP 全量采集完整性审计（真实状态）
+- [x] 从 `manifests/upstream-sources.json` 筛选 GeoIP 来源：共 26 项，状态为 approved 4、approved-with-obligations 1、review 20、restricted 1。
+- [x] 核对 GitHub 实际目录：`sources/geoip` 目前仅含 ipverse；实际仅有 ASN 1234、AD country 的三个样本 JSON，未发现 as-metadata 完整归档、五大 RIR/BGP/服务商全量快照或 GeoIP generated manifest。
+- [x] 核对 `reports/geoip-dry-run-summary.json`：content_downloaded=false、content_sha256_computed=false、raw_files_retained=false；dry-run 不构成采集完成。
+- [x] 新增 `reports/GEOIP_COLLECTION_COMPLETENESS_AUDIT.md`，列明覆盖缺口、许可证状态、语义边界和 P0-P3 后续执行顺序。
+- [ ] 完成四个 ipverse CC0 产品的固定版本全量递归采集与逐文件 SHA256 manifest（当前只有样本，不能标记完成）。
+- [ ] 完成 DB-IP 2026-12 受控下载、完整性验证和 CC BY 4.0 署名贯通。
+- [ ] 对 20 项 review 来源逐源取得数据产品级授权证据；MaxMind restricted 数据继续排除永久归档。
+- [ ] 建立 GeoIP 独立采集 workflow、全量质量门禁和 `manifests/generated/geoip/` 不可变发布。
+
+**当前结论：GeoIP 全量采集未完成。** 来源登记、样本、dry-run、Git tree/blob SHA 均不等于完整原始文件归档。不得向 Database 交接未完成或未获许可的数据。
