@@ -2069,3 +2069,6 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 
 
 - 补充 `docs/LICENSE_POLICY.md`：明确 sing-geosite 两个无父提交分支快照的 GPL 适用范围仍为 review，区分复制许可证文本与实际授权适用性。
+
+
+- 补齐 v2fly 固定快照 `UPSTREAM_MANIFEST.json` 的 `license_status=approved`、LICENSE evidence URL、license commit SHA 和 Git blob SHA，避免 Database audit 从缺失字段回退为 review。
