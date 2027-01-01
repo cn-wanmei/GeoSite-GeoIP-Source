@@ -1,8 +1,11 @@
 # Source 存储决策包（只决策，不迁移）
 
-> 状态：决策包（2027-01-02）。**本文件不触发任何迁移、不删除
-> 任何数据、不改变现有存储、不开启公开导出。** 存储迁移属
-> 用户保留决策，须单独批准后才可执行。
+> 状态：决策包（2027-01-02）；**五项已按推荐采纳并落地登记与
+> 门禁（2027-01-02），见 `docs/STORAGE_POLICY.md`。** 采纳只落
+> 地分层记录、Release 限 approved 策略、manifest `storage`
+> 字段与 Git 停新增门禁；**不迁移存量字节、不删除数据、不改写
+> 历史、不开启公开导出**，Release 试点与私有存储选型仍须独立
+> 批准/PR。本文件保留为决策依据与量化记录。
 >
 > 底线重申：review/restricted 数据不得进入公开分发；
 > `public_export=false` 不是访问控制，公开仓库中的任何内容
@@ -160,7 +163,7 @@
   （需登录）；只适合 CI 内部传递（如 snapshot），
   manifest 副本可延长保留，内容本体不依赖其归档。
 
-## 4. 推荐方案（待用户决策）
+## 4. 推荐方案（已采纳，见 STORAGE_POLICY.md）
 
 **分层存储，manifest 统一登记（B + E 为主，A 维持
 小体量，D 不采用，C 不作主归档，F 仅传递）：**
@@ -184,7 +187,7 @@
    前者不解决文件数与隔离、带宽计费对 CI 不友好；
    后者只是搬家且增加跨仓治理。
 
-## 5. manifest 扩展字段（提案，未落地）
+## 5. manifest 扩展字段（已落地：schema/catalog 1.1.0）
 
 在现有 source-manifest schema 上以 minor 版本增加
 可选 `storage` 对象（向后兼容，旧 manifest 不失效）：
@@ -252,16 +255,17 @@
    公开树反向扫描（未授权/pending/review 明细）
    通过；公开导出仍须另行批准。
 
-## 8. 待用户决策项
+## 8. 决策结果（2027-01-02 按推荐采纳）
 
-1. 是否采纳分层推荐（B+E 为主，A 维持小体量，
-   F 仅传递；C/D 不作主方案）？
-2. 大体量 approved 归档是否接受公开 Release 形态
-   （ipverse CC0 现已在公开 Git 树中，不新增暴露；
-   含 review 成分者严禁）？
-3. 私有对象存储选型与费用上限（S3/R2/其他），
-   或 review/restricted 继续 metadata-only/本地
-   内部存储？
-4. manifest `storage` 扩展字段是否按 §5 落地？
-5. Git 当前树大体量副本与历史：默认只停新增、
-   不删不改写，是否认可？（删除/改写须单独批准）
+1. 采纳分层（B+E 为主，A 维持小体量，F 仅传递；
+   C/D 不作主方案）。
+2. 接受大体量 approved 公开 Release 形态，限
+   `license_status=approved`；含 review 成分者严禁。
+3. 私有对象存储暂缓：review/restricted 继续
+   metadata-only + 本地内部存储。
+4. manifest `storage` 字段按 §5 落地（schema/catalog
+   1.1.0，存量登记 kind=git、legacy=true）。
+5. Git 只停新增、不删当前树、不改写历史；删除/改写
+   须单独批准。
+
+落地细则与门禁见 `docs/STORAGE_POLICY.md`。
