@@ -2144,3 +2144,13 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 修复 `tools/publish_geosite_file_manifests.py`：index 写入改用 `chr(10)`，避免跨 JavaScript / Python / YAML 多层转义歧义；提交 `a8883bf8ad04f6511d61810a698d470da58776ce`，已触发新 Validate CI Run `53118331373`。
 - 当前 index 中 sing stable / unstable 已明确为 review 且 public_distribution_allowed=false；其余 5 个来源按各自 catalog 状态记录。待本轮修复后重新发布并回读验证有效 JSON。
 - 新增 index 不是许可批准，只是当前政策状态指针；历史无 policy suffix 的文件保留作为旧版本证据，Database 必须以 index 指向的 manifest 为准。
+
+## 2027-01-01：current license-policy index 格式修复后重新发布成功
+
+- Source Validate Run `53118331373` completed/success，包含全部 136 项单元测试、GeoSite/GeoIP metadata dry-run 与 artifact upload。
+- Source publisher Run `53118412485` completed/success，最终发布提交 `a2296df63c076bd406ef5a0d1442e60d25c00cec`。
+- 回读 `manifests/generated/geosite/license-policy-index.json`，JSON 可正常解析，包含 7 个 GeoSite source pointers；sing stable / unstable 均为 review 且 public_distribution_allowed=false。
+- 回读 stable sing manifest：2,032 rows，license_review.status 全部为 review，collection_policy.public_distribution_allowed 全部为 false；manifest blob SHA `dddb49e8a15115abb18dc2480d81eed993230cbb`。
+- index blob SHA `b9afe6ac6ada075772c19e6e62146fe6f8b29fc6`；stable policy revision `05e673bb494e52b7`，unstable `7afdaa793e43f02c`。
+- 旧无 policy revision manifest 仍保留作历史证据；当前消费者必须严格使用 index 的 manifest_path，不得按 commit 直接读取旧文件。
+- Database 已新增在线下载并验证 Source current policy index 的 CI 步骤（Run 53118458473）；截至本日志提交时仍在执行下载/校验，等待其最终结论。
