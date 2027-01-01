@@ -408,3 +408,6 @@ Source Actions 最新总量：238 次，142 success、96 historical failure；So
 
 
 - [x] 在 `docs/LICENSE_POLICY.md` 固化 sing-geosite stable/unstable GPL 适用范围 review 规则。
+
+
+- [x] v2fly MIT 固定快照 manifest 已补齐 approved 状态与许可证 provenance。
