@@ -396,3 +396,12 @@ Source Actions 最新总量：238 次，142 success、96 historical failure；So
 - [x] 校验 LICENSE/README、JSONL manifest、summary 与 UPSTREAM_MANIFEST 一致。
 - [x] 校验 manifest 路径无重复/越界、实际文件集合完整、总文件数/总字节/扩展名统计一致。
 - Actions Run：53110010979；失败则保留失败状态并修复，不得标记完成。
+
+
+## sing-geosite 许可证适用范围纠正（2027-01-01）
+
+- [x] 核对固定 stable/unstable 数据 commit 与 main LICENSE commit 的日期、父提交和 LICENSE 文件存在性。
+- [x] 将 stable/unstable 的 license_status 从 approved 更正为 review，保留独立 LICENSE 文件及完整 provenance。
+- [ ] 完成 repository-level GPL-3.0-or-later 对两个 orphan branch snapshot 的适用范围审查。
+- [ ] Database parser/schema/canonical pipeline 同步传递 review 状态并重建 artifact。
+- 许可证未通过前，sing 派生规则仅限内部审查，不进入公开分发。
