@@ -2169,3 +2169,35 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - 更新 docs/DATA_SPECIFICATION.md，明确 JSON 是结构化解析输入，TXT 是替代导出，只做 hash verification 与 file inventory，不重复生成 prefix records。
 - 此差异导致 Database 首次全量导入 Run 53119692827 失败；Database 已按此修正，修复后全量 Run 53120070785 正在执行。
 - Source 原始归档未改变，四产品文件总数、bytes 和 file-level manifests 仍保持原样。
+
+## 2027-01-01：妙思正式接管与阶段 0 基线记录（Source）
+
+### 授权与分工
+- 用户已确认妙思拥有三仓库完整权限并完全接手 GeoSite-GeoIP-Source、GeoSite-GeoIP-Database、GeoSite-GeoIP-Rules，负责日常维护、修复错误与保证项目运行稳定。
+- 妙思负责工程执行与总协调；ChatGPT 在阶段门禁、许可证等关键节点独立审查；用户保留许可证风险、批量审批策略、存储迁移、客户端优先级与正式公开发布决策。
+- 底线不变：review/restricted 数据不得进入公开分发；技术规则相同不代表许可证允许合并；RIR 注册国家不得冒充真实 IP 地理位置；未经用户批准不得开启公开导出；不得自动批量批准 pending mapping；构建失败保留上一版有效产物。
+- 所有修改走独立分支与 PR，不直接推送 main。
+
+### 开发文档规范
+- 每次推进必须在本文件用中文详细记录：推进详情、当前进度、是否成功、失败原因与修复方法、后续安排，并附测试结果、提交 SHA 与 CI 记录。
+- 状态结论以最新实测为准；旧结论被推翻时必须明确标注作废，不得让新旧数字并存而不说明。
+
+### 当前进度（阶段 0 实测）
+- 基线 HEAD：`750735a81f13f42cc97d17de410604e6f332dc0e`（main，工作区干净，跟踪文件 300,617，workflows 12）。
+- 数据计数核对一致：v2fly data 1,572 个文件；sing-geosite stable/unstable 各 2,032 个 SRS；ipverse 四个 CC0 产品数据文件合计 294,806（as-ip-blocks 293,337、as-metadata 2、country-ip-blocks 708、geo-ip-blocks 759）。
+- sing-geosite 当前 license_status=review、public_distribution_allowed=false，继续隔离；阶段 1 仅使用 v2fly（MIT）与 ipverse（CC0）。
+- 已知治理问题：根目录无 LICENSE 与 .gitignore；Actions 未 pin SHA 且版本不一致；README 中段仍有旧结论段落与新结论并存。
+
+### 本次推进详情
+- 完成接管计划、阶段 0 本地实测与关键计数核对；本 PR 追加本接管记录，作为写入权限验证的第一步。
+
+- 本次推进是否成功：接管记录与阶段 0 基线核验成功；本 PR 仅追加开发文档，不修改代码与数据，不开启公开导出。
+- 失败与修复：本次无新增失败。已知问题与修复安排见下文“后续安排”；后续每次失败必须在此记录根因、修复提交与复验结果，未复验不得宣称成功。
+- 测试结果：阶段 0 本地实测三仓库合计 270 tests 全部通过（Source 136、Database 118、Rules 16；Python 3.12.3，`python -m unittest discover -s tests`，venv 位于仓库外）。测试以 fixture 为主，全量数据路径仍需阶段 1 对账复现。
+- 提交与 CI：基线 HEAD 见下文；本 PR 的提交 SHA 与 CI 结果以 PR 页面为准，合并后在下一次推进记录中回填核对。
+
+### 后续安排
+1. 阶段 1：为 Database 提供固定版本 v2fly + ipverse 输入，配合全量对账（文件数、哈希、记录计数），产物先不公开。
+2. 清理 README 旧结论、建立单一状态事实源；补 .gitignore；Actions 逐步 pin SHA 并统一版本。
+3. Source 存储策略（30 万文件 Git 膨胀）在下一次全量更新前提出方案，待用户决策；根目录 LICENSE 待用户决定自身代码许可证。
+4. sing-geosite 许可证适用范围继续审查，未确认前保持 review 隔离。
