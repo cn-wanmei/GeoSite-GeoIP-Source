@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - "tools/collect_ipverse_snapshot.py"
+      - "tests/test_collect_ipverse_snapshot.py"
       - ".github/workflows/collect-ipverse-snapshots.yml"
   workflow_dispatch:
 permissions:
@@ -34,6 +35,8 @@ jobs:
             commit: 3111af18fd633592809f0610378d726c6c9f7bc1
     steps:
       - uses: actions/checkout@v4
+      - name: Run collector helper tests
+        run: python -m unittest discover -s tests -p 'test_collect_ipverse_snapshot.py'
       - name: Fetch exact upstream commit
         run: |
           git clone --filter=blob:none --no-checkout https://github.com/${{ matrix.repository }}.git /tmp/ipverse
