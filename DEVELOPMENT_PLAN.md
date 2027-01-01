@@ -440,3 +440,10 @@ Source Actions 最新总量：238 次，142 success、96 historical failure；So
 - [x] 回读确认 sing stable / unstable policy status=review，public_distribution_allowed=false。
 - [ ] 首次 index 回读发现文件末尾换行转义错误，已改用 chr(10) 修复；等待 Run 53118331373 和后续 publisher 重跑后验收。
 - [ ] Database 必须下载并校验 current index；未接入生产 importer 前，不得把 index 仅当文档参考。
+
+## 2027-01-01：current license-policy index 正式发布
+
+- [x] 修复 index JSON 换行格式；Run 53118331373 Validate success。
+- [x] Publisher Run 53118412485 success，提交 a2296df63c076bd406ef5a0d1442e60d25c00cec。
+- [x] 回读 JSON index 7 sources；sing stable/unstable 均 review、public=false；stable manifest 2,032 rows 均 review/public=false。
+- [ ] Database live policy-index validation Run 53118458473 尚在运行，待完成后验收跨仓库消费链。
