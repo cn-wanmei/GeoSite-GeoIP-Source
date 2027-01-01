@@ -1,6 +1,6 @@
 import unittest
 
-from tools.collect_ipverse_snapshot import PRODUCTS, parse_git_tree, validate_as_json, validate_text_prefixes
+from tools.collect_ipverse_snapshot import PRODUCTS, git_blob_sha, parse_git_tree, validate_as_json, validate_text_prefixes
 
 
 class TestIpverseSnapshotHelpers(unittest.TestCase):
@@ -8,6 +8,9 @@ class TestIpverseSnapshotHelpers(unittest.TestCase):
         self.assertEqual(len(PRODUCTS), 4)
         for spec in PRODUCTS.values():
             self.assertRegex(spec["commit"], r"^[0-9a-f]{40}$")
+
+    def test_git_blob_sha_matches_git_object_hash(self):
+        self.assertEqual(git_blob_sha(b"hello"), "b6fc4c620b67d95f953a5c1c1230aaab5db5a1b0")
 
     def test_git_tree_nul_delimited_blob_paths(self):
         blob = "0123456789abcdef0123456789abcdef01234567"
