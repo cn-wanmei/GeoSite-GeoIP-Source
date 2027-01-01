@@ -72,7 +72,7 @@ jobs:
           for x in rows:
               lines.append(f"- {x['product']}：commit {x['commit_sha']}；文件 {x['data_file_count']} 个；数据字节 {x['data_total_bytes']}；校验记录 {x['validation_record_count']}；metadata warning 文件 {x.get('metadata_warning_file_count',0)}；tree {x['tree_sha']}；manifest {x['manifest_jsonl']}。")
           lines += ['- 四个产品的固定 commit、LICENSE、README、逐文件 Git blob SHA、SHA256、大小和 JSONL manifest 均已归档。','- 仅采集 ipverse 发布的 CC0 编译产品，不扩展许可至底层 RIR/BGP/WHOIS/geofeed 原始输入。','']
-          block='\\n'.join(lines)
+          block='\n'.join(lines)
           for name in ('DEVELOPMENT_LOG.md','DEVELOPMENT_PLAN.md'):
               p=Path(name); p.write_text(p.read_text(encoding='utf-8')+block,encoding='utf-8')
           PY
