@@ -38,3 +38,22 @@
 ## 完整性与失败策略
 
 先写入临时快照并完成文件数、SHA256 和 manifest 校验，验证成功后再标记为有效版本。失败快照隔离保存，不替换 last-known-good。
+
+## ipverse 四产品双格式文件结构（2027-01-01）
+
+Database 全量导入首次执行发现：四个 ipverse 产品并非每个文件都为 JSON；结构化 JSON 与 plaintext IPv4/IPv6 文件是同一产品的替代输出。原始 Source 必须完整归档两种格式，但 Database 规范化只能从结构化 JSON 解析一次，TXT 仍需做逐文件 SHA256/Git blob/size 校验并保留 inventory，禁止重复计数。
+
+| 产品 | 结构化 JSON | Plaintext 替代文件 | 处理策略 |
+|---|---|---|---|
+| as-ip-blocks | as/<ASN>/aggregated.json | as/<ASN>/ipv4-aggregated.txt、ipv6-aggregated.txt | JSON 生成 ASN prefix records；TXT 只归档与校验 |
+| country-ip-blocks | country/<cc>/aggregated.json | country/<cc>/ipv4-aggregated.txt、ipv6-aggregated.txt | JSON 生成 RIR delegation prefix records；TXT 只归档与校验 |
+| geo-ip-blocks | country/<cc>/<cc>.json | country/<cc>/<cc>-ipv4.txt、<cc>-ipv6.txt | JSON 生成 network registration prefix records；TXT 只归档与校验 |
+| as-metadata | as.csv、as.json | 无 | CSV 先进入 ASN metadata records；as.json 先做原始完整性 inventory，等待 parity review |
+
+上游官方 README：
+- https://github.com/ipverse/as-ip-blocks
+- https://github.com/ipverse/country-ip-blocks
+- https://github.com/ipverse/geo-ip-blocks
+- https://github.com/ipverse/as-metadata
+
+不得将 JSON 和对应 TXT 作为两份独立 prefix 数据集导入，否则会造成重复记录。
