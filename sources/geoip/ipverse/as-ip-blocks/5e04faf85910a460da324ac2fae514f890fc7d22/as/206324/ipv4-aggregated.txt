@@ -1,4 +1,0 @@
-# AS206324 (STELLIUM-DC)
-# Stellium Networks Limited
-#
-185.189.144.0/22

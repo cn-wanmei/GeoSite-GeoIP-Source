@@ -1,4 +1,0 @@
-# AS396500 (MINAKILABS-AS01)
-# MinakiLabs
-#
-23.187.152.0/24

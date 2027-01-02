@@ -1,4 +1,0 @@
-# AS48821 (MAUVE)
-# Mauve Mailorder Software Verwaltung GmbH
-#
-2a07:a40::/29

@@ -1,4 +1,0 @@
-# AS11453 (AVOTUS-CORPORATION)
-# Avotus Corporation
-#
-192.139.17.0/24

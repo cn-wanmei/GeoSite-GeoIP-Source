@@ -1,4 +1,0 @@
-# AS197097 (BIS-AS)
-# AO Bankovskie Informacionnye Sistemy
-#
-82.138.63.0/24

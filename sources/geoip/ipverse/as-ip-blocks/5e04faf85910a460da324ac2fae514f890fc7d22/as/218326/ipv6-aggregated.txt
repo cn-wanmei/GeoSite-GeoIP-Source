@@ -1,4 +1,0 @@
-# AS218326 (DOUDI-CAPITAL)
-# Doudi Capital SAS
-#
-2a06:9801:15b7::/48

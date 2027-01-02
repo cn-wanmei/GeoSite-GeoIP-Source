@@ -1,4 +1,0 @@
-# AS267437 (ULTRACOM-TELECOMUNICACOES)
-# Ultracom Telecomunicações Ltda
-#
-2804:4180::/32

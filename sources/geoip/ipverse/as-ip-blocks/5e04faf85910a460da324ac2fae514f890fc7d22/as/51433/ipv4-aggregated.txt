@@ -1,4 +1,0 @@
-# AS51433 (ASIATECH-DC-CUSTOMER)
-# Asiatech Data Transmission company
-#
-217.172.98.0/24

@@ -1,4 +1,0 @@
-# AS264283 (NET-TRIANGULO-TELECOM)
-# Net Triangulo Telecom Ltda - ME
-#
-2804:2578::/32

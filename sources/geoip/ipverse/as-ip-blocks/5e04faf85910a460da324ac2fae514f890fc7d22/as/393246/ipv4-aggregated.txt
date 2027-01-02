@@ -1,4 +1,0 @@
-# AS393246 (AS-AFILIAS-IAD1)
-# Afilias Inc.
-#
-199.115.158.0/24

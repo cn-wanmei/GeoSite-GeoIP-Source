@@ -1,4 +1,0 @@
-# AS43314 (DIANET-AS)
-# JSC ER-Telecom Holding
-#
-78.109.128.0/24

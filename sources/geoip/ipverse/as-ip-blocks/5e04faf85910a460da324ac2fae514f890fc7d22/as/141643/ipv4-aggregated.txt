@@ -1,4 +1,0 @@
-# AS141643 (IDNIC-DISKOMINFO-KENDAL-AS-ID)
-# Dinas Komunikasi dan Informatika Kabupaten Kendal
-#
-103.162.68.0/24

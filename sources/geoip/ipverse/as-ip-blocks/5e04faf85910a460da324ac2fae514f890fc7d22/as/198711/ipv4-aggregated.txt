@@ -1,4 +1,0 @@
-# AS198711 (AS-MOVE-BITS-2)
-# We Move Bits LTD
-#
-185.224.219.0/24

@@ -1,4 +1,0 @@
-# AS132527 (DEPARTMENTOFPOSTS-AS-AP)
-# Department of Posts
-#
-103.244.124.0/22

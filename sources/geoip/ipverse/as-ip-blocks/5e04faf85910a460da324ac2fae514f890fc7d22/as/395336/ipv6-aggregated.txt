@@ -1,4 +1,0 @@
-# AS395336 (MACST-ATL)
-# MacStadium Inc.
-#
-2607:6480::/35

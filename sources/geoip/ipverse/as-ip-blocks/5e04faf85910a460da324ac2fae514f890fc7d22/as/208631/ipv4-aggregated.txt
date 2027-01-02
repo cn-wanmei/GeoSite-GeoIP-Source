@@ -1,4 +1,0 @@
-# AS208631 (PSKB-AS)
-# PJS SCBP Primsotsbank
-#
-193.238.118.0/24

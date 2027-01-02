@@ -1,4 +1,0 @@
-# AS264867 (CLICK-TELECOMUNICACAO)
-# Click Telecomunicação Ltda ME
-#
-168.205.224.0/22

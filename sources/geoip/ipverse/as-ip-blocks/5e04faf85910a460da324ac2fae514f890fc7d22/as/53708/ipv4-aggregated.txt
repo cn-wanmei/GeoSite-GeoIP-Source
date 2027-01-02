@@ -1,4 +1,0 @@
-# AS53708 (IOVATION-AS15301)
-# Trans Union LLC
-#
-74.121.30.0/23

@@ -1,4 +1,0 @@
-# AS12309 (NOUVELLE-AS)
-# Nouvelle S.r.l
-#
-212.115.64.0/19

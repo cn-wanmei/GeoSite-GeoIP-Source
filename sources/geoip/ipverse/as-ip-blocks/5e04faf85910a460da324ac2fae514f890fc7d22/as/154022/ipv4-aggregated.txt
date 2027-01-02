@@ -1,4 +1,0 @@
-# AS154022 (PAKDATACOMLIMITED-AS-AP)
-# Pak Datacom Limited
-#
-165.101.130.0/23

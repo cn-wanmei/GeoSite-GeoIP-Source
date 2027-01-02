@@ -1,4 +1,0 @@
-# AS211752 (VE)
-# mih Net Berlin GmbH
-#
-195.8.125.0/24

@@ -1,4 +1,0 @@
-# AS208663 (MTU-NET)
-# Martin Ph. D. Pustka
-#
-2a0e:840::/29

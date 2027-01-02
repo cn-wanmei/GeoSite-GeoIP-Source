@@ -1,4 +1,0 @@
-# AS59954 (KEYPOINT-MSK)
-# Truenetwork LLC
-#
-185.54.247.0/24

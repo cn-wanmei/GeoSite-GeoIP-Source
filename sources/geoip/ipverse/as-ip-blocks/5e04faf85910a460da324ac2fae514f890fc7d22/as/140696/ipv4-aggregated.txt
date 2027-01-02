@@ -1,4 +1,0 @@
-# AS140696 (OASISFIBER-AS-AP)
-# Oasis Fiber
-#
-162.4.254.0/23

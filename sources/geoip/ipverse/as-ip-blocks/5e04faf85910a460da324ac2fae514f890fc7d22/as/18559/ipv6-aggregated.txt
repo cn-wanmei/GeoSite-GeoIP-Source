@@ -1,4 +1,0 @@
-# AS18559 (CANIK)
-# CANIK USA LLC
-#
-2602:f52d::/40

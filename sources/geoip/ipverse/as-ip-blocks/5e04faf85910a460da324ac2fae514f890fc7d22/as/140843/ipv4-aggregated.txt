@@ -1,4 +1,0 @@
-# AS140843 (DHAMRAINETWORK-AS-AP)
-# Dhamrai Network
-#
-103.152.102.0/23

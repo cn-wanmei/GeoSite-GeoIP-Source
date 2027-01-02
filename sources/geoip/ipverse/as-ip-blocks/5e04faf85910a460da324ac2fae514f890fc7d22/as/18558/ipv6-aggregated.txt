@@ -1,4 +1,0 @@
-# AS18558 (NETBLK-RCOEK)
-# Riverside County Office of Education
-#
-2607:f708::/32

@@ -1,4 +1,0 @@
-# AS51441 (AGRICOVER-AS)
-# Agricover Distribution SA
-#
-89.46.244.0/24

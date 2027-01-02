@@ -1,4 +1,0 @@
-# AS44064 (CHRONOSAT-AS)
-# ChronoSat GmbH
-#
-92.118.143.0/24

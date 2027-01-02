@@ -1,4 +1,0 @@
-# AS54170 (NETACTUATE)
-# NetActuate Inc
-#
-2c0f:edb0:ffff::/48

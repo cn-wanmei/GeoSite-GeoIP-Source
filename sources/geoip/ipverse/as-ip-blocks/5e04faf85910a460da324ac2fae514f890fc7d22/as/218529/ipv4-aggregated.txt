@@ -1,4 +1,0 @@
-# AS218529 (FQUADRAT-AS)
-# f-quadrat IT GmbH
-#
-123.100.242.0/24

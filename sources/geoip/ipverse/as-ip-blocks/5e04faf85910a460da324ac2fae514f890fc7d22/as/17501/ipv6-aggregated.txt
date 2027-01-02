@@ -1,4 +1,0 @@
-# AS17501 (WLINK-NEPAL-AS-AP)
-# WorldLink Communications
-#
-2400:1a00::/32

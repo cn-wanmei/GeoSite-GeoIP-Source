@@ -1,4 +1,0 @@
-# AS53182 (LAZERNETCOMBR)
-# lazernet.com.br ltda me
-#
-186.227.16.0/20

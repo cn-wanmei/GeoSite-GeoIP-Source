@@ -1,5 +1,0 @@
-# AS213972 (FIBERLOOP)
-# Fiberloop Srl
-#
-2a01:fac0::/47
-2a01:fac4::/44

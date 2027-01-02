@@ -1,4 +1,0 @@
-# AS206271 (FATIHUNLU-TR)
-# Fatih Unlu
-#
-195.93.226.0/24

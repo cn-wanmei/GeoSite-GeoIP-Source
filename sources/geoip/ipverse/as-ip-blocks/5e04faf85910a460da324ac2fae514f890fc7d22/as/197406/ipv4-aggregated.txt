@@ -1,4 +1,0 @@
-# AS197406 (ASTELECOMLTD)
-# Magnit TV Ltd.
-#
-46.151.0.0/21

@@ -1,3 +1,0 @@
-# AS62377 (ROCKWELL)
-# Rockwell Automation B.V.
-#

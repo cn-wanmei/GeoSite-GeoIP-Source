@@ -1,4 +1,0 @@
-# AS137376 (TELE-NET-AS-ID)
-# PT Tele Net
-#
-103.118.124.0/22

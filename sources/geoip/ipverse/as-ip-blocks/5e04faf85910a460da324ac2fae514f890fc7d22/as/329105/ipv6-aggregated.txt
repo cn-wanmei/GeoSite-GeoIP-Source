@@ -1,3 +1,0 @@
-# AS329105 (LUSAKA-IXP-MGT)
-# Lusaka Internet Exchange point
-#

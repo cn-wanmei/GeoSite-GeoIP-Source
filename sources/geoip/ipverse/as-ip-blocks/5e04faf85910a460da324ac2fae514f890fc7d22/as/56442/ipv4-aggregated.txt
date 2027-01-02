@@ -1,4 +1,0 @@
-# AS56442 (RUALNAIR)
-# Alnair Mineral Services FZCO
-#
-185.235.61.0/24

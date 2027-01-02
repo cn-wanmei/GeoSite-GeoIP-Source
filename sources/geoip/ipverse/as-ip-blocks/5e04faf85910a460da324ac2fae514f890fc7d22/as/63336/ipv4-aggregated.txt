@@ -1,4 +1,0 @@
-# AS63336 (ADVENTIST-HEALTHCARE-MARYLAND)
-# Adventist Healthcare
-#
-64.112.116.0/24

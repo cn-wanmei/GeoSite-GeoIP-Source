@@ -1,4 +1,0 @@
-# AS329443 (IMOBILITY-PTY-LTD)
-# iMobility (Pty) ltd
-#
-102.208.212.0/24

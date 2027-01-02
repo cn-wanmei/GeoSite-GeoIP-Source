@@ -1,4 +1,0 @@
-# AS153869 (NIMVI-AS-AP)
-# Newisland Media Vision Inc.
-#
-163.227.167.0/24

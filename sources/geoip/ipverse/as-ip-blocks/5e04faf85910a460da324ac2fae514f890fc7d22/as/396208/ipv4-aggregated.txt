@@ -1,4 +1,0 @@
-# AS396208 (AZLE-ISD)
-# Azle Independent School District
-#
-198.232.160.0/24

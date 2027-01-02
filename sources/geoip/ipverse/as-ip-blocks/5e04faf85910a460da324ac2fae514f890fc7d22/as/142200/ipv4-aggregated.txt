@@ -1,4 +1,0 @@
-# AS142200 (NETNOVA-AS-AP)
-# Netnova Limited
-#
-151.158.8.0/23

@@ -1,4 +1,0 @@
-# AS51921 (INTSYS-AS)
-# OOO Integral telesystems
-#
-185.58.205.0/24

@@ -1,4 +1,0 @@
-# AS31175 (SEO)
-# Securities and Exchange Organization
-#
-185.117.204.0/22

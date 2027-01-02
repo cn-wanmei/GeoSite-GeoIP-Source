@@ -1,5 +1,0 @@
-# AS395151 (HEADLANDS-AS)
-# Headlands Technologies LLC
-#
-155.254.248.0/24
-155.254.250.0/23

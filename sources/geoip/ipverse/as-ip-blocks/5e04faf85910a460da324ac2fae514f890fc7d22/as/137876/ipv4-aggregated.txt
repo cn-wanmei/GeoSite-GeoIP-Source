@@ -1,4 +1,0 @@
-# AS137876 (TENCENT-AS-AP)
-# Tencent (Thailand) Company Limited
-#
-103.116.50.0/23

@@ -1,3 +1,0 @@
-# AS198148 (GWCOMMS-EU-BACKBONE)
-# Gateway Communications
-#

@@ -1,4 +1,0 @@
-# AS211669 (TELSONE)
-# Telsone S.r.l.
-#
-2a10:a840::/29

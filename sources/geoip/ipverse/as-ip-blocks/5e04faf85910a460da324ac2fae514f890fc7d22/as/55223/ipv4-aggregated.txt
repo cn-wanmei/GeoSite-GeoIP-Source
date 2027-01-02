@@ -1,3 +1,0 @@
-# AS55223 (BGP-NETWORKS-LLC)
-# BGP Networks LLC
-#

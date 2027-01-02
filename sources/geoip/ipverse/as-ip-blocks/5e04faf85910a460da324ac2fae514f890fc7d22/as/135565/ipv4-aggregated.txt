@@ -1,4 +1,0 @@
-# AS135565 (JCSPL-AS-AP)
-# JEM Computer Systems Pty Ltd
-#
-103.76.156.0/24

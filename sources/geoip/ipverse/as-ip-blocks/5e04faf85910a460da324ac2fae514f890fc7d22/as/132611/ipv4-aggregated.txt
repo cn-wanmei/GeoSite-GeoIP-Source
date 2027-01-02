@@ -1,4 +1,0 @@
-# AS132611 (TECHEPTYLTD-AS-AP)
-# Tech-e Pty Ltd
-#
-103.16.210.0/23

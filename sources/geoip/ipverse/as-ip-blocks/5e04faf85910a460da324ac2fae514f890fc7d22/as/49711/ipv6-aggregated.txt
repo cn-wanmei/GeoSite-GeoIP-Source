@@ -1,4 +1,0 @@
-# AS49711 (FLYNET)
-# Flynet Ltd
-#
-2001:67c:57c::/48

@@ -1,4 +1,0 @@
-# AS136085 (IDNIC-BOJONEGORO-AS-ID)
-# Pemerintah Kabupaten Bojonegoro
-#
-2001:df0:7500::/48

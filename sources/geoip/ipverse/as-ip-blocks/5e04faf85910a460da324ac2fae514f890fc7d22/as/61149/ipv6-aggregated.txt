@@ -1,4 +1,0 @@
-# AS61149 (PLAYTIKA)
-# Playtika LTD
-#
-2a03:cac0:a::/47

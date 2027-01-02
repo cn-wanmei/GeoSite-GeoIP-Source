@@ -1,4 +1,0 @@
-# AS208721 (COMCENTER)
-# Infracom Communications AB
-#
-45.14.116.0/22

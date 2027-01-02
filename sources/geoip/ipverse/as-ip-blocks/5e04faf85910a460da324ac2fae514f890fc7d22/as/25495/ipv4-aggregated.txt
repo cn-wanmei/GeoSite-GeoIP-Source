@@ -1,4 +1,0 @@
-# AS25495 (SEJM-AS)
-# Kancelaria Sejmu
-#
-194.41.12.0/22

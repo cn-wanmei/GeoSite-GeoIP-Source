@@ -1,4 +1,0 @@
-# AS270887 (LOCANET-TELECOMUNICACOES)
-# Locanet Telecomunicacoes LTDA
-#
-201.49.252.0/22

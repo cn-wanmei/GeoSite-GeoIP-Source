@@ -1,4 +1,0 @@
-# AS29894 (SCRTC)
-# South Central Rural Telecommunications Cooperative Inc.
-#
-2607:bdc0::/48

@@ -1,4 +1,0 @@
-# AS212653 (HOSTERFY)
-# NETFY SARL
-#
-2a0c:b641:4f2::/48

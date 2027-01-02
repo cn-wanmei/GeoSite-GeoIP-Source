@@ -1,5 +1,0 @@
-# AS196610 (DECIX-ACADEMY)
-# DE-CIX Management GmbH
-#
-45.91.77.0/24
-91.214.253.0/24

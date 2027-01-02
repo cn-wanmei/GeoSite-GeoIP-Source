@@ -1,4 +1,0 @@
-# AS141565 (PUETPL-AS)
-# Puravi Elite Technologies Pvt. Ltd.
-#
-103.162.206.0/23

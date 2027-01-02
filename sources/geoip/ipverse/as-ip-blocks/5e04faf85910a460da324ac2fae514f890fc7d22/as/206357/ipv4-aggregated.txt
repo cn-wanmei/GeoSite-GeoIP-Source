@@ -1,4 +1,0 @@
-# AS206357 (ALDERMORE)
-# Aldermore Bank PLC
-#
-195.182.212.0/23

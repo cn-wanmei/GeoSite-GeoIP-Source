@@ -1,4 +1,0 @@
-# AS15005 (CIRCLE-B)
-# Circle B Wireless
-#
-2604:73c0:1000::/40

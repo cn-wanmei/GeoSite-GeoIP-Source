@@ -1,4 +1,0 @@
-# AS217892 (NICHI-AS)
-# Juncheng Cao
-#
-44.32.148.0/24

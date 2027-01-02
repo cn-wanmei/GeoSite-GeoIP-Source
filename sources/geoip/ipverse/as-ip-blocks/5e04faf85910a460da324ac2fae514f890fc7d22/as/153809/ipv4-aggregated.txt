@@ -1,4 +1,0 @@
-# AS153809 (WISKY-AS-AP)
-# Wi-Sky (NSW) Pty Ltd
-#
-163.227.140.0/23

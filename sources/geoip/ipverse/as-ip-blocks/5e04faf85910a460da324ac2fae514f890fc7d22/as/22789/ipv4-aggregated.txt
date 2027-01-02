@@ -1,4 +1,0 @@
-# AS22789 (PUSHWOOSH)
-# Pushwoosh
-#
-208.69.235.0/24

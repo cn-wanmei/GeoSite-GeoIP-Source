@@ -1,4 +1,0 @@
-# AS403374 (INSOMNIA-NET-01)
-# Insomnia Lighting
-#
-2602:2f8::/44

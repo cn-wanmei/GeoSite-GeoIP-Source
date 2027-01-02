@@ -1,4 +1,0 @@
-# AS403166 (SEQUENZY)
-# Nic Tech Solutions LLC
-#
-64.204.227.0/24

@@ -1,4 +1,0 @@
-# AS32860 (CATS-NET-NETWORK)
-# Cats-Net Limited
-#
-196.45.128.0/19

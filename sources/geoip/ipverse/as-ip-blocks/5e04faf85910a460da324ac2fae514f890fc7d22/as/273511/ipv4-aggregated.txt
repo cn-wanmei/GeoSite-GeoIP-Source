@@ -1,4 +1,0 @@
-# AS273511 (SALDANHANET-TELECOM)
-# Saldanha.Net Telecom
-#
-45.228.2.0/23

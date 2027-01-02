@@ -1,4 +1,0 @@
-# AS33729 (JAVITS)
-# Jacob K. Javits Convention Center
-#
-162.254.52.0/22

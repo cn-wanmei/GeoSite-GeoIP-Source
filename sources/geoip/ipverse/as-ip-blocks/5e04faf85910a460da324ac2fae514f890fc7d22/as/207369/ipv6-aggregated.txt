@@ -1,4 +1,0 @@
-# AS207369 (SKYNET-TELECOM-AS)
-# Skynet Telecom LLC
-#
-2a10:680::/32

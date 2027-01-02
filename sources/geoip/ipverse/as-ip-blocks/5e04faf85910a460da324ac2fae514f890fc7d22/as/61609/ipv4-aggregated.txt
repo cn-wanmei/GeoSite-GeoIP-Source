@@ -1,4 +1,0 @@
-# AS61609 (NEXTHOP-SOLUTIONS)
-# NextHop Solutions
-#
-187.0.236.0/23

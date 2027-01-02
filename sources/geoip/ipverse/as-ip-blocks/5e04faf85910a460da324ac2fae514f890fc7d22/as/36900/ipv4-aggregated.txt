@@ -1,4 +1,0 @@
-# AS36900 (ESSLTD)
-# Engineering Systems and Services ltd (ESS)
-#
-41.220.48.0/20

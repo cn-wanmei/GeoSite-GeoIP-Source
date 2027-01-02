@@ -1,4 +1,0 @@
-# AS153554 (IDNIC-DBM-AS-ID)
-# PT Digital Bangun Mandiri
-#
-161.248.158.0/24

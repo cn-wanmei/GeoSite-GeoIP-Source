@@ -1,4 +1,0 @@
-# AS214192 (ESPYRCLOUDNETWORKS)
-# Milad Ahadpour
-#
-2a14:52c0:ae43::/48

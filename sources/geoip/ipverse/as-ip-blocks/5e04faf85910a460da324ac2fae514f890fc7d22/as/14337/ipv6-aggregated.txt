@@ -1,3 +1,0 @@
-# AS14337 (CVMIN-AS1)
-# CVM INC
-#

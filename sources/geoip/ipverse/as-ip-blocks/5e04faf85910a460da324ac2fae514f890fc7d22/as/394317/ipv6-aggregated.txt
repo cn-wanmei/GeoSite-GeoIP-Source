@@ -1,4 +1,0 @@
-# AS394317 (MFIS-TOP)
-# Magellan Financial
-#
-2602:f4c5::/36

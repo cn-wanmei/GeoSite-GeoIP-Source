@@ -1,4 +1,0 @@
-# AS149415 (MBI-AS-AP)
-# Matuail Broadband Internet
-#
-103.178.238.0/23

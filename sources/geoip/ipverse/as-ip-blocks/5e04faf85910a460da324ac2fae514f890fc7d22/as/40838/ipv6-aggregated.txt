@@ -1,4 +1,0 @@
-# AS40838 (TECHMINDS)
-# TechMinds
-#
-2604:2460::/32

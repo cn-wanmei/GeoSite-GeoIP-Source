@@ -1,4 +1,0 @@
-# AS10123 (FLYTXT-AS-AP)
-# Flytxt Mobile Solutions Pvt Ltd
-#
-103.139.6.0/24

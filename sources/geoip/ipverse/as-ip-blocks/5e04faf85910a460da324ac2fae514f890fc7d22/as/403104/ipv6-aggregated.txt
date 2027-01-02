@@ -1,5 +1,0 @@
-# AS403104 (AS-OPERO-NETWORKS)
-# Solutions Opero Inc.
-#
-2602:81f:6000::/48
-2602:f260:400::/39

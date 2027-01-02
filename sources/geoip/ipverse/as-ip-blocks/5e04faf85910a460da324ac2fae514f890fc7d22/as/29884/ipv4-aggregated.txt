@@ -1,4 +1,0 @@
-# AS29884 (EQUINIX-EC-DA)
-# Equinix Inc.
-#
-198.32.109.0/24

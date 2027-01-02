@@ -1,3 +1,0 @@
-# AS402139 (PEEKABO-ANYCAST)
-# Peekabo Networks
-#

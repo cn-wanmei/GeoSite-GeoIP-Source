@@ -1,4 +1,0 @@
-# AS18090 (MAGMA)
-# IMS Corporation
-#
-219.101.80.0/21

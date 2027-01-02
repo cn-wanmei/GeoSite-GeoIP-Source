@@ -1,5 +1,0 @@
-# AS47518 (TTW-AS)
-# Webfleet Solutions Development Germany GmbH
-#
-83.133.69.0/24
-185.100.48.0/22

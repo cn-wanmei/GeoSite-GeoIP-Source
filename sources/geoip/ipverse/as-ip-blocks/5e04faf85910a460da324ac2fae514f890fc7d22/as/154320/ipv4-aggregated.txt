@@ -1,4 +1,0 @@
-# AS154320 (ARRIGA-AS-AP)
-# Arriga International Limited
-#
-103.151.134.0/23

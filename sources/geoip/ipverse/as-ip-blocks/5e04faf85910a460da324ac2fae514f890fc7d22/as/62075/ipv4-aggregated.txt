@@ -1,4 +1,0 @@
-# AS62075 (LANNERT)
-# Julian Lannert
-#
-82.115.216.0/24

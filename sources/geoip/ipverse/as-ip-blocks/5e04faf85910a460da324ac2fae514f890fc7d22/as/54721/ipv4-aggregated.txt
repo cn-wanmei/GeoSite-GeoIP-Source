@@ -1,4 +1,0 @@
-# AS54721 (AS-NGEN)
-# NGEN Networks
-#
-23.163.128.0/23

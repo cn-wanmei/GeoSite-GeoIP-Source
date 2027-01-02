@@ -1,4 +1,0 @@
-# AS35343 (GENERALIINVESTMENTS-AS)
-# Generali Investments d.o.o.
-#
-193.47.136.0/24

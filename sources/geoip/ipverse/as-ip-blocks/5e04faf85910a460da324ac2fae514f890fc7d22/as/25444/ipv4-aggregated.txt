@@ -1,4 +1,0 @@
-# AS25444 (NAFHQLV-AS)
-# Headquarters of National Armed Forces Republic of Latvia
-#
-195.20.126.0/23

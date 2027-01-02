@@ -1,4 +1,0 @@
-# AS263885 (CENTRAL-NET)
-# Central NET
-#
-2804:2738::/32

@@ -1,4 +1,0 @@
-# AS262818 (G-J-PEREIRA)
-# g j pereira
-#
-2804:344c::/32

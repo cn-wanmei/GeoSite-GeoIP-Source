@@ -1,4 +1,0 @@
-# AS10958 (ROYELLCOMMUNICATIONSINC)
-# Royell Communications Inc.
-#
-2606:7a80::/28

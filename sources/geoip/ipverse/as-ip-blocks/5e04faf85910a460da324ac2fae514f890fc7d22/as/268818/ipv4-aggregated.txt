@@ -1,4 +1,0 @@
-# AS268818 (KOBERTURA-TELECOM)
-# Kobertura Telecom LTDA
-#
-45.173.176.0/22

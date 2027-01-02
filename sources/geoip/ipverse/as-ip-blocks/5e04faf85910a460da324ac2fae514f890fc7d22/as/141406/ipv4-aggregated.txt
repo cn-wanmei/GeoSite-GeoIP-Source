@@ -1,4 +1,0 @@
-# AS141406 (CYGNET2-AS-AP)
-# Cygnet Infotech Private Limited
-#
-103.158.108.0/24

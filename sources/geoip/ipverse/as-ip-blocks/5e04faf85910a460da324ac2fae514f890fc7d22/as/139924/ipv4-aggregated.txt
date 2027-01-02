@@ -1,4 +1,0 @@
-# AS139924 (PIPEXCOMMUNICATION-AS-AP)
-# Pipex Communication
-#
-103.138.158.0/23

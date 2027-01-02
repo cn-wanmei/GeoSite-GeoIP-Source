@@ -1,3 +1,0 @@
-# AS15190 (CTS-LANGUAGELINK)
-# CTS LanguageLink
-#

@@ -1,4 +1,0 @@
-# AS212305 (OPENLIFE-AS)
-# Open Life Towazystwo Ubezpieczen Zycie S.A.
-#
-88.220.90.0/24

@@ -1,5 +1,0 @@
-# AS36851 (DIALINTERNET)
-# DialAmerica Marketing Inc
-#
-8.11.1.0/24
-72.19.21.0/24

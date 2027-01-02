@@ -1,4 +1,0 @@
-# AS132668 (BALITOWERNET-AS-ID)
-# PT Bali Towerindo Sentra
-#
-103.19.228.0/22

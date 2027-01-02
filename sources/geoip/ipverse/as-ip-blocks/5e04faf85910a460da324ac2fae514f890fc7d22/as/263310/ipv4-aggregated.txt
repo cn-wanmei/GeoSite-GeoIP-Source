@@ -1,4 +1,0 @@
-# AS263310 (ARTENNET-COMUNICACOES)
-# Artennet Comunicações Ltda - Me
-#
-191.7.40.0/21

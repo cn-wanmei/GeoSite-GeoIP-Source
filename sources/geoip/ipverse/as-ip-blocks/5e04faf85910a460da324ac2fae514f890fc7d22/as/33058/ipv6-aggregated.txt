@@ -1,4 +1,0 @@
-# AS33058 (PEGASYSTEMS)
-# Pegasystems Inc.
-#
-2620:12a:1001::/48

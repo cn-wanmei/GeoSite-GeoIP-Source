@@ -1,4 +1,0 @@
-# AS33099 (DTSFIBER)
-# DTS Fiber
-#
-2605:3c0::/32

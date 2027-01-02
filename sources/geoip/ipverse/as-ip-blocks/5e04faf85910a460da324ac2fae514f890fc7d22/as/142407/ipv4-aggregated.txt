@@ -1,4 +1,0 @@
-# AS142407 (SALAUDDINCYBERNET-AS-AP)
-# Salauddin Cybernet
-#
-103.168.8.0/24

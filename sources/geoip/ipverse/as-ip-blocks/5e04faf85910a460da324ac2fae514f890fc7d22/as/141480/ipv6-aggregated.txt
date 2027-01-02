@@ -1,4 +1,0 @@
-# AS141480 (HAASHMED-AS)
-# Haash Media
-#
-2001:df1:a780::/48

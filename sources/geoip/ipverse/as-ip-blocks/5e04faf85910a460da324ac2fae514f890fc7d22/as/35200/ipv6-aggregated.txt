@@ -1,4 +1,0 @@
-# AS35200 (TRANSITX-LTD)
-# TransitX Ltd
-#
-2a01:a505::/32

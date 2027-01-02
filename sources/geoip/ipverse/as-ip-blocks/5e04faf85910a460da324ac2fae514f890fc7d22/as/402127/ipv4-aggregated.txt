@@ -1,5 +1,0 @@
-# AS402127 (TAKOYAKI-NET)
-# Project Takoyaki Technologies
-#
-23.152.236.0/24
-199.245.152.0/24

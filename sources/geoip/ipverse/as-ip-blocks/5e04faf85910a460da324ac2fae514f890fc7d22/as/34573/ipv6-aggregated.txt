@@ -1,3 +1,0 @@
-# AS34573 (OBERON-ASN)
-# Information-Computer Center Oberon Plus LLC
-#

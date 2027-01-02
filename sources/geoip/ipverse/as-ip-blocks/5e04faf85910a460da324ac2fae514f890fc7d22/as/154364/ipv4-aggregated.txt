@@ -1,4 +1,0 @@
-# AS154364 (DVCL-AS-AP)
-# DCConnect Vietnam Company Limited
-#
-138.252.206.0/23

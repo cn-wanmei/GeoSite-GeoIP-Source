@@ -1,4 +1,0 @@
-# AS7532 (GAMANIA-AS-TW)
-# Gamania CloudForce
-#
-2402:b600::/32

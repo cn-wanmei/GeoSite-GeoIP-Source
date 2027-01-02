@@ -1,4 +1,0 @@
-# AS138821 (GNI-AS-ID)
-# PT Global Nusantara Internet
-#
-103.136.12.0/22

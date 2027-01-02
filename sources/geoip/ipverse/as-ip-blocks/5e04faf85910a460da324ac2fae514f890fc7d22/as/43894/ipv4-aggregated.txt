@@ -1,3 +1,0 @@
-# AS43894 (ORCL-LON-OPC1)
-# Oracle Svenska AB
-#

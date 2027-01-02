@@ -1,4 +1,0 @@
-# AS153645 (KS-AS-TH)
-# Kasikorn Securities
-#
-116.193.149.0/24

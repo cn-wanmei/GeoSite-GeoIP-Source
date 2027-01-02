@@ -1,4 +1,0 @@
-# AS61941 (ENOVE-SOLUCOES-EM)
-# Enove Soluções em Comunicação Ltda
-#
-201.139.216.0/21

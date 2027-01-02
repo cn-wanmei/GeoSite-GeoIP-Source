@@ -1,4 +1,0 @@
-# AS208155 (NUMEDY-AS)
-# Numedy LLC
-#
-45.155.236.0/22

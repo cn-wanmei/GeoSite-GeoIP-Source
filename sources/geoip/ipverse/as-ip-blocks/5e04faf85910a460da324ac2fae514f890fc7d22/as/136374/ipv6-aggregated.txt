@@ -1,3 +1,0 @@
-# AS136374 (MICR-AS)
-# Microtalk Communications Pvt Ltd
-#

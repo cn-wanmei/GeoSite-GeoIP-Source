@@ -1,4 +1,0 @@
-# AS328949 (CTNL1-AS)
-# Converged Technology Networks Limited
-#
-102.218.160.0/22

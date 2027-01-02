@@ -1,4 +1,0 @@
-# AS267331 (ONEFIBRA-TELECOMUNICACOES)
-# Onefibra Telecomunicações Ltda
-#
-45.233.240.0/22

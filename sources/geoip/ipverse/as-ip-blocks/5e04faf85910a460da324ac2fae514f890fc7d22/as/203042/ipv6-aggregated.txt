@@ -1,4 +1,0 @@
-# AS203042 (SKELDUZ)
-# Skelduz ApS
-#
-2a0f:1dc0::/29

@@ -1,4 +1,0 @@
-# AS329819 (BOXER-SUPERSTORES)
-# Boxer Superstores (PTY) LTD
-#
-102.201.16.0/23

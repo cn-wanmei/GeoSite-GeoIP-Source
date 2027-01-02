@@ -1,4 +1,0 @@
-# AS153146 (IDNIC-GNS-AS-ID)
-# PT Gateway Network Services
-#
-160.191.206.0/24

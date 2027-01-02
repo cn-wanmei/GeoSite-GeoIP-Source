@@ -1,4 +1,0 @@
-# AS200474 (CRFREENET)
-# CRFreeNet z.s.
-#
-2a05:fbe0::/32

@@ -1,4 +1,0 @@
-# AS212635 (AS212635)
-# Jurrian van Iersel
-#
-2a10:6e40::/30

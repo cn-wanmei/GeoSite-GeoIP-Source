@@ -1,4 +1,0 @@
-# AS53487 (VHS-BOMA)
-# Vanguard Health Management Inc.
-#
-155.139.205.0/24

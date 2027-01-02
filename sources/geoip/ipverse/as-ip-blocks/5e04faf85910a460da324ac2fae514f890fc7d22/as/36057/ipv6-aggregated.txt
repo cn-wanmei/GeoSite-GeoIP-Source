@@ -1,4 +1,0 @@
-# AS36057 (WEBAIR-INTERNET-AMS)
-# Webair Internet Development Company Inc.
-#
-2a04:b40::/29

@@ -1,4 +1,0 @@
-# AS131221 (PBRU-AS-AP)
-# Petchaburi Rajabhat University
-#
-202.29.64.0/23

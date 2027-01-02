@@ -1,4 +1,0 @@
-# AS270922 (SMARTVELOX-INTERNET)
-# Smartvelox Internet
-#
-200.142.228.0/22

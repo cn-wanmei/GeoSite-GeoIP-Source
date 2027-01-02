@@ -1,4 +1,0 @@
-# AS10226 (ETL-IX-AS-AP)
-# ETL Company Limited
-#
-2404:2e00::/44

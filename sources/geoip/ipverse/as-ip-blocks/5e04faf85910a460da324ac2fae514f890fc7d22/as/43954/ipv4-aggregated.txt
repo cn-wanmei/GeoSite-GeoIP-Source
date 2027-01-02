@@ -1,4 +1,0 @@
-# AS43954 (BPER-AS)
-# BPER Banca SPA
-#
-79.141.176.0/20

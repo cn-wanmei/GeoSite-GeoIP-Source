@@ -1,4 +1,0 @@
-# AS30613 (CME-TESTLAB)
-# Chicago Mercantile Exchange
-#
-103.231.96.0/23

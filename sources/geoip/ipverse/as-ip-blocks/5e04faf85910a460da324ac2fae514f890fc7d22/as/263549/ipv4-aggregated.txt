@@ -1,4 +1,0 @@
-# AS263549 (ENTORNET-FIBRA)
-# Entornet Fibra
-#
-191.6.56.0/21

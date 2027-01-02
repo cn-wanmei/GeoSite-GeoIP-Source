@@ -1,4 +1,0 @@
-# AS61109 (STWIMST)
-# Stadtgemeinde/Stadtwerke Imst
-#
-2a02:41c0::/32

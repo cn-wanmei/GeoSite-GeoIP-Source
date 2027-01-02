@@ -1,4 +1,0 @@
-# AS201983 (ANSLUTEN-AS)
-# Ansluten Hosting i Sverige AB
-#
-2a04:dcc0::/29

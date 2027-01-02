@@ -1,4 +1,0 @@
-# AS204243 (HFP-AS)
-# hfp Informationssysteme GmbH
-#
-2a01:ab80::/32

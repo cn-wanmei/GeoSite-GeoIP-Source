@@ -1,4 +1,0 @@
-# AS59619 (BLACKPOOL-AS)
-# Blackpool Borough Council
-#
-91.240.226.0/23

@@ -1,4 +1,0 @@
-# AS53019 (INFOTEC-SERVICOS-PROVEDOR)
-# infotec- serviços de provedor da internet ltda
-#
-2804:5dc::/32

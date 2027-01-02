@@ -1,4 +1,0 @@
-# AS33848 (PORSCHE-AS)
-# Dr. Ing. h.c. F. Porsche AG
-#
-2a00:4980::/29

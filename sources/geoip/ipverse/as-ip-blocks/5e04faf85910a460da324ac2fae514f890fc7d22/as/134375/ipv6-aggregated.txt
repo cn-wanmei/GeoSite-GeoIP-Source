@@ -1,4 +1,0 @@
-# AS134375 (FWSPL-AS-AP)
-# Fusionnet Web Services Limited
-#
-2402:8a80::/32

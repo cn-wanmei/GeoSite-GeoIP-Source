@@ -1,4 +1,0 @@
-# AS211569 (NATURENERGIE)
-# naturenergie holding AG
-#
-185.225.10.0/24

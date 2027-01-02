@@ -1,4 +1,0 @@
-# AS54007 (WBT-ORL)
-# Wycliffe Bible Translators Inc
-#
-167.94.22.0/24

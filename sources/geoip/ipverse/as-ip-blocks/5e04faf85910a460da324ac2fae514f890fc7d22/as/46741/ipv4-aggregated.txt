@@ -1,4 +1,0 @@
-# AS46741 (AS-LONDON)
-# Morningstar Inc.
-#
-216.228.234.0/24

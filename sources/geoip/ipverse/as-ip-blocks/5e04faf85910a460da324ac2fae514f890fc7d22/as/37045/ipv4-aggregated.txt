@@ -1,5 +1,0 @@
-# AS37045 (TZNIC)
-# Tanzania Network Information Centre (tzNIC)
-#
-102.165.191.0/24
-196.216.162.0/24

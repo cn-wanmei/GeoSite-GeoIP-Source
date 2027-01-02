@@ -1,4 +1,0 @@
-# AS264923 (JB-TELECOM)
-# JB Telecom LTDA
-#
-168.232.0.0/22

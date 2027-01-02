@@ -1,4 +1,0 @@
-# AS153091 (IDNIC-BERKAHID-ID)
-# PT Berkah Jaringan Nusantara
-#
-160.25.248.0/24

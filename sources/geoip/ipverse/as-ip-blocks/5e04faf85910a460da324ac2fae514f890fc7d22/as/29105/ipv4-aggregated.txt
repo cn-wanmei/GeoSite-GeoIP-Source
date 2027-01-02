@@ -1,4 +1,0 @@
-# AS29105 (BARMENIA-AS)
-# Barmenia Krankenversicherung a.G.
-#
-195.128.40.0/21

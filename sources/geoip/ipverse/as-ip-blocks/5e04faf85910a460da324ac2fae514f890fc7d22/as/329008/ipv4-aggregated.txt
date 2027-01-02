@@ -1,4 +1,0 @@
-# AS329008 (PARIBAS-COMMS-NG)
-# Paribas Communications Limited
-#
-102.219.128.0/22

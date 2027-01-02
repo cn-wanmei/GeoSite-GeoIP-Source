@@ -1,4 +1,0 @@
-# AS141737 (RAPIDNETWORK-AS-AP)
-# Rapid Network
-#
-103.182.212.0/23

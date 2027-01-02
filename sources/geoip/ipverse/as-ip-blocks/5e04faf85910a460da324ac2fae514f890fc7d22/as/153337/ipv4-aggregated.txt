@@ -1,4 +1,0 @@
-# AS153337 (NETRELATION-AS-AP)
-# Net Relation
-#
-160.187.106.0/24

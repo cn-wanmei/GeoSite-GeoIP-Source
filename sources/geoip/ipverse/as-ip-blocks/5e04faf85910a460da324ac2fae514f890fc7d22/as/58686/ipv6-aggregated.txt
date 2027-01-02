@@ -1,3 +1,0 @@
-# AS58686 (SUT-AS-AP)
-# Swinburne University of Technology
-#

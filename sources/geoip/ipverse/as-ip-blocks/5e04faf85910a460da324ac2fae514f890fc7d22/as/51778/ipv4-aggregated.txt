@@ -1,4 +1,0 @@
-# AS51778 (ASPUREICT)
-# Pure ICT AG
-#
-194.5.228.0/22

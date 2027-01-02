@@ -1,4 +1,0 @@
-# AS28275 (FUNDACAO-CASPER-LIBERO)
-# Fundacao Casper Libero
-#
-201.33.96.0/20

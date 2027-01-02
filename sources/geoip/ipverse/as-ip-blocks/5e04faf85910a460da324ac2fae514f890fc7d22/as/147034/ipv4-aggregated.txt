@@ -1,3 +1,0 @@
-# AS147034 (BAREBOXCOMBD-AS-AP)
-# barebox.com.bd
-#

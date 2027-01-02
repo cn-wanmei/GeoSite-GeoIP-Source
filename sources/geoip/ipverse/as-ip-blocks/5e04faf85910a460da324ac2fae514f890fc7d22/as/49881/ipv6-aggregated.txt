@@ -1,3 +1,0 @@
-# AS49881 (MIDI-LIBRE-AS)
-# Societe du Journal Midi Libre SA
-#

@@ -1,3 +1,0 @@
-# AS7678 (PROX)
-# Prox System Design Inc.
-#

@@ -1,4 +1,0 @@
-# AS45543 (SCTV-AS-VN)
-# SaiGon Tourist cable Televition Company
-#
-2403:e200::/32

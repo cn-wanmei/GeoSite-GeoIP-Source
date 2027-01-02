@@ -1,4 +1,0 @@
-# AS6724 (STRATO)
-# Strato GmbH
-#
-2a01:238::/29

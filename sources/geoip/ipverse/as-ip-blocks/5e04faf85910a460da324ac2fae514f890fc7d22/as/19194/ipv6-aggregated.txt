@@ -1,4 +1,0 @@
-# AS19194 (JOVITA)
-# Sentris Network LLC
-#
-2602:ff95::/36

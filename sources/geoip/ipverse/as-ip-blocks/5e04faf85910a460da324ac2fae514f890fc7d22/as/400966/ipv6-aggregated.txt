@@ -1,3 +1,0 @@
-# AS400966 (CLOUDQUANT-01)
-# CloudQuant LLC
-#

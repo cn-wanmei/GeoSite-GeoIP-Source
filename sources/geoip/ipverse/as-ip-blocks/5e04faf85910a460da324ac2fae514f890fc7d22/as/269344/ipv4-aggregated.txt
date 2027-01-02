@@ -1,4 +1,0 @@
-# AS269344 (ONDA-LIVRE-FIBRA)
-# Onda Livre Fibra LTDA.
-#
-45.184.212.0/22

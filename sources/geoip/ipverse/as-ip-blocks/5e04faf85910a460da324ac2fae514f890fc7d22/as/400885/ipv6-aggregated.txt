@@ -1,3 +1,0 @@
-# AS400885 (OPTNET)
-# Optimus Communications
-#

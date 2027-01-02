@@ -1,4 +1,0 @@
-# AS52717 (TELEUNO-PROVEDOR)
-# Teleuno Provedor Ltda
-#
-2804:21e8::/32

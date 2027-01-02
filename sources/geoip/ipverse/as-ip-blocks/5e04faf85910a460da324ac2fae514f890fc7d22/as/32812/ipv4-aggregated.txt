@@ -1,4 +1,0 @@
-# AS32812 (ASN-SUNWESTFCU)
-# Sunwest Federal Credit Union
-#
-67.132.119.0/24

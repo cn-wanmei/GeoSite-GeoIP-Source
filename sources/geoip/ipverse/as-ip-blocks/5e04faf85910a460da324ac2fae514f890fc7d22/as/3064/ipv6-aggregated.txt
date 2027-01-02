@@ -1,4 +1,0 @@
-# AS3064 (AFFINITY-FTL)
-# HDC/HW Enterprise LLC
-#
-2606:7e00:8::/48

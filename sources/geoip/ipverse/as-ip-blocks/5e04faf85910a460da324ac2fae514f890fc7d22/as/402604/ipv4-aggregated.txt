@@ -1,5 +1,0 @@
-# AS402604 (QUEENSVALE)
-# Queensvale Inc
-#
-79.180.2.0/24
-167.148.43.0/24

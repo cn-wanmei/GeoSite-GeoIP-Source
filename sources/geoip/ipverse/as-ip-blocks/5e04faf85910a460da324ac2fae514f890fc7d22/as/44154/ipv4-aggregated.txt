@@ -1,5 +1,0 @@
-# AS44154 (SOFTEH-AS)
-# Symfonia Romania SRL
-#
-89.33.31.0/24
-91.199.49.0/24

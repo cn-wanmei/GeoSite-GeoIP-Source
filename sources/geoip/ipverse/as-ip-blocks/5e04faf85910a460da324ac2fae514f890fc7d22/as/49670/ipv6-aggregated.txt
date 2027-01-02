@@ -1,3 +1,0 @@
-# AS49670 (INSTADEF-AS)
-# Insta DefSec Oy
-#

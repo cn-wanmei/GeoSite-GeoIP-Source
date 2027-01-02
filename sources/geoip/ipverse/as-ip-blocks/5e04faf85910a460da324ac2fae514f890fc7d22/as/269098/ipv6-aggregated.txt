@@ -1,4 +1,0 @@
-# AS269098 (ABSAMHOST-INTERNET-DATA-CENTER)
-# AbsamHost Internet Data Center
-#
-2804:5f6c::/35

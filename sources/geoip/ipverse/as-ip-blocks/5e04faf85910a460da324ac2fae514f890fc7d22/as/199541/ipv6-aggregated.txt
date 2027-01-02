@@ -1,3 +1,0 @@
-# AS199541 (EUROCONTROL-AS)
-# EUROCONTROL the European Organisation for the Safety of Air Navigation
-#

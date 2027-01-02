@@ -1,3 +1,0 @@
-# AS46877 (AESO-ASN1)
-# Alberta Electric System Operator
-#

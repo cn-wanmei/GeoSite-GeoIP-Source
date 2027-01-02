@@ -1,4 +1,0 @@
-# AS267370 (CONNECTNET-BRASIL)
-# ConnectNet Brasil ME
-#
-45.234.108.0/22

@@ -1,5 +1,0 @@
-# AS58051 (ZUME)
-# Alpha Internet Limited
-#
-2a01:fdc1::/32
-2a01:fdc2::/32

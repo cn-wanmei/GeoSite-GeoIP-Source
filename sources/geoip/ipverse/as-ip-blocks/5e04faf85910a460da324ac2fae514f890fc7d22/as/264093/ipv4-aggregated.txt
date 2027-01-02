@@ -1,4 +1,0 @@
-# AS264093 (INET-PRO-DISTRIBUICAO)
-# Inet Pro Distribuição de Dados Ltda
-#
-138.59.80.0/22

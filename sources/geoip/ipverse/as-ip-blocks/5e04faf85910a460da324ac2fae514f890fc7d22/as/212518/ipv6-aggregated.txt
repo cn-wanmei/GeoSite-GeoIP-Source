@@ -1,4 +1,0 @@
-# AS212518 (RBMNET-AS)
-# Robin Boucquet
-#
-2001:678:e8c::/48

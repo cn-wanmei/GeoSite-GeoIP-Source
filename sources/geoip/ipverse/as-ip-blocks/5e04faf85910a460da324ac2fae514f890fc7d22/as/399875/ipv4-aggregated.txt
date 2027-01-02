@@ -1,4 +1,0 @@
-# AS399875 (SIMONMED-PUBLIC)
-# SimonMed Imaging
-#
-98.185.113.0/24

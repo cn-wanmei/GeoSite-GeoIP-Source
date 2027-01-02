@@ -1,4 +1,0 @@
-# AS56998 (INFOYATIRIM-AS)
-# Info Yatirim Menkul Degerler A.S.
-#
-194.164.240.0/24

@@ -1,4 +1,0 @@
-# AS269033 (EXTREMNET-TELECOM)
-# Extremnet Telecom
-#
-45.177.84.0/22

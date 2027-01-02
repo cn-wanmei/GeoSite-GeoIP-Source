@@ -1,4 +1,0 @@
-# AS63109 (FCEMC-NETWORKS)
-# Four County Electric Membership Corporation
-#
-199.250.184.0/22

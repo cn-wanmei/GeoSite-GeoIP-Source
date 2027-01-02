@@ -1,3 +1,0 @@
-# AS7465 (PROCERGS-CIA-PROCESSAMENTO)
-# PROCERGS - Cia de Processamento de Dados do RGS
-#

@@ -1,4 +1,0 @@
-# AS401144 (CORVAGLIA-NETWORKS)
-# Corvaglia Networks LLC
-#
-23.165.68.0/24

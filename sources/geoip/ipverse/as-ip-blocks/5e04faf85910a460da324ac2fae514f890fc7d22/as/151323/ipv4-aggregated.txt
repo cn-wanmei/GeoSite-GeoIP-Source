@@ -1,4 +1,0 @@
-# AS151323 (NAMEPART-AS-AP)
-# Namepart
-#
-103.193.73.0/24

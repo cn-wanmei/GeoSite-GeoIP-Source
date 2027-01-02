@@ -1,4 +1,0 @@
-# AS54158 (SAG-NYC-1)
-# Selendy & Gay PLLC
-#
-38.98.73.0/24

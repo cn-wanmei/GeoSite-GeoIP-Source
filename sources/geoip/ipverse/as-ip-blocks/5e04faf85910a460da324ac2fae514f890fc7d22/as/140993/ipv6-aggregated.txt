@@ -1,3 +1,0 @@
-# AS140993 (BEACONLINK-AS-AP)
-# Beacon Link
-#

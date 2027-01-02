@@ -1,4 +1,0 @@
-# AS60220 (EA-UK-WIL)
-# Electronic Arts Limited
-#
-159.153.103.0/24

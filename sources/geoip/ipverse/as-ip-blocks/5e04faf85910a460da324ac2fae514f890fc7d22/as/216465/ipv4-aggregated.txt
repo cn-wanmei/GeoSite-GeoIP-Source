@@ -1,4 +1,0 @@
-# AS216465 (IMCTC)
-# Islamic Military Counter Terrorism Coalition
-#
-82.197.37.0/24

@@ -1,4 +1,0 @@
-# AS204677 (SDNET)
-# Sky Digital Co. Ltd.
-#
-2402:71e0:100::/48

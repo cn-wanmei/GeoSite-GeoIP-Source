@@ -1,4 +1,0 @@
-# AS141516 (OMIBS-AS-IN)
-# Om Internet Broadband Service
-#
-103.161.92.0/23

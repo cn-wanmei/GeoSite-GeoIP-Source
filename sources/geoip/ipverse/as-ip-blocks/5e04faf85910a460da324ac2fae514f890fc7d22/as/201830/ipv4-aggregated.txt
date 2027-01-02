@@ -1,5 +1,0 @@
-# AS201830 (ETERNITY-CLOUD-MNT)
-# Eternity Cloud Limited
-#
-82.41.36.0/24
-217.216.199.0/24

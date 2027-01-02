@@ -1,4 +1,0 @@
-# AS8554 (ATSAT)
-# TAS France SAS
-#
-2001:1b38::/32

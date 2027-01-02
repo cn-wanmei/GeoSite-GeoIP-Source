@@ -1,4 +1,0 @@
-# AS329265 (CBOE3-AS)
-# Commercial Bank of Ethiopia
-#
-102.212.10.0/24

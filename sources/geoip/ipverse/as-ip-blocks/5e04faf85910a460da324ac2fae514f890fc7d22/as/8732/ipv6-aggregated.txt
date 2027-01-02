@@ -1,4 +1,0 @@
-# AS8732 (COMCOR-AS)
-# JSC Comcor
-#
-2a02:290::/32

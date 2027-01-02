@@ -1,4 +1,0 @@
-# AS199325 (SEMPLIFY)
-# Semplify Srl
-#
-185.21.116.0/22

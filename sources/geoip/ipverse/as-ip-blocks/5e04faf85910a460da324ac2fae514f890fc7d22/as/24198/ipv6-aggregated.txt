@@ -1,4 +1,0 @@
-# AS24198 (DATAKOMNAP-AS-ID)
-# PT. Datakom Padma Jaya (DatakomNAP)
-#
-2402:b240::/32

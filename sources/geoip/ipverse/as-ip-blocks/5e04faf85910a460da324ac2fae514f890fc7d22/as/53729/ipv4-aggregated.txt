@@ -1,4 +1,0 @@
-# AS53729 (GESA-CU-ASN)
-# Gesa Credit Union
-#
-75.141.8.0/24

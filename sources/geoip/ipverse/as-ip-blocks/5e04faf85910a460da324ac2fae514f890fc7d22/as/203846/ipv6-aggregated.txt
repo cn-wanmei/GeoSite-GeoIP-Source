@@ -1,4 +1,0 @@
-# AS203846 (SESTERCE)
-# SESTERCE France LABS SAS
-#
-2a11:5cc0::/29

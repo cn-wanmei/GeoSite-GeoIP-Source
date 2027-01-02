@@ -1,4 +1,0 @@
-# AS11900 (DATACRUZ)
-# Datacruz Inc.
-#
-66.175.224.0/21

@@ -1,4 +1,0 @@
-# AS47125 (PROSERVICE-AS)
-# Proservice LLC
-#
-212.46.32.0/24

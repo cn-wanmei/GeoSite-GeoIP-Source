@@ -1,4 +1,0 @@
-# AS153748 (QIPLATFUT-AS-AP)
-# Function4
-#
-163.227.142.0/24

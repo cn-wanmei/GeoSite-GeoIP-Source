@@ -1,4 +1,0 @@
-# AS201407 (SERVERORA)
-# Cagri Topuz
-#
-178.214.222.0/24

@@ -1,4 +1,0 @@
-# AS141084 (CHACHANET-AS-ID)
-# PT Chacha Networking System
-#
-103.156.86.0/24

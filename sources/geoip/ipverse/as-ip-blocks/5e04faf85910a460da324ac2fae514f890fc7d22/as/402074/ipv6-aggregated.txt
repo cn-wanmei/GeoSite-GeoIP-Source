@@ -1,4 +1,0 @@
-# AS402074 (SOFTIRON-ASN-RIC)
-# SoftIron
-#
-2602:f85e:fff::/48

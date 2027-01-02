@@ -1,4 +1,0 @@
-# AS51325 (ROMASTRU-AS)
-# Romastru Trading SRL
-#
-195.226.214.0/24

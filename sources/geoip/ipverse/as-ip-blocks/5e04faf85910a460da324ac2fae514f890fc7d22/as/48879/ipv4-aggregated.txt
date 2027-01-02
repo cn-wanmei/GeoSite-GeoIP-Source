@@ -1,4 +1,0 @@
-# AS48879 (GEEKNODEAS)
-# GEEKNODE Association
-#
-194.110.69.0/24

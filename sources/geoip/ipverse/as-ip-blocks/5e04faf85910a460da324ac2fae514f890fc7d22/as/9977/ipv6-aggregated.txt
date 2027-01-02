@@ -1,3 +1,0 @@
-# AS9977 (KISACERT-AS)
-# Korea Internet Security Agency
-#

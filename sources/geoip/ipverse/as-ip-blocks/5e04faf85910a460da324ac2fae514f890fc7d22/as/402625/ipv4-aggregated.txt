@@ -1,4 +1,0 @@
-# AS402625 (BLACKIEOPS-ARIN-01)
-# BlackieOps Technologies Inc.
-#
-198.34.210.0/23

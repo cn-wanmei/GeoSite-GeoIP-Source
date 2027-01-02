@@ -1,4 +1,0 @@
-# AS26875 (HBT-AS-01)
-# Heartland Bank and Trust Company
-#
-173.214.206.0/24

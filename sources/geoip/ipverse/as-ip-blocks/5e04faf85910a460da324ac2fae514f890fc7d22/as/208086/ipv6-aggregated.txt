@@ -1,4 +1,0 @@
-# AS208086 (DIGDIR-AS)
-# Digitaliseringsdirektoratet
-#
-2a06:11c0:3::/48

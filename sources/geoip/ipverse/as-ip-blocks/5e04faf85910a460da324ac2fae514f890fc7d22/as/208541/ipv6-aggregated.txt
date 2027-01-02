@@ -1,4 +1,0 @@
-# AS208541 (IT-MEDIA)
-# LLC IT-Media
-#
-2a0c:a9c7:7616::/48

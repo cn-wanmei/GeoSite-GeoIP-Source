@@ -1,4 +1,0 @@
-# AS15019 (ZAPPOS)
-# Zappos.com Inc.
-#
-208.91.39.0/24

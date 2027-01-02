@@ -1,4 +1,0 @@
-# AS61309 (ALPINEDC-NW2)
-# AlpineDC SA
-#
-45.147.42.0/24

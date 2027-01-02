@@ -1,4 +1,0 @@
-# AS60274 (ZCS)
-# EDV Consulting Zoichter GmbH
-#
-2a10:df80::/29

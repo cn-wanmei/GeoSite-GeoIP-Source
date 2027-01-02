@@ -1,5 +1,0 @@
-# AS274017 (FLORIANO)
-# Floriano SAS
-#
-2803:b4d0::/39
-2803:b4d0:200::/40

@@ -1,4 +1,0 @@
-# AS137297 (IDNIC-UMKT-AS-ID)
-# Universitas Muhammadiyah Kalimantan Timur
-#
-103.107.140.0/24

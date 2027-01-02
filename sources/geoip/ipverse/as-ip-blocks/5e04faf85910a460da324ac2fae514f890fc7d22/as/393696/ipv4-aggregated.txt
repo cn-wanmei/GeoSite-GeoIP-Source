@@ -1,4 +1,0 @@
-# AS393696 (NBB)
-# New Belgium Brewing Company
-#
-50.232.89.0/24

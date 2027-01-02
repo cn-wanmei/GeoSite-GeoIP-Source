@@ -1,4 +1,0 @@
-# AS141929 (IDNIC-DCITY-AS-ID)
-# PT Daniswara Citra Informatika
-#
-103.166.32.0/23

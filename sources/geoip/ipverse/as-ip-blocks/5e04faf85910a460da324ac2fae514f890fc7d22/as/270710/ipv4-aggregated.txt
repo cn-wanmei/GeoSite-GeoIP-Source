@@ -1,4 +1,0 @@
-# AS270710 (CENTRO-COMPUTACAO-AERONAUTICA)
-# Centro de Computação da Aeronáutica de Brasília
-#
-177.152.120.0/22

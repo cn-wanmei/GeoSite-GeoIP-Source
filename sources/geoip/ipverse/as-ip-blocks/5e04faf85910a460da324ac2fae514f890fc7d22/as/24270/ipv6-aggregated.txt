@@ -1,4 +1,0 @@
-# AS24270 (CTC-KCC)
-# ITOCHU Techno-Solutions Corporation
-#
-2405:2700::/32

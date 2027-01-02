@@ -1,4 +1,0 @@
-# AS329847 (ENDLESS-INCLINATION-PTY-LTD)
-# Endless Inclination (Pty) Ltd
-#
-102.200.148.0/22

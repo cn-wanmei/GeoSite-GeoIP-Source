@@ -1,4 +1,0 @@
-# AS34162 (ARKAS-TR)
-# Arkas Holding A.S.
-#
-194.0.130.0/24

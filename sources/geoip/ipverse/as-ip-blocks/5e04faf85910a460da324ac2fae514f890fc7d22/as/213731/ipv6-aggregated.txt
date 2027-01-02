@@ -1,4 +1,0 @@
-# AS213731 (WESTFALEN-INFORMATIK)
-# Westfalen-Informatik AG
-#
-2a14:a800::/29

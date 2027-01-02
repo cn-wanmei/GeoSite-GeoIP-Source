@@ -1,4 +1,0 @@
-# AS46124 (NETISUP)
-# The Net Is Up Inc.
-#
-38.135.183.0/24

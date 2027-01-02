@@ -1,4 +1,0 @@
-# AS210346 (PHOENIX)
-# Phoenix Technologies AG
-#
-2a12:1740::/29

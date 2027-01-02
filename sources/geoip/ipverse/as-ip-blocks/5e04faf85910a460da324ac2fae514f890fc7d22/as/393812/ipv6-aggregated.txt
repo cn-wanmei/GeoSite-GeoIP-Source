@@ -1,3 +1,0 @@
-# AS393812 (MDLAND-BGP-ASN)
-# MDLand International
-#

@@ -1,4 +1,0 @@
-# AS54359 (NETAGO)
-# TELUS Communications Inc.
-#
-2606:f700::/32

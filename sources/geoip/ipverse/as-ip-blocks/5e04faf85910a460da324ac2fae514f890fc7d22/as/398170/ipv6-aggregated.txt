@@ -1,4 +1,0 @@
-# AS398170 (WPAFN)
-# WPA Fiber Network LLC
-#
-2604:2a0::/32

@@ -1,4 +1,0 @@
-# AS219320 (BIND-NET)
-# Bind Networks Ltd
-#
-2a04:2287:ffff::/48

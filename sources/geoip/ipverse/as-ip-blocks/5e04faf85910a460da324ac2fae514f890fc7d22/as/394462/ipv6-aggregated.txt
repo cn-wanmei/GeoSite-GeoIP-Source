@@ -1,3 +1,0 @@
-# AS394462 (JUCE-CONNECT)
-# Juce Connect Inc.
-#

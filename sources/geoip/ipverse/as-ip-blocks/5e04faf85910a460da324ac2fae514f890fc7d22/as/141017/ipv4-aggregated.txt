@@ -1,4 +1,0 @@
-# AS141017 (IDNIC-NDU-ID)
-# PT Navi Digital Utama
-#
-192.94.200.0/24

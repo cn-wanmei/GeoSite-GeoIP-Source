@@ -1,4 +1,0 @@
-# AS35296 (NSCKIPT-AS)
-# NSC KIPT
-#
-2a00:fc00:e009::/48

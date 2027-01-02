@@ -1,4 +1,0 @@
-# AS40337 (COVER-ALL)
-# Cover-All Managed Services Corp
-#
-204.69.168.0/24

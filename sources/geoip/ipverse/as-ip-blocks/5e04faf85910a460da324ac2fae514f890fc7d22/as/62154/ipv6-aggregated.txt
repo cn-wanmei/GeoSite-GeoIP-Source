@@ -1,4 +1,0 @@
-# AS62154 (NOCTION-AS)
-# NOCTION S.R.L.
-#
-2a04:5ec7::/48

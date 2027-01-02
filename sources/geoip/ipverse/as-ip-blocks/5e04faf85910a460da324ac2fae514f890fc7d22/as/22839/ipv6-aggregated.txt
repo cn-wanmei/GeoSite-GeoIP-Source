@@ -1,4 +1,0 @@
-# AS22839 (MIMOWORKS-01)
-# Mimoworks Internet LLC
-#
-2602:f71b::/40

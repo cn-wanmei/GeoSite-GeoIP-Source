@@ -1,3 +1,0 @@
-# AS132073 (WAVENET-AS-AP)
-# Wave Net
-#

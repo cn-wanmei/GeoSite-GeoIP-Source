@@ -1,4 +1,0 @@
-# AS396485 (SLU-4-ASN)
-# St. Lawrence University
-#
-69.6.96.0/19

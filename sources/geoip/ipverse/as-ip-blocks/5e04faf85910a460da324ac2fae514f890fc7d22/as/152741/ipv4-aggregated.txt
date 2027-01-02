@@ -1,4 +1,0 @@
-# AS152741 (SISL-AS-AP)
-# SpiderNet IT Service Limited
-#
-138.252.60.0/23

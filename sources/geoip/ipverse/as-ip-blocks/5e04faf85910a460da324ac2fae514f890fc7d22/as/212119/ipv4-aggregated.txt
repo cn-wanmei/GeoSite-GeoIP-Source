@@ -1,4 +1,0 @@
-# AS212119 (NETFIBRA)
-# Netfibra Bartosz Krokosz
-#
-194.33.116.0/22

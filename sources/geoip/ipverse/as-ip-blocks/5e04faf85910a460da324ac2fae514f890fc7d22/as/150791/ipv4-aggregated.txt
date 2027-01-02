@@ -1,4 +1,0 @@
-# AS150791 (BMO-AS-AP)
-# BD Max Online
-#
-103.101.98.0/23

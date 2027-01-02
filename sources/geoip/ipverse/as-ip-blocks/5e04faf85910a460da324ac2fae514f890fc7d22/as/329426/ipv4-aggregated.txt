@@ -1,4 +1,0 @@
-# AS329426 (TABASAMU-FIBRE)
-# Tabasamu Fibre Networks LTD
-#
-102.209.236.0/24

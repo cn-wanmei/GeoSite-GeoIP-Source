@@ -1,4 +1,0 @@
-# AS399899 (LIGHTENING-SYSTEMS-AS)
-# Lightening Systems
-#
-2602:fbb7::/36

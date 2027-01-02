@@ -1,4 +1,0 @@
-# AS45269 (COMVERGENCE-AS-AP)
-# Comvergence Pty Ltd
-#
-2406:c200::/32

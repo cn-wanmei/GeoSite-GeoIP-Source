@@ -1,4 +1,0 @@
-# AS48853 (SEVMASH-AS)
-# JSC PO Sevmash
-#
-193.25.191.0/24

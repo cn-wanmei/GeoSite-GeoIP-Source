@@ -1,3 +1,0 @@
-# AS154423 (IDNIC-JAVASELEBES-ID)
-# PT Java Selebes Network
-#

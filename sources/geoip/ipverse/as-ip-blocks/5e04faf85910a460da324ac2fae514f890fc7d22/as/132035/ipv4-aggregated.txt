@@ -1,4 +1,0 @@
-# AS132035 (UUM-MY-AS-AP)
-# Universiti Utara Malaysia
-#
-103.5.180.0/22

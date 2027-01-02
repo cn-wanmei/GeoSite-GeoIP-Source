@@ -1,4 +1,0 @@
-# AS327782 (METROFIBRE-NETWORX)
-# Metro Fibre Networx (Pty) Ltd
-#
-2c0f:f528::/32

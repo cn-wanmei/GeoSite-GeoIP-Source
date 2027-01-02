@@ -1,4 +1,0 @@
-# AS13986 (FDEC-FIBER)
-# Forked Deer Electric Cooperative Inc.
-#
-65.255.96.0/19

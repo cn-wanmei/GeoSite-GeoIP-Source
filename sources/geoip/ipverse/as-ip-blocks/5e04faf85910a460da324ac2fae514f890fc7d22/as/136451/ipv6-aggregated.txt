@@ -1,3 +1,0 @@
-# AS136451 (NNC-AS-AP)
-# Nur Network Communication
-#

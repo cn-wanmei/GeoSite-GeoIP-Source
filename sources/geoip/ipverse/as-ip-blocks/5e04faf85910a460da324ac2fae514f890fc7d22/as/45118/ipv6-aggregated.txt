@@ -1,4 +1,0 @@
-# AS45118 (ANFIUWP-AS-AP)
-# Australian Nursing Federation Industrial Union of Workers
-#
-2405:8c40::/32

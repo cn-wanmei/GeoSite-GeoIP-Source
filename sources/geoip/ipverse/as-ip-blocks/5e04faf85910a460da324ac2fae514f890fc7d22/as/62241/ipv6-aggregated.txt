@@ -1,4 +1,0 @@
-# AS62241 (FORESTNET)
-# Forest Net LTD
-#
-2a01:9520::/29

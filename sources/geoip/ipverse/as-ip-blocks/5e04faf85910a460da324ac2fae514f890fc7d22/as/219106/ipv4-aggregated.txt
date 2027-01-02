@@ -1,4 +1,0 @@
-# AS219106 (EU-VOXIMPLANTINC)
-# Voximplant Inc.
-#
-185.164.151.0/24

@@ -1,4 +1,0 @@
-# AS136524 (ZYLEX-AS-AP)
-# Zylex Computers Limited
-#
-103.91.196.0/22

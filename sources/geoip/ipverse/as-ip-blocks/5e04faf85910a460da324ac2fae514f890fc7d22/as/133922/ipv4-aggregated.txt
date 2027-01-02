@@ -1,4 +1,0 @@
-# AS133922 (RNI-AS-AP)
-# Robcom Networks Inc.
-#
-138.252.226.0/23

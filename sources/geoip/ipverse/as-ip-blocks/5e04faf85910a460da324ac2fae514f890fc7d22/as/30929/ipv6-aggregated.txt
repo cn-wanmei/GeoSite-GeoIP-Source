@@ -1,4 +1,0 @@
-# AS30929 (GOLEMTECH-AS)
-# GOLEM TECH s.r.o.
-#
-2a06:cc0::/29

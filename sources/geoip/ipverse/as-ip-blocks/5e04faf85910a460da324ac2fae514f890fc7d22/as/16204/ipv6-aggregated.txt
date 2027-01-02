@@ -1,4 +1,0 @@
-# AS16204 (AS44574)
-# Network Services Ltd.
-#
-2a00:10e8:100::/48

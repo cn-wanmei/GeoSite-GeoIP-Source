@@ -1,3 +1,0 @@
-# AS270190 (QOS-NET)
-# QOS NET
-#

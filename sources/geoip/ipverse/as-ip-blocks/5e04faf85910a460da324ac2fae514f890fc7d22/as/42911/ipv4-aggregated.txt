@@ -1,4 +1,0 @@
-# AS42911 (ISKRAVEKT-AS)
-# Iskra-VEKT Ltd.
-#
-91.193.228.0/22

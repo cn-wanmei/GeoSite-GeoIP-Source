@@ -1,4 +1,0 @@
-# AS131842 (YSP-AS)
-# Office of the president
-#
-221.149.240.0/22

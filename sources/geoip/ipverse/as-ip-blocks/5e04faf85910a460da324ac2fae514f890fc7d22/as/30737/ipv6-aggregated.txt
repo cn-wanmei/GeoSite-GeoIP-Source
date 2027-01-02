@@ -1,3 +1,0 @@
-# AS30737 (SAFETY-AS)
-# Safety Computing AS
-#

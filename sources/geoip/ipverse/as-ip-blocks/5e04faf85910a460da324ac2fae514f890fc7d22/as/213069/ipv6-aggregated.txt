@@ -1,4 +1,0 @@
-# AS213069 (MAYAHOST-LLC)
-# Maya Pardazesh Iranian LLC
-#
-2001:3040::/29

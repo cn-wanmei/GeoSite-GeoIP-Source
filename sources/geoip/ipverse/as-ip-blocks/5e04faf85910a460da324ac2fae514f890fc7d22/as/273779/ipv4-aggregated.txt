@@ -1,4 +1,0 @@
-# AS273779 (COSTA-SODRE-COMUNICACAO)
-# Costa e Sodré Comunicação LTDA
-#
-177.8.69.0/24

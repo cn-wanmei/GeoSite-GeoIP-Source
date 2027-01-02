@@ -1,4 +1,0 @@
-# AS57999 (DATANETISP-AS)
-# LLC DataNet ISP
-#
-2a0b:42c0::/29

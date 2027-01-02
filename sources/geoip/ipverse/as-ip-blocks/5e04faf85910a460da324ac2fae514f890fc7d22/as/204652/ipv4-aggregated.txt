@@ -1,5 +1,0 @@
-# AS204652 (TEAM-BLUE-DENMARK-ANYCAST)
-# team.blue Denmark A/S
-#
-217.61.236.0/24
-217.61.239.0/24

@@ -1,4 +1,0 @@
-# AS48220 (FOUREDGE-AS)
-# Fouredge AB
-#
-2a00:1de8::/32

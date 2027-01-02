@@ -1,4 +1,0 @@
-# AS20335 (UDT)
-# United Data Technologies Inc.
-#
-2607:b840::/32

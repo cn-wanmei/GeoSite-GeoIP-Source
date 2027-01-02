@@ -1,4 +1,0 @@
-# AS395802 (TBC-TL754)
-# TBConsulting LLC
-#
-52.119.4.0/22

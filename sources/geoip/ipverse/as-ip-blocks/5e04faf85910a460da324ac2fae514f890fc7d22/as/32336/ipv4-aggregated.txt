@@ -1,5 +1,0 @@
-# AS32336 (SPRINGFIELD-COLLEGE-NET)
-# Springfield College
-#
-38.132.215.0/24
-141.193.222.0/23

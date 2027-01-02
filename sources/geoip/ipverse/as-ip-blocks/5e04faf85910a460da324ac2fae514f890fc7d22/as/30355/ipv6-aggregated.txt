@@ -1,4 +1,0 @@
-# AS30355 (UPLINKWIRELESS)
-# Genesys IT Solutions
-#
-2605:d040::/32

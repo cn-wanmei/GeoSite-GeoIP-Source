@@ -1,4 +1,0 @@
-# AS268431 (NETX-TI)
-# netX TI LTDA
-#
-2804:511c::/32

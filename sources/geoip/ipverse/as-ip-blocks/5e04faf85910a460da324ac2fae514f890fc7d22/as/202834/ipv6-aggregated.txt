@@ -1,4 +1,0 @@
-# AS202834 (ECHIROLLES)
-# Commune de Echirolles
-#
-2001:913:9000::/36

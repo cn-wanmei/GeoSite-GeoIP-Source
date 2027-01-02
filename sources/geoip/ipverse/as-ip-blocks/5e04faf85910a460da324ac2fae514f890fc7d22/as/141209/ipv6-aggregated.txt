@@ -1,4 +1,0 @@
-# AS141209 (SKYNETBROADBANDSERVICE-AS-AP)
-# Skynet Broadband Service
-#
-2402:68a0::/32

@@ -1,4 +1,0 @@
-# AS141972 (IDNIC-KOMINFOKOTA-PRM-AS-ID)
-# Pemerintah Kota Pariaman
-#
-103.167.25.0/24

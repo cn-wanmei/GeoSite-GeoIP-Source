@@ -1,4 +1,0 @@
-# AS211311 (FESCO-NET-2)
-# FESCO Transportation Group Managing Company LLC
-#
-91.226.49.0/24

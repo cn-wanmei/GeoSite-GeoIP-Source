@@ -1,4 +1,0 @@
-# AS31149 (EXPRESSNIKOPOL-AS)
-# Shtoler Vitaliy Andreevich
-#
-195.211.212.0/22

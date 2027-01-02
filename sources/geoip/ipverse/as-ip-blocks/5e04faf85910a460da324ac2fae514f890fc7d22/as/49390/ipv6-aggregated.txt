@@ -1,3 +1,0 @@
-# AS49390 (SPECDEP-AS)
-# JSC Specialized Depositary INFINITUM
-#

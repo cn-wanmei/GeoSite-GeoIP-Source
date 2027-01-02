@@ -1,3 +1,0 @@
-# AS12507 (SWIFT-TRACE-AS)
-# Swift Trace ltd.
-#

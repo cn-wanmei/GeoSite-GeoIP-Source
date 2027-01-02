@@ -1,4 +1,0 @@
-# AS270837 (IMARTECH-FIBRA)
-# Imartech Fibra
-#
-177.52.140.0/22

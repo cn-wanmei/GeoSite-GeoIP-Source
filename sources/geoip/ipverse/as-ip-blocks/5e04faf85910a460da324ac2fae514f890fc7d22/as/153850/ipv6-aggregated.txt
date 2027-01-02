@@ -1,4 +1,0 @@
-# AS153850 (RTL-AS-AP)
-# Resolve Technology Limited
-#
-2001:df5:7bc0::/48

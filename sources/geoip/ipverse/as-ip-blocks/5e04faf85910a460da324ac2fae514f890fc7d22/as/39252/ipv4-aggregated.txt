@@ -1,4 +1,0 @@
-# AS39252 (SCAC-AS)
-# PJSC Yakovlev
-#
-77.108.105.0/24

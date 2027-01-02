@@ -1,4 +1,0 @@
-# AS46242 (SAFEWAYINS1)
-# Safeway Insurance Group
-#
-205.234.135.0/24

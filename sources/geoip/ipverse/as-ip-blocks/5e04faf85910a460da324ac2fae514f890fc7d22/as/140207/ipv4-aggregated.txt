@@ -1,4 +1,0 @@
-# AS140207 (UNISTAR-AS)
-# United Stars Network Private Limited
-#
-103.148.138.0/23

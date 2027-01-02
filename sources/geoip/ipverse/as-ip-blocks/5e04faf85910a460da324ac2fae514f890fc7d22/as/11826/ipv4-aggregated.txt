@@ -1,4 +1,0 @@
-# AS11826 (RISS2)
-# Regional Information Sharing Systems
-#
-199.15.140.0/22

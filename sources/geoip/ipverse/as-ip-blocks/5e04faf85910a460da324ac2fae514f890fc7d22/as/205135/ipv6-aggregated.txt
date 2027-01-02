@@ -1,3 +1,0 @@
-# AS205135 (LLC12BIT-AS)
-# 12 bit LLC
-#

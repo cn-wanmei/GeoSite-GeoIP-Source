@@ -1,4 +1,0 @@
-# AS34250 (UZTELECOM-AS)
-# Uzbektelekom Joint Stock Company
-#
-84.54.113.0/24

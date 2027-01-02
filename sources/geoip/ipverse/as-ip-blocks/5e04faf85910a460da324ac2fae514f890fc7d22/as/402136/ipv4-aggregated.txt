@@ -1,4 +1,0 @@
-# AS402136 (AERENSERVE)
-# Aerenserve Software LLC
-#
-198.228.91.0/24

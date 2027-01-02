@@ -1,4 +1,0 @@
-# AS45287 (VARNION-AS-ID)
-# Varnion Technology Semesta PT
-#
-2406:2400::/32

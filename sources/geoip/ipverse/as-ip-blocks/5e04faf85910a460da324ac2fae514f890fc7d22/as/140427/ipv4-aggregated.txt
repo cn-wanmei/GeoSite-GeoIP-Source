@@ -1,5 +1,0 @@
-# AS140427 (IDNIC-PTPNIV-AS-ID)
-# PT Perkebunan Nusantara IV (PTPN IV)
-#
-103.152.5.0/24
-103.186.177.0/24

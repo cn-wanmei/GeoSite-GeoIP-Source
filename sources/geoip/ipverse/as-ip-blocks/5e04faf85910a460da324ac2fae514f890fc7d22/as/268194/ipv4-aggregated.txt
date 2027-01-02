@@ -1,4 +1,0 @@
-# AS268194 (TELECOMUNICACOES-S-GONCALVES)
-# Telecomunicações S. Gonçalves ltda-ME
-#
-45.235.84.0/22

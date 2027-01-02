@@ -1,4 +1,0 @@
-# AS153732 (HCMA-VN)
-# Ho Chi Minh National Academy of Politics
-#
-163.223.188.0/23

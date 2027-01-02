@@ -1,4 +1,0 @@
-# AS62204 (EWA)
-# Eurowings Aviation GmbH
-#
-91.203.228.0/23

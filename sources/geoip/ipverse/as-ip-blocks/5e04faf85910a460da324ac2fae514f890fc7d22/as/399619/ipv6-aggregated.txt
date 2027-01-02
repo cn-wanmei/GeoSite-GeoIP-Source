@@ -1,4 +1,0 @@
-# AS399619 (BACKCOUNTRY-BROADBAND)
-# Backcountry Broadband LLC
-#
-2602:fb57::/36

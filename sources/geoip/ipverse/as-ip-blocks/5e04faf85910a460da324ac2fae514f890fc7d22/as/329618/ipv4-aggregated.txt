@@ -1,4 +1,0 @@
-# AS329618 (MPAPS-INTERNET)
-# Mpaps Internet Solution Limited
-#
-102.204.196.0/22

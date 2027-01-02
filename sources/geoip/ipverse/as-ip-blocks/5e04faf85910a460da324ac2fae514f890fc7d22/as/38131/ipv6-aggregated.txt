@@ -1,3 +1,0 @@
-# AS38131 (MMU-AS)
-# Mokpo National Maritime University
-#

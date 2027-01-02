@@ -1,3 +1,0 @@
-# AS202380 (SRB)
-# Single Resolution Board
-#

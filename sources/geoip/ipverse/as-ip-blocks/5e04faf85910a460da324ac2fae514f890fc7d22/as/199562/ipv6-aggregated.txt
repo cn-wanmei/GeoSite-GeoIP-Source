@@ -1,4 +1,0 @@
-# AS199562 (EDIFICOM-AS)
-# Edificom SA
-#
-2a03:6640::/32

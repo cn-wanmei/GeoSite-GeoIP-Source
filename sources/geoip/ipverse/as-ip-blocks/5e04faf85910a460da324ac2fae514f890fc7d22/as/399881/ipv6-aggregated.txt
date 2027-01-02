@@ -1,4 +1,0 @@
-# AS399881 (WIFICARIBE)
-# WiFi Services Caribbean Inc.
-#
-2606:4cc0::/32

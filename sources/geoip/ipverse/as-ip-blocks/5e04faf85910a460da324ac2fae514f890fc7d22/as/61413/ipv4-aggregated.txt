@@ -1,4 +1,0 @@
-# AS61413 (SSM-NET)
-# Stralsakerhetsmyndigheten
-#
-192.36.213.0/24

@@ -1,4 +1,0 @@
-# AS403010 (NOPING)
-# 1ncrivel Sistemas Inc.
-#
-2602:f2d4::/40

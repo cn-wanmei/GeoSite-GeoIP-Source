@@ -1,4 +1,0 @@
-# AS264944 (ENZO-SERVICOS-COMERCIO)
-# enzo serviços e comercio de telecomunicações ltda
-#
-2804:3054::/32

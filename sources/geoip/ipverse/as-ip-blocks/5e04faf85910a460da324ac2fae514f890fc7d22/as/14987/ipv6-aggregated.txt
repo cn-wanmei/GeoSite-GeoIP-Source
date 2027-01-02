@@ -1,4 +1,0 @@
-# AS14987 (RETHEMHOSTING)
-# Rethem Hosting LLC
-#
-2607:8500::/32

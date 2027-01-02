@@ -1,4 +1,0 @@
-# AS198072 (PL-FREENET)
-# GTnet Sp. z o.o.
-#
-91.231.120.0/22

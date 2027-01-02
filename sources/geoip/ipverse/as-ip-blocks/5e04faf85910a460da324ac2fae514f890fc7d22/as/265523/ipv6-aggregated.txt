@@ -1,4 +1,0 @@
-# AS265523 (SIERRA-MADRE-INTERNET)
-# Sierra Madre Internet SA de CV
-#
-2806:364::/32

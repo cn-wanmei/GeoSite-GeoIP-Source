@@ -1,4 +1,0 @@
-# AS210736 (HAMILTON)
-# Hamilton Services AG
-#
-93.123.45.0/24

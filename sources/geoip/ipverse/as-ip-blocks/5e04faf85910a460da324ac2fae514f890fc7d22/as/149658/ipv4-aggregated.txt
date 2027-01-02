@@ -1,4 +1,0 @@
-# AS149658 (SAZALSARKER-AS-AP)
-# Taherpur Online
-#
-103.185.20.0/24

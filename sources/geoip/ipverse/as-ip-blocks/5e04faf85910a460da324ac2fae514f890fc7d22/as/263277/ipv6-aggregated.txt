@@ -1,4 +1,0 @@
-# AS263277 (RNET-INFORMATICA)
-# Rnet Informática Ltda
-#
-2804:163c::/32

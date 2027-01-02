@@ -1,4 +1,0 @@
-# AS54288 (SOLIDTOOLSINC)
-# SolidTools Technology Inc.
-#
-2601:1f00::/28

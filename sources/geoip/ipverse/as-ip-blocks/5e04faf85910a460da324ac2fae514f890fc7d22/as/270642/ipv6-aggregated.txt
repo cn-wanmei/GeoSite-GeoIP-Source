@@ -1,4 +1,0 @@
-# AS270642 (RAIOLINK-TELECOM)
-# RaioLink Telecom
-#
-2804:6f28::/32

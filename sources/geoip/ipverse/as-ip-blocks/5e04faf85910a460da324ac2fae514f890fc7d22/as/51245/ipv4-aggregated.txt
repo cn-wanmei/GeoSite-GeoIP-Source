@@ -1,4 +1,0 @@
-# AS51245 (AS-CIT-RU)
-# Center of Information Technologies Ltd.
-#
-193.33.74.0/23

@@ -1,4 +1,0 @@
-# AS53100 (CRIARE-TELECOMUNICACOES-CONSULTORIA)
-# Criare Telecomunicações e Consultoria Ltda. - EPP
-#
-187.103.128.0/20

@@ -1,4 +1,0 @@
-# AS150374 (JMSTDCCL-AS-AP)
-# Jiang Men Shi Tian Da Cloud Co. Ltd
-#
-2001:df1:5fc0::/48

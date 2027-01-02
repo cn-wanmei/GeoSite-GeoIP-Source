@@ -1,4 +1,0 @@
-# AS25487 (DIGITALVALUE-AS)
-# Digital Value SL
-#
-217.13.80.0/20

@@ -1,4 +1,0 @@
-# AS146946 (TSNETWORK-AS-AP)
-# TS Network
-#
-103.171.232.0/23

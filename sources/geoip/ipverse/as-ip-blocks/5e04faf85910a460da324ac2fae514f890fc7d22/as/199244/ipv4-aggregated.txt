@@ -1,5 +1,0 @@
-# AS199244 (ALTUS-AS)
-# Digital Realty Croatia Llc
-#
-185.3.192.0/22
-185.174.127.0/24

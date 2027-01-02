@@ -1,4 +1,0 @@
-# AS152619 (VERYFAST-AS-TW)
-# Very Fast Network LTD
-#
-161.248.44.0/23

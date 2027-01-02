@@ -1,4 +1,0 @@
-# AS62792 (SSFCU)
-# Suncoast Credit Union
-#
-198.51.245.0/24

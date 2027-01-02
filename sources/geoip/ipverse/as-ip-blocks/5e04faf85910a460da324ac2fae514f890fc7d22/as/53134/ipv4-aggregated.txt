@@ -1,4 +1,0 @@
-# AS53134 (BRXNQT-TELECOMUNICACOES)
-# BRXNQT Telecomunicações Ltda
-#
-186.193.0.0/20

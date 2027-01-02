@@ -1,4 +1,0 @@
-# AS205657 (GOLITSYNO-AS)
-# Golitsyno Telecom Ltd
-#
-37.18.17.0/24

@@ -1,4 +1,0 @@
-# AS30935 (DATATRANS-CH-AS)
-# Datatrans AG
-#
-185.253.204.0/23

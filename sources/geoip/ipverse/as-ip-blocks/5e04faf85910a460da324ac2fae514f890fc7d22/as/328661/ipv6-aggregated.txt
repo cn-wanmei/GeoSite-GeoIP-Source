@@ -1,4 +1,0 @@
-# AS328661 (C-WAY-COMPUTERS)
-# C-Way Computers CC
-#
-2c0f:e898::/32

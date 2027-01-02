@@ -1,4 +1,0 @@
-# AS329741 (OPTIMAS-NETWORKS)
-# Dot Optimas Communications Limited
-#
-2c0f:4ba0::/32

@@ -1,4 +1,0 @@
-# AS154704 (IDNIC-GNINTERMEDIA-AS-ID)
-# PT Giga Network Intermedia
-#
-162.4.218.0/24

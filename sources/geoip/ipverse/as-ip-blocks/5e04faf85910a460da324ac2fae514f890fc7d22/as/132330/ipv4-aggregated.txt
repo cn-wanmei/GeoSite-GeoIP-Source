@@ -1,4 +1,0 @@
-# AS132330 (HCAL-AS-AP)
-# Hillsong Church Australia Ltd
-#
-103.12.165.0/24

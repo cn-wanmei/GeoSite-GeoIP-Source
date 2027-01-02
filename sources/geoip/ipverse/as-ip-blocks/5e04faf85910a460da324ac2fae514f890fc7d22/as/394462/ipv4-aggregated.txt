@@ -1,4 +1,0 @@
-# AS394462 (JUCE-CONNECT)
-# Juce Connect Inc.
-#
-204.69.221.0/24

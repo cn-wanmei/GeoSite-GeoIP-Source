@@ -1,4 +1,0 @@
-# AS209137 (SPRINGO)
-# Springo Srl
-#
-2a10:c00::/29

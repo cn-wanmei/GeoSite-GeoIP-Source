@@ -1,4 +1,0 @@
-# AS58023 (IT-ASSIST-AS)
-# IT Assist Services SRL
-#
-91.237.248.0/24

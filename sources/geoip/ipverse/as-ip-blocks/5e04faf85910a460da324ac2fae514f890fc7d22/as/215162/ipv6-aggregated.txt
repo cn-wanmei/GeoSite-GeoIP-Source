@@ -1,4 +1,0 @@
-# AS215162 (TROOLI)
-# Trooli Ltd.
-#
-2a0c:d6c0::/39

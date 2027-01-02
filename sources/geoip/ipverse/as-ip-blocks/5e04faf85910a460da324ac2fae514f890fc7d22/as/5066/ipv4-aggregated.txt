@@ -1,3 +1,0 @@
-# AS5066 (TERAS-4)
-# Teraswitch, Inc.
-#

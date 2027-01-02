@@ -1,4 +1,0 @@
-# AS45796 (UIH-BBCONNECT-AS-AP)
-# UIH / BB Connect
-#
-2402:9b00::/32

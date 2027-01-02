@@ -1,4 +1,0 @@
-# AS12610 (ASNETBASE)
-# Rockenstein AG
-#
-213.214.24.0/21

@@ -1,4 +1,0 @@
-# AS56752 (POLMSAS)
-# Ministerstwo Sprawiedliwosci
-#
-91.224.144.0/23

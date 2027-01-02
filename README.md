@@ -73,7 +73,7 @@ reports/      阶段性报告
 - [x] GeoSite：v2fly MIT 固定版本 1,572 个原始数据文件已归档；sing-geosite GPL-3.0-or-later stable/unstable 各 2,032 个 SRS 文件已归档。
 - [x] GeoSite：MetaCubeX 外部输入已拆分；dnsmasq-china-list、GFWList、WindowsSpyBlocker 已按各自许可证归档；无许可证的 xishang 和含未审查外部输入的 TrackerList 保持 review。
 - [x] P2：GeoSite 固定版本原始数据与 file-level manifest 已完成；v2fly 1,572、sing stable/unstable 各 2,032、已批准外部源 10。
-- [x] P2：ipverse 四个 CC0 GeoIP 产品已完成固定版本全量采集与 file-level manifest（294,806 个数据文件）；[ ] 其余 GeoIP 来源许可审查、独立采集与下游署名仍在推进。
+- [x] P2：ipverse 四个 CC0 GeoIP 产品已完成固定版本全量采集与 file-level manifest（当前 pin 294,767 个数据文件，Release r2 资产存储，旧 pin Git 树副本已于 2027-01-02 移除）；[ ] 其余 GeoIP 来源许可审查、独立采集与下游署名仍在推进。
 - [x] P3：固定 commit 的不可变 file-level JSONL manifest 已发布；Database 已消费主干清单并导入 5,636 条标签元数据（metadata-only）；随后完成 v2fly/sing 规则全量解析、include 展开、stable/unstable 差异、canonical candidates 和 2,032 条映射候选（均未批准公开）。
 
 GeoSite 已完成 v2fly、sing-geosite stable/unstable，以及 MetaCubeX 三个可许可外部输入源的固定版本归档；目前共 5,646 个原始文件、7,243,170 bytes，包含逐文件 SHA256、Git blob SHA、许可证文本和来源鸣谢。GeoIP 方面，ipverse 四个 CC0 产品已完成固定 commit 全量采集（新 pin 294,767 个数据文件，Release r2 资产存储，见下表；此前「仅为小样本」的旧结论已作废），但这不代表所有 GeoIP 来源均已完成，其余来源仍按许可状态隔离推进。下游已消费本仓库固定版本：Database 以 Source commit `477a118e52442c645a323eee95131cb1728d2cd8` 构建基础内部 snapshot（build_id `20270101-ee51cd50a5cb7881`，public_export=false，仅 v2fly+ipverse）；mapping 治理批准 active 2,005 项、pending 30 项，内部合并 snapshot 185,655 条（public_export=false，只存内部），已批准项的 sing 侧规则仅以合并结果进入该内部 snapshot，license_status=review 与公开隔离不变。Rules 阶段 3/4 多客户端内部适配已完成并全量对账，产物未公开、无订阅地址。
@@ -102,13 +102,21 @@ GeoSite 已完成 v2fly、sing-geosite stable/unstable，以及 MetaCubeX 三个
 
 | 产品 | 固定 commit | 数据文件数 | 数据字节数 | 校验记录数 |
 |---|---|---:|---:|---:|
-| as-ip-blocks | 5e04faf85910a460da324ac2fae514f890fc7d22 | 293,337 | 58,982,501 | 625,935 |
-| as-metadata | 88e788704a02e73521e64e092fc576ba3fd24787 | 2 | 78,996,337 | 253,764 |
-| country-ip-blocks | 69be18f77c1e71c7875682ed4cd3702bb324109a | 708 | 8,736,648 | 250,989 |
-| geo-ip-blocks | 3111af18fd633592809f0610378d726c6c9f7bc1 | 759 | 25,317,274 | 698,008 |
-| **合计** | 4 个独立固定快照 | **294,806** | **172,032,760** | **1,828,696** |
+| as-ip-blocks | 40ffa5748c259b53601693136b2c0c2edeab875e | 293,298 | 58,969,822 | 625,709 |
+| as-metadata | 9559136c58f952ffdb49409b60df0b61d646746a | 2 | 78,936,303 | 253,792 |
+| country-ip-blocks | fb7e0ec0b31775074eb1c5c6e663561a657ce99c | 708 | 8,736,640 | 250,989 |
+| geo-ip-blocks | 30183ebfa7696511c2cb0f0516def6d171176695 | 759 | 25,166,484 | 694,508 |
+| **合计** | 4 个独立固定快照（Release r2 资产） | **294,767** | **171,809,249** | **1,824,998** |
 
-- 四个产品均有独立 UPSTREAM_MANIFEST.json、JSONL 文件清单、LICENSE/README 证据、Git blob SHA、逐文件 SHA256 和大小。
+当前 pin 数据与逐文件 manifest 只存不可变 Release r2 资产
+（`geoip-ipverse-<product>-<pin>-r2`），Git 树只留 summary JSON、
+3 个试点样本与 `manifests/ipverse-recovery-manifest.json`
+（来源/pin/资产名/SHA256/文件数/恢复步骤）；旧 pin Git 树副本
+294,822 文件已于 2027-01-02 经用户批准从当前树移除，不改写
+历史、不删 Release，旧 pin 可由 Git 历史（移除前 commit
+`5e033a3dd153cbbaf99a73dee98a09e492c6a186`）或上游旧 commit 恢复。
+
+- 四个产品均有独立 UPSTREAM_MANIFEST.json、JSONL 文件清单（在 Release 资产内）、LICENSE/README 证据、Git blob SHA、逐文件 SHA256 和大小；summary JSON 在 Git `manifests/generated/geoip/ipverse/`。
 - as-ip-blocks 的 56 个文件存在上游 metadata 字段缺失警告（handle/description），不代表文件完整性失败；需保留 warning 并在下游模型中允许字段缺失。
 - as-metadata 包含完整 CSV/JSON 原始文件；不能将它们与逐 ASN prefix 列表混为一类。
 - country-ip-blocks 表示 RIR 注册国家，不是实际地理位置；geo-ip-blocks 表示注册国家网络范围，也不等于流量定位。
@@ -124,7 +132,7 @@ GeoSite 已完成 v2fly、sing-geosite stable/unstable，以及 MetaCubeX 三个
 ## 更新与回滚
 
 - 上游升级走同批次 pin 升级流程：新固定版本采集、逐文件哈希复核、manifest 发布，旧 pin 快照保留可回溯。
-- 大体积已批准归档走 GitHub Release 资产，Git 树停止新增大文件（存储门禁见 docs/STORAGE_POLICY.md）；批准前不迁移、不删数据。
+- 大体积已批准归档走 GitHub Release 资产，Git 树停止新增大文件（存储门禁见 docs/STORAGE_POLICY.md）；ipverse 旧 pin 当前树副本已于 2027-01-02 经用户批准移除，其余存量删除仍须单独批准。
 
 ## 参与贡献
 
@@ -133,10 +141,10 @@ GeoSite 已完成 v2fly、sing-geosite stable/unstable，以及 MetaCubeX 三个
 
 ## 当前状态（2027-01-02，单一事实源）
 
-- **本仓库职责不变**：上游原始数据采集与归档。v2fly 1,572 文件（MIT）、sing-geosite stable/unstable 新 pin 各 2,035 SRS（license_status=review，metadata-only 登记+内部归档，legacy Git 快照保留旧 pin；2027-01-02 三上游同批次 pin 升级执行中，ipverse 新快照走 Release 资产待 CI 发布）、ipverse 四产品 294,806 文件（CC0 发布产品口径）等固定版本归档与 file-level manifest 已完成；其余 GeoIP 来源按许可状态隔离推进，未完成者不冒充完成。
+- **本仓库职责不变**：上游原始数据采集与归档。v2fly 1,572 文件（MIT）、sing-geosite stable/unstable 新 pin 各 2,035 SRS（license_status=review，metadata-only 登记+内部归档，legacy Git 快照保留旧 pin；2027-01-02 三上游同批次 pin 升级执行中，ipverse 新快照走 Release 资产待 CI 发布）、ipverse 四产品当前 pin 294,767 文件（CC0 发布产品口径，Release r2 资产存储，旧 pin Git 树副本已移除）等固定版本归档与 file-level manifest 已完成；其余 GeoIP 来源按许可状态隔离推进，未完成者不冒充完成。
 - **下游实测状态**：Database mapping active **2,005**、pending **30**，内部合并 snapshot **185,655** 条（public_export=false）；Rules 阶段 3（Mihomo/sing-box/Egern）与阶段 4（Surge/Shadowrocket/Quantumult X/Loon/V2Ray/Xray）内部适配已完成。全部产物只在内部，未公开导出、无订阅地址。
 - **许可证**：根目录 `LICENSE` 为 MIT（Copyright cn-wanmei），仅覆盖本仓库自有代码与文档，不重新许可归档的上游数据；review/restricted 数据不因该文件获得额外权利，sing-geosite 继续 review 隔离。
-- **存储**：存储决策包已成文（docs/STORAGE_DECISION_PACK.md，只决策不迁移），待用户决策；批准前不迁移、不删数据。
+- **存储**：分层存储已采纳（docs/STORAGE_POLICY.md）；ipverse 当前 pin 走 Release r2 资产，旧 pin Git 树副本 294,822 文件已于 2027-01-02 经用户批准从当前树移除（不改写历史，恢复见 manifests/ipverse-recovery-manifest.json），sing legacy SRS 未动。
 - **底线**：公开导出保持关闭，开启须用户单独批准；RIR 注册国家不冒充真实 IP 地理位置。
 
 ## License

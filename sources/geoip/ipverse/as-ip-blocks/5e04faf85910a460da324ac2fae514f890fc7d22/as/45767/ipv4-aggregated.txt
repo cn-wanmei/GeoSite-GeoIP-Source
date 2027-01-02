@@ -1,4 +1,0 @@
-# AS45767 (FNIS-IN-AS)
-# FIS global Solutions India Private Limited
-#
-203.89.152.0/22

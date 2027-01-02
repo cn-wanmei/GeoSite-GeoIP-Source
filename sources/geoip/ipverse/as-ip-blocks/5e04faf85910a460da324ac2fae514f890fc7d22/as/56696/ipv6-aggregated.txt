@@ -1,3 +1,0 @@
-# AS56696 (ASLIQUID-MPLS)
-# Liquid Telecommunications Ltd
-#

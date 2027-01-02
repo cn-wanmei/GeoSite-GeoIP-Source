@@ -1,4 +1,0 @@
-# AS61657 (GOIAS-NET-TELECOM)
-# Goias Net Telecom Ltda
-#
-2804:1c80::/32

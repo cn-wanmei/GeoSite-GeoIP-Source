@@ -1,4 +1,0 @@
-# AS201438 (SCHROEDER-BZ-DE-AS)
-# Schroeder Bauzentrum GmbH Heide & Co. KG
-#
-185.74.244.0/22

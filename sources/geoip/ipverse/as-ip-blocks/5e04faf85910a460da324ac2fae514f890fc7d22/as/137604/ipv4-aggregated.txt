@@ -1,4 +1,0 @@
-# AS137604 (STPLABAD-AS)
-# Sahjanand Telecom Pvt Ltd
-#
-103.113.112.0/22

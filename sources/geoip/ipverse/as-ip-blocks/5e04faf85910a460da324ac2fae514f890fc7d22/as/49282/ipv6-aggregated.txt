@@ -1,5 +1,0 @@
-# AS49282 (FICOLO)
-# Glesys Sweden AB
-#
-2a03:e580::/29
-2a10:d680::/29

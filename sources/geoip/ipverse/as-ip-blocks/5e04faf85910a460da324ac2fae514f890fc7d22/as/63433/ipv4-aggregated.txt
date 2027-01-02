@@ -1,4 +1,0 @@
-# AS63433 (BRIGHTWOOD-CAPITAL-ASN)
-# Brightwood Capital Advisors LLC
-#
-65.200.177.0/24

@@ -1,4 +1,0 @@
-# AS206782 (AS-GPL)
-# GPLExpert SARL
-#
-185.176.148.0/22

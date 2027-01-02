@@ -1,3 +1,0 @@
-# AS23588 (KEP-AS)
-# KAKAO Enterprise
-#

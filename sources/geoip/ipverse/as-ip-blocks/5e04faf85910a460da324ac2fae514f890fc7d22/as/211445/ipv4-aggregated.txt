@@ -1,4 +1,0 @@
-# AS211445 (MEUKRALUPY)
-# Mesto Kralupy nad Vltavou
-#
-78.108.127.0/24

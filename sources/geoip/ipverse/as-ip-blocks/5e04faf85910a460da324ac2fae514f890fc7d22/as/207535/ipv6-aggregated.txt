@@ -1,4 +1,0 @@
-# AS207535 (SONEXTIS)
-# SONEXTIS GmbH
-#
-2a10:ab40::/32

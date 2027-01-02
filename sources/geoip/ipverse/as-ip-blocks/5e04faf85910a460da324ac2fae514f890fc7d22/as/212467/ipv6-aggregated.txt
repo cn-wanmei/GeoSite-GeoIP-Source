@@ -1,4 +1,0 @@
-# AS212467 (MANDELBIT)
-# Mandelbit SRL
-#
-2001:67c:2fbc::/48

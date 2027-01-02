@@ -1,3 +1,0 @@
-# AS54636 (AS-DBIO)
-# Rackspace Hosting
-#

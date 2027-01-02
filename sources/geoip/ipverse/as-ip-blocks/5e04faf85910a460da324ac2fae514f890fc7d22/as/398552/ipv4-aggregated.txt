@@ -1,4 +1,0 @@
-# AS398552 (CISD-ASN)
-# Cleburne Independent School District
-#
-134.195.183.0/24

@@ -1,4 +1,0 @@
-# AS153894 (BADACOMMUNICATIONS-AS-AP)
-# Bada Communications
-#
-165.99.77.0/24

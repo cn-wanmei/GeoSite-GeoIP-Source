@@ -1,4 +1,0 @@
-# AS207760 (AS-INTICHAR)
-# Mag. phil. Lorenz Intichar
-#
-2001:67c:1974::/48

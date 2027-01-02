@@ -1,4 +1,0 @@
-# AS53241 (MCNET-SERVICOS-COMUNICACOES)
-# Mcnet Serviços de Comunicações Ltda
-#
-2804:5764::/32

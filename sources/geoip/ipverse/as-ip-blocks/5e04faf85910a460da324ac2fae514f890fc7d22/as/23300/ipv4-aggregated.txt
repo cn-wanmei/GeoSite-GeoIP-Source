@@ -1,4 +1,0 @@
-# AS23300 (JCS-NET)
-# James Clendenan Systems Ltd.
-#
-23.161.248.0/24

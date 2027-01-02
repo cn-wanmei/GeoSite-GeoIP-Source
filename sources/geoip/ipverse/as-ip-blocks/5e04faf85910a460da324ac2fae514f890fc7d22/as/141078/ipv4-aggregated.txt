@@ -1,4 +1,0 @@
-# AS141078 (AMANNA-AS-ID)
-# PT Amanna Media Link
-#
-103.155.246.0/23

@@ -1,4 +1,0 @@
-# AS208001 (NORDLOVXOLBY)
-# Nordlo Vaxjo & Ljungby AB
-#
-2a13:a4c0::/29

@@ -1,4 +1,0 @@
-# AS2769 (NEBRASKA)
-# State of Nebraska / Office of the CIO
-#
-164.119.0.0/16

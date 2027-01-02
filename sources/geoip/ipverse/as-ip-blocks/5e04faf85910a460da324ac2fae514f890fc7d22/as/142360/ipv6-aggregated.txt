@@ -1,4 +1,0 @@
-# AS142360 (IMUN-AS-ID)
-# PT Internet Mulia Untuk Negeri
-#
-2401:2620::/32

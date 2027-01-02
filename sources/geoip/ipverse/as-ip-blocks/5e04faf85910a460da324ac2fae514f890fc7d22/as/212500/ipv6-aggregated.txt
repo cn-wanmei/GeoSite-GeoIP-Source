@@ -1,4 +1,0 @@
-# AS212500 (SURFNET)
-# Surfnett AS
-#
-2a14:9c80::/29

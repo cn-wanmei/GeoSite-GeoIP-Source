@@ -1,4 +1,0 @@
-# AS30801 (STELOGY)
-# Nomotech SAS
-#
-2a04:1e00::/29

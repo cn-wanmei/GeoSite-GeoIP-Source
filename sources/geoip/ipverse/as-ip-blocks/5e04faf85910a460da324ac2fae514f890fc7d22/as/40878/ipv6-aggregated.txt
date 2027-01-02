@@ -1,3 +1,0 @@
-# AS40878 (ADNS-ASN)
-# Advanced Data and Network Solutions Inc.
-#

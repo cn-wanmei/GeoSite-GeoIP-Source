@@ -1,4 +1,0 @@
-# AS266425 (FRANZONI-TELECOMUNICACOES)
-# Franzoni Telecomunicações
-#
-2804:37a0::/32

@@ -1,5 +1,0 @@
-# AS52519 (RODRIGO-PRZYBYCIEN)
-# rodrigo przybycien
-#
-177.152.56.0/22
-177.152.62.0/23

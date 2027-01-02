@@ -1,4 +1,0 @@
-# AS53202 (ACESSO10-TELECOM)
-# Acesso10 Telecom
-#
-2804:1dc::/32

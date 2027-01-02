@@ -1,4 +1,0 @@
-# AS19653 (CTSTELECOM)
-# CTS Communications Corp
-#
-2605:8200::/32

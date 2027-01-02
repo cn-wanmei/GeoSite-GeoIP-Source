@@ -1,4 +1,0 @@
-# AS7332 (LIGHTBOUND-AS)
-# LightBound LLC
-#
-2001:430::/32

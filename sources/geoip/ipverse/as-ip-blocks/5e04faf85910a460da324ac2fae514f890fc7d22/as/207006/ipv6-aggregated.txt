@@ -1,5 +1,0 @@
-# AS207006 (MACRONET)
-# Antti Johannes Wilhelm Brummer
-#
-2001:678:122c::/48
-2a0a:73c0::/29

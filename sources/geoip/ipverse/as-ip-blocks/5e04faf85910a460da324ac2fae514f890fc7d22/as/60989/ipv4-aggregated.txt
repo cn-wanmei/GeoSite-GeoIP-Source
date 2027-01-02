@@ -1,6 +1,0 @@
-# AS60989 (SINERGIA)
-# Sinergia Telecomunication S.R.L.
-#
-5.181.192.0/22
-85.155.160.0/21
-185.21.248.0/22

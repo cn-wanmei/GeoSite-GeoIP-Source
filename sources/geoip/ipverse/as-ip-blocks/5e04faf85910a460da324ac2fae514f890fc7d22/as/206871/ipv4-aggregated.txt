@@ -1,4 +1,0 @@
-# AS206871 (FINSIB)
-# FinSib SD LLC
-#
-195.19.31.0/24

@@ -1,4 +1,0 @@
-# AS209405 (WESTFALEN)
-# Westfalen Beteiligungen Aktiengesellschaft
-#
-139.28.244.0/22

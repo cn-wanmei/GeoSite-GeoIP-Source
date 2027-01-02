@@ -1,4 +1,0 @@
-# AS208660 (WEKEO-CLOUDFERRO)
-# CloudFerro S.A
-#
-185.226.254.0/23

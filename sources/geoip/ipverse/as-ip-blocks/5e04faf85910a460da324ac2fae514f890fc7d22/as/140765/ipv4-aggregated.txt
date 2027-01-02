@@ -1,4 +1,0 @@
-# AS140765 (VINANET-AS-VN)
-# Vi Na Network Services Joint Stock Company
-#
-103.160.6.0/23

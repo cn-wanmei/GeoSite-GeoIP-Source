@@ -1,4 +1,0 @@
-# AS4645 (ASN-HKNET-AP)
-# HKNet Co. Ltd.
-#
-202.67.142.0/24

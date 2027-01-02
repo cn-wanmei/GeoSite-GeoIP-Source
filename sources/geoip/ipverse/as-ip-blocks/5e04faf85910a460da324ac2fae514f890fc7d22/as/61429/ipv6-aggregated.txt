@@ -1,4 +1,0 @@
-# AS61429 (AS-CASTOR)
-# Castor Marine B.V.
-#
-2a03:1340::/32

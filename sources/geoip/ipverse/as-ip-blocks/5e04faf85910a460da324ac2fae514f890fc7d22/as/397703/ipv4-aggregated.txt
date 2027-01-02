@@ -1,4 +1,0 @@
-# AS397703 (APOG-GRAMBLING)
-# Boldyn Networks Higher Ed LLC
-#
-69.80.177.0/24

@@ -1,4 +1,0 @@
-# AS13128 (LIT-BERLIN-AS)
-# IT-Dienstleistungszentrum Berlin
-#
-141.15.0.0/16

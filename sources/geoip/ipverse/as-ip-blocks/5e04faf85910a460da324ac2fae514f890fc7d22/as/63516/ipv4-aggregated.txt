@@ -1,4 +1,0 @@
-# AS63516 (TRANSIX-AS-NET)
-# Transhybrid Internet Xchange
-#
-103.42.122.0/24

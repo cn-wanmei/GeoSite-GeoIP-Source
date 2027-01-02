@@ -1,4 +1,0 @@
-# AS47124 (RGURU-AS)
-# Ryazanskiy State University
-#
-91.203.180.0/22

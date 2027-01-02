@@ -1,4 +1,0 @@
-# AS56620 (NBRM-AS-OWN)
-# National Bank of the Republic of Macedonia
-#
-91.226.20.0/23

@@ -1,4 +1,0 @@
-# AS60799 (BAADER-BANK-AG-AS)
-# Baader Bank AG
-#
-2001:67c:1748::/48

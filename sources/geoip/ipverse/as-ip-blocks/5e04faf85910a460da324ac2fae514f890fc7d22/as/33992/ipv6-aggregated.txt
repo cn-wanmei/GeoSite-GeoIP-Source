@@ -1,4 +1,0 @@
-# AS33992 (MASSRESPONSE-AS2)
-# Mass Response Service GmbH
-#
-2a07:1740::/29

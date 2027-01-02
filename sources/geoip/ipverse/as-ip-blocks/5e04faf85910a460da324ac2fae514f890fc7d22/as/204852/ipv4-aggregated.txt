@@ -1,4 +1,0 @@
-# AS204852 (NV-AT)
-# Niederoesterreichische Versicherung AG
-#
-194.37.2.0/23

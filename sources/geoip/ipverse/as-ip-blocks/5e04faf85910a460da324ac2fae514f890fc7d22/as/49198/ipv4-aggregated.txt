@@ -1,4 +1,0 @@
-# AS49198 (MAKSNET-AS)
-# MAKSNET d.o.o. Beograd
-#
-185.47.209.0/24

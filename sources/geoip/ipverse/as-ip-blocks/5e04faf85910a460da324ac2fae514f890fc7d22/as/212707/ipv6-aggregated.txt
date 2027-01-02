@@ -1,4 +1,0 @@
-# AS212707 (KEVIWLAN-HU-AS)
-# KeviWLAN Informatikai Kft.
-#
-2a10:5bc0::/29

@@ -1,4 +1,0 @@
-# AS21420 (SWEDBANK-AS)
-# Swedbank AB
-#
-193.109.235.0/24

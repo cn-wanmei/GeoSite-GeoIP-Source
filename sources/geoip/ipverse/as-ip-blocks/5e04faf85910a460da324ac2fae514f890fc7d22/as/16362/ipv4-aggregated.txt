@@ -1,4 +1,0 @@
-# AS16362 (THE-LONDON-METAL-EXCHANGE)
-# The London Metal Exchange
-#
-66.33.92.0/23

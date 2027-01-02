@@ -1,4 +1,0 @@
-# AS398477 (VELO-VELVET-ASN-01)
-# Velo IT Group
-#
-139.64.207.0/24

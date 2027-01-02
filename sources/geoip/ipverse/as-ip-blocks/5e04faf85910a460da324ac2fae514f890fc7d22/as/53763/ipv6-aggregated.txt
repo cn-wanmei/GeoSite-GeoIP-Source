@@ -1,4 +1,0 @@
-# AS53763 (LAKESIDE)
-# Lakeside Network LLC
-#
-2602:f9f7::/40

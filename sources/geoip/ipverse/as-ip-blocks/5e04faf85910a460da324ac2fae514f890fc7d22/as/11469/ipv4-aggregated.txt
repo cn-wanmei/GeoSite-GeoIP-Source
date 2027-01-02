@@ -1,5 +1,0 @@
-# AS11469 (ZONECLOUD)
-# ZoneCloud Network LLC
-#
-23.144.232.0/24
-178.83.225.0/24

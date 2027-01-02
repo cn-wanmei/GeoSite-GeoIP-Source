@@ -1,4 +1,0 @@
-# AS210068 (AVATOR-GROUP)
-# Avator-Group LLC
-#
-194.15.55.0/24

@@ -1,4 +1,0 @@
-# AS43607 (BACH-IT)
-# Florian Bach
-#
-193.17.2.0/24

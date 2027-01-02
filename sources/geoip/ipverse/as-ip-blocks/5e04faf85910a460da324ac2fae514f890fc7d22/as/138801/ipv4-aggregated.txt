@@ -1,4 +1,0 @@
-# AS138801 (SGBIPL-AS)
-# Sg Broadband Internet Pvt.ltd.
-#
-103.140.254.0/23

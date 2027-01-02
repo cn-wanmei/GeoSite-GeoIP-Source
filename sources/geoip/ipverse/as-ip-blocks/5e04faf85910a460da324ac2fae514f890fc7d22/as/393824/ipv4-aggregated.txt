@@ -1,4 +1,0 @@
-# AS393824 (APOG-LENOIR-RHYNE)
-# Boldyn Networks Higher Ed LLC
-#
-64.189.148.0/23

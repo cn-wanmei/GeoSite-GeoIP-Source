@@ -1,4 +1,0 @@
-# AS211810 (AHOP-AS)
-# American Heart of Poland SA
-#
-91.234.44.0/24

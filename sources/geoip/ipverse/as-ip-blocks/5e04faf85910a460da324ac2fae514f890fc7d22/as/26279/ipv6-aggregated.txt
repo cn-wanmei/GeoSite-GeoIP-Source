@@ -1,3 +1,0 @@
-# AS26279 (ANCC)
-# Advanced Networking and Communications Corporation
-#

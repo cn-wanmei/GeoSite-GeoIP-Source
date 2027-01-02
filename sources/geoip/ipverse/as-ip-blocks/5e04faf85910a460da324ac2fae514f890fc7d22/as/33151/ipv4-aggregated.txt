@@ -1,4 +1,0 @@
-# AS33151 (TRUSTWAVE-ASN)
-# Trustwave Holdings Inc.
-#
-64.37.231.0/24

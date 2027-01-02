@@ -1,5 +1,0 @@
-# AS13347 (MIDWEST-CABLE)
-# Midwest Cable
-#
-170.205.4.0/22
-213.177.174.0/24

@@ -1,4 +1,0 @@
-# AS8219 (RU-ISKH-20180719)
-# Inna Grigorevna Khoruzhaya
-#
-80.71.154.0/24

@@ -1,3 +1,0 @@
-# AS63015 (DALLAS-DATACENTER)
-# Dallas Data Center
-#

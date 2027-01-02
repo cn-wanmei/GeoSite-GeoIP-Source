@@ -1,4 +1,0 @@
-# AS329627 (WINGU-TANZANIA)
-# Wingu Tanzania Limited
-#
-102.204.188.0/23

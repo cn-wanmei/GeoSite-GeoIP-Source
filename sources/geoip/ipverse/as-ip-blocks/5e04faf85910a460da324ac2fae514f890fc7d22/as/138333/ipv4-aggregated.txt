@@ -1,4 +1,0 @@
-# AS138333 (KOMSPEC1-AS-AP)
-# Butuan Baulete Corporation
-#
-103.159.26.0/23

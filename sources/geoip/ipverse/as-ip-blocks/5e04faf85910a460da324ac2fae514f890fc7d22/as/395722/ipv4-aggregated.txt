@@ -1,4 +1,0 @@
-# AS395722 (NEWRELIC-AS-2)
-# New Relic
-#
-152.38.159.0/24

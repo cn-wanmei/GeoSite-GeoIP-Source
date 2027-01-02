@@ -1,4 +1,0 @@
-# AS138212 (SPACENET-AS-AP)
-# SpaceNet Ltd.
-#
-2403:9040::/32

@@ -1,4 +1,0 @@
-# AS63319 (FDU)
-# Fairleigh Dickinson University
-#
-132.238.0.0/16

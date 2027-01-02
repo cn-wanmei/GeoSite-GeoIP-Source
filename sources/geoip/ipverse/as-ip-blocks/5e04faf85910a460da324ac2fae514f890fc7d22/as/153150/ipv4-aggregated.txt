@@ -1,4 +1,0 @@
-# AS153150 (IDNIC-GNAP-AS-ID)
-# PT Gerbang Nasional Akses Prima
-#
-160.191.181.0/24

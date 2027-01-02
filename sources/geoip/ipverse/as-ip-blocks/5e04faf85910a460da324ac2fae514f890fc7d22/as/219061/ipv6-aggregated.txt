@@ -1,4 +1,0 @@
-# AS219061 (FREETATO)
-# Fritato Group Limited Liability Company
-#
-2a0c:a9c7:190::/48

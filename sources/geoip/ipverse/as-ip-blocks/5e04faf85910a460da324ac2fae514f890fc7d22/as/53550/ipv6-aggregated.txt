@@ -1,4 +1,0 @@
-# AS53550 (AS53550)
-# NTT Cloud Communications US Inc.
-#
-2a00:fa60::/32

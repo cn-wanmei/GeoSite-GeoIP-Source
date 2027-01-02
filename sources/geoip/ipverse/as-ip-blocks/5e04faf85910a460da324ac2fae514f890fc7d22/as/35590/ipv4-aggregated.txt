@@ -1,4 +1,0 @@
-# AS35590 (OMEGACOM)
-# Omegacom S.R.L.S.
-#
-178.239.37.0/24

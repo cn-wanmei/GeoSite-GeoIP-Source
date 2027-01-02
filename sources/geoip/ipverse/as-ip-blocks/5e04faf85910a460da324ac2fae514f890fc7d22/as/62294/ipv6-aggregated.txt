@@ -1,3 +1,0 @@
-# AS62294 (DATA-TARGET)
-# Data Target d.o.o.
-#

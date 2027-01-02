@@ -1,4 +1,0 @@
-# AS53133 (P-K-NETWORKS)
-# P & K Networks e Telecomunicações Ltda
-#
-186.192.192.0/20

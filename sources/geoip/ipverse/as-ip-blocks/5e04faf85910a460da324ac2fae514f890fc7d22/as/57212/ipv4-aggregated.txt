@@ -1,4 +1,0 @@
-# AS57212 (NEXTCONTACT-AS)
-# Mercury LLC
-#
-185.212.28.0/22

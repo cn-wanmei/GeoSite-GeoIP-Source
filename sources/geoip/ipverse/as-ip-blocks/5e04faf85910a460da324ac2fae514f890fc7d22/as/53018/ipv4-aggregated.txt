@@ -1,4 +1,0 @@
-# AS53018 (VIANA-VIANA-COMUNICACAO)
-# Viana & Viana Comunicaçao LTDA-ME
-#
-177.72.128.0/20

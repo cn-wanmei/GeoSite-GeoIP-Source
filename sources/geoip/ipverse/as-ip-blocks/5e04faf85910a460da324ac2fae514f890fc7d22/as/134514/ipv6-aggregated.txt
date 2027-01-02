@@ -1,3 +1,0 @@
-# AS134514 (COMPEVO-AS-AP)
-# compevo communications
-#

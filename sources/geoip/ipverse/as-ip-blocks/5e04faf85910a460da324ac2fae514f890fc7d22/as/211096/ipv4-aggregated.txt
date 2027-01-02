@@ -1,4 +1,0 @@
-# AS211096 (AS-MHS)
-# Gluecklich GmbH
-#
-95.156.203.0/24

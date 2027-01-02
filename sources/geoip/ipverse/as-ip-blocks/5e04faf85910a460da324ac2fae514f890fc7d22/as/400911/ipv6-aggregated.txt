@@ -1,3 +1,0 @@
-# AS400911 (FAO-PHIRE)
-# PhireLink
-#

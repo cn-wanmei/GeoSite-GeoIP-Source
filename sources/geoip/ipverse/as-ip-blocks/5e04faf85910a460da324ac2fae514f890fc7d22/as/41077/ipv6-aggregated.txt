@@ -1,3 +1,0 @@
-# AS41077 (PEGASUS-ASN)
-# Pegasus Hava Tasimaciligi A.S.
-#

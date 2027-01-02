@@ -1,4 +1,0 @@
-# AS42024 (CRYPTOPRO-AS)
-# CryptoPro LTD
-#
-193.37.157.0/24

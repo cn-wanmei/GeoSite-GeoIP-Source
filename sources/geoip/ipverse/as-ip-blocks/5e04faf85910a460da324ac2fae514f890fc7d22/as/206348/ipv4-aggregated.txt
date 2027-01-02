@@ -1,5 +1,0 @@
-# AS206348 (HOLLANDDATACENTERSBV)
-# Holland Datacenters B.V.
-#
-89.47.8.0/23
-185.159.250.0/23

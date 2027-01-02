@@ -1,4 +1,0 @@
-# AS329582 (SAVANNA-FIBRE-KENYA)
-# Savanna Fibre (K) Limited
-#
-102.205.84.0/22

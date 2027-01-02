@@ -1,4 +1,0 @@
-# AS395072 (ODBM-3000)
-# Our Daily Bread Ministries
-#
-204.225.122.0/23

@@ -1,4 +1,0 @@
-# AS327977 (FAMILY-BANK)
-# Family Bank Ltd
-#
-196.1.116.0/23

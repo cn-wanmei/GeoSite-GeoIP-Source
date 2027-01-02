@@ -1,4 +1,0 @@
-# AS9753 (DAU-AS)
-# Dong-A Universirty
-#
-168.115.0.0/16

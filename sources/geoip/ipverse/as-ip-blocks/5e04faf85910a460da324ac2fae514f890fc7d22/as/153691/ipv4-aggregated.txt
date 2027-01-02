@@ -1,4 +1,0 @@
-# AS153691 (WCICS-AS-AP)
-# Will Connect Internet Communication Services
-#
-163.223.90.0/23

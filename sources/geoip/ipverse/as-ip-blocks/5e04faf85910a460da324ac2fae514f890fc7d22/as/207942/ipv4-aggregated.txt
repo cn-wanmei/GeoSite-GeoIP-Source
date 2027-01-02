@@ -1,4 +1,0 @@
-# AS207942 (IPCENTRAL)
-# NiceCloud B.V.
-#
-45.152.248.0/24

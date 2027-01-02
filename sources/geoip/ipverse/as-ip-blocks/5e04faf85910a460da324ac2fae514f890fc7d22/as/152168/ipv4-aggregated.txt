@@ -1,4 +1,0 @@
-# AS152168 (A1NETWORK-AS-AP)
-# A1 Network
-#
-36.50.104.0/23

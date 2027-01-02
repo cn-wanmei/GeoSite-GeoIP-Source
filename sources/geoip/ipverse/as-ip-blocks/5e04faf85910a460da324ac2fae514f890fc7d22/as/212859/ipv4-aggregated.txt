@@ -1,4 +1,0 @@
-# AS212859 (KRONOSNET)
-# KXCOMM s.r.o.
-#
-86.111.213.0/24

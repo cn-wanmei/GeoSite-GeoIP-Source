@@ -1,4 +1,0 @@
-# AS63032 (DICOMGRID)
-# DICOM Grid Inc
-#
-209.163.97.0/24

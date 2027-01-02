@@ -1,4 +1,0 @@
-# AS23947 (MORATELINDONAP-AS-ID)
-# PT.Mora Telematika Indonesia
-#
-2400:dc00:4007::/48

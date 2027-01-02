@@ -1,4 +1,0 @@
-# AS43851 (LWBNET)
-# Etheroute Ltd
-#
-212.212.24.0/24

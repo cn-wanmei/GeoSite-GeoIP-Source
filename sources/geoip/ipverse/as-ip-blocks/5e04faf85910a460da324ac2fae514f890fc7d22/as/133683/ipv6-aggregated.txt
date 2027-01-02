@@ -1,3 +1,0 @@
-# AS133683 (ZNETCLOUD-AS)
-# ZNet Cloud Services
-#

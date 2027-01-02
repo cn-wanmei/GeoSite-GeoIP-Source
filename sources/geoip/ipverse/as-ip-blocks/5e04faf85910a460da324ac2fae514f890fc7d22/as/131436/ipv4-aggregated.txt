@@ -1,4 +1,0 @@
-# AS131436 (VSSIC-VN)
-# Information Technology and Digital Transformation Center - Vietnam Social Security
-#
-103.57.112.0/22

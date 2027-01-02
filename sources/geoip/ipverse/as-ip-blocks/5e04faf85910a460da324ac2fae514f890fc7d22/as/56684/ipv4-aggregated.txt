@@ -1,4 +1,0 @@
-# AS56684 (OSCARS-AS)
-# Oscar Downstream SRL
-#
-92.114.106.0/24

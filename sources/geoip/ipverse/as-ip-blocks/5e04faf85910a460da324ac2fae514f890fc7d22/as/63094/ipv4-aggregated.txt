@@ -1,4 +1,0 @@
-# AS63094 (JAIXP-SERVICES)
-# Office of Utilities Regulation
-#
-149.112.196.0/24

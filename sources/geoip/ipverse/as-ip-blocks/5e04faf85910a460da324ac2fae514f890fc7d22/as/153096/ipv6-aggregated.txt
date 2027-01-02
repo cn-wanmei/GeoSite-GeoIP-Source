@@ -1,3 +1,0 @@
-# AS153096 (IDNIC-HSCNET-AS-ID)
-# PT High Speed Connection Network
-#

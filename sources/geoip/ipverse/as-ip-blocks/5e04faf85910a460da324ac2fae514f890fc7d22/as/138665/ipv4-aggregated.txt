@@ -1,4 +1,0 @@
-# AS138665 (GKNETWORK-AS-AP)
-# GK Network
-#
-103.136.0.0/23

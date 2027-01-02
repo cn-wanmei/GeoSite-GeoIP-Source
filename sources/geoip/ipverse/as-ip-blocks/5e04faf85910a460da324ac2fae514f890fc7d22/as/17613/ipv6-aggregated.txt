@@ -1,3 +1,0 @@
-# AS17613 (KTEINFO-AS)
-# KTE Information and Communications
-#

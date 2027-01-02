@@ -1,5 +1,0 @@
-# AS52747 (WSP-SERVICOS-TELECOMUNICACOES)
-# Wsp Serviços de Telecomunicações Ltda
-#
-138.99.108.0/22
-177.130.48.0/20

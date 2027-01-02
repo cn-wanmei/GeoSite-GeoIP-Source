@@ -1,4 +1,0 @@
-# AS47284 (LTAB-AS)
-# Biedriba Latvijas Transportlidzeklu apdrosinataju birojs
-#
-195.182.47.0/24

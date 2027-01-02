@@ -1,4 +1,0 @@
-# AS16365 (COMMERZBANK)
-# Commerzbank Aktiengesellschaft
-#
-2a00:d580::/32

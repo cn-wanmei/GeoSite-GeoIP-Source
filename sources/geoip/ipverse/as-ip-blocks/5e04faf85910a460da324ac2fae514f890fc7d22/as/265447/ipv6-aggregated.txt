@@ -1,4 +1,0 @@
-# AS265447 (HILINK-COMUNICACOES)
-# Hilink Comunicações
-#
-2804:3448::/32

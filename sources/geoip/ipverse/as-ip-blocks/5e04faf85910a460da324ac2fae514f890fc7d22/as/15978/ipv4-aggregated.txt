@@ -1,4 +1,0 @@
-# AS15978 (BOBST-MEX-SA)
-# Bobst MEX SA
-#
-195.189.204.0/23

@@ -1,3 +1,0 @@
-# AS402165 (BROWSERSTACK-INC)
-# Browserstack Inc.
-#

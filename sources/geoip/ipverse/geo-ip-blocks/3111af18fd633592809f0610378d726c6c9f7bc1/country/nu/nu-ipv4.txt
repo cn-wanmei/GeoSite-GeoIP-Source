@@ -1,8 +1,0 @@
-# Country: Niue (NU)
-# Address family: IPv4
-# Export mode: Aggregated
-#
-14.1.76.0/23
-14.137.50.0/24
-49.156.48.0/22
-202.59.4.0/22

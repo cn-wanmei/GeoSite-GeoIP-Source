@@ -1,3 +1,0 @@
-# AS212390 (CENTRALNIC-ANYCAST-J)
-# CentralNic Ltd
-#

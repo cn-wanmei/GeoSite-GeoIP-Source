@@ -1,3 +1,0 @@
-# AS9149 (GIECB)
-# Groupement des cartes bancaires GIE
-#

@@ -1,4 +1,0 @@
-# AS7611 (WNETWORK-AS-AP)
-# W Network Inc.
-#
-203.114.64.0/22

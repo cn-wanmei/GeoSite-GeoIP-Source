@@ -1,4 +1,0 @@
-# AS153925 (IDNIC-TIMELESS-AS-ID)
-# PT Timeless Network Group
-#
-2001:df5:92c0::/48

@@ -1,4 +1,0 @@
-# AS202005 (ASBONAREA)
-# Corporacion Alimentaria Guissona S.A
-#
-2a04:3300::/29

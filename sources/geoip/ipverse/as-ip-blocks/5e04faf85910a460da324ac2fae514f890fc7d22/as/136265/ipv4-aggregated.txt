@@ -1,3 +1,0 @@
-# AS136265 (SPLUNKINC-AS-AP)
-# Splunk Inc.
-#

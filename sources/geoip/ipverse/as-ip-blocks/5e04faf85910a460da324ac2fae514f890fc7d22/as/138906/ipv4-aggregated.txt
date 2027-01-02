@@ -1,4 +1,0 @@
-# AS138906 (MINISTRYOFCULTURE-AS-AP)
-# Ministry of Culture
-#
-103.137.18.0/24

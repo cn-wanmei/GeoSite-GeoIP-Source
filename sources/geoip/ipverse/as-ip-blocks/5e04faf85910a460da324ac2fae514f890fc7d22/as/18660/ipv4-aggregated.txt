@@ -1,4 +1,0 @@
-# AS18660 (KSUONLINE-I2)
-# Kentucky State University
-#
-216.249.132.0/22

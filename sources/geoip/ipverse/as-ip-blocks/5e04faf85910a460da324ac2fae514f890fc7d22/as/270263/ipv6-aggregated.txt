@@ -1,4 +1,0 @@
-# AS270263 (F-J-C)
-# F J C Evolution Provedores de Internet Ltda
-#
-2804:6954::/32

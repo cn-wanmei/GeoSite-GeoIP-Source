@@ -1,4 +1,0 @@
-# AS207628 (ESTYA-AS)
-# Eduardo Senin Herrero
-#
-176.119.207.0/24

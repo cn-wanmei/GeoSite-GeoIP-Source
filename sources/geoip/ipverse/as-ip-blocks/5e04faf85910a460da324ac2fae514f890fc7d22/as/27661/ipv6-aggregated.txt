@@ -1,4 +1,0 @@
-# AS27661 (NETWORK-INFORMATION-CENTER)
-# Network Information Center México
-#
-2001:1201:10::/48

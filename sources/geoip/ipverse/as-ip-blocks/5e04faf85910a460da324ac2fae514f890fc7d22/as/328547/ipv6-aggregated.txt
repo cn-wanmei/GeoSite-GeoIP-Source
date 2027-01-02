@@ -1,4 +1,0 @@
-# AS328547 (DEVINITY-AS)
-# Devinity Trading PTY LTD
-#
-2c0f:ea90::/32

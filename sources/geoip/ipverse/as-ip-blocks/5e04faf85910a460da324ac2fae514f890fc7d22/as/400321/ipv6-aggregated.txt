@@ -1,3 +1,0 @@
-# AS400321 (ARC-NET)
-# Arcosa Inc.
-#

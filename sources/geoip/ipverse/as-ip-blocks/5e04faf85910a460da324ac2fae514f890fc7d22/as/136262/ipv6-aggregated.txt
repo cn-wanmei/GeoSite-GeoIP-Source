@@ -1,4 +1,0 @@
-# AS136262 (ASIAPACIFICCOMMUNICATIONLIMITED-AS-AP)
-# Asia Pacific Communication Limited
-#
-2400:ad40::/32

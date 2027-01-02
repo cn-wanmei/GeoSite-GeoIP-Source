@@ -1,4 +1,0 @@
-# AS16541 (ERICKSON-AS)
-# Erickson Living Management LLC
-#
-204.10.187.0/24

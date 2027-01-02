@@ -1,4 +1,0 @@
-# AS35065 (LEIPZIGER-MESSE-AS)
-# Leipziger Messe GmbH
-#
-2a10:9a40::/39

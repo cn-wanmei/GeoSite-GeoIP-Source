@@ -1,3 +1,0 @@
-# AS136662 (BSTACK-AS)
-# Browserstack Software Pvt Ltd
-#

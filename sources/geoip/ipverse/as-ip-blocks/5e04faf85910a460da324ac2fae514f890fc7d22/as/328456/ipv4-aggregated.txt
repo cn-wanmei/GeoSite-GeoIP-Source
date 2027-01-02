@@ -1,4 +1,0 @@
-# AS328456 (PATTERN-MATCHED-TECHNOLOGIES-AS)
-# Pattern Matched Technologies (Pty) Ltd
-#
-102.69.244.0/23

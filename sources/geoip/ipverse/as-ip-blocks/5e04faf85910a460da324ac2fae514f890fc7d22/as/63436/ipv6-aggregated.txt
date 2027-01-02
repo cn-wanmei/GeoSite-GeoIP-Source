@@ -1,4 +1,0 @@
-# AS63436 (GREATLAKESCOMMUNICATION)
-# Great Lakes Communication Corp.
-#
-2602:ff68::/36

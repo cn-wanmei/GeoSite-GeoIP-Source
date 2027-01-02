@@ -1,4 +1,0 @@
-# AS3838 (UBINET-WIRELESS)
-# Ubinet Wireless
-#
-2606:2440::/36

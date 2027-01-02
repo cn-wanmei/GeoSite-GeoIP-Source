@@ -1,3 +1,0 @@
-# AS38114 (TERANET-AS)
-# Shinjin Network
-#

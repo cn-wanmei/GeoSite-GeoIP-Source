@@ -1,5 +1,0 @@
-# AS20090 (THE-AUTO-CLUB-GROUP)
-# The Auto Club Group
-#
-199.47.0.0/24
-204.78.234.0/24

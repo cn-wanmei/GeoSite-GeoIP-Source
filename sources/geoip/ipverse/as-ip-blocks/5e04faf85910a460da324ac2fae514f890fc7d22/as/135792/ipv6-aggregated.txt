@@ -1,3 +1,0 @@
-# AS135792 (SYSWALL-AS)
-# Syswall Telecom Pvt. Ltd.
-#

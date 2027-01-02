@@ -1,3 +1,0 @@
-# AS400432 (SKYPACKET)
-# SkyPacket
-#

@@ -1,4 +1,0 @@
-# AS53413 (PRCC)
-# Pearl River Community College
-#
-207.181.45.0/24

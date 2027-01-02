@@ -1,4 +1,0 @@
-# AS45193 (AS45193)
-# Federated States of Micronesia Telecomm. Corporation
-#
-2407:4800:2000::/36

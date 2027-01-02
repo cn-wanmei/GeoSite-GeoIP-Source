@@ -1,4 +1,0 @@
-# AS399271 (WALTHAM-INTERNET)
-# BIVF Management Services LLC
-#
-50.220.195.0/24

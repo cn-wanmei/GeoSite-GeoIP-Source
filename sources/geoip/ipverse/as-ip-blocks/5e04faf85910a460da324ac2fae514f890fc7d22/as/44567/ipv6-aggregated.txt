@@ -1,4 +1,0 @@
-# AS44567 (ASCOMPU)
-# Technology Transfer Intercontinental S.R.L
-#
-2a01:9c00::/32

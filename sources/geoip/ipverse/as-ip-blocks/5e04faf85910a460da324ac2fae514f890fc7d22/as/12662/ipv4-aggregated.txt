@@ -1,4 +1,0 @@
-# AS12662 (NEMI-AS)
-# FOP Petrushenko Sergiy Petrovich
-#
-192.162.132.0/22

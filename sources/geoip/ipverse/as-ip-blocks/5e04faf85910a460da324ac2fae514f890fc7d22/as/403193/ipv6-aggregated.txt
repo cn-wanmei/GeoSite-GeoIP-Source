@@ -1,3 +1,0 @@
-# AS403193 (TELNETIX)
-# Telnetix LLC
-#

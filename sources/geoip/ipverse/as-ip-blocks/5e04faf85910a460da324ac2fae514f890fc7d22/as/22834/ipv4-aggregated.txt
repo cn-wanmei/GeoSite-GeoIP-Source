@@ -1,4 +1,0 @@
-# AS22834 (BOSTONCOLLEGE)
-# Boston College
-#
-136.167.0.0/16

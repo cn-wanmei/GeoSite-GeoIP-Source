@@ -1,4 +1,0 @@
-# AS39824 (ALMANET-AS)
-# JSC Alma Telecommunications
-#
-2a06:1a00::/33

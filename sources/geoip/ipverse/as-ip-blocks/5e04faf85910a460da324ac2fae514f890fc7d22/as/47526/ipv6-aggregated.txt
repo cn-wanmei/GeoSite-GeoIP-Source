@@ -1,5 +1,0 @@
-# AS47526 (HANDILY-NETWORKS)
-# handily networks GmbH
-#
-2a13:ccc0::/30
-2a13:ccc4::/32

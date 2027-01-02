@@ -1,4 +1,0 @@
-# AS1712 (FR-RENATER-ENST)
-# RENATER
-#
-2a04:8ec0::/47

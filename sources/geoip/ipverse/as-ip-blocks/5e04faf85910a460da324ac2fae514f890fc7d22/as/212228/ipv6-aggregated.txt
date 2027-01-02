@@ -1,4 +1,0 @@
-# AS212228 (SERVINGA-UK)
-# servinga GmbH
-#
-2a0b:7140:2::/48

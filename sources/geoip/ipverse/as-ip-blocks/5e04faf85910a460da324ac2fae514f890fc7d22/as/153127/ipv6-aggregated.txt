@@ -1,4 +1,0 @@
-# AS153127 (IDNIC-TOPSETTING-AS-ID)
-# PT Topsetting Sentra Akses
-#
-2001:df4:58c0::/48

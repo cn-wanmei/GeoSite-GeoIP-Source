@@ -1,4 +1,0 @@
-# AS208795 (YANDEXCLOUDKZ)
-# Cloud Services Kazakhstan LLP
-#
-2a07:aa40:20::/44

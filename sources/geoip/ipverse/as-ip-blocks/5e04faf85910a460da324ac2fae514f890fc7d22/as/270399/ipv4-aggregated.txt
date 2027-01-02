@@ -1,4 +1,0 @@
-# AS270399 (ITACONECT-SERVICOS-COMUNICACAO)
-# Itaconect Serviços de Comunicação e Multimidia
-#
-190.89.4.0/22

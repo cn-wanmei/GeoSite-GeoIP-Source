@@ -1,4 +1,0 @@
-# AS200177 (ATLANTIC-AS-ID)
-# PT Atlantic Aksa Group
-#
-2a06:9801:88::/48

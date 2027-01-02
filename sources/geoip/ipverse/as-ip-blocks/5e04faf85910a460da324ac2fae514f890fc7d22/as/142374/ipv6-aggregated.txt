@@ -1,5 +1,0 @@
-# AS142374 (IDNIC-INTRAKOM-AS-ID)
-# PT Solusi Integra Datakom
-#
-2400:a060::/47
-2400:a060:14::/48

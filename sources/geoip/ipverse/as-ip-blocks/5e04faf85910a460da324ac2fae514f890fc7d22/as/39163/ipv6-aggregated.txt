@@ -1,3 +1,0 @@
-# AS39163 (ECONT-EXPRESS-AS)
-# Econt Express OOD.
-#

@@ -1,4 +1,0 @@
-# AS10761 (TRICETEL)
-# Tricetel Inc.
-#
-2602:f21d::/36

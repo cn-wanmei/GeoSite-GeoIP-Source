@@ -1,4 +1,0 @@
-# AS57103 (VOXITY)
-# Nomotech SAS
-#
-2a06:8bc0::/29

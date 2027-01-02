@@ -1,4 +1,0 @@
-# AS37440 (AIRTEL-MW)
-# Airtel Malawi Ltd
-#
-2c0f:1300::/32

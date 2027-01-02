@@ -1,4 +1,0 @@
-# AS208441 (LAND-SALZBURG-AS)
-# Amt der Salzburger Landesregierung
-#
-193.41.228.0/24

@@ -1,4 +1,0 @@
-# AS401673 (BRTEL-USAS1)
-# Bullroar Telecom Ltd.
-#
-2602:f371::/36

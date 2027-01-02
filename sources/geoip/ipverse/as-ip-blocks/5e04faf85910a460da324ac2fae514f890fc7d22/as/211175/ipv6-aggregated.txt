@@ -1,4 +1,0 @@
-# AS211175 (GIGAPEAK)
-# Caudata Ltd
-#
-2a0d:68c0::/29

@@ -1,4 +1,0 @@
-# AS138153 (ISOTONPTYLTD-AS-AP)
-# Oasis Systems
-#
-103.183.220.0/24

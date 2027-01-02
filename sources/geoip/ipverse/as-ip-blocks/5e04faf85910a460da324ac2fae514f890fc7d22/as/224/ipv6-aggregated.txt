@@ -1,5 +1,0 @@
-# AS224 (UNINETT)
-# Sikt - Kunnskapssektorens Tjenesteleverandor
-#
-2001:67c:714::/48
-2001:700::/32

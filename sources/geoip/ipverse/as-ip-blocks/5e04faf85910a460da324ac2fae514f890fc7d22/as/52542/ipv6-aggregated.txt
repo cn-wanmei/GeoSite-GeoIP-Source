@@ -1,4 +1,0 @@
-# AS52542 (3NET-SERVICOS-INTERNET)
-# 3Net Serviços & Internet Ltda.
-#
-2804:4c6c::/32

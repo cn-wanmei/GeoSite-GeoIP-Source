@@ -1,3 +1,0 @@
-# AS151076 (XENNET-AS-AP)
-# Xennet
-#

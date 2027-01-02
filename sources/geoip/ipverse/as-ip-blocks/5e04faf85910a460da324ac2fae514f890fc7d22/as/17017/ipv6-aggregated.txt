@@ -1,4 +1,0 @@
-# AS17017 (AS-CAMPUSCOLO)
-# campuscolo.com
-#
-2604:7fc0::/32

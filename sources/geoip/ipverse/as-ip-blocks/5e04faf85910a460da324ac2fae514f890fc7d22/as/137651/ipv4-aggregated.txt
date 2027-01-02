@@ -1,4 +1,0 @@
-# AS137651 (ACTIV-AS)
-# Activline Telecom Pvt. Ltd.
-#
-103.176.70.0/24

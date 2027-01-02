@@ -1,4 +1,0 @@
-# AS213962 (MES)
-# Middle East Services LLC
-#
-2a01:e780::/29

@@ -1,4 +1,0 @@
-# AS137557 (IGCL-AS-AP)
-# International gateway co. Ltd
-#
-103.113.44.0/24

@@ -1,4 +1,0 @@
-# AS271677 (WSIM-INFORMATICA)
-# Wsim Informática Ltda. ME
-#
-2804:7f44::/32

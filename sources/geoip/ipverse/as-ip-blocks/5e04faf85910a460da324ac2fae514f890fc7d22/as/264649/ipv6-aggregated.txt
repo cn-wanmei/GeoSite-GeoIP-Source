@@ -1,3 +1,0 @@
-# AS264649 (NUT-HOST)
-# NUT HOST SRL
-#

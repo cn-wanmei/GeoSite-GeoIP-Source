@@ -1,3 +1,0 @@
-# AS54830 (CNI-NET)
-# Colony Networks Inc
-#

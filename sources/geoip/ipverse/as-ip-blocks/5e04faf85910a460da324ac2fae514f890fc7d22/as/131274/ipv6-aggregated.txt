@@ -1,4 +1,0 @@
-# AS131274 (CYPRESSTEL-HK)
-# Cypress Telecom Limited
-#
-2401:cec0::/32

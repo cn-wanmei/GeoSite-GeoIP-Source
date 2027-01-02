@@ -1,4 +1,0 @@
-# AS328674 (MZANSICOMNET)
-# Mzansi ComNet
-#
-102.222.211.0/24

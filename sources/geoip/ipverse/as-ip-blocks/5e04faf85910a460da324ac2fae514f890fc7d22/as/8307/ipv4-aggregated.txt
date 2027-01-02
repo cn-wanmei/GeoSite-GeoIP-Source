@@ -1,4 +1,0 @@
-# AS8307 (TS)
-# Telekom Slovenije d.d.
-#
-195.250.193.0/24

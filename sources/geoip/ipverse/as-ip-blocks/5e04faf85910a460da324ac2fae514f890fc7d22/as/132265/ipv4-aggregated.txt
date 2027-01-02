@@ -1,4 +1,0 @@
-# AS132265 (SIANET-AS-AP)
-# Singapore Airlines Limited
-#
-103.6.106.0/23

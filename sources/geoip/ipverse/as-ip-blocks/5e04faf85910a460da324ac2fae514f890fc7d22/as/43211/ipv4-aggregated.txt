@@ -1,4 +1,0 @@
-# AS43211 (DIGIKALA)
-# Noavaran Fan Avazeh Co. PJS
-#
-185.188.104.0/22

@@ -1,3 +1,0 @@
-# AS132238 (AHSL-AS-AP)
-# Array Health
-#

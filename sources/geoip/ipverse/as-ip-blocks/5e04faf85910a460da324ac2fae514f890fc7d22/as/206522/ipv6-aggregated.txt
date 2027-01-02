@@ -1,3 +1,0 @@
-# AS206522 (ISPDC-AS)
-# ISP Datacenter SARL
-#

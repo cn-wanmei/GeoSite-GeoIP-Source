@@ -1,4 +1,0 @@
-# AS9098 (SDNS)
-# Seven Digital Network Services LLC
-#
-2a07:f600:4045::/48

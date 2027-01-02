@@ -1,4 +1,0 @@
-# AS208902 (VALEROUK)
-# Valero Energy Ltd
-#
-185.235.226.0/24

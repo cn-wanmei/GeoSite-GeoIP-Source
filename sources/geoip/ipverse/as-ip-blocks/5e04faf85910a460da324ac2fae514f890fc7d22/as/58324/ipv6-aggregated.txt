@@ -1,3 +1,0 @@
-# AS58324 (DEBITEX-AS)
-# Debitex Telecom SAS
-#

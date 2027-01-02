@@ -1,4 +1,0 @@
-# AS206884 (FI-AS)
-# Finansinspektionen
-#
-194.14.76.0/24

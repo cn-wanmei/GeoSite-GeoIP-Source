@@ -1,4 +1,0 @@
-# AS204828 (EAJ-GLOBAL)
-# EAJ Global Ltd
-#
-82.152.68.0/24

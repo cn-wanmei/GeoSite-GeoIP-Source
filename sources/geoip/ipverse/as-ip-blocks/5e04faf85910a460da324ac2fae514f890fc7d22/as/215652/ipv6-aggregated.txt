@@ -1,4 +1,0 @@
-# AS215652 (JB-PL-ROUTE)
-# Jakub Artur Bald
-#
-2001:678:988::/48

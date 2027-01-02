@@ -1,4 +1,0 @@
-# AS263394 (NETWORKS-WIRELESS-TELECOM)
-# Networks Wireless Telecom
-#
-2804:158c::/32

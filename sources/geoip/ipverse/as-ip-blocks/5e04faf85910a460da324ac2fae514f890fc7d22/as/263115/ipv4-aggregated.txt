@@ -1,4 +1,0 @@
-# AS263115 (FULLER-INTERNACIONAL)
-# Fuller Internacional S.A.P.I. De C.V.
-#
-201.131.1.0/24

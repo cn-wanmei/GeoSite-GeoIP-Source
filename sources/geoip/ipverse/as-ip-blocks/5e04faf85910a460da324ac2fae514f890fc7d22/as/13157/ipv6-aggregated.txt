@@ -1,4 +1,0 @@
-# AS13157 (GOPAS-AS)
-# GOPAS Solutions GmbH
-#
-2a04:ce40::/29

@@ -1,4 +1,0 @@
-# AS29789 (REFLECTED)
-# Reflected Networks Inc.
-#
-2001:18b8::/32

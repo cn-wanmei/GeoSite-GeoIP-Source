@@ -1,4 +1,0 @@
-# AS197277 (SUKL-AS)
-# State Institute for Drug Control
-#
-46.30.88.0/21

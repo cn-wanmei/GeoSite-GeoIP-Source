@@ -1,4 +1,0 @@
-# AS893 (NINJA-IX-FOUNDATION-ASN)
-# Ninja-IX Foundation
-#
-23.137.88.0/24

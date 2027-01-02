@@ -1,4 +1,0 @@
-# AS53172 (NEXT-TELECOMUNICACOES-BRASIL)
-# Next Telecomunicações do Brasil LTDA
-#
-2804:2980::/32

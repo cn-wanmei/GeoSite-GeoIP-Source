@@ -1,4 +1,0 @@
-# AS136653 (VNEI-AS)
-# Vn Ethernet India Pvt. Ltd.
-#
-103.148.120.0/24

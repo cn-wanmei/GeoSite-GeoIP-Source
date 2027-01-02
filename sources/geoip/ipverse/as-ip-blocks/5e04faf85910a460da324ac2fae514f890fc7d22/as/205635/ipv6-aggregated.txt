@@ -1,3 +1,0 @@
-# AS205635 (OCTOBANK)
-# JSC Octobank
-#

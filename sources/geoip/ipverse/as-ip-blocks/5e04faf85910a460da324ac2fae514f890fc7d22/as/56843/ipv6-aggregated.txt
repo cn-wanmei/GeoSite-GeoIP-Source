@@ -1,4 +1,0 @@
-# AS56843 (CNT-ISP-AS)
-# Centar Novih Tehnologija DOO
-#
-2a02:2951::/32

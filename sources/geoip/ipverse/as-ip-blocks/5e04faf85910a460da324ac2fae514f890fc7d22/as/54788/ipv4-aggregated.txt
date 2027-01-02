@@ -1,4 +1,0 @@
-# AS54788 (MGTP)
-# Montreal Gateway Terminals Partnership
-#
-204.101.175.0/24

@@ -1,4 +1,0 @@
-# AS33300 (EDAASN)
-# Electricity Distributors Association
-#
-205.211.162.0/24

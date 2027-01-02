@@ -1,3 +1,0 @@
-# AS35729 (VIACLOUD-AS)
-# ViaCloud WLL
-#

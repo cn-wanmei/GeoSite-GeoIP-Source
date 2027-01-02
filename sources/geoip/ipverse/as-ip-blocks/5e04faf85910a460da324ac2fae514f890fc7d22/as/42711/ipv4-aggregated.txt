@@ -1,4 +1,0 @@
-# AS42711 (ASN-VESELKA)
-# LLC Skycloud
-#
-194.110.129.0/24

@@ -1,4 +1,0 @@
-# AS402625 (BLACKIEOPS-ARIN-01)
-# BlackieOps Technologies Inc.
-#
-2602:f38d::/36

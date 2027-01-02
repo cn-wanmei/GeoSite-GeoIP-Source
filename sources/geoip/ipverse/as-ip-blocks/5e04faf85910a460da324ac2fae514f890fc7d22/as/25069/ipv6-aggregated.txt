@@ -1,3 +1,0 @@
-# AS25069 (OMV-AS)
-# OMV Aktiengesellschaft
-#

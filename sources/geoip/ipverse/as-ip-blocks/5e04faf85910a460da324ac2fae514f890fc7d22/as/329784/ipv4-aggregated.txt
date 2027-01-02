@@ -1,4 +1,0 @@
-# AS329784 (BNI)
-# Banque Nationale d'Investissement
-#
-102.201.192.0/23

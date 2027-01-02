@@ -1,4 +1,0 @@
-# AS134427 (MANAGEDITPTYLTD-AS-AP)
-# Managed IT Pty Ltd
-#
-103.193.17.0/24

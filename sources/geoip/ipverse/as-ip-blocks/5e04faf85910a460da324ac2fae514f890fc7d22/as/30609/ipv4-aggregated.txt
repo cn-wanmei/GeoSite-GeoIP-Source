@@ -1,4 +1,0 @@
-# AS30609 (LCPUD)
-# Lewis County PUD
-#
-216.86.64.0/22

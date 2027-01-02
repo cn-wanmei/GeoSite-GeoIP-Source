@@ -1,4 +1,0 @@
-# AS395936 (ASN-ROVHIL)
-# Rust-Oleum Corporation
-#
-12.205.165.0/24

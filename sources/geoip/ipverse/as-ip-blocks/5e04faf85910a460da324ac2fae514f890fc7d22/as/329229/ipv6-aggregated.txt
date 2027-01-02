@@ -1,4 +1,0 @@
-# AS329229 (STELLAR-TECHNOLOGY-SOLUTIONS)
-# Stellar Technology Solutions (Pty) Ltd
-#
-2c0f:40::/32

@@ -1,4 +1,0 @@
-# AS403193 (TELNETIX)
-# Telnetix LLC
-#
-23.167.44.0/24

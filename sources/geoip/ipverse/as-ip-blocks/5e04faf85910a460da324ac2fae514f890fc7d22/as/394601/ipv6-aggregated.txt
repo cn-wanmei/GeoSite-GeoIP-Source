@@ -1,3 +1,0 @@
-# AS394601 (GNX-ASN)
-# Global Nexus
-#

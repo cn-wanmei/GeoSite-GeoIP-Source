@@ -1,3 +1,0 @@
-# AS131280 (HIL-NON-AS-AP)
-# Hutchison International Limited
-#

@@ -1,4 +1,0 @@
-# AS200487 (OOOVPS-AS)
-# OOO VPS
-#
-2a01:5a60::/32

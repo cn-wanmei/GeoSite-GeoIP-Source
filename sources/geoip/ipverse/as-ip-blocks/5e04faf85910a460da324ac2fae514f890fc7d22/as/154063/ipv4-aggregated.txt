@@ -1,4 +1,0 @@
-# AS154063 (RFSOLUTIONS-AS-AP)
-# RF Solutions
-#
-165.101.213.0/24

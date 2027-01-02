@@ -1,4 +1,0 @@
-# AS213815 (WACKER-FFU)
-# Wacker Chemie AG
-#
-193.18.248.0/22

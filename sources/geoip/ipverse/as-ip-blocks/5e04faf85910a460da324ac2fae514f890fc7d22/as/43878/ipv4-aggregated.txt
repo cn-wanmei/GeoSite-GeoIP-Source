@@ -1,5 +1,0 @@
-# AS43878 (EUROPE-CONNECTED)
-# Clouvider Limited
-#
-96.62.202.0/23
-179.254.215.0/24

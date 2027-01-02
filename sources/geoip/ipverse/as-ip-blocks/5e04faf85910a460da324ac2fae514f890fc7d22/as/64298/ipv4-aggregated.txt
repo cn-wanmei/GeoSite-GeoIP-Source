@@ -1,4 +1,0 @@
-# AS64298 (IDNIC-UPNSBY-AS-ID)
-# UPN Veteran Surabaya
-#
-103.77.226.0/23

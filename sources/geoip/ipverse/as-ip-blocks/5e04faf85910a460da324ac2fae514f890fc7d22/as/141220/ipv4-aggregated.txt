@@ -1,4 +1,0 @@
-# AS141220 (DISCOVERY24ONLINE-AS-AP)
-# Discovery 24 Online
-#
-103.180.55.0/24

@@ -1,3 +1,0 @@
-# AS25268 (CARGOPARTNER-AS)
-# cargo-partner GmbH
-#

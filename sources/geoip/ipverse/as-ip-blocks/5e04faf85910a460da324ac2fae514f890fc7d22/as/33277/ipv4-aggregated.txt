@@ -1,5 +1,0 @@
-# AS33277 (ASN33277)
-# Cu Cooperative Systems Inc.
-#
-199.59.176.0/23
-207.108.80.0/24

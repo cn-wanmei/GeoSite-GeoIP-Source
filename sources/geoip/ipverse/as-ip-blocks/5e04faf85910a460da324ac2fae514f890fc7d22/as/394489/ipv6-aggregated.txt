@@ -1,4 +1,0 @@
-# AS394489 (LAMINAR-NETWORKS-01)
-# Laminar Networks LLC
-#
-2602:f814::/36

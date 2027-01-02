@@ -1,4 +1,0 @@
-# AS208666 (QAMTECH)
-# Dash Eliran Electronics Ltd
-#
-2a09:b300::/29

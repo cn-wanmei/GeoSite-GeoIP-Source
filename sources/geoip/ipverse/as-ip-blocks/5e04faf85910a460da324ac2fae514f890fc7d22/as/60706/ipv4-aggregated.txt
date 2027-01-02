@@ -1,4 +1,0 @@
-# AS60706 (ASN-SARDWIFI)
-# Sardegna WiFi SRL
-#
-185.26.196.0/23

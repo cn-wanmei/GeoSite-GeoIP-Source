@@ -1,3 +1,0 @@
-# AS36000 (NHA-ASN1)
-# Northern Health Authority
-#

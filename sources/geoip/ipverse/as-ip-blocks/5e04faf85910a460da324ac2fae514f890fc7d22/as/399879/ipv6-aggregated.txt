@@ -1,4 +1,0 @@
-# AS399879 (CENTERCLICK-ASN)
-# CenterClick LLC
-#
-2620:9a:e000::/44

@@ -1,4 +1,0 @@
-# AS51597 (FASTTELECOM-AS)
-# Fasttelekom Ltd.
-#
-2001:678:318::/48

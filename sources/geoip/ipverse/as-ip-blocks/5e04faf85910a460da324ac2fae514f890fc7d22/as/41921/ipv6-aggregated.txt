@@ -1,3 +1,0 @@
-# AS41921 (BR-AUTOMATION-AS)
-# B&R Industrial Automation GmbH
-#

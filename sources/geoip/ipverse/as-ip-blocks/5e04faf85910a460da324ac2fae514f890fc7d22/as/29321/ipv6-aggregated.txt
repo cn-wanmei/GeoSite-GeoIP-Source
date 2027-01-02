@@ -1,4 +1,0 @@
-# AS29321 (CENTRONETAS)
-# O2 Czech Republic a.s.
-#
-2a02:b20::/32

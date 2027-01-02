@@ -1,4 +1,0 @@
-# AS33128 (APOG-TOW)
-# Boldyn Networks Higher Ed LLC
-#
-64.189.151.0/24

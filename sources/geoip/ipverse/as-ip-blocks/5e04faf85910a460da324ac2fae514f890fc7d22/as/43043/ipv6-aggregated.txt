@@ -1,4 +1,0 @@
-# AS43043 (AUROLOGIC-BYOIP)
-# aurologic GmbH
-#
-2a0e:b540:acac::/48

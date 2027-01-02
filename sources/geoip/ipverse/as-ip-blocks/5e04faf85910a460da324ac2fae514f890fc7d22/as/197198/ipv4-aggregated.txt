@@ -1,4 +1,0 @@
-# AS197198 (OFFSET-AT-AS)
-# VBG Immo GmbH
-#
-91.216.230.0/24

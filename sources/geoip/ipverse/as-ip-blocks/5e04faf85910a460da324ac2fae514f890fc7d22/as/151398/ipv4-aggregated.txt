@@ -1,4 +1,0 @@
-# AS151398 (CCPL-AS-AP)
-# Credit Corporation (PNG) Limited
-#
-103.215.92.0/23

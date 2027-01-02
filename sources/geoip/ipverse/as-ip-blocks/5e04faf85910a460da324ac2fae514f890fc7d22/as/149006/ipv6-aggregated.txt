@@ -1,3 +1,0 @@
-# AS149006 (CBC-AS-AP)
-# Cloud Bd Communication
-#

@@ -1,4 +1,0 @@
-# AS29031 (LTC)
-# Lugansk Telephone Company LLC
-#
-195.69.200.0/22

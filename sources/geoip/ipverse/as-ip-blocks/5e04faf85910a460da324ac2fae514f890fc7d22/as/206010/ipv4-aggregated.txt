@@ -1,4 +1,0 @@
-# AS206010 (RFS)
-# Umbra Service Center Management
-#
-185.198.144.0/22

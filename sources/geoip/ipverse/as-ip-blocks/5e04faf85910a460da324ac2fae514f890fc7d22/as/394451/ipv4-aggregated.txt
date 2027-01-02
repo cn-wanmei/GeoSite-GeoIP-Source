@@ -1,4 +1,0 @@
-# AS394451 (EHS-AS-001)
-# Elliot Health System
-#
-170.117.4.0/22

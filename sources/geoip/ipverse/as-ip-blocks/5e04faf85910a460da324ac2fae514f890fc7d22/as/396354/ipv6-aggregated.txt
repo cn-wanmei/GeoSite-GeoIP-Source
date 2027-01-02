@@ -1,4 +1,0 @@
-# AS396354 (SPECTRUMVOIP-ISP-DAL)
-# SpectrumVoIP Inc
-#
-2607:7ac0::/32

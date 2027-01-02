@@ -1,4 +1,0 @@
-# AS268247 (STAR-LYNK-INTERNET)
-# Star Lynk Internet LTDA ME
-#
-45.236.216.0/22

@@ -1,4 +1,0 @@
-# AS29843 (FIVEA-AS1)
-# Five Area Systems LLC
-#
-2604:2040::/32

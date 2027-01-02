@@ -1,4 +1,0 @@
-# AS27224 (EQUINIX-EC-LA)
-# Equinix Inc.
-#
-198.32.108.0/24

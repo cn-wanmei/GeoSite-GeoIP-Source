@@ -1,4 +1,0 @@
-# AS13798 (LOREAL-USA)
-# L'Oreal USA
-#
-161.241.24.0/21

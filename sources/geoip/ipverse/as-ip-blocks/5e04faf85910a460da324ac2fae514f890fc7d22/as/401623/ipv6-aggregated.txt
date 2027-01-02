@@ -1,4 +1,0 @@
-# AS401623 (OMNISSA-ATL)
-# Omnissa LLC
-#
-2620:12a:e001::/48

@@ -1,4 +1,0 @@
-# AS395728 (PHX-ASN)
-# District Photo Inc.
-#
-63.158.195.0/24

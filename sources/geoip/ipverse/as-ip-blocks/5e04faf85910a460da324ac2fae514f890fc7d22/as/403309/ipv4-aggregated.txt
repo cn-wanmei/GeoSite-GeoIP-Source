@@ -1,4 +1,0 @@
-# AS403309 (ZANHOSTING)
-# ZanHosting Corporation
-#
-23.169.44.0/24

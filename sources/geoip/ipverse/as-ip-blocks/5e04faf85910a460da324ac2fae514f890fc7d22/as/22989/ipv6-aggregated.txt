@@ -1,4 +1,0 @@
-# AS22989 (FREEASINFREEDOM)
-# Free Software Foundation Inc.
-#
-2001:470:142::/48

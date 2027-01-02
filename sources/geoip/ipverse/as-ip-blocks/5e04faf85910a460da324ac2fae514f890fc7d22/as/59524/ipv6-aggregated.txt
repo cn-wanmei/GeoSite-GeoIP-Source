@@ -1,3 +1,0 @@
-# AS59524 (KPN-IAAS)
-# KPN B.V.
-#

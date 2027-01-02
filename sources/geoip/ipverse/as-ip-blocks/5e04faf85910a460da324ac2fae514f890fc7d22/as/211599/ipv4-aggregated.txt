@@ -1,4 +1,0 @@
-# AS211599 (PROFIRATOR)
-# Profirator OY
-#
-185.249.253.0/24

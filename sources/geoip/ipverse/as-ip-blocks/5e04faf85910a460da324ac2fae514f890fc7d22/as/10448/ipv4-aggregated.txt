@@ -1,4 +1,0 @@
-# AS10448 (VILLANOVA-UNIV)
-# Villanova University
-#
-153.104.0.0/16

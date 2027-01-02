@@ -1,4 +1,0 @@
-# AS151046 (HIMELONLINE-AS-AP)
-# Himel Online
-#
-103.119.176.0/24

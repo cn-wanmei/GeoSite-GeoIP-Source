@@ -1,4 +1,0 @@
-# AS218334 (ADVANCED-CIPHER-RESEARCH-AS)
-# Advanced Cipher Research FZCO
-#
-2001:67c:5c4::/48

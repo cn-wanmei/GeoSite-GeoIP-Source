@@ -1,4 +1,0 @@
-# AS211011 (VOXIHOST)
-# DANIEL MARSZALKOWSKI trading as VoxiHost
-#
-31.56.26.0/24

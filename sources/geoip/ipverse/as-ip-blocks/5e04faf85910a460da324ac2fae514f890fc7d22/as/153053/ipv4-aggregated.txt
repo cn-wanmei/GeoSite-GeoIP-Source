@@ -1,4 +1,0 @@
-# AS153053 (LTSCL-AS-AP)
-# Lesamoa.net
-#
-160.25.96.0/23

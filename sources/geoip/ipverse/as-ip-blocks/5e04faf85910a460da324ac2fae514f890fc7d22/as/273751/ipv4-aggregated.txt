@@ -1,4 +1,0 @@
-# AS273751 (MNET-TELECOM)
-# Mnet Telecom
-#
-216.28.246.0/23

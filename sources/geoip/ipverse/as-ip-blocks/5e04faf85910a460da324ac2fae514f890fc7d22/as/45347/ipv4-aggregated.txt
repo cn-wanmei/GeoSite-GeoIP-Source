@@ -1,4 +1,0 @@
-# AS45347 (DTZAPL-AS-AP)
-# DTZ Australia Pty Ltd
-#
-202.129.214.0/24

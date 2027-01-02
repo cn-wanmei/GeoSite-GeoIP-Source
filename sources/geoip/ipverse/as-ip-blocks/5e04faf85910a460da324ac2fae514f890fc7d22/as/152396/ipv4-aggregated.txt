@@ -1,5 +1,0 @@
-# AS152396 (IDNIC-ATT-AS-ID)
-# PT Visioner Maju Bersama
-#
-38.45.228.0/22
-157.15.46.0/23

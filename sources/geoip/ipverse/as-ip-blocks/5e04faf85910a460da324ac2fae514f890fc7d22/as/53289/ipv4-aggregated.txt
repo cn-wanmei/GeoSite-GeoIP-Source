@@ -1,4 +1,0 @@
-# AS53289 (FUTURELINK-AS1)
-# Future Link Of Illinois INC.
-#
-74.121.72.0/21

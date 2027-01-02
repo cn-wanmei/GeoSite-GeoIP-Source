@@ -1,4 +1,0 @@
-# AS328910 (DEVBOKS-AS)
-# Devboks
-#
-2c0f:2100::/32

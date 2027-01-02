@@ -1,4 +1,0 @@
-# AS54911 (SUPERNET-1)
-# SMR Communications Inc.
-#
-2607:10c0::/48

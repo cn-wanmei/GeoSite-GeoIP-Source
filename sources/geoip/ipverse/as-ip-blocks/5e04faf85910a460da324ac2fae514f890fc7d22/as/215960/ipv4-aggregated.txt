@@ -1,5 +1,0 @@
-# AS215960 (HOLLANDER-JACOBSEN)
-# Hollander & Jacobsen UG (haftungsbeschraenkt)
-#
-185.153.55.0/24
-195.72.60.0/22

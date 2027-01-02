@@ -1,5 +1,0 @@
-# AS42354 (ANX-CUSTOMER)
-# Anexia Cloud Solutions GmbH
-#
-2a00:11c0:3d::/48
-2a00:11c0:62::/48

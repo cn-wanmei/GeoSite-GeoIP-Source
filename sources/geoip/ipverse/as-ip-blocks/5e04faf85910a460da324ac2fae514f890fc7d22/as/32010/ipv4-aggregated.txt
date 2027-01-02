@@ -1,4 +1,0 @@
-# AS32010 (TSIS-LLC)
-# Top Speed Internet Service
-#
-208.91.80.0/21

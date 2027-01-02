@@ -1,4 +1,0 @@
-# AS218938 (POTUZHNO-AS)
-# Vasili Rytvinski
-#
-67.220.69.0/24

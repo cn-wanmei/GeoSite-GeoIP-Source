@@ -1,3 +1,0 @@
-# AS151421 (YNC-AS-AP)
-# Yes Net Communication
-#

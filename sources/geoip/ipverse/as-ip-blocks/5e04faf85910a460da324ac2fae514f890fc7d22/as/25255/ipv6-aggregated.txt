@@ -1,6 +1,0 @@
-# AS25255 (H3G-AUSTRIA-AS)
-# Hutchison Drei Austria GmbH
-#
-2001:4b68::/29
-2a02:2860::/29
-2a07:7e82::/40

@@ -1,4 +1,0 @@
-# AS269722 (A2M-TECNOLOGIA-EM-INTERNET)
-# A2M Tecnologia em Internet
-#
-2804:68e0::/32

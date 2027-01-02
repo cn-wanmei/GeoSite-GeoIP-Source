@@ -1,3 +1,0 @@
-# AS55330 (GCN-DCN-AS)
-# Government Communications Network
-#

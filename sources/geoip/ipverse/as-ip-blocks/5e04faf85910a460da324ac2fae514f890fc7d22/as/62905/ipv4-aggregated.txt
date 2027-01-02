@@ -1,4 +1,0 @@
-# AS62905 (DART-CONTAINER-CORPORATION-ASN)
-# Dart Container Corporation
-#
-192.5.211.0/24

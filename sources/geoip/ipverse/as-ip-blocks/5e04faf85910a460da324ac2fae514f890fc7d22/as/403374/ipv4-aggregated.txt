@@ -1,4 +1,0 @@
-# AS403374 (INSOMNIA-NET-01)
-# Insomnia Lighting
-#
-23.169.220.0/24

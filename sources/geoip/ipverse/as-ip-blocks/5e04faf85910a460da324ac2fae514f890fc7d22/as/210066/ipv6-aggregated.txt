@@ -1,4 +1,0 @@
-# AS210066 (ANYCORE)
-# Anycore Inc
-#
-2a06:9801:8f::/48

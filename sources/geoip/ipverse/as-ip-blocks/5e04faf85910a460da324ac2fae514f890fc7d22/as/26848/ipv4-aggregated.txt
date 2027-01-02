@@ -1,4 +1,0 @@
-# AS26848 (PFG-ASN-1)
-# Principal Financial Group Inc.
-#
-206.195.192.0/19

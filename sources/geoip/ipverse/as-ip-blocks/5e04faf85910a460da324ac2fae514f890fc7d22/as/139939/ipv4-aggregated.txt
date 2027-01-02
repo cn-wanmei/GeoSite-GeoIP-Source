@@ -1,4 +1,0 @@
-# AS139939 (IDNIC-ISBI-AS-ID)
-# Institut Seni Budaya Indonesia Bandung
-#
-103.146.169.0/24

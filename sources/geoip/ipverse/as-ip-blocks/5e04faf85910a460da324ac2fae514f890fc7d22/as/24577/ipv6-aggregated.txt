@@ -1,4 +1,0 @@
-# AS24577 (ONEFONE)
-# Onefone SA
-#
-2a06:48c0::/29

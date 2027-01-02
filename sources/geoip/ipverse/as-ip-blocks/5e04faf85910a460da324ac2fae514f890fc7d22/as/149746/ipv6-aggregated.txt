@@ -1,5 +1,0 @@
-# AS149746 (IDNIC-BLIP-AS-ID)
-# PT Blip Integrator Provider
-#
-2400:e660::/45
-2400:e660:8::/46

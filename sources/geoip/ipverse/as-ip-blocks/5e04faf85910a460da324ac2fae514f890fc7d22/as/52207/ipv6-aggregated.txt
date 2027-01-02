@@ -1,4 +1,0 @@
-# AS52207 (TULA-AS)
-# JSC ER-Telecom Holding
-#
-2a02:2698:7c00::/38

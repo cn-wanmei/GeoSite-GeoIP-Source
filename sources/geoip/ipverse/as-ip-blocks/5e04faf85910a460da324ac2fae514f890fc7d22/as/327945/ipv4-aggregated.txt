@@ -1,5 +1,0 @@
-# AS327945 (ILRI)
-# International Livestock Research Institute
-#
-41.204.190.0/24
-102.206.81.0/24

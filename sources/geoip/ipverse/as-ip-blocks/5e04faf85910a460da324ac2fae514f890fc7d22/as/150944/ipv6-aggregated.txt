@@ -1,4 +1,0 @@
-# AS150944 (IDNIC-MCONNECT-AS-ID)
-# PT Mediatama Internusa Persada
-#
-2401:2f60:2::/48

@@ -1,4 +1,0 @@
-# AS264148 (CORREA-SAT-TELECOMUNICACOES)
-# Corrêa Sat Telecomunicações Ltda ME
-#
-138.99.8.0/22

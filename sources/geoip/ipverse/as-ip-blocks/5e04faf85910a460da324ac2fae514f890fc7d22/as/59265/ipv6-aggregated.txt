@@ -1,4 +1,0 @@
-# AS59265 (CT-CNGI)
-# China telecom A?A?A? China Next Generation Internet
-#
-2001:c68::/32

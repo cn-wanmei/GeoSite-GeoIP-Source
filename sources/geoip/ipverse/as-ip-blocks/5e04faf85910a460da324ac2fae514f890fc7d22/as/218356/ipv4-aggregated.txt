@@ -1,5 +1,0 @@
-# AS218356 (MEHRAN-ABBASI)
-# Mehran Abbasi
-#
-89.47.198.0/24
-178.239.155.0/24

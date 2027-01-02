@@ -1,5 +1,0 @@
-# AS43047 (STREAM-NETWORK-AS)
-# Stream-Network Ltd.
-#
-95.47.102.0/24
-146.120.225.0/24

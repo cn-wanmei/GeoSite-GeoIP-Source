@@ -1,3 +1,0 @@
-# AS50314 (QUANTHOUSE-AS)
-# QuantHouse SAS
-#

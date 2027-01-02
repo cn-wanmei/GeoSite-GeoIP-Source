@@ -1,3 +1,0 @@
-# AS49537 (WORLDLINE-AS)
-# Worldline Communication
-#

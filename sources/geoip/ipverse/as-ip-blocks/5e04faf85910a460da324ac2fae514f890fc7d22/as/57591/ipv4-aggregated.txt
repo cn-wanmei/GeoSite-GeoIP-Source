@@ -1,4 +1,0 @@
-# AS57591 (ALPHASYSTEM-AS)
-# Alpha system SARL
-#
-91.229.130.0/23

@@ -1,4 +1,0 @@
-# AS137622 (ROYALCON-AS-IN)
-# Royal Connect Solutions Pvt Ltd
-#
-103.118.168.0/22

@@ -1,4 +1,0 @@
-# AS6062 (NETPLEX)
-# NETPLEX
-#
-2001:18e0::/32

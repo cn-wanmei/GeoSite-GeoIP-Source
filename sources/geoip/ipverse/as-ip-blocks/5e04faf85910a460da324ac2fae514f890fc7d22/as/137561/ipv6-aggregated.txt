@@ -1,4 +1,0 @@
-# AS137561 (WAYLINK-AS-AP)
-# WayLink (Pvt.) Limited
-#
-2402:ba40::/32

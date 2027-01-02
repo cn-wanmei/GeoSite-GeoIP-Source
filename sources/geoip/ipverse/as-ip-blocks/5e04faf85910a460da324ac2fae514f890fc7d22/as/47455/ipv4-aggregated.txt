@@ -1,4 +1,0 @@
-# AS47455 (CYBERTESTSYSTEMS-AS)
-# Cyber Test Systems SAS
-#
-185.144.252.0/22

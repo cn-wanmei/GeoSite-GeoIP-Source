@@ -1,4 +1,0 @@
-# AS398989 (DEEPINTENT)
-# DeepIntent Inc.
-#
-2620:90:a00a::/48

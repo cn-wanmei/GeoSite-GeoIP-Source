@@ -1,4 +1,0 @@
-# AS329071 (MSS3-AS)
-# Excellia Solutions
-#
-102.215.218.0/23

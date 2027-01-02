@@ -1,4 +1,0 @@
-# AS30791 (ZA-AS)
-# za-internet GmbH
-#
-2a0d:1700::/29

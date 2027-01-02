@@ -1,4 +1,0 @@
-# AS271412 (FR-SOUSA-TELECOMUNICACOES)
-# FR Sousa Telecomunicações LTDA - ME
-#
-207.248.16.0/22

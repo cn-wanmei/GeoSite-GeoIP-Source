@@ -1,4 +1,0 @@
-# AS25148 (BASEFARM-ASN)
-# Orange Business Digital Norway AS
-#
-2a01:600::/32

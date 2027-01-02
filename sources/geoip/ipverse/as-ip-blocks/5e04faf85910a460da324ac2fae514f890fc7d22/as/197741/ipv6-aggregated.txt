@@ -1,3 +1,0 @@
-# AS197741 (ICARDFIN-AS)
-# Icard Services EAD
-#

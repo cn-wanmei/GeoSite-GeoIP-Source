@@ -1,4 +1,0 @@
-# AS214330 (AFFIDEA-AS)
-# Affidea Romania SRL
-#
-89.44.246.0/24

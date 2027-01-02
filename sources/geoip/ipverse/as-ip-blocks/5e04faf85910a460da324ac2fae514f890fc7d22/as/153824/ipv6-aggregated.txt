@@ -1,4 +1,0 @@
-# AS153824 (IDNIC-AKSATANET88-AS-ID)
-# PT Aksara Sarana Telematika
-#
-2001:df5:64c0::/48

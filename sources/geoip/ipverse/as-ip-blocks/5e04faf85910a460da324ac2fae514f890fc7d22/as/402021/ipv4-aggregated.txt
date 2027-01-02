@@ -1,4 +1,0 @@
-# AS402021 (MT-WILSON-OBSERVATORY)
-# Mt. Wilson Observatory
-#
-192.153.157.0/24

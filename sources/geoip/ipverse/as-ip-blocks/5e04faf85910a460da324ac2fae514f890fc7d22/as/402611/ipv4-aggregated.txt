@@ -1,4 +1,0 @@
-# AS402611 (ROOTNET)
-# RootNet LLC
-#
-198.51.222.0/24

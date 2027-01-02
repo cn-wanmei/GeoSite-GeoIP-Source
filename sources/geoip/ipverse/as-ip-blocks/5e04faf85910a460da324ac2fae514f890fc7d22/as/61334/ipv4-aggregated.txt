@@ -1,4 +1,0 @@
-# AS61334 (PAYPOINT-AS)
-# Paynet Services SRL
-#
-93.113.159.0/24

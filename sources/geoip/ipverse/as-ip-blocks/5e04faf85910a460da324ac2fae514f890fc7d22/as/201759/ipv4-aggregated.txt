@@ -1,4 +1,0 @@
-# AS201759 (OERK-TIROL-AS)
-# Oesterreichisches Rotes Kreuz Landesverband Tirol
-#
-213.33.100.0/24

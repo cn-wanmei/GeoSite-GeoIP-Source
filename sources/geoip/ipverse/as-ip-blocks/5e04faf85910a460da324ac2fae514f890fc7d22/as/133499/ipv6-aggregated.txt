@@ -1,4 +1,0 @@
-# AS133499 (HOSTROYALETECHNOLOGIES-AS-AP)
-# HostRoyale Technologies Pvt Ltd
-#
-2a12:adc0::/29

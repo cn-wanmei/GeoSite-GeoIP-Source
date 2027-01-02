@@ -1,3 +1,0 @@
-# AS34339 (POLFIN-AS)
-# Centrum Przetwarzania Danych Ministerstwa Finansow
-#

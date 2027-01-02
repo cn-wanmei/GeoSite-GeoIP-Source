@@ -1,4 +1,0 @@
-# AS395010 (OPC-PHX)
-# Oracle Corporation
-#
-193.9.14.0/24

@@ -1,4 +1,0 @@
-# AS206330 (MERKLI)
-# Manuel Merkli
-#
-2a10:1646::/31

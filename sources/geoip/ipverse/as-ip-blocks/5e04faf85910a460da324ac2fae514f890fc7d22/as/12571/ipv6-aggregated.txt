@@ -1,4 +1,0 @@
-# AS12571 (INCAS-AS)
-# INCAS GmbH
-#
-2a00:1d48::/32

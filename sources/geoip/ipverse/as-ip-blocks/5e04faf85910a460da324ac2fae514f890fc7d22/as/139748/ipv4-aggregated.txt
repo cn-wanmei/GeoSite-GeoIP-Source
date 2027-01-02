@@ -1,4 +1,0 @@
-# AS139748 (HEALTHNEWZEALAND-AS-AP)
-# Health New Zealand
-#
-103.144.125.0/24

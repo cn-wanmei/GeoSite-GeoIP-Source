@@ -1,4 +1,0 @@
-# AS141556 (RANIASHOK-AS)
-# Rv Infotainment Private Limited
-#
-103.172.208.0/23

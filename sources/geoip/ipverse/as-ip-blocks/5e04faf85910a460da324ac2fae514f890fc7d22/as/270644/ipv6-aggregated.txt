@@ -1,4 +1,0 @@
-# AS270644 (LAGOANET-TELECOMUNICACOES)
-# Lagoanet Telecomunicações
-#
-2804:6f30::/34

@@ -1,4 +1,0 @@
-# AS56786 (NEXIM)
-# NEXIM ITALIA SRL
-#
-2a0d:f540::/29

@@ -1,3 +1,0 @@
-# AS45986 (KISANET)
-# Korea Internet Security Agency
-#

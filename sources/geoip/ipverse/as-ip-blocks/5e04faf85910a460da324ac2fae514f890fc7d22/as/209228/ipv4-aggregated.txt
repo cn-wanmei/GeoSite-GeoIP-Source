@@ -1,4 +1,0 @@
-# AS209228 (MPNEDVIZHIMOST-AS)
-# MP-Nedvizhimost LLC
-#
-84.54.7.0/24

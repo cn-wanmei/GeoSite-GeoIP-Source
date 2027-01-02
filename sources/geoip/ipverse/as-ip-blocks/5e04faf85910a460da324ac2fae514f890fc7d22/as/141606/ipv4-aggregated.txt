@@ -1,4 +1,0 @@
-# AS141606 (IDNIC-SMN-AS-ID)
-# PT Sembilan Mediadata Nusaraya
-#
-103.160.202.0/23

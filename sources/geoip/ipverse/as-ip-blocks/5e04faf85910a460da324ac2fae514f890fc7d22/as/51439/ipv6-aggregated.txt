@@ -1,5 +1,0 @@
-# AS51439 (AIG-EUROPE-SERVICES-LTD)
-# AIG Europe (Services) Limited
-#
-2620:13f:7008::/48
-2620:13f:7018::/47

@@ -1,4 +1,0 @@
-# AS208549 (PORTWAKE)
-# Christian Ehrig
-#
-80.64.220.0/22

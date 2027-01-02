@@ -1,4 +1,0 @@
-# AS58008 (ASRUSHOLOD)
-# Service Desk Ltd.
-#
-91.237.178.0/24

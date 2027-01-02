@@ -1,4 +1,0 @@
-# AS264557 (VALE-VALE-TELECOMUNICACOES)
-# Vale & Vale Telecomunicacoes Ltda - ME
-#
-138.0.164.0/22

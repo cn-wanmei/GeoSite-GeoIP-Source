@@ -1,4 +1,0 @@
-# AS34514 (FUTURECOM)
-# WPP Creative Switzerland AG
-#
-194.116.196.0/23

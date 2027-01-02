@@ -1,4 +1,0 @@
-# AS153636 (IDNIC-EIS-AS-ID)
-# PT Erzar Inti Solusi
-#
-163.61.50.0/23

@@ -1,3 +1,0 @@
-# AS36031 (Q9-BRAM)
-# Equinix, Inc.
-#

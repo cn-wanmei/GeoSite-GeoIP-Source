@@ -1,4 +1,0 @@
-# AS210271 (BBKMAGNA-NET)
-# home&you Spolka Akcyjna
-#
-194.92.104.0/24

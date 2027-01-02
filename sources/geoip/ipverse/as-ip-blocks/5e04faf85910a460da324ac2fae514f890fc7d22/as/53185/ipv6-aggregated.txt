@@ -1,4 +1,0 @@
-# AS53185 (ZAGO-ZAGO-TELECOMUNICACOES)
-# zago & zago telecomunicacoes ltda
-#
-2804:3f54:100::/40

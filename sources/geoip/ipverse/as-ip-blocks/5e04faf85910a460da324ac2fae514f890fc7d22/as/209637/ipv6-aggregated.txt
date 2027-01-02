@@ -1,3 +1,0 @@
-# AS209637 (VNET-AS)
-# vnet-services GmbH
-#

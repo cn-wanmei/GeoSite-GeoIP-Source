@@ -1,4 +1,0 @@
-# AS3252 (FBRX-AS)
-# Fiberax Networking&Cloud Ltd
-#
-2001:67c:2d3c::/48

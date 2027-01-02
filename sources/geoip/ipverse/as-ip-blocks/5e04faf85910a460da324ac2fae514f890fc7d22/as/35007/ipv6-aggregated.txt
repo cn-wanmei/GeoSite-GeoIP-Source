@@ -1,4 +1,0 @@
-# AS35007 (MICONET-AS)
-# Miconet Sp. z o.o.
-#
-2a00:1ea0::/47

@@ -1,4 +1,0 @@
-# AS197989 (TABADUL-AS)
-# Elm Company PJS
-#
-46.18.160.0/24

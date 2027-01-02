@@ -1,4 +1,0 @@
-# AS56690 (VNET-LLC-AS)
-# VNET LLC
-#
-2a09:8880::/36

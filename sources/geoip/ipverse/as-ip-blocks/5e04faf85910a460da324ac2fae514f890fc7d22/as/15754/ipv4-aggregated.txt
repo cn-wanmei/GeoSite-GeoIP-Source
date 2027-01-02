@@ -1,4 +1,0 @@
-# AS15754 (TAXTELECOM)
-# OOO Taxtelecom
-#
-195.208.98.0/24

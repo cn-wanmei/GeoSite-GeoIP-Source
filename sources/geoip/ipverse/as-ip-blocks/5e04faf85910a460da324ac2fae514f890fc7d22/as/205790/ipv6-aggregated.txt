@@ -1,3 +1,0 @@
-# AS205790 (DCSO-AS)
-# DCSO Deutsche Cyber-Sicherheitsorganisation GmbH
-#

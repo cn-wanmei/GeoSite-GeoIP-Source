@@ -1,4 +1,0 @@
-# AS44223 (CCBUFA)
-# Centrcombank Ltd
-#
-91.199.62.0/24

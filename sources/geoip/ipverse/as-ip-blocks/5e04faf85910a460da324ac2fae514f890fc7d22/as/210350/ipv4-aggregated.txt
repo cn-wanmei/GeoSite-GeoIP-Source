@@ -1,5 +1,0 @@
-# AS210350 (CIVICOS)
-# Civicos Networking S.L.U.
-#
-185.230.239.0/24
-192.76.149.0/24

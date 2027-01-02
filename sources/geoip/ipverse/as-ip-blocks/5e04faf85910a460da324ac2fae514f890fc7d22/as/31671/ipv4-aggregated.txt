@@ -1,4 +1,0 @@
-# AS31671 (INNOWERK-IT-NET)
-# Innowerk-IT GmbH
-#
-194.150.240.0/23

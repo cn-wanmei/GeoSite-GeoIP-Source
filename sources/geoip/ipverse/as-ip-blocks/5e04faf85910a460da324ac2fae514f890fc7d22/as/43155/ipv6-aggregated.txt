@@ -1,4 +1,0 @@
-# AS43155 (SW-BIELEFELD-AS)
-# Stadtwerke Bielefeld GmbH
-#
-2a06:1080::/29

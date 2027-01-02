@@ -1,4 +1,0 @@
-# AS20431 (USLAX-4)
-# VeriSign Global Registry Services
-#
-2001:503:231d::/48

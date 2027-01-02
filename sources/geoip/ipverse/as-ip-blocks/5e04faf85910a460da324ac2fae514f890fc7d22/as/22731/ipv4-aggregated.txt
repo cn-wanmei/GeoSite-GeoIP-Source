@@ -1,4 +1,0 @@
-# AS22731 (MTB)
-# Manufacturers and Traders Trust Company
-#
-194.69.176.0/24

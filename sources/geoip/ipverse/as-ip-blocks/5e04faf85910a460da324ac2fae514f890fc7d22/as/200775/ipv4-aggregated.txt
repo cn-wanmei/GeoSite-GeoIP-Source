@@ -1,4 +1,0 @@
-# AS200775 (ROMANOV-AS)
-# Iurie Romanov
-#
-2.26.197.0/24

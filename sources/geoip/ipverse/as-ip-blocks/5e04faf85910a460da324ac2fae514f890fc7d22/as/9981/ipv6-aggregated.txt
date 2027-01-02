@@ -1,3 +1,0 @@
-# AS9981 (SAERONET-AS)
-# Saero Network Service LTD
-#

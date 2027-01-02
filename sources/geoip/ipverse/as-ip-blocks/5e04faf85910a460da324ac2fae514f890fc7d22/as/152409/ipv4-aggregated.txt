@@ -1,5 +1,0 @@
-# AS152409 (IDNIC-SME-AS-ID)
-# PT Smart Milenium Effisiensi
-#
-144.79.83.0/24
-157.20.94.0/24

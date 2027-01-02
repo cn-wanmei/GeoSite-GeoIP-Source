@@ -1,3 +1,0 @@
-# AS265133 (RADIUS)
-# . Radius
-#

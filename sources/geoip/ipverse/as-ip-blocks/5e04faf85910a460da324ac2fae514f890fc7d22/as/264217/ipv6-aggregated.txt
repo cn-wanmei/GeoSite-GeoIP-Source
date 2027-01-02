@@ -1,4 +1,0 @@
-# AS264217 (SEM-FONE-TELECOMUNICACOES)
-# Sem Fone Telecomunicações Ltda
-#
-2804:245c::/32

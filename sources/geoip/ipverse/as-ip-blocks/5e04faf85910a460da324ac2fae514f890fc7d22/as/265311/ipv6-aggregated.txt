@@ -1,4 +1,0 @@
-# AS265311 (BEZERRA-SPEED-INTERNET)
-# Bezerra Speed Internet
-#
-2804:2de8::/32

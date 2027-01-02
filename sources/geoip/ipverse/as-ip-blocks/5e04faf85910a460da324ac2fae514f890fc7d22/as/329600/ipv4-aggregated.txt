@@ -1,4 +1,0 @@
-# AS329600 (ELEGANT-TELEKOM)
-# Elegant Telekom Limited
-#
-102.205.16.0/22

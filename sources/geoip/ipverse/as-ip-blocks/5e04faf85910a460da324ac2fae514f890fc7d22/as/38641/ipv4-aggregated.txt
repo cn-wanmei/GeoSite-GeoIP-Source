@@ -1,4 +1,0 @@
-# AS38641 (LEONET-AS)
-# Osaka Sangyo University
-#
-133.64.0.0/16

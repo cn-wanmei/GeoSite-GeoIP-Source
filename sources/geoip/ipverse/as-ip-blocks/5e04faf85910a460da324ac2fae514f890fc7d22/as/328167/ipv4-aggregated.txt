@@ -1,4 +1,0 @@
-# AS328167 (TWK-COMMUNICATIONS)
-# TWK Communications
-#
-160.19.232.0/22

@@ -1,4 +1,0 @@
-# AS36003 (NOS-NOG)
-# NOS Network Operations Group
-#
-2607:cc00::/32

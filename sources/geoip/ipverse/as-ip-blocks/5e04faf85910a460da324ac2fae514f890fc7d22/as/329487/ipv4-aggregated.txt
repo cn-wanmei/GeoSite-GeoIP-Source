@@ -1,5 +1,0 @@
-# AS329487 (FIBERNET-BROADBAND)
-# Fibernet Broadband Ltd
-#
-102.207.252.0/23
-102.207.254.0/24

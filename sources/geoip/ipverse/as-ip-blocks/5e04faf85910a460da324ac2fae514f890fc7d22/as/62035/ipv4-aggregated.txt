@@ -1,4 +1,0 @@
-# AS62035 (BYTEWORKS)
-# Byteworks GmbH
-#
-185.193.244.0/22

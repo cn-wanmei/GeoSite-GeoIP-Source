@@ -1,4 +1,0 @@
-# AS137553 (GLOBALCOM-AS-AP)
-# Global Communication
-#
-2402:b5c0::/32

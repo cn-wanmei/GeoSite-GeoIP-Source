@@ -1,3 +1,0 @@
-# AS6647 (BITNAMES-ANYCAST)
-# Solfo Inc.
-#

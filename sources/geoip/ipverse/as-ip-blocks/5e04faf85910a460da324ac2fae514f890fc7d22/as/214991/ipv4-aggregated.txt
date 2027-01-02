@@ -1,4 +1,0 @@
-# AS214991 (ULTRANET)
-# Killean Jor LTD
-#
-194.180.243.0/24

@@ -1,4 +1,0 @@
-# AS3606 (CONNCOLL-AS)
-# Connecticut College
-#
-136.244.128.0/17

@@ -1,4 +1,0 @@
-# AS3269 (ASN-IBSNAZ)
-# Telecom Italia S.p.A.
-#
-2a01:2000::/20

@@ -1,4 +1,0 @@
-# AS51448 (ASURALCABELNETS)
-# Uralskie Kabelnye Seti Ltd.
-#
-91.217.42.0/23

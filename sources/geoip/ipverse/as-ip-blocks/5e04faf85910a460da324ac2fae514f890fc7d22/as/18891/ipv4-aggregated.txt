@@ -1,4 +1,0 @@
-# AS18891 (CONFLUENCE)
-# Confluence Technologies
-#
-198.135.154.0/23

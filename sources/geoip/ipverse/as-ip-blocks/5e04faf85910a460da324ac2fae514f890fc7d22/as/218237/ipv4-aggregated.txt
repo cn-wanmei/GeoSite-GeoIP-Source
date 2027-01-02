@@ -1,4 +1,0 @@
-# AS218237 (KAPITALTELECOM)
-# Kapital Telecom LLC
-#
-95.86.145.0/24

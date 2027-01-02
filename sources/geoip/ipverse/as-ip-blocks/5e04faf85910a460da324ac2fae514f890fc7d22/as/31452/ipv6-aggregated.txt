@@ -1,4 +1,0 @@
-# AS31452 (ZAIN-BH-AS)
-# ZAIN BAHRAIN B.S.C.
-#
-2a02:c3c0::/29

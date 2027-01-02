@@ -1,4 +1,0 @@
-# AS141903 (IDNIC-HUMANET-AS-ID)
-# PT Natha Buana Indonesia
-#
-103.164.56.0/23

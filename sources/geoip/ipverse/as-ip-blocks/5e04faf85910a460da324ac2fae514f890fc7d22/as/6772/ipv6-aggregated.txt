@@ -1,4 +1,0 @@
-# AS6772 (IMPNET-AS)
-# ImproWare AG
-#
-2001:4060::/32

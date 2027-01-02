@@ -1,4 +1,0 @@
-# AS213980 (NETMEDIA)
-# Net Media Zrt.
-#
-87.229.41.0/24

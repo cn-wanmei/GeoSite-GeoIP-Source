@@ -1,4 +1,0 @@
-# AS151976 (CFNPL-AS-AP)
-# Core Fibre
-#
-103.67.56.0/23

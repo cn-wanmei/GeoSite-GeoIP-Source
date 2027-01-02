@@ -1,5 +1,0 @@
-# AS37035 (MIC-AS)
-# MIC TANZANIA LTD
-#
-2c0f:f0c0::/31
-2c0f:fdc0::/32

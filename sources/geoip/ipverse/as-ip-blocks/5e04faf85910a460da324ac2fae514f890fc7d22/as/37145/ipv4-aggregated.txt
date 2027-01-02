@@ -1,4 +1,0 @@
-# AS37145 (UMOYA-AS)
-# Umoya Networks
-#
-41.217.192.0/22

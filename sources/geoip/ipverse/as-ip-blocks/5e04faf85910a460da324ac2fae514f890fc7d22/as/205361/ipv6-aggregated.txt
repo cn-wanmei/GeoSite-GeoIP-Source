@@ -1,3 +1,0 @@
-# AS205361 (BRAINSQUARE)
-# Brain2 PLC
-#

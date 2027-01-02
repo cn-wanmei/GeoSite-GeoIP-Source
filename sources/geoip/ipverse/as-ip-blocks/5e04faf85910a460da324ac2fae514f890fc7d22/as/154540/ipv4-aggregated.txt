@@ -1,4 +1,0 @@
-# AS154540 (MWMCA-AS-AP)
-# Moriah War Memorial College Association
-#
-163.128.39.0/24

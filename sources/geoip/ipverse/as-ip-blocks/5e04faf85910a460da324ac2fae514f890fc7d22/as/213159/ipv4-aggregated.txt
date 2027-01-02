@@ -1,4 +1,0 @@
-# AS213159 (AVALONDC)
-# FOP Klimanov Eugene Alexandrovich
-#
-23.139.136.0/24

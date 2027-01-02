@@ -1,4 +1,0 @@
-# AS10569 (CENIA-AS)
-# Red CENIAInternet
-#
-169.158.0.0/16

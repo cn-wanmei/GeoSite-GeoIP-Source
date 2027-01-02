@@ -1,4 +1,0 @@
-# AS51059 (BRIGHTBOX-AS)
-# Brightbox Systems Ltd
-#
-2a02:1348::/32

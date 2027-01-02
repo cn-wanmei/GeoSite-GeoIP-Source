@@ -1,4 +1,0 @@
-# AS48364 (ACVYSKOV-AS)
-# Pe3ny Net s.r.o.
-#
-2a02:40e0::/32

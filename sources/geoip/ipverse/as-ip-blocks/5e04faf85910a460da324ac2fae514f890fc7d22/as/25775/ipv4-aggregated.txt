@@ -1,4 +1,0 @@
-# AS25775 (GLADSON-LISLE)
-# Syndigo LLC
-#
-147.160.247.0/24

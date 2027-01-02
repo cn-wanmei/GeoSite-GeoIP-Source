@@ -1,4 +1,0 @@
-# AS141988 (OPTIMUS-AS-AP)
-# Optimus Technologies
-#
-103.163.246.0/23

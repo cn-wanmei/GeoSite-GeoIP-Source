@@ -1,4 +1,0 @@
-# AS24624 (IASOFT-AS)
-# Oesia Networks SA
-#
-80.253.64.0/20

@@ -1,3 +1,0 @@
-# AS56705 (OSMTELECOM-AS)
-# OSM-Telecom LLC
-#

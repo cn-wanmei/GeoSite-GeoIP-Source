@@ -1,4 +1,0 @@
-# AS52063 (SYSTEMIP)
-# TTP Cloud Group Ltd
-#
-2a00:9400::/32

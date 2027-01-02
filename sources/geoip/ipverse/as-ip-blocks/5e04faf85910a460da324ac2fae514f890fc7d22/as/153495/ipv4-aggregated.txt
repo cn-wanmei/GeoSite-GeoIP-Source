@@ -1,4 +1,0 @@
-# AS153495 (OFIBER)
-# OFiber Communications Inc.
-#
-161.248.130.0/23

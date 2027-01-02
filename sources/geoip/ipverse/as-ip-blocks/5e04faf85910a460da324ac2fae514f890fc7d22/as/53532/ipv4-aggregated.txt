@@ -1,4 +1,0 @@
-# AS53532 (CINNAMINSON-SCHOOLS)
-# Cinnaminson Township Public Schools
-#
-198.162.12.0/24

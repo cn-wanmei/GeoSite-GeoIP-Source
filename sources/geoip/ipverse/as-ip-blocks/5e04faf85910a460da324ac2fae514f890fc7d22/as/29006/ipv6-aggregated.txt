@@ -1,4 +1,0 @@
-# AS29006 (POBOX-AS)
-# Acora Limited
-#
-2a01:6c8::/36

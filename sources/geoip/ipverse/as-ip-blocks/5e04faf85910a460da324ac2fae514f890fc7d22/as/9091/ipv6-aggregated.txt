@@ -1,3 +1,0 @@
-# AS9091 (SWEDBANK-AS)
-# Swedbank AS
-#

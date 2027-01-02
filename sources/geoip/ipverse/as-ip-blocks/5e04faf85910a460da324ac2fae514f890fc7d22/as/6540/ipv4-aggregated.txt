@@ -1,4 +1,0 @@
-# AS6540 (SAMUEL-COSGROVE)
-# Samuel Cosgrove
-#
-206.71.159.0/24

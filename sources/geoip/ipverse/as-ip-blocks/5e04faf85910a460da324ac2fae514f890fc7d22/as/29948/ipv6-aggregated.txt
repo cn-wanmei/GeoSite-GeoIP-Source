@@ -1,4 +1,0 @@
-# AS29948 (EMPIRICAL-NET)
-# Empirical Networks Ltd.
-#
-2602:ff83::/36

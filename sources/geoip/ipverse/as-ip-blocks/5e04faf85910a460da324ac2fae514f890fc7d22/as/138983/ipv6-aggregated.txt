@@ -1,3 +1,0 @@
-# AS138983 (ROUNDNETWORK-AS-AP)
-# Round Network
-#

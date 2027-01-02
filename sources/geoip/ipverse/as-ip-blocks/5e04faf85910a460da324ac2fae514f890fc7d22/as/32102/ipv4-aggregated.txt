@@ -1,5 +1,0 @@
-# AS32102 (MASS-CONVENTION-CENTER-AUTHORITY)
-# Massachusetts Convention Center Authority
-#
-64.251.112.0/20
-206.15.6.0/23

@@ -1,4 +1,0 @@
-# AS47396 (MJWPU-AS)
-# Mazowiecka Jednostka Wdrazania Programow Unijnych
-#
-195.216.250.0/24

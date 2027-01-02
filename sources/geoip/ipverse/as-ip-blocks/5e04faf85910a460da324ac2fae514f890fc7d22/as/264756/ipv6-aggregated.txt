@@ -1,4 +1,0 @@
-# AS264756 (CABLE-TELEVISION-SATELITAL)
-# Cable Television Satelital SRL
-#
-2803:c0::/32

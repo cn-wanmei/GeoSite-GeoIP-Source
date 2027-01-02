@@ -1,4 +1,0 @@
-# AS46307 (CENTAURI)
-# Centauri Solutions LLC
-#
-2602:fb3c::/37

@@ -1,4 +1,0 @@
-# AS57736 (HOLSTEBRO-KOMMUNE)
-# Holstebro Kommune
-#
-185.59.104.0/22

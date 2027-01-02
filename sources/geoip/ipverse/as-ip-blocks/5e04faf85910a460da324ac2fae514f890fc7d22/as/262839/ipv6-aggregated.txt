@@ -1,4 +1,0 @@
-# AS262839 (YAWL-TELECOMUNICACAO-REP)
-# Yawl Telecomunicação e Rep. de Informática Ltda.
-#
-2804:2cc::/32

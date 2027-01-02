@@ -1,4 +1,0 @@
-# AS48814 (NETBONE)
-# Netbone Telekomunikasyon A.S.
-#
-45.94.149.0/24

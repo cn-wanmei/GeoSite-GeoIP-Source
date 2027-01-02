@@ -1,4 +1,0 @@
-# AS10141 (DFNN-AS-AP)
-# Sky Internet
-#
-210.14.26.0/24

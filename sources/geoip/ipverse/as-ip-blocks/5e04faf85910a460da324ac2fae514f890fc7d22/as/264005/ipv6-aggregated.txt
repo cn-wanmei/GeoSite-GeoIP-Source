@@ -1,4 +1,0 @@
-# AS264005 (ROCKETNET)
-# RocketNET LTDA
-#
-2804:293c::/32

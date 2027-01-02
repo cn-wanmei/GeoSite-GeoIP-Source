@@ -1,4 +1,0 @@
-# AS206736 (ASL-ALUROBA)
-# Asl-Aluroba for General Trading and Contracting Ltd
-#
-194.62.14.0/24

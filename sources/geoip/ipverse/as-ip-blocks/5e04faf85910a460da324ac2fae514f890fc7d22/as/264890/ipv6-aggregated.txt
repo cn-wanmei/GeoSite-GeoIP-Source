@@ -1,4 +1,0 @@
-# AS264890 (RONALDO-PEREIRA-PANCIELLI)
-# Ronaldo Pereira Pancielli - ME
-#
-2804:2f6c::/32

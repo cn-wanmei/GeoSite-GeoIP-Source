@@ -1,4 +1,0 @@
-# AS200134 (IPCONNECT)
-# IP-Connect AB
-#
-2a00:eca0::/32

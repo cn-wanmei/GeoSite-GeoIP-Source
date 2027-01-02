@@ -1,3 +1,0 @@
-# AS400189 (PACKETCOVE-AS400189)
-# PacketCove LLC
-#

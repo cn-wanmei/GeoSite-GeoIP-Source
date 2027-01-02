@@ -1,4 +1,0 @@
-# AS209534 (OVIT)
-# OVIT Consulting AS
-#
-136.148.132.0/22

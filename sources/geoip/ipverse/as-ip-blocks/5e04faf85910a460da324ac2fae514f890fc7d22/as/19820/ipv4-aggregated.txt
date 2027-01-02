@@ -1,4 +1,0 @@
-# AS19820 (REXAM-ASN01)
-# Ball Corporation
-#
-162.18.0.0/16

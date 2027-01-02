@@ -1,4 +1,0 @@
-# AS141951 (IDNIC-POLTEKTEGAL-AS-ID)
-# Politeknik Harapan Bersama Tegal
-#
-103.166.147.0/24

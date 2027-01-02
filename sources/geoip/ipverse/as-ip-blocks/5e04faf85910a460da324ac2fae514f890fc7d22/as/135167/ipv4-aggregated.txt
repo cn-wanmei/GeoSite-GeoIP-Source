@@ -1,4 +1,0 @@
-# AS135167 (IDNIC-POLTEKESPADANG-AS-ID)
-# Politeknik Kesehatan Padang
-#
-165.99.187.0/24

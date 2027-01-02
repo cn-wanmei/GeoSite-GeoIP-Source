@@ -1,4 +1,0 @@
-# AS18383 (CAHI-AS-JP)
-# CAHI Corporation
-#
-202.10.96.0/20

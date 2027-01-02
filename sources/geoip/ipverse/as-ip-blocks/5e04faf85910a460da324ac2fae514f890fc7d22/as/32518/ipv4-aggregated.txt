@@ -1,4 +1,0 @@
-# AS32518 (BMGL-AS)
-# Just the News
-#
-38.247.22.0/24

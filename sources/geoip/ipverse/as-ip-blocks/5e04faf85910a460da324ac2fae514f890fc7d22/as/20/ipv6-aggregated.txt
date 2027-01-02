@@ -1,4 +1,0 @@
-# AS20 (UR)
-# University of Rochester
-#
-2620:107:a000::/40

@@ -1,4 +1,0 @@
-# AS50192 (RO-AEP-NET)
-# Autoritatea Electorala Permanenta
-#
-185.75.52.0/24

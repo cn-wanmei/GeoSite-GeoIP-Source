@@ -1,3 +1,0 @@
-# AS4882 (ASPECT-LAS)
-# Aspect Software, Inc.
-#

@@ -1,4 +1,0 @@
-# AS11048 (DIGITALSTAKEOUT)
-# DigitalStakeout
-#
-2620:82:6000::/48

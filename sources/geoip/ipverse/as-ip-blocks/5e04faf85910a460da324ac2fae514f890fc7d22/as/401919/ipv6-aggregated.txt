@@ -1,5 +1,0 @@
-# AS401919 (LCHH-CLOUD)
-# Pinehurst Networks
-#
-2602:f56d:11::/48
-2602:f56d:12::/48

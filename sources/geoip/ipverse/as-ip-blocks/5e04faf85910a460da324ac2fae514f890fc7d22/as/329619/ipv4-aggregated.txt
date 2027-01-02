@@ -1,4 +1,0 @@
-# AS329619 (GREEN-G-TECHNOLOGIES)
-# Green G Technologies
-#
-102.204.200.0/22

@@ -1,4 +1,0 @@
-# AS206378 (STOLITOMSON-AS)
-# FOP Dmytro Nedilskyi
-#
-193.8.187.0/24

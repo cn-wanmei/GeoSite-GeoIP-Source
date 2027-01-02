@@ -1,4 +1,0 @@
-# AS51411 (AFRA-RASA)
-# Toos-Ashena Pjsc
-#
-178.236.33.0/24

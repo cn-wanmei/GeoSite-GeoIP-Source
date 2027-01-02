@@ -1,4 +1,0 @@
-# AS15446 (XCOMAGNET)
-# flatexDEGIRO SE
-#
-62.192.192.0/19

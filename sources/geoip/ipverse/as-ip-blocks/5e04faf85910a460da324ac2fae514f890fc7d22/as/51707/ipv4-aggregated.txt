@@ -1,4 +1,0 @@
-# AS51707 (INNOVATION-CENTRE-MEDWAY-ASN)
-# Medway Towns Council
-#
-46.18.8.0/21

@@ -1,4 +1,0 @@
-# AS133062 (IDTELKOM-AS-AP)
-# Telekomunikasi Indonesia (PT)
-#
-2001:448a:f000::/48

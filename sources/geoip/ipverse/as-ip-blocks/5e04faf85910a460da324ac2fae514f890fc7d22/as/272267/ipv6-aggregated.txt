@@ -1,4 +1,0 @@
-# AS272267 (TELECOMPY-TECNOLOGIA-NA)
-# telecompy tecnologia na comunicação ltda-me
-#
-2804:848c::/32

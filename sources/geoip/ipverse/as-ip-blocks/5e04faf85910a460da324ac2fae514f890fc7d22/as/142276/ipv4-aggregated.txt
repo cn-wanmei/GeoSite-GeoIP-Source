@@ -1,5 +1,0 @@
-# AS142276 (NETBLUE-AS-AP)
-# NetBlue Services Pty Ltd
-#
-43.228.253.0/24
-163.227.208.0/24

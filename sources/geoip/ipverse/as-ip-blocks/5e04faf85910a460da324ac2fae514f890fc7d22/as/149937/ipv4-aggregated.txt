@@ -1,4 +1,0 @@
-# AS149937 (IDNIC-PROTELINDO-AS-ID)
-# PT Profesional Telekomunikasi Indonesia
-#
-103.191.150.0/23

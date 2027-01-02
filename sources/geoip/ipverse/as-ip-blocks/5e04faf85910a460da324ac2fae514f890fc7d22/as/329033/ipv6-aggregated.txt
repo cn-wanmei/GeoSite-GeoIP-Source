@@ -1,4 +1,0 @@
-# AS329033 (SYSTEL-LIMITED)
-# Systel Limited
-#
-2c0f:880:5000::/40

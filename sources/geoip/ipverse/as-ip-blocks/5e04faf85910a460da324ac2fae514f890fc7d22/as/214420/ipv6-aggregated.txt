@@ -1,4 +1,0 @@
-# AS214420 (CLNEXUS)
-# Conor Lewis
-#
-2a06:a000::/32

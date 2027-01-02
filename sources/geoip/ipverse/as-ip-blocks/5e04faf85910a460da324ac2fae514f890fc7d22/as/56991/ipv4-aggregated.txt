@@ -1,4 +1,0 @@
-# AS56991 (PLANETARIUM-AS)
-# JSC Planetarium
-#
-91.229.221.0/24

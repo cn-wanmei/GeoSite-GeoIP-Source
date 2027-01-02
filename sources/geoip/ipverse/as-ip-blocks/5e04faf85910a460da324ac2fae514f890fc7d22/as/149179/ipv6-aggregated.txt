@@ -1,3 +1,0 @@
-# AS149179 (NET6-AS-AP)
-# Net Express
-#

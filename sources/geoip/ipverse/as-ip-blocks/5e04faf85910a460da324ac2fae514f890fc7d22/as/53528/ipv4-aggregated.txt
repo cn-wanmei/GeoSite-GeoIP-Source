@@ -1,5 +1,0 @@
-# AS53528 (SHARP-ASN)
-# Sharp Electronics Corporation
-#
-198.186.240.0/23
-206.197.244.0/24

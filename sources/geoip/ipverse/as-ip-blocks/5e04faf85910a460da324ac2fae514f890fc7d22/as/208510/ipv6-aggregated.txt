@@ -1,4 +1,0 @@
-# AS208510 (AXIANS-AS)
-# Axians Infoma Schweiz AG
-#
-2001:67c:2640::/48

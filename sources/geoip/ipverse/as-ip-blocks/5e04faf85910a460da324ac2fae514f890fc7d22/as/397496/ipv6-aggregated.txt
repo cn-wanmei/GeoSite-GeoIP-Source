@@ -1,4 +1,0 @@
-# AS397496 (INMARSAT-GOVERNMENT-2)
-# Inmarsat Government
-#
-2001:550:1b0a::/48

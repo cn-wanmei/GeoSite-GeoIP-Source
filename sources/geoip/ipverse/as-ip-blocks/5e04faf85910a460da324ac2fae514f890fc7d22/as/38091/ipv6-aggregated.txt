@@ -1,4 +1,0 @@
-# AS38091 (HELLONET-AS)
-# LG HelloVision Corp.
-#
-2405:7b00::/32

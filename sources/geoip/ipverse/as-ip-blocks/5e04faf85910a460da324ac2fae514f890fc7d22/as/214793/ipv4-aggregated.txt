@@ -1,4 +1,0 @@
-# AS214793 (BARYSHKOV-AA)
-# Baryshkov Aleksandr Aleksandrovich
-#
-91.214.79.0/24

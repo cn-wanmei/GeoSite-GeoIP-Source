@@ -1,4 +1,0 @@
-# AS209707 (P-KOM-AS)
-# P-KOM Telekommunikationsgesellschaft mbH
-#
-91.132.76.0/22

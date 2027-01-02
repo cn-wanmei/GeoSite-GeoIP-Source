@@ -1,4 +1,0 @@
-# AS34936 (NIEWERTH-AS)
-# Daniel Niewerth
-#
-2001:4ba7::/48

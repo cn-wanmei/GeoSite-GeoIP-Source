@@ -1,4 +1,0 @@
-# AS6 (BULL-NETWORK)
-# ATOS IT Solutions and Services, Inc.
-#
-2a07:f380::/32

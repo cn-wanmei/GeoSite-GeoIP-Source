@@ -1,4 +1,0 @@
-# AS32221 (BARONSERVICES)
-# Baron Services
-#
-195.85.51.0/24

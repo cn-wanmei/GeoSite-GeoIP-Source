@@ -1,4 +1,0 @@
-# AS400452 (UC-DAVIS-HEALTH)
-# University of California Davis Medical Center
-#
-152.79.0.0/16

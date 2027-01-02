@@ -1,3 +1,0 @@
-# AS198273 (TELVENT-DMS-AS)
-# Schneider Electric DMS NS LLC Novi Sad
-#

@@ -1,4 +1,0 @@
-# AS40030 (FALLSNET)
-# Fallsnet
-#
-2606:4f40::/32

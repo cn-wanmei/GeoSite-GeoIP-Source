@@ -1,4 +1,0 @@
-# AS395159 (BOULDER-COMMUNITY-HEALTH)
-# Boulder Community Hospital
-#
-69.161.206.0/24

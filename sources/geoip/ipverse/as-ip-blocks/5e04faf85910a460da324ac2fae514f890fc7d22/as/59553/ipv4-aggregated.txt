@@ -1,4 +1,0 @@
-# AS59553 (JAHROMUNIVESITYOFMEDICALSCIENCES)
-# Jahrom Univesity Of Medical Sciences
-#
-91.243.126.0/23

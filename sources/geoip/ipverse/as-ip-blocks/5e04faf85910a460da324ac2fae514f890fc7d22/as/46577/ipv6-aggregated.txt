@@ -1,4 +1,0 @@
-# AS46577 (HALNET-FMT2)
-# Halibut Electronics Inc
-#
-2602:f821::/48

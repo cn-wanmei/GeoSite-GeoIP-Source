@@ -1,4 +1,0 @@
-# AS197439 (SYLON)
-# Sylon Hosting GmbH
-#
-194.88.212.0/23

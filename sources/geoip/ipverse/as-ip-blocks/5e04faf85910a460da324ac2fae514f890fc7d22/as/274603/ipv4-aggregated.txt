@@ -1,4 +1,0 @@
-# AS274603 (FJR-TELECOM)
-# FJr Telecom
-#
-216.28.192.0/23

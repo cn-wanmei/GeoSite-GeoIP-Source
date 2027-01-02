@@ -1,4 +1,0 @@
-# AS206456 (FIBAIR)
-# Citiwave Systems Ltd.
-#
-185.186.84.0/22

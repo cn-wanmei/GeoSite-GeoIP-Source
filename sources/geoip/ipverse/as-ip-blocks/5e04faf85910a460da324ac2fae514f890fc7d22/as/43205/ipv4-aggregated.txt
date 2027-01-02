@@ -1,5 +1,0 @@
-# AS43205 (BULSATCOM-BG-AS)
-# Vivacom Bulgaria EAD
-#
-46.40.75.0/24
-46.237.64.0/18

@@ -1,4 +1,0 @@
-# AS141145 (GIGANET-AS-ID)
-# PT Giga Digital Nusantara
-#
-2407:5440::/48

@@ -1,4 +1,0 @@
-# AS264976 (CYBERLINE-COMUNICACOES-SERVICOS)
-# cyberline comunicaçoes e serviços ltda me
-#
-170.0.72.0/22

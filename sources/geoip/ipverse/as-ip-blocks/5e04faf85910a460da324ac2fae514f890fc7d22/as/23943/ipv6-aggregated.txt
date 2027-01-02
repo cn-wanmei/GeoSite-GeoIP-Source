@@ -1,4 +1,0 @@
-# AS23943 (HYPERSPIKE-AS-AU-AP)
-# Hyperspike Pty Ltd
-#
-2402:e40::/32

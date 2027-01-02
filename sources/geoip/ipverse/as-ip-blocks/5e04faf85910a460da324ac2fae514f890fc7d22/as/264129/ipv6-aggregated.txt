@@ -1,4 +1,0 @@
-# AS264129 (FLIP-NETWORKS)
-# Flip Networks
-#
-2804:22e4::/32

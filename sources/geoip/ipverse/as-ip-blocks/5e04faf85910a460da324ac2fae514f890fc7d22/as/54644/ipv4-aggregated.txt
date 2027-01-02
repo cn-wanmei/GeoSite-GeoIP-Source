@@ -1,4 +1,0 @@
-# AS54644 (TEL-LINGUA-NEUSTAR)
-# Tel-Lingua LLC
-#
-23.247.190.0/24

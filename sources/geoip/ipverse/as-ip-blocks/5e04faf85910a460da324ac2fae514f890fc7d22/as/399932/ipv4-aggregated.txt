@@ -1,3 +1,0 @@
-# AS399932 (TEKVLABS-0804)
-# Tekvizion PVS Inc.
-#

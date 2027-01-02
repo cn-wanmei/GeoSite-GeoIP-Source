@@ -1,4 +1,0 @@
-# AS38237 (LOADEDGE)
-# LoadEdge Limited
-#
-123.253.104.0/24

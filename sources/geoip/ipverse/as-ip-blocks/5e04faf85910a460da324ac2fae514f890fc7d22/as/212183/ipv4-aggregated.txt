@@ -1,4 +1,0 @@
-# AS212183 (HOUSENET)
-# House Net LLC
-#
-185.79.2.0/23

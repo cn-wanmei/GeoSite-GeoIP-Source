@@ -1,4 +1,0 @@
-# AS40955 (REDHAT-DC-BOS2)
-# Red Hat LLC
-#
-2620:52:7::/48

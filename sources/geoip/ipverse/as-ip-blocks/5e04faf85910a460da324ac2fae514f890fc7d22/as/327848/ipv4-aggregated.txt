@@ -1,4 +1,0 @@
-# AS327848 (HFC-BANK)
-# Republic Bank (Ghana) Ltd
-#
-196.11.206.0/23

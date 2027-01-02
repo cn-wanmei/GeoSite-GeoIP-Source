@@ -1,4 +1,0 @@
-# AS203387 (ASTLX)
-# Smart Telecom Limited
-#
-185.135.232.0/22

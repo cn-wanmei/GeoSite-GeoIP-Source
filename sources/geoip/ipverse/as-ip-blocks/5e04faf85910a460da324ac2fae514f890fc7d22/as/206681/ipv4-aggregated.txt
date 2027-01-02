@@ -1,4 +1,0 @@
-# AS206681 (IVISTA)
-# Ivista Limited
-#
-185.105.96.0/22

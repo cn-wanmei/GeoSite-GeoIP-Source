@@ -1,4 +1,0 @@
-# AS1955 (HBONE-AS)
-# KIFU (Governmental Info Tech Development Agency)
-#
-2001:738::/32

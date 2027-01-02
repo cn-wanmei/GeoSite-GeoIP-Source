@@ -1,4 +1,0 @@
-# AS18127 (IBARAKI)
-# Ibaraki Prefectural Government
-#
-2404:e480::/32

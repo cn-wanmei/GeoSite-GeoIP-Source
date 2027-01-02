@@ -1,4 +1,0 @@
-# AS394723 (FCS-AS-1)
-# Fulton County Schools
-#
-168.8.208.0/21

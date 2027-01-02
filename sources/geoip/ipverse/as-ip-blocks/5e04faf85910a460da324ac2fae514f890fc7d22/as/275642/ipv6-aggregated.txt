@@ -1,4 +1,0 @@
-# AS275642 (NEO-PROVEDOR)
-# Neo Provedor Ltda
-#
-2804:97bc::/32

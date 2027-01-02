@@ -1,4 +1,0 @@
-# AS265965 (PINHAIS-NET-TELECOM)
-# Pinhais Net Telecom Comercio e Serviços Ltda
-#
-2804:4088::/32

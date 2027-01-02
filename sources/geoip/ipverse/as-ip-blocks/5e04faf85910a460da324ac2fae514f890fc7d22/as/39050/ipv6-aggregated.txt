@@ -1,4 +1,0 @@
-# AS39050 (NETSERVICE-AS)
-# NET service solution s.r.o.
-#
-2a10:9880::/29

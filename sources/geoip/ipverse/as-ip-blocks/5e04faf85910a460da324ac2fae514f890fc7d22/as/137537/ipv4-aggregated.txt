@@ -1,4 +1,0 @@
-# AS137537 (IONECOLTD-AS-AP)
-# iOne Co. Ltd
-#
-103.112.107.0/24

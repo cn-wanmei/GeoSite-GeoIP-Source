@@ -1,4 +1,0 @@
-# AS29943 (UNITEDSOLUTIONS)
-# United Solutions Company
-#
-199.44.220.0/23

@@ -1,3 +1,0 @@
-# AS403137 (OPENRELAY)
-# OpenRelay Incorporated
-#

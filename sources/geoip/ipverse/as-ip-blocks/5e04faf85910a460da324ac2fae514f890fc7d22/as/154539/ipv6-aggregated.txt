@@ -1,4 +1,0 @@
-# AS154539 (MNADS-AS-AP)
-# Megalink Network and Data Solution
-#
-2001:df6:cf40::/48

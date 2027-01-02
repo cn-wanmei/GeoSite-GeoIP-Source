@@ -1,4 +1,0 @@
-# AS134797 (ITSB-AS-AP)
-# Innet Technologies Sdn Bhd
-#
-103.199.216.0/22

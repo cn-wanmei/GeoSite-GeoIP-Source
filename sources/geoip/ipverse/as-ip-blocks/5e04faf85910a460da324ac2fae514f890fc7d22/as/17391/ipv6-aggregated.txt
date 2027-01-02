@@ -1,3 +1,0 @@
-# AS17391 (HELX-AUSX)
-# BMC Helix Inc.
-#

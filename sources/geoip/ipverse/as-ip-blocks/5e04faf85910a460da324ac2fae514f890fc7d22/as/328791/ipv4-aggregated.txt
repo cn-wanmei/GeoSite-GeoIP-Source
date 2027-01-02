@@ -1,4 +1,0 @@
-# AS328791 (MR-PRICE-GROUP)
-# MR Price Group Limited
-#
-102.221.74.0/24

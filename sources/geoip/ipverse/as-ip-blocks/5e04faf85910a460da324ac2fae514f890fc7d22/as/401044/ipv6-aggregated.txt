@@ -1,4 +1,0 @@
-# AS401044 (BLUETYPE)
-# BlueType LLC
-#
-2602:f901::/48

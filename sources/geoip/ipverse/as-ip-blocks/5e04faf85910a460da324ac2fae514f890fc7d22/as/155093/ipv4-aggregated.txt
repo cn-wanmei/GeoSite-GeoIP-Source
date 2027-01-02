@@ -1,4 +1,0 @@
-# AS155093 (JCLAVZ-AS-AP)
-# Jclavz Network And Data Solution
-#
-203.16.62.0/24

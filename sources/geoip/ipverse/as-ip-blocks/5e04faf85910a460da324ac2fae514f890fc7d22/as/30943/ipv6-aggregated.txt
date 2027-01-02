@@ -1,3 +1,0 @@
-# AS30943 (BIGWEB-AS)
-# ZAO Web Hosting
-#

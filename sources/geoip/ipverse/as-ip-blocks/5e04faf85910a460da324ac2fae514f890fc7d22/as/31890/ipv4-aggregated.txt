@@ -1,5 +1,0 @@
-# AS31890 (ROCKET)
-# Rocket Limited Partnership
-#
-143.55.176.0/20
-162.252.136.0/21

@@ -1,4 +1,0 @@
-# AS213822 (BUIJSIT)
-# Martinus Buijs trading as BuijsIT
-#
-185.36.229.0/24

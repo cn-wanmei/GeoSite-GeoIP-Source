@@ -1,4 +1,0 @@
-# AS15243 (WIDENER)
-# Widener University
-#
-192.55.239.0/24

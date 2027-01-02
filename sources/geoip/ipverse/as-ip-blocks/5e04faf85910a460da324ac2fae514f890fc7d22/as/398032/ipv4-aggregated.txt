@@ -1,5 +1,0 @@
-# AS398032 (CHEROKEE-COMMUNICATIONS)
-# Cherokee Communications LLC
-#
-23.141.96.0/24
-209.151.127.0/24

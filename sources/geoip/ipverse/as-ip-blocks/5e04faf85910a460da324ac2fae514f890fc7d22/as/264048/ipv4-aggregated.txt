@@ -1,4 +1,0 @@
-# AS264048 (FIORILLI)
-# Fiorilli S/C Ltda - Software
-#
-143.137.252.0/22

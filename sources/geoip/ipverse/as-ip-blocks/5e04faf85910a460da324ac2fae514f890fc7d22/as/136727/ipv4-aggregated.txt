@@ -1,4 +1,0 @@
-# AS136727 (JTS-AS-AP)
-# Jimat Technology Solution
-#
-103.191.76.0/24

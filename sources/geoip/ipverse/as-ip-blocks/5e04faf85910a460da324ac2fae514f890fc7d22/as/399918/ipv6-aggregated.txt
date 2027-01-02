@@ -1,4 +1,0 @@
-# AS399918 (SYLUTIL)
-# Utilities Board of the City of Sylacauga
-#
-2604:14e0::/32

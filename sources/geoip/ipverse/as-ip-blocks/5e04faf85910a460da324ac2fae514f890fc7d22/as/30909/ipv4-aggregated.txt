@@ -1,5 +1,0 @@
-# AS30909 (FASTVISION)
-# Fastvision Limited
-#
-158.94.184.0/24
-176.122.246.0/24

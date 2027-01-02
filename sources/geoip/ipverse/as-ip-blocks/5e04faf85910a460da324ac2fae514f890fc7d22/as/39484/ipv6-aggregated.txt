@@ -1,4 +1,0 @@
-# AS39484 (POAS-AS)
-# Pirkan Opiskelija-asunnot Oy
-#
-2a02:13c8::/32

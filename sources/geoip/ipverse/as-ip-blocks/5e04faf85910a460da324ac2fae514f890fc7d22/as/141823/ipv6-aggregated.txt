@@ -1,4 +1,0 @@
-# AS141823 (LGNPL-AS)
-# Lazygone Network Private Limited
-#
-2001:df3:f540::/48

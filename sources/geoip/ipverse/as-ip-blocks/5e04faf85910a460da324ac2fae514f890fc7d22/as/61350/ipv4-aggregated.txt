@@ -1,4 +1,0 @@
-# AS61350 (SNAPSTACK-GLOBAL-SDN)
-# SnapStack Limited
-#
-147.90.90.0/24

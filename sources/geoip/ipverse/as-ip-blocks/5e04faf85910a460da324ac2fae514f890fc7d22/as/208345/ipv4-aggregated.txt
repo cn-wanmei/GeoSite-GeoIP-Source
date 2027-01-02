@@ -1,4 +1,0 @@
-# AS208345 (MEBIUS-AS)
-# Mebius JSC
-#
-45.139.16.0/24

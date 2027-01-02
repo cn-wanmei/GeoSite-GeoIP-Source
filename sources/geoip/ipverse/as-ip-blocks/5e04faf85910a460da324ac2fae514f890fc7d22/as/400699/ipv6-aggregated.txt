@@ -1,4 +1,0 @@
-# AS400699 (KITSAPWIFI)
-# KitsapWiFi
-#
-2602:f852::/36

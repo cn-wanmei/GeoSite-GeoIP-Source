@@ -1,3 +1,0 @@
-# AS211640 (NETGUARD)
-# NetGuard SAS
-#

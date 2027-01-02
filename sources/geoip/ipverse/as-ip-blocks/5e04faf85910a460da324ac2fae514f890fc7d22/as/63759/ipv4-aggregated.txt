@@ -1,4 +1,0 @@
-# AS63759 (TADU-AS-VN)
-# TaDu Joint Stock Company
-#
-103.74.116.0/22

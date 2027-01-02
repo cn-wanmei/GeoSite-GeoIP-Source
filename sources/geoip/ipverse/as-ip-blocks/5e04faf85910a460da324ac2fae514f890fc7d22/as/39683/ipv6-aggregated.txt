@@ -1,3 +1,0 @@
-# AS39683 (NETPOINT-SERVICES-AS)
-# Netpoint Services Ltd.
-#

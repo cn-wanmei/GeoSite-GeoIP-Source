@@ -1,4 +1,0 @@
-# AS399254 (Z3N-LYCO)
-# Lyons Communications
-#
-2602:2aa::/36

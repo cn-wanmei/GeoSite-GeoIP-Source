@@ -1,4 +1,0 @@
-# AS1648 (JEFFERSON-PARISH-SCHOOL-BOARD)
-# Jefferson Parish School Board
-#
-204.69.64.0/18

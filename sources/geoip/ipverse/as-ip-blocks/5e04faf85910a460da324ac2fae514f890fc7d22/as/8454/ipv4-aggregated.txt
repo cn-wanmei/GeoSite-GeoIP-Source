@@ -1,4 +1,0 @@
-# AS8454 (FMO)
-# FMO Flughafen Muenster/Osnabrueck GmbH
-#
-91.213.98.0/24

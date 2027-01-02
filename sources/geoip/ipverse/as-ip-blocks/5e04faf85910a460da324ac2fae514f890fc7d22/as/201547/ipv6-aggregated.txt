@@ -1,4 +1,0 @@
-# AS201547 (LNB)
-# National Library of Latvia
-#
-2a0d:1740::/32

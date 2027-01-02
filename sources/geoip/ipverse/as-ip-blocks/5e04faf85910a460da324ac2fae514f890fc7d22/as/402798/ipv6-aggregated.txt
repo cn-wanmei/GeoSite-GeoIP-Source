@@ -1,4 +1,0 @@
-# AS402798 (DOMOTIKA)
-# Domotika
-#
-2620:c8:a000::/48

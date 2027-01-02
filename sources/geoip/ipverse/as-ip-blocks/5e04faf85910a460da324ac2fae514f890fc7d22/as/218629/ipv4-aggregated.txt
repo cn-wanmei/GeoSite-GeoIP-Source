@@ -1,4 +1,0 @@
-# AS218629 (GLAVNOVOSIBIRSKSTROY-AS)
-# Glavnovosibirskstroy JSC
-#
-95.47.177.0/24

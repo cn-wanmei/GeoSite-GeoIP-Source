@@ -1,5 +1,0 @@
-# AS62047 (EPIX-KTW-OPENPEERING)
-# Stowarzyszenie e-Poludnie
-#
-2001:67c:778::/48
-2001:7f8:5b::/48

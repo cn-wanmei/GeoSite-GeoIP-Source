@@ -1,4 +1,0 @@
-# AS8612 (TISCALI-IT)
-# Smeraldo S.p.A.
-#
-2a01:7d0::/32

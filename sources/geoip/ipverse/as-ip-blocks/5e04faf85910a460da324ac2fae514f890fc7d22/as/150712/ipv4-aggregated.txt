@@ -1,4 +1,0 @@
-# AS150712 (WEBERMEYERSDNBHD-AS-AP)
-# Weber Meyer Sdn Bhd
-#
-103.66.150.0/23

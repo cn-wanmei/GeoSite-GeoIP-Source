@@ -1,5 +1,0 @@
-# AS137094 (GCPLN-AS)
-# Genisys Communication Private Limited
-#
-103.107.150.0/24
-103.152.199.0/24

@@ -1,4 +1,0 @@
-# AS141397 (BITWAVE-AS-AP)
-# BitWave Networks Pty Ltd
-#
-2403:1280::/32

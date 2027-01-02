@@ -1,4 +1,0 @@
-# AS212313 (IWS)
-# Commune De Bauge-en-Anjou
-#
-185.233.8.0/22

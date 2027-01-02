@@ -1,4 +1,0 @@
-# AS47760 (CSCBL)
-# CSC Europe Limited
-#
-91.208.96.0/24

@@ -1,4 +1,0 @@
-# AS399879 (CENTERCLICK-ASN)
-# CenterClick LLC
-#
-192.133.6.0/24

@@ -1,4 +1,0 @@
-# AS132922 (VARUNB-AS)
-# Varun Beverages Limited
-#
-103.149.96.0/24

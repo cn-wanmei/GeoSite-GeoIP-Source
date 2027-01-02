@@ -1,4 +1,0 @@
-# AS10146 (FORD-MOTOR-CO-SG-AP)
-# Ford Motor Company
-#
-2620:0:440::/48

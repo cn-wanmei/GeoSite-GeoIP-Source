@@ -1,4 +1,0 @@
-# AS35846 (MATTERLOOM)
-# Matterloom Inc.
-#
-206.197.184.0/24

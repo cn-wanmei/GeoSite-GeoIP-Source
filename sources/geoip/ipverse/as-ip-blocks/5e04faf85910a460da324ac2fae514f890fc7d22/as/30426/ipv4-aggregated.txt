@@ -1,4 +1,0 @@
-# AS30426 (NORTHERN-ENGRAVING)
-# Northern Engraving
-#
-47.45.23.0/24

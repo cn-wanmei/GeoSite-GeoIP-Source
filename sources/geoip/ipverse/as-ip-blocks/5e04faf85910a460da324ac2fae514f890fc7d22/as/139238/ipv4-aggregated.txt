@@ -1,5 +1,0 @@
-# AS139238 (INFINITY1-AS-AP)
-# Infinity Broadband INC.
-#
-103.66.142.0/23
-156.238.64.0/22

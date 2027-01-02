@@ -1,4 +1,0 @@
-# AS40047 (IU1-KITS)
-# Intermediate Unit 1
-#
-72.237.88.0/22

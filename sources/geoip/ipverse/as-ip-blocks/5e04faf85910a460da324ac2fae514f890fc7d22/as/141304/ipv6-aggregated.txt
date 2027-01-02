@@ -1,4 +1,0 @@
-# AS141304 (SIPLTN-AS)
-# Sujos Infotech Private Limited
-#
-2001:df1:a5c0::/48

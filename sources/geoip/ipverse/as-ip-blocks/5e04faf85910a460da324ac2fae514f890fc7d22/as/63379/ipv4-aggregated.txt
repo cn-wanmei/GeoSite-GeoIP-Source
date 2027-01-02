@@ -1,4 +1,0 @@
-# AS63379 (MNSCA)
-# Sun Country Airlines
-#
-45.59.148.0/24

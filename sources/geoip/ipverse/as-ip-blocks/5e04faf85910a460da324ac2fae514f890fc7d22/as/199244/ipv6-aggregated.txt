@@ -1,4 +1,0 @@
-# AS199244 (ALTUS-AS)
-# Digital Realty Croatia Llc
-#
-2a02:5f40::/32

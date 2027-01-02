@@ -1,4 +1,0 @@
-# AS48582 (NGENA-NW)
-# ngena GmbH
-#
-2a0b:2900:5280::/41

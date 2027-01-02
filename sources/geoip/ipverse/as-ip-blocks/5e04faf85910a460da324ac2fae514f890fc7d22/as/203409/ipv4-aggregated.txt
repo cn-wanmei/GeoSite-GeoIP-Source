@@ -1,4 +1,0 @@
-# AS203409 (GIGANET-IQ)
-# Nawafeth Al-hadhara for Internet and Information Systems Co. Ltd
-#
-185.185.175.0/24

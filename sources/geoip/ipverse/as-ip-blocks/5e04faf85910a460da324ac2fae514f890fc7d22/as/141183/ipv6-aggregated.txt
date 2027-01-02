@@ -1,3 +1,0 @@
-# AS141183 (KIWIBANK-AS-AP)
-# Kiwibank Limited
-#

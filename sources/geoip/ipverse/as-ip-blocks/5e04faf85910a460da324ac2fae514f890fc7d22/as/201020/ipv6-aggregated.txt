@@ -1,4 +1,0 @@
-# AS201020 (EOT-AS-ONE)
-# ILARIO SP. Z O.O.
-#
-2a04:4000::/29

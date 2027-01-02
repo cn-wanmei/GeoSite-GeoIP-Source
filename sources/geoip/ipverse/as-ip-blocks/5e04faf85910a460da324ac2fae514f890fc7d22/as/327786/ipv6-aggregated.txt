@@ -1,4 +1,0 @@
-# AS327786 (TELECOM-4G)
-# 4G Telecom
-#
-2c0f:6740::/32

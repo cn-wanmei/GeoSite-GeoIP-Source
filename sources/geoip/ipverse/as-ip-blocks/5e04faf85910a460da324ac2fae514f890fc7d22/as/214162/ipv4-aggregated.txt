@@ -1,4 +1,0 @@
-# AS214162 (MERLIN)
-# Merlin Telecommunications Ltd
-#
-45.131.91.0/24

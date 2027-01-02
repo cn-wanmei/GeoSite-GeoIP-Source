@@ -1,4 +1,0 @@
-# AS17412 (NPIX-AS-AP)
-# Internet Exchange Nepal
-#
-103.102.36.0/23

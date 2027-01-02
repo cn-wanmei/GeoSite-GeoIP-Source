@@ -1,4 +1,0 @@
-# AS202340 (SANOJ-KUMAR)
-# Sanoj Kumar
-#
-44.30.22.0/24

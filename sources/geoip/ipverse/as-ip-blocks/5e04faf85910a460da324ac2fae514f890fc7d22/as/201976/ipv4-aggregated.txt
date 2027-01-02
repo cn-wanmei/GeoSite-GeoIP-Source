@@ -1,4 +1,0 @@
-# AS201976 (ASMERCADONA)
-# Mercadona S.A
-#
-195.57.200.0/22

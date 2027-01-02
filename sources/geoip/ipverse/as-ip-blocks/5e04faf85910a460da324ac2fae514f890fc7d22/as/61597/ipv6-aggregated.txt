@@ -1,4 +1,0 @@
-# AS61597 (GALIZANET-INTERNET-SERVICES)
-# GalizaNET - Internet Services
-#
-2804:6140::/32

@@ -1,3 +1,0 @@
-# AS18957 (TAXRESOURCES-1)
-# TaxAudit.com
-#

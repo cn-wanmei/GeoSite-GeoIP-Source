@@ -1,4 +1,0 @@
-# AS211326 (INCOMTECH)
-# Incom Technologies Kft.
-#
-185.134.80.0/22

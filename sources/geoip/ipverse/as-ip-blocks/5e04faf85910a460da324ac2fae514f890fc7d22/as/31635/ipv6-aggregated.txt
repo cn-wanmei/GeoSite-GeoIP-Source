@@ -1,3 +1,0 @@
-# AS31635 (SLIB-AS)
-# Services logiciels d'integration Boursiere SA
-#

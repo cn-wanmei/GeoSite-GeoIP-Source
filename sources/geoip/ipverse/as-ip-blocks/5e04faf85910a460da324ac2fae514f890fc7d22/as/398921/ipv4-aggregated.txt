@@ -1,4 +1,0 @@
-# AS398921 (OVERDRIVE-ASN-01)
-# OverDrive Inc.
-#
-134.195.60.0/24

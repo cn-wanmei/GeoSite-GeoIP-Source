@@ -1,5 +1,0 @@
-# AS199918 (WARPNET)
-# Wilton Arthur Poth
-#
-2001:67c:34::/48
-2a04:5a80::/31

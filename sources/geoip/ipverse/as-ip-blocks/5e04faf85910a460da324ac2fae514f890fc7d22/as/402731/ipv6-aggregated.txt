@@ -1,4 +1,0 @@
-# AS402731 (AS-QIAN)
-# ZephyrNodes
-#
-2602:f364::/48

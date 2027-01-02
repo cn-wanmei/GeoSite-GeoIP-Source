@@ -1,4 +1,0 @@
-# AS16199 (MEGADATA-AS)
-# SC Megadata SRL
-#
-195.250.59.0/24

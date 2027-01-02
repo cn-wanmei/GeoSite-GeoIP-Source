@@ -1,4 +1,0 @@
-# AS400483 (BOLD-RADFORD)
-# Boldyn Networks Higher Ed LLC
-#
-64.189.220.0/24

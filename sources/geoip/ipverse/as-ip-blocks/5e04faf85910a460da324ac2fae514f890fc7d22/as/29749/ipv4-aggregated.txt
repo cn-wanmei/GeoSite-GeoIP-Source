@@ -1,4 +1,0 @@
-# AS29749 (SINEWAVE)
-# Sinewave Inc.
-#
-208.99.40.0/22

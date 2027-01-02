@@ -1,5 +1,0 @@
-# AS20845 (DIGICABLE)
-# 2Connect Telecommunications Infrastructure & Network Services Ltd.
-#
-2a01:368::/29
-2a0a:f641::/33

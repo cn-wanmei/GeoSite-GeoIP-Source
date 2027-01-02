@@ -1,3 +1,0 @@
-# AS400546 (EXAGRID-ASN)
-# Exagrid
-#

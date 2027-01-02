@@ -1,4 +1,0 @@
-# AS200153 (SZALAY-NET)
-# Marton Szalay
-#
-2001:678:11cc::/48

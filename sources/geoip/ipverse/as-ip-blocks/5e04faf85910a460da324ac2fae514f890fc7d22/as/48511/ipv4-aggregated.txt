@@ -1,5 +1,0 @@
-# AS48511 (SECTOR-TELECOM-AS)
-# Sector Telecom Ltd.
-#
-95.46.196.0/24
-146.120.222.0/23

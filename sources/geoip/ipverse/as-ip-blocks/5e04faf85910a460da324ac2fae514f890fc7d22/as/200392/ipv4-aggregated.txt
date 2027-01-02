@@ -1,4 +1,0 @@
-# AS200392 (NETCOM-CS)
-# Netcom Connected Services GmbH
-#
-185.236.112.0/22

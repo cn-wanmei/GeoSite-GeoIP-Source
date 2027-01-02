@@ -1,4 +1,0 @@
-# AS271744 (ALFACOM-TELECOMUNICOES-MULTIMIDIA)
-# Alfacom telecomunições e multimidia LTDA
-#
-200.150.244.0/22

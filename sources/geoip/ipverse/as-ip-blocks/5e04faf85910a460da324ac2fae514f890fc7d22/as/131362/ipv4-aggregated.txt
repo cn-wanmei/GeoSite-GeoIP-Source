@@ -1,4 +1,0 @@
-# AS131362 (HNX-AS-VN)
-# HaNoi Stock Exchange
-#
-103.9.212.0/23

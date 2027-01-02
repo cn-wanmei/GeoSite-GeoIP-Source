@@ -1,4 +1,0 @@
-# AS139466 (LCHS-AS-AP)
-# Latrobe Community Health Service
-#
-2402:6820::/32

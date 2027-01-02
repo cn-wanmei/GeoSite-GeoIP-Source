@@ -1,3 +1,0 @@
-# AS33625 (CORTEVA)
-# Corteva AgriScience LLC
-#

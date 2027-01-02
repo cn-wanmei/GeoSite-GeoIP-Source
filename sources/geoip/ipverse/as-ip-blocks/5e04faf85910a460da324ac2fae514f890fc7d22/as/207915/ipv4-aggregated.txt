@@ -1,4 +1,0 @@
-# AS207915 (SYMEETRIC)
-# Invermae Solutions SL
-#
-115.124.36.0/22

@@ -1,4 +1,0 @@
-# AS48013 (CHEMICOMP-AS)
-# Chemicomp+ JSC
-#
-91.210.0.0/22

@@ -1,4 +1,0 @@
-# AS218151 (NETZLIVING)
-# NetzLiving GmbH
-#
-2a13:3c0::/29

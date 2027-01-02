@@ -1,4 +1,0 @@
-# AS393542 (PLATEAU-GROUP)
-# The Plateau Group Inc.
-#
-71.85.142.0/24

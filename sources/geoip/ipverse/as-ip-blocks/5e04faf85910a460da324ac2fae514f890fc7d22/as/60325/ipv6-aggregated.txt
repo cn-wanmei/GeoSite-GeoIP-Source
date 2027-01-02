@@ -1,4 +1,0 @@
-# AS60325 (SERRESNET-AS)
-# Optiland Telecommunications I.K.E.
-#
-2a00:c960::/32

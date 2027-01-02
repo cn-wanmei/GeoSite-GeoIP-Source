@@ -1,4 +1,0 @@
-# AS395582 (GRM-NETWORK)
-# Grand River Mutual Telephone Corporation
-#
-2606:4430::/32

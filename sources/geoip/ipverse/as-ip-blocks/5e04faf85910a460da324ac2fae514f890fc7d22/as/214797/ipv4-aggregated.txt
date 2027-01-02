@@ -1,4 +1,0 @@
-# AS214797 (NETTIRRENA)
-# Net Tirrena Service Srl
-#
-154.60.219.0/24

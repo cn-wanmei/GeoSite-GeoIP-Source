@@ -1,4 +1,0 @@
-# AS61921 (BLUCOMPTEC-INFORMATICA)
-# blucomptec informatica ltda me
-#
-2804:1828::/32

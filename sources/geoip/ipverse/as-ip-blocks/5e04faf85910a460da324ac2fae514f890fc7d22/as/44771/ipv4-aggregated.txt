@@ -1,4 +1,0 @@
-# AS44771 (LRTC)
-# SC Lithuanian Radio and TV Center
-#
-185.149.153.0/24

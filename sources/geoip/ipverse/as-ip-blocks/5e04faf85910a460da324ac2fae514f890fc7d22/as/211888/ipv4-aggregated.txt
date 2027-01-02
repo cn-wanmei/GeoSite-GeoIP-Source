@@ -1,4 +1,0 @@
-# AS211888 (SHMS)
-# Shams Sara Company for General Contracting LTD
-#
-188.72.56.0/23

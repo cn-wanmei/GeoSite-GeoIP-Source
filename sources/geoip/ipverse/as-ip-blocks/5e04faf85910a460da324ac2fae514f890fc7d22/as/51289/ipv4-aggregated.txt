@@ -1,4 +1,0 @@
-# AS51289 (SKYDNS-AS)
-# SkyDNS Ltd
-#
-193.58.251.0/24

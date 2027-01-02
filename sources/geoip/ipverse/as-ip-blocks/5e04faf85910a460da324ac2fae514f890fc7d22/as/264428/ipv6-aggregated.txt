@@ -1,4 +1,0 @@
-# AS264428 (GTEC-NET)
-# GTEC NET
-#
-2804:1e6c::/32

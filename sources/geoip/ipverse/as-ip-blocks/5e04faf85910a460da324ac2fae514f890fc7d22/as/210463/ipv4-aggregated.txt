@@ -1,4 +1,0 @@
-# AS210463 (CRYTEKGMBH)
-# Crytek GmbH
-#
-146.19.77.0/24

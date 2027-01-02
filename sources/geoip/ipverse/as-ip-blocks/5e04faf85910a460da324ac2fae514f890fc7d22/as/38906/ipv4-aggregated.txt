@@ -1,4 +1,0 @@
-# AS38906 (OTAGOPOLY-AS-NZ-AP)
-# Otago Polytechnic
-#
-202.49.0.0/21

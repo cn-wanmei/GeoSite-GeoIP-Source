@@ -1,4 +1,0 @@
-# AS55016 (IMPER-AS-1)
-# Imperium Inc.
-#
-2602:fe1a::/36

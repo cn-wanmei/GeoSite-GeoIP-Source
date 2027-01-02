@@ -1,4 +1,0 @@
-# AS59239 (ITELLIMITED-AS-AP)
-# iTel Limited
-#
-103.109.58.0/24

@@ -1,3 +1,0 @@
-# AS400609 (LOOPHOLE-LABS)
-# Loophole Labs Inc.
-#

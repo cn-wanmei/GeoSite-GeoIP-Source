@@ -1,4 +1,0 @@
-# AS400598 (CANIX-OTTAWA-IXP)
-# CANIX Solutions & Services
-#
-192.40.40.0/24

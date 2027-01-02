@@ -1,5 +1,0 @@
-# AS42154 (EURONET-AS)
-# Euronet Group sp. z o.o.
-#
-77.87.76.0/24
-77.87.79.0/24

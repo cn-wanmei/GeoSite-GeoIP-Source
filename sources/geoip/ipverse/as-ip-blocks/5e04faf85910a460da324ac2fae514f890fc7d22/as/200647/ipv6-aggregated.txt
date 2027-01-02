@@ -1,4 +1,0 @@
-# AS200647 (PAGEUP)
-# Netrics AG
-#
-2a05:1280::/29

@@ -1,3 +1,0 @@
-# AS50793 (BCS-RT-AS)
-# BrokerCreditService Ltd.
-#

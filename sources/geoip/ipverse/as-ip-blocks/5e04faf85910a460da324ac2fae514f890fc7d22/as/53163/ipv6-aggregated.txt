@@ -1,4 +1,0 @@
-# AS53163 (CONID-COMPANHIA-NACIONA)
-# CONID - Companhia Naciona para Inclusão Digital
-#
-2804:1030::/32

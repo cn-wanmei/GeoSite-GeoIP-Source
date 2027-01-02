@@ -1,4 +1,0 @@
-# AS399772 (YOTTABIT)
-# Yottabit Inc
-#
-2602:fc5f::/36

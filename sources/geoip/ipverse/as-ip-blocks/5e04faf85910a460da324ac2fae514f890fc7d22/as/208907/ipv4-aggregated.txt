@@ -1,4 +1,0 @@
-# AS208907 (RISING-BRIDGE-TECHNOLOGY)
-# Rising Bridge Technology Ltd
-#
-44.31.52.0/24

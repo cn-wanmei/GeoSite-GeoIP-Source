@@ -1,8 +1,0 @@
-# AS206174 (KKM-AS)
-# Kasperovich Konstantin Mikhailovich
-#
-2a11:77c0::/32
-2a11:9642::/32
-2a11:9646::/32
-2a11:d883::/32
-2a12:b402::/32

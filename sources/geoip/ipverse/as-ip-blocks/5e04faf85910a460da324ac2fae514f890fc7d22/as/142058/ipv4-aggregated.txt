@@ -1,4 +1,0 @@
-# AS142058 (FASTNETWORK-AS-AP)
-# Fast Network
-#
-103.166.38.0/23

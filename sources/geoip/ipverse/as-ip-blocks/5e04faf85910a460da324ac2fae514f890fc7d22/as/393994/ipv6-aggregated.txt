@@ -1,4 +1,0 @@
-# AS393994 (BRRD-AS)
-# Brantford Hydro
-#
-2606:2580::/32

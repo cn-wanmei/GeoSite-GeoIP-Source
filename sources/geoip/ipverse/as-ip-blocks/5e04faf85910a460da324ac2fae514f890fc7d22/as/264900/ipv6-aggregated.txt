@@ -1,4 +1,0 @@
-# AS264900 (RJNET-TELECOMUNICACOES)
-# RJNET Telecomunicacoes Ltda ME
-#
-2804:2f94::/32

@@ -1,4 +1,0 @@
-# AS141243 (WALSEPAT-AS-IN)
-# Walsepatil Enterprises
-#
-2001:df4:42c0::/48

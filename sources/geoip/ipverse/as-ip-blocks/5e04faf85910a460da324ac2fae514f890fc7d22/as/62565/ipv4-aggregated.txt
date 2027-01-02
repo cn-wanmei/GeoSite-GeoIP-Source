@@ -1,4 +1,0 @@
-# AS62565 (INXOPEN)
-# INX Open LLC
-#
-198.22.135.0/24

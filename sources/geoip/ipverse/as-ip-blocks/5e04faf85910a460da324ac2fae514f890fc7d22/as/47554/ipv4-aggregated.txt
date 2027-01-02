@@ -1,4 +1,0 @@
-# AS47554 (ALMASNET-AS)
-# Pardazeshgaran Almas Pasargad Co. Pjs
-#
-185.170.236.0/22

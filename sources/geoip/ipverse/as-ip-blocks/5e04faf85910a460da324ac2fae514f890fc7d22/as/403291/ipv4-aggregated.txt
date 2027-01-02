@@ -1,4 +1,0 @@
-# AS403291 (AS-MAXHQ)
-# MaxHQ Networks
-#
-23.168.220.0/24

@@ -1,4 +1,0 @@
-# AS53816 (BRENTWOODACADEMY-TN)
-# Brentwood Academy
-#
-173.226.23.0/24

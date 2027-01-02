@@ -1,3 +1,0 @@
-# AS13853 (ECTISP-AS)
-# ECTISP Ellis County Texas Internet Service Provider Inc.
-#

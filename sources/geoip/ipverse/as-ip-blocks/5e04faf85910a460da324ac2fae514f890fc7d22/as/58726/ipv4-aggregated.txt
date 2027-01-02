@@ -1,4 +1,0 @@
-# AS58726 (ISATCOM-LLC-AS)
-# Isatcom llc
-#
-103.20.152.0/22

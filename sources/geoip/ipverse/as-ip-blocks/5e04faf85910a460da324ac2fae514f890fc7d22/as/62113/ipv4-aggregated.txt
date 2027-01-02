@@ -1,4 +1,0 @@
-# AS62113 (KRACON-AS)
-# Kracon ApS
-#
-185.38.24.0/24

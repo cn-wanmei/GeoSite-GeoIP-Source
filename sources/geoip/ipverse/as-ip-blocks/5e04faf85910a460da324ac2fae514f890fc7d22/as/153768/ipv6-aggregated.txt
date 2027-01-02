@@ -1,4 +1,0 @@
-# AS153768 (IDNIC-SIGNALL-AS-ID)
-# PT Signall Network Nusantara
-#
-2001:df5:3e40::/48

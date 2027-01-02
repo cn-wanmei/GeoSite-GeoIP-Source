@@ -1,4 +1,0 @@
-# AS58260 (MEDARTIS)
-# Medartis AG
-#
-185.74.212.0/22

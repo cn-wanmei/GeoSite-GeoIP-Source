@@ -1,4 +1,0 @@
-# AS35420 (VYBORG-AS)
-# Individual Entrepreneur Lukyanov Maksim
-#
-193.242.204.0/22

@@ -1,3 +1,0 @@
-# AS37888 (HORIBA-NET)
-# HORIBA Ltd.
-#

@@ -1,4 +1,0 @@
-# AS403325 (PACKETPAPER)
-# PacketPaper LLC
-#
-23.169.28.0/24

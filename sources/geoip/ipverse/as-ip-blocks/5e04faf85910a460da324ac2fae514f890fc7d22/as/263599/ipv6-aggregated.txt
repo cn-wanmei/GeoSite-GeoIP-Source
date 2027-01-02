@@ -1,4 +1,0 @@
-# AS263599 (GLOBO-NET-INFORMATICA)
-# Globo Net Informática
-#
-2804:fb4::/32

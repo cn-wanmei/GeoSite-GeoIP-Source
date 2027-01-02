@@ -1,4 +1,0 @@
-# AS329717 (KURAMANET-LTD)
-# Kuramanet Ltd
-#
-2c0f:4920::/32

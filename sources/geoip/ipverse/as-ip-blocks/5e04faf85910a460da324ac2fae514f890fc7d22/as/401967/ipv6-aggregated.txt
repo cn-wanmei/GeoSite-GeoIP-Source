@@ -1,3 +1,0 @@
-# AS401967 (EDGE-1)
-# Edge Internet Services Inc.
-#

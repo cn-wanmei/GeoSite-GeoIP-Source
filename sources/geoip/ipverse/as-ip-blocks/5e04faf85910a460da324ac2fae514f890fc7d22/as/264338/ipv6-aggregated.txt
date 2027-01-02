@@ -1,4 +1,0 @@
-# AS264338 (COMPANHIA-PROCESSAMENTO-DADOS)
-# Companhia de Processamento de Dados da Paraiba
-#
-2804:264c::/32

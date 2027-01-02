@@ -1,4 +1,0 @@
-# AS149034 (UNITENETWORKS-AS-AP)
-# Unite Networks
-#
-2400:3820::/32

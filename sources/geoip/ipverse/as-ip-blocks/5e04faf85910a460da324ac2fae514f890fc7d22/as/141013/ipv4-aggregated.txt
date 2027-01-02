@@ -1,5 +1,0 @@
-# AS141013 (RISE-AS-AP)
-# Responsible Internet Sustainability Effort inc
-#
-103.125.244.0/24
-116.89.245.0/24

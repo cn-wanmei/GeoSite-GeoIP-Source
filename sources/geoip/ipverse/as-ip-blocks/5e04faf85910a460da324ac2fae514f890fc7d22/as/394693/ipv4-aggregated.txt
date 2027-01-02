@@ -1,4 +1,0 @@
-# AS394693 (PLCU-NET)
-# MyPoint Credit Union
-#
-98.163.63.0/24

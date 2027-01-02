@@ -1,4 +1,0 @@
-# AS218720 (ACTIVHOST)
-# Marcin Hornik trading as ActivHost
-#
-87.232.107.0/24

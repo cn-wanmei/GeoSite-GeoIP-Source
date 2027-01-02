@@ -1,3 +1,0 @@
-# AS47993 (BANKART-SI-AS)
-# Bankart procesiranje placilnih instrumentov d.o.o. Ljubljana
-#

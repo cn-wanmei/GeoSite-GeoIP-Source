@@ -1,4 +1,0 @@
-# AS45271 (VIL-AS-AP)
-# Vodafone Idea Ltd. (VIL)
-#
-2402:8100::/32

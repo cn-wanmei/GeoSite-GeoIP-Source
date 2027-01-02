@@ -1,4 +1,0 @@
-# AS211003 (BAMBUS-NETWORK)
-# Finn Linsbauer
-#
-185.253.111.0/24

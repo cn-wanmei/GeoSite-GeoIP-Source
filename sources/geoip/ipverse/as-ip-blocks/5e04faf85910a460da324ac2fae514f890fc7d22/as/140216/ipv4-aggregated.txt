@@ -1,4 +1,0 @@
-# AS140216 (BANDHON-ENTERPRISE-AS-AP)
-# Bandhon Enterprise
-#
-103.148.178.0/24

@@ -1,3 +1,0 @@
-# AS62245 (EQUINIX-SVC)
-# Equinix (Netherlands) B.V.
-#

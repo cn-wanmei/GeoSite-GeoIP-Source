@@ -1,4 +1,0 @@
-# AS12668 (MIRALOGIC-AS)
-# LLC KomTehCentr
-#
-2a02:17d0::/32

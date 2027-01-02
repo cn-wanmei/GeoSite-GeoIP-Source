@@ -1,4 +1,0 @@
-# AS204586 (BAKKERSPEES)
-# Bakker & Spees Holding B.V.
-#
-2a0b:d440::/29

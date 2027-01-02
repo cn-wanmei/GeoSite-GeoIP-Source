@@ -1,4 +1,0 @@
-# AS14511 (POLAR-COMMUNICATIONS)
-# Polar Communications
-#
-2610:188::/32

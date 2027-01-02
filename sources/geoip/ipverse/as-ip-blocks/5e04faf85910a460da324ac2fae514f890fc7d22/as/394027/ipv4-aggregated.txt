@@ -1,3 +1,0 @@
-# AS394027 (BDS-NET)
-# Synopsys Inc.
-#

@@ -1,4 +1,0 @@
-# AS40751 (TERAGO-NETWORKS-INC)
-# TeraGo Networks Inc.
-#
-67.226.191.0/24

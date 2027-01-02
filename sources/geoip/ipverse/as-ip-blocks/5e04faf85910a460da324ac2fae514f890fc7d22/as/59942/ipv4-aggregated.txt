@@ -1,4 +1,0 @@
-# AS59942 (OMEGATV-AS)
-# Omega TV LLC
-#
-195.245.215.0/24

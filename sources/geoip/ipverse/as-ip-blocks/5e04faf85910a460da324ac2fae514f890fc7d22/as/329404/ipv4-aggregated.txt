@@ -1,4 +1,0 @@
-# AS329404 (PROVIDUSBANK-PLC)
-# Providusbank PLC
-#
-102.209.190.0/24

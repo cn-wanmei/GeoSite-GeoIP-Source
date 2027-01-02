@@ -1,4 +1,0 @@
-# AS151203 (FIBREUPPTYLTD-AS-AP)
-# Fibre Up Pty Ltd
-#
-2401:da20::/32

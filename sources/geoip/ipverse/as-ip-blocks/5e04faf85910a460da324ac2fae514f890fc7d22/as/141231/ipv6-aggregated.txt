@@ -1,4 +1,0 @@
-# AS141231 (FREEDOM1-AS-AP)
-# Freedom Online
-#
-2001:df4:ff80::/48

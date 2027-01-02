@@ -1,4 +1,0 @@
-# AS51141 (EUROCREDITBANK-ASN)
-# BC EuroCreditBank SA
-#
-91.216.166.0/24

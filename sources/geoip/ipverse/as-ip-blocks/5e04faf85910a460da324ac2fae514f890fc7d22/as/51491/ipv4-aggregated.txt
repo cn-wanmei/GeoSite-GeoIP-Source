@@ -1,4 +1,0 @@
-# AS51491 (SYSGROUP-WALES)
-# SysGroup plc
-#
-185.33.184.0/22

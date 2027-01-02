@@ -1,4 +1,0 @@
-# AS272056 (PALNETS)
-# PALNETS S. de R.L
-#
-2803:bd10::/32

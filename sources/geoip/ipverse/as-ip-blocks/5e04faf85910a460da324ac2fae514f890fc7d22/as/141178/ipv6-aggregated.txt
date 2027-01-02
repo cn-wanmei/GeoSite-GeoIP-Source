@@ -1,4 +1,0 @@
-# AS141178 (SFC-AS-AP)
-# Super Fast Connectivity
-#
-2001:df4:d480::/48

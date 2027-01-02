@@ -1,4 +1,0 @@
-# AS269603 (LYNN-TELECOM)
-# lynn telecom
-#
-45.189.248.0/22

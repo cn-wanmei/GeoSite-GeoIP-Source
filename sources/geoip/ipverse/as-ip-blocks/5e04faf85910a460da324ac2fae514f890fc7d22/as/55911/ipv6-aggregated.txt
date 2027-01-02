@@ -1,4 +1,0 @@
-# AS55911 (KAZUKICHI)
-# kazukichi
-#
-2401:98a0::/32

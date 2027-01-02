@@ -1,4 +1,0 @@
-# AS271048 (LUYANA-DEGA)
-# Luyana Dega Ltda
-#
-179.0.128.0/24

@@ -1,4 +1,0 @@
-# AS273508 (VISAO-DATACENTER)
-# Visão Datacenter LTDA
-#
-2804:8fbc::/32

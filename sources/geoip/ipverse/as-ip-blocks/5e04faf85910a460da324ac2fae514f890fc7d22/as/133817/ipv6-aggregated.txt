@@ -1,4 +1,0 @@
-# AS133817 (INTIDATA-AS-ID)
-# PT Inti Data Telematika
-#
-2402:5580::/32

@@ -1,4 +1,0 @@
-# AS138352 (FRACTAL-NET)
-# Fractal Co. Ltd.
-#
-162.4.26.0/23

@@ -1,4 +1,0 @@
-# AS12097 (MASSCOM)
-# Armstrong
-#
-2606:fc00::/32

@@ -1,5 +1,0 @@
-# AS7330 (INTERNETLABS)
-# Internet Laboratories Inc.
-#
-64.94.144.0/22
-93.113.83.0/24

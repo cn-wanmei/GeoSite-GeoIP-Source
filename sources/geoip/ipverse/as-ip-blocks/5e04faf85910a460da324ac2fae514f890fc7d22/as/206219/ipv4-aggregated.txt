@@ -1,4 +1,0 @@
-# AS206219 (WIDEVOICE-FRA)
-# WideVoice LLC
-#
-185.193.40.0/23

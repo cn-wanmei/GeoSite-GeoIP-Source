@@ -1,4 +1,0 @@
-# AS47976 (MARITIME-BANK)
-# Joint-Stock Company MARITIME BANK
-#
-91.208.216.0/24

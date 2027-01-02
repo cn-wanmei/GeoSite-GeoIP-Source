@@ -1,4 +1,0 @@
-# AS153277 (FEATHER-AS-IN)
-# Feathers Telecom Services Private Limited
-#
-2001:df5:5640::/48

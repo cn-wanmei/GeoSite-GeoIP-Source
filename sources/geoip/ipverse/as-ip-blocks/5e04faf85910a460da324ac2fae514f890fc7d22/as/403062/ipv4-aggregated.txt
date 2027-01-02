@@ -1,4 +1,0 @@
-# AS403062 (SIGNAL24)
-# Zyno Consulting
-#
-198.252.226.0/24

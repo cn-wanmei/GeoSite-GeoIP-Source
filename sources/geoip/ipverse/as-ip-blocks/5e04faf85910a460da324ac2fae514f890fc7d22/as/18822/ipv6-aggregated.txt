@@ -1,4 +1,0 @@
-# AS18822 (MANQUEHUENET)
-# Manquehuenet
-#
-2800:8e0::/47

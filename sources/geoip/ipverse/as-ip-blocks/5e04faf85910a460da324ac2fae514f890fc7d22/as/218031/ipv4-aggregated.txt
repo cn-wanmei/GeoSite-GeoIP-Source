@@ -1,4 +1,0 @@
-# AS218031 (LEENAERT)
-# Jelle Leenaert
-#
-150.251.49.0/24

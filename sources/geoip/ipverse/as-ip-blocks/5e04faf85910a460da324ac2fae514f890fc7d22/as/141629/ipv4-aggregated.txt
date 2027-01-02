@@ -1,4 +1,0 @@
-# AS141629 (IDNIC-KOMINFOPWKKAB-AS-ID)
-# Dinas Komunikasi dan Informatika Pemerintah Kabupaten Purwakarta
-#
-103.152.23.0/24

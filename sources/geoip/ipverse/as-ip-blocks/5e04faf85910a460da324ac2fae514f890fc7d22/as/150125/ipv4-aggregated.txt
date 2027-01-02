@@ -1,4 +1,0 @@
-# AS150125 (MIE-AS-AP)
-# Maldives internet exchange
-#
-103.191.77.0/24

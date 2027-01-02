@@ -1,4 +1,0 @@
-# AS52934 (TOLRS-INFORMATICA)
-# Tolrs Informática Ltda
-#
-177.11.60.0/22

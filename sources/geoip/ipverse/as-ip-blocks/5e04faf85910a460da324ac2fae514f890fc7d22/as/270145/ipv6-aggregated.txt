@@ -1,5 +1,0 @@
-# AS270145 (GUALBERTO-MIS-CAAMAL)
-# Gualberto Mis Caamal
-#
-2806:3e0::/47
-2806:3e0:9::/48

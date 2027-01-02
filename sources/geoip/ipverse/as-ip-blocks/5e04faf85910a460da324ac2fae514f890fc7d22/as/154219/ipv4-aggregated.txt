@@ -1,5 +1,0 @@
-# AS154219 (ALLO-AS-AP)
-# Allo Technologies Ltd.
-#
-160.202.181.0/24
-203.34.241.0/24

@@ -1,4 +1,0 @@
-# AS268485 (FIBRATIVA-TELECOMUNICACOES-EIRELI)
-# Fibrativa Telecomunicaçoes - Eireli - ME
-#
-2804:51ec::/32

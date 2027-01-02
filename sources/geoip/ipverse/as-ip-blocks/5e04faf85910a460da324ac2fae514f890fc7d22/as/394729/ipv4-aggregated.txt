@@ -1,4 +1,0 @@
-# AS394729 (NPIASN)
-# NeoPollard Interactive LLC
-#
-199.167.191.0/24

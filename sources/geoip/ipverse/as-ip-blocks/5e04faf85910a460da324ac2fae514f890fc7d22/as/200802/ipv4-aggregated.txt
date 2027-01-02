@@ -1,4 +1,0 @@
-# AS200802 (PSVS)
-# Prime-Service LLC
-#
-185.95.104.0/22

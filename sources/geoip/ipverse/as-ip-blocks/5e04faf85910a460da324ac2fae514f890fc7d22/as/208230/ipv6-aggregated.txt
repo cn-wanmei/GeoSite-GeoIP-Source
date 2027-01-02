@@ -1,4 +1,0 @@
-# AS208230 (ANNINET)
-# Annika Hannig
-#
-2a0f:5300::/48

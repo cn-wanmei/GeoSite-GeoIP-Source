@@ -1,3 +1,0 @@
-# AS25940 (TIBCO)
-# TIBCO Software Inc.
-#

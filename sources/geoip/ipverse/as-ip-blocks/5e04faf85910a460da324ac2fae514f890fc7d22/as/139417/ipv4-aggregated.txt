@@ -1,4 +1,0 @@
-# AS139417 (IWEKA-AS-ID)
-# PT Iweka Digital Solution
-#
-103.138.116.0/23

@@ -1,4 +1,0 @@
-# AS200888 (INFOGUARD)
-# InfoGuard AG
-#
-2.56.169.0/24

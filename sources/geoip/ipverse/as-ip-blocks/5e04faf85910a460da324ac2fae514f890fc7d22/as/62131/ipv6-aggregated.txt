@@ -1,4 +1,0 @@
-# AS62131 (EGON-NET)
-# Glesys Sweden AB
-#
-2001:67c:d34::/48

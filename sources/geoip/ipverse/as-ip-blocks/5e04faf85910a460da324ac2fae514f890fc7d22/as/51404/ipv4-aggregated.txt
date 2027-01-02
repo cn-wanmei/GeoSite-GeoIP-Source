@@ -1,4 +1,0 @@
-# AS51404 (EULEX-AS)
-# EULEX Kosovo
-#
-91.217.14.0/23

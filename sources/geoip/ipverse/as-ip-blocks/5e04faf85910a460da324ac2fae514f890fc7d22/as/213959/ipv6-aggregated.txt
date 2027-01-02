@@ -1,4 +1,0 @@
-# AS213959 (ALTSTACK)
-# ObSimRef Diensten B.V. trading as AltStack
-#
-2001:67c:f54::/48

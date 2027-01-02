@@ -1,4 +1,0 @@
-# AS47472 (CCMEDIA-AS)
-# CC Media SARL
-#
-195.242.180.0/24

@@ -1,4 +1,0 @@
-# AS48102 (PETERSERVICE)
-# JSC Neksain
-#
-91.210.4.0/22

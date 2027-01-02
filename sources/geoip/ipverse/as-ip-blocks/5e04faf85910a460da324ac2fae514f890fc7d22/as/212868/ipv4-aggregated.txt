@@ -1,4 +1,0 @@
-# AS212868 (GLITCH-SERVERS)
-# Glitch Servers Ltd
-#
-82.22.20.0/24

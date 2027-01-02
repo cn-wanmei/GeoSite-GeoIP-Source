@@ -1,5 +1,0 @@
-# AS27149 (DNIC-ASBLK-27032-27159)
-# United States Department of Defense (DoD)
-#
-214.42.199.0/24
-215.1.59.0/24

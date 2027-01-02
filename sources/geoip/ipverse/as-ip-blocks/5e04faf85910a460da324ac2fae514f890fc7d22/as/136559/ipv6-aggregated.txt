@@ -1,4 +1,0 @@
-# AS136559 (OMEGANETWORKSLTD-AS-AP)
-# Omega Networks
-#
-2407:99c0::/32

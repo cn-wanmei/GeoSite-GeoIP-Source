@@ -1,4 +1,0 @@
-# AS43319 (GP-INTERNET-AS)
-# GP Internet Ltd.
-#
-2001:678:1058::/48

@@ -1,4 +1,0 @@
-# AS43324 (DESTINY-FAROYA)
-# Dstny BE N.V.
-#
-94.158.249.0/24

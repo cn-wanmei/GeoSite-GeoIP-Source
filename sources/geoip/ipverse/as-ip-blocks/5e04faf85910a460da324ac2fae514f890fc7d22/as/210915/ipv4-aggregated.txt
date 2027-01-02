@@ -1,4 +1,0 @@
-# AS210915 (DOMINIKPASTOREK)
-# Dominik Pastorek
-#
-150.251.48.0/24

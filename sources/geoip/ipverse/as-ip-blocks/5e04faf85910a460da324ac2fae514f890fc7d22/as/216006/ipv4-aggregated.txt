@@ -1,4 +1,0 @@
-# AS216006 (BLAZEHOST)
-# Vojtech Smrz
-#
-185.229.223.0/24

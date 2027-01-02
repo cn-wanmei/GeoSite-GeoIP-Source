@@ -1,4 +1,0 @@
-# AS35533 (RU-SITECH)
-# Nikita Sergienko
-#
-193.138.84.0/24

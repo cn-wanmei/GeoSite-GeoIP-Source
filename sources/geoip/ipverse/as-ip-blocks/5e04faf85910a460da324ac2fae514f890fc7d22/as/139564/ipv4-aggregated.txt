@@ -1,4 +1,0 @@
-# AS139564 (BWAY-AS)
-# Broadway Communication Pvt Ltd
-#
-103.148.38.0/23

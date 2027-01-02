@@ -1,6 +1,0 @@
-# AS213100 (ENOX)
-# Bastiaan Visser trading as Enox
-#
-2a10:cdc0:ff00::/40
-2a10:cdc1:128::/48
-2a10:cdc1:228::/48

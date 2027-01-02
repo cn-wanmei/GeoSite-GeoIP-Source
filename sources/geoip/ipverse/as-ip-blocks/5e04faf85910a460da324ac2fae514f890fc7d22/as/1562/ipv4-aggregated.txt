@@ -1,5 +1,0 @@
-# AS1562 (DNIC-ASBLK-01550-01601)
-# United States Department of Defense (DoD)
-#
-199.123.106.0/24
-206.39.38.0/24

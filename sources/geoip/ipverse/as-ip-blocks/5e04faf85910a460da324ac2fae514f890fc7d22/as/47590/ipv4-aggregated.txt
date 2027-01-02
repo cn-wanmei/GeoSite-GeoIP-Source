@@ -1,4 +1,0 @@
-# AS47590 (ALVARIUM-AS)
-# TOV Alvarium
-#
-91.206.125.0/24

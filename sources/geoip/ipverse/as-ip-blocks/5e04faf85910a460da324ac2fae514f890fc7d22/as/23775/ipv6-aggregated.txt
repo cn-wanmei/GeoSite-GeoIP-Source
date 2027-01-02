@@ -1,4 +1,0 @@
-# AS23775 (TAMATELE-NET)
-# Tamashima TV Inc.
-#
-2001:f80::/32

@@ -1,5 +1,0 @@
-# AS213213 (CLOUDKLEYER-AS)
-# CloudKleyer Frankfurt GmbH
-#
-45.14.175.0/24
-79.182.243.0/24

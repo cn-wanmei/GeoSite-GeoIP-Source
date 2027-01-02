@@ -1,4 +1,0 @@
-# AS10381 (SWCP-AS)
-# Southwest Cyberport Inc.
-#
-2001:1800::/32

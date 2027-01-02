@@ -1,3 +1,0 @@
-# AS17875 (ECBANK-AS)
-# ec-bank
-#

@@ -1,4 +1,0 @@
-# AS12081 (GREENHECK)
-# Greenheck Fan
-#
-192.5.46.0/24

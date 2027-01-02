@@ -1,4 +1,0 @@
-# AS211535 (ASILKARI)
-# Ilkari Ireland Company Limited
-#
-2a14:8400::/32

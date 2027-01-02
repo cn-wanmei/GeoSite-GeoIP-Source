@@ -1,4 +1,0 @@
-# AS268831 (M-M-TELECOMUNICACOES)
-# M & M telecomunicações e Multimidia
-#
-2804:5b44::/32

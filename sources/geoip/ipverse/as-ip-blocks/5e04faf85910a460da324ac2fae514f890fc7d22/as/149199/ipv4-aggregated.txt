@@ -1,4 +1,0 @@
-# AS149199 (ORANGETEC-AS-IN)
-# Orange Technology Management
-#
-103.178.44.0/23

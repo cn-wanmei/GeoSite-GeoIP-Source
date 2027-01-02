@@ -1,4 +1,0 @@
-# AS29375 (TDB-AS)
-# Technics for Business Ltd
-#
-194.44.55.0/24

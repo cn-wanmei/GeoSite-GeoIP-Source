@@ -1,4 +1,0 @@
-# AS141219 (WORLDLINK-AS-AP)
-# World Link
-#
-103.156.108.0/23

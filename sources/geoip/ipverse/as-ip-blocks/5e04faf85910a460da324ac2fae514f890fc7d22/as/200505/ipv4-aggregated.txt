@@ -1,4 +1,0 @@
-# AS200505 (USERVICE)
-# Uservise+ LLC
-#
-185.126.94.0/24

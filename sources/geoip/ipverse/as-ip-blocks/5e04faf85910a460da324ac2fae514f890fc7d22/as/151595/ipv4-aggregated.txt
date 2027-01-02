@@ -1,4 +1,0 @@
-# AS151595 (IDNIC-MERDEKANET-AS-ID)
-# PT Merdeka Media Teknologi
-#
-103.42.243.0/24

@@ -1,4 +1,0 @@
-# AS138243 (FIBERAGE-AS)
-# Trishakti Electronics
-#
-103.157.2.0/23

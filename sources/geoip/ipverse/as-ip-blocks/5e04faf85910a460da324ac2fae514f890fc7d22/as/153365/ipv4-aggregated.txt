@@ -1,4 +1,0 @@
-# AS153365 (RAHAMANCORPORATION-AS-AP)
-# Rahaman Corporation
-#
-160.191.20.0/24

@@ -1,4 +1,0 @@
-# AS150152 (AGRANIBANKLIMITED-AS-AP)
-# Agrani Bank Limited
-#
-103.95.108.0/23

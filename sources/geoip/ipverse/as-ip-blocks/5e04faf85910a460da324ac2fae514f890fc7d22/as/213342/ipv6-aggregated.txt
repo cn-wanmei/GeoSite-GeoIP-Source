@@ -1,4 +1,0 @@
-# AS213342 (VIFINO)
-# Adrian Pistol
-#
-2a0e:9b42::/32

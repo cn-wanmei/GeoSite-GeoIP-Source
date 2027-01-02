@@ -1,4 +1,0 @@
-# AS402118 (AMERICOLD-US)
-# Americold Logistics LLC
-#
-207.244.128.0/23

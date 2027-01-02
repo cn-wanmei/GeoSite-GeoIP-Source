@@ -433,3 +433,34 @@
 - Source PR #29 已合并 `5d3643bc28021cb61406f6f9ba4d239c7c8c44db`（CI Validate source manifests Run 53232478954 success）；合并后 dispatch 采集 workflow Run 53232579884 success（幂等 ALREADY-COLLECTED 验证）。CI 修复记录：file-level `decompressed_payload: null` 省略、storage git 来源计数 7、workflow pinning 29 处、file-manifest 目标改 release 分支 text 四文件。
 - Database PR #36 合并 `fc09f6a1`、Rules PR #42 合并 `3814beca`，dist 新 tag `rules-20270102-r7` 发布成功（dist `6db49450`，24,548 文件），GEOIP 四类别八客户端条数 Raw 回验一致。Source description/topics 已设置（此前为空）。
 - 遗留：上游新版时升级 pin 并同提交移除旧归档目录；旧 dist tag 按 30 天口径 2027-02-01 前删除。
+
+## 2027-01-02：Source 瘦身（ipverse 旧 pin Git 树副本移除，用户批准）
+
+### 背景与核实结论
+
+- 背景：Source 跟踪约 300,667 文件，其中 ipverse 旧 pin 副本占绝大多数；Claude 审查建议经用户批准移除当前树重复副本。执行基线 main `5e033a3dd153cbbaf99a73dee98a09e492c6a186`。
+- **重要口径纠正**：当前树副本是上一 pin（as-ip-blocks `5e04faf8…`、as-metadata `88e78870…`、country-ip-blocks `69be18f7…`、geo-ip-blocks `3111af18…`，294,806 数据文件 / 172,032,760 bytes），Release r2 是当前 pin（`40ffa574…`/`9559136c…`/`fb7e0ec0…`/`30183ebf…`，294,767 文件 / 171,809,249 bytes），两者**不是逐字节重复**。逐项 manifest 对比：同路径同哈希 291,772、同路径异哈希 2,959、仅旧 75、仅新 36。
+- Release r2 四资产逐项核实：资产 SHA256 与 GitHub Release digest 及 Rules publish-dist 固定值一致（as-ip-blocks `8fdf7843…`、as-metadata `ec2af0f2…`、country-ip-blocks `acd0f52a…`、geo-ip-blocks `ee3182c0…`）；资产内 294,767 数据文件逐文件 SHA256/Git blob SHA/大小与资产内 manifest JSONL 全部一致、无多无缺，资产内 summary 与 Git summary 逐字节一致。
+- 旧副本可恢复性：旧快照 `as`/`country` 子树 SHA 与 `as.json`/`as.csv`/LICENSE/README Blob SHA 与上游旧 pin 逐项相等；恢复路径双路登记于 `manifests/ipverse-recovery-manifest.json`（本仓库历史移除前 commit `5e033a3d…` / 上游旧 commit + 历史 manifest JSONL 哈希）。
+- 消费依赖已断：Database build-internal-snapshot / import-ipverse 与 Rules publish-dist 均稀疏检出（仅 `manifests/generated/geoip/ipverse` summary + v2fly/china-list/DB-IP/Loyalsoldier）+ 下载 r2 资产解压，Rules 另固定资产 SHA256 并断言解压不改已跟踪文件；三仓代码搜索无旧 pin 引用，Source validate CI 只用 3 个试点样本（保留）。
+
+### 推进详情
+
+- 从当前树移除：`sources/geoip/ipverse/<product>/<旧pin>/` 四目录（294,818 文件 = 294,806 数据 + 12 LICENSE/README/UPSTREAM_MANIFEST，172,090,780 bytes）与旧 manifest JSONL 4 文件（55,903,475 bytes），合计 **294,822 文件 / 227,994,255 bytes**。不改写 Git 历史、不删任何 Release、不动 sing SRS legacy（4,064）与 v2fly/china-list 等小体量。
+- 保留：当前/旧 pin summary JSON（旧 summary 兼作归档 recovery workflow 的 skip 标记，删之会触发其重跑回填，故保留）、3 个试点样本、新增 `manifests/ipverse-recovery-manifest.json`（来源/pin/tree/Release tag/资产名/SHA256/文件数/字节/manifest 哈希/恢复步骤 + 旧 pin 登记）。
+- catalog 修正：四 ipverse 来源 `tree_sha` 此前仍为旧 pin 上游根树，现改为当前 pin summary 的 tree_sha；storage 登记不变（github-release r2）。
+- 守卫：新增 `tests/test_ipverse_slim_guard.py`（恢复 manifest 与 catalog/summary 一致、当前树无 ipverse 快照目录/JSONL、样本保留、门禁拒绝回流）；`tools/check_git_large_additions.py` 拒绝新增 `sources/geoip/ipverse/<product>/<40hex>/` 与 ipverse manifest JSONL。
+- 文档同步：README（GeoIP 表改当前 pin/Release 口径、当前状态存储段）、docs/STORAGE_POLICY.md（瘦身更新/B5/防回流）、docs/PUBLIC_REVIEW_STOCK_REGISTER.md（ipverse 存量口径，sing 登记不变）。
+
+### 当前进度 / 是否成功
+
+- 变更经 Git Data API 构造单提交（本地克隆触发执行风险检查，未运行本地仓库测试，以 PR CI 全量验证为准，如实记录）；PR 号/CI/合并 SHA 见回填节，不预先宣称通过。
+
+### 失败与修复
+
+- 核实发现「当前树副本与 Release 资产逐项一致」前提不成立（新旧 pin 不同），已按真实口径记录并以可恢复路径（历史 + 上游旧 commit）替代，不冒充重复副本删除。
+
+### 后续安排
+
+1. PR 合并后回读 main：跟踪文件数、ipverse 目录仅样本、summary/恢复 manifest 在位；Database/Rules 下次构建继续走 r2 资产（pin 未变，无需改下游）。
+2. sing legacy SRS 处置仍待用户单独决策；Git 历史体积不回收（改写历史默认不做），clone 历史仍含旧副本，如实记录。

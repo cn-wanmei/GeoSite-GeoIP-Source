@@ -1,4 +1,0 @@
-# AS399579 (CPASNET2)
-# Centerview Partners LLC
-#
-63.81.49.0/24

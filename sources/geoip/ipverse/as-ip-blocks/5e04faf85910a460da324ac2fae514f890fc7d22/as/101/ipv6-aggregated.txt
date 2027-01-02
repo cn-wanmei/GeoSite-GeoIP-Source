@@ -1,4 +1,0 @@
-# AS101 (WASH-NSF-AS)
-# University of Washington
-#
-2001:1860::/32

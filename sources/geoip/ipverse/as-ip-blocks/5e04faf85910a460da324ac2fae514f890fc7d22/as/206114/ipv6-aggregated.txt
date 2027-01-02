@@ -1,4 +1,0 @@
-# AS206114 (HOFORS)
-# Gavle Energi AB
-#
-2a04:2800::/29

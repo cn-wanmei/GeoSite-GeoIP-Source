@@ -1,4 +1,0 @@
-# AS139052 (POWERNET-AS-AP)
-# Power Net
-#
-2400:cd60::/32

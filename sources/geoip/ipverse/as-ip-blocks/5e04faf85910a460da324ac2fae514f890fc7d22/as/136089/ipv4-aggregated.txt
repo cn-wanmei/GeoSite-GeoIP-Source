@@ -1,4 +1,0 @@
-# AS136089 (IDNIC-MMNET-AS-ID)
-# PT Mitra Mandiri Network
-#
-157.66.16.0/23

@@ -1,4 +1,0 @@
-# AS62150 (BARS-GROUP-AS)
-# BARS Group JSC
-#
-93.170.52.0/24

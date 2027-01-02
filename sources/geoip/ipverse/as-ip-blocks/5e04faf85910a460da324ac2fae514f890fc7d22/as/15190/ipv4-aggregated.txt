@@ -1,4 +1,0 @@
-# AS15190 (CTS-LANGUAGELINK)
-# CTS LanguageLink
-#
-104.255.140.0/23

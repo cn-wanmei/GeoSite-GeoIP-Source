@@ -1,4 +1,0 @@
-# AS44881 (CYBERTECH-AS)
-# CyberTech LLC
-#
-2a05:ce80::/36

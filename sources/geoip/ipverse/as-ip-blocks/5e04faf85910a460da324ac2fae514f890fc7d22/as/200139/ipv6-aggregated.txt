@@ -1,4 +1,0 @@
-# AS200139 (STATENS-VEGVESEN)
-# Statens Vegvesen
-#
-2a02:ae80::/29

@@ -1,4 +1,0 @@
-# AS152679 (IDNIC-MUSTIKAMENGGALA-ID)
-# PT Mustika Samudra Kharisma Nusantara
-#
-2001:df7:6ac0::/48

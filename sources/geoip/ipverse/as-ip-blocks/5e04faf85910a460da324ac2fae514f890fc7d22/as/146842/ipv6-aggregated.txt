@@ -1,3 +1,0 @@
-# AS146842 (CDC-SAP-DC-SHA)
-# ChinaDataCom Corporation Limited
-#

@@ -1,3 +1,0 @@
-# AS9888 (SOSYSTEMS-AS-AP)
-# QLD VoIP Services
-#

@@ -1,4 +1,0 @@
-# AS20799 (DATANET-AS)
-# Datanet.co.uk Ltd
-#
-2a02:df8::/29

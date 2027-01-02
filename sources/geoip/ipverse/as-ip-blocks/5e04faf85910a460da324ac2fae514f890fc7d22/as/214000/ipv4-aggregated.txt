@@ -1,5 +1,0 @@
-# AS214000 (VOXNET)
-# Voxnet Bilisim Teknolojileri Sanayi Ve Ticaret Limited Sirketi
-#
-179.61.129.0/24
-213.145.94.0/24

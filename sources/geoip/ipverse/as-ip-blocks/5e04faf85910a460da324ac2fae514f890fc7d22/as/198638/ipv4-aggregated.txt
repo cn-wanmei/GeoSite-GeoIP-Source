@@ -1,4 +1,0 @@
-# AS198638 (FLEXBIT-AT-AS)
-# Juergen Bachinger
-#
-185.22.20.0/22

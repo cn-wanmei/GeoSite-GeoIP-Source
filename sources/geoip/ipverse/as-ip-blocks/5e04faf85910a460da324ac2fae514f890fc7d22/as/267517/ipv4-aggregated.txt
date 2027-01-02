@@ -1,4 +1,0 @@
-# AS267517 (AVIANET-TELECOM)
-# AVIAnet Telecom
-#
-201.182.120.0/22

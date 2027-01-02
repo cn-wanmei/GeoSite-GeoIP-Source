@@ -1,4 +1,0 @@
-# AS34936 (NIEWERTH-AS)
-# Daniel Niewerth
-#
-204.11.3.0/24

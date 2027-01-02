@@ -1,4 +1,0 @@
-# AS394830 (MASSIVE-MESH)
-# Massivemesh LLC
-#
-2602:f767::/36

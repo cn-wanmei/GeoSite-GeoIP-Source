@@ -1,4 +1,0 @@
-# AS63900 (ZUSO)
-# ZUSO Generation Co. Ltd.
-#
-138.252.12.0/24

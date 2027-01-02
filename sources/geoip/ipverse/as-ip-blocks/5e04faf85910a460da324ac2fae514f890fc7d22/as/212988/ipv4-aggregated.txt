@@ -1,4 +1,0 @@
-# AS212988 (AKIWIFI-BARBANZA)
-# Nostravant S.L.L.
-#
-185.232.133.0/24

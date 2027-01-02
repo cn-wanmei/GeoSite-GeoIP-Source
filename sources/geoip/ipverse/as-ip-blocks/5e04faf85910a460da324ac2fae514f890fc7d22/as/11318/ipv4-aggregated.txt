@@ -1,4 +1,0 @@
-# AS11318 (GU)
-# Georgetown University
-#
-141.161.0.0/16

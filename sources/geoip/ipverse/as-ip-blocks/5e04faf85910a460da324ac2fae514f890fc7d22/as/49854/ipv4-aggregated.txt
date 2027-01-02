@@ -1,4 +1,0 @@
-# AS49854 (STARLINKCOUNTRY-AS)
-# Starlink Country LLC
-#
-45.146.40.0/24

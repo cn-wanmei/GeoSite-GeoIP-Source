@@ -1,4 +1,0 @@
-# AS35320 (ETT-AS)
-# Eurotranstelecom Ltd
-#
-2a02:5f0::/32

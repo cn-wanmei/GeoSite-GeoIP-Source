@@ -1,4 +1,0 @@
-# AS18266 (ATNAP)
-# Cable Networks Akita Co. ltd.
-#
-2001:e58::/32

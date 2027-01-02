@@ -1,4 +1,0 @@
-# AS46048 (TRIMEGAH-AS-ID)
-# PT Trimegah Securities Tbk
-#
-202.9.72.0/23

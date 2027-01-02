@@ -1,4 +1,0 @@
-# AS51746 (SCANDIA-AS)
-# Scandia Food SRL
-#
-91.220.86.0/24

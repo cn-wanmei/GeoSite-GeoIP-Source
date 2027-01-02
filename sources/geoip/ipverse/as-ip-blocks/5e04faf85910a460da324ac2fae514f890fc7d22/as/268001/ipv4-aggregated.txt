@@ -1,4 +1,0 @@
-# AS268001 (ABASE-SISTEMAS-SOLUCOES)
-# ABASE Sistemas e Soluções Ltda
-#
-45.165.153.0/24

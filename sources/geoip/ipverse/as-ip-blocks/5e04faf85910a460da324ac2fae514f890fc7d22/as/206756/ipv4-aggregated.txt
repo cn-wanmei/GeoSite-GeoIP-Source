@@ -1,4 +1,0 @@
-# AS206756 (BELTELE-COM)
-# Beltelecom LLC
-#
-185.175.116.0/22

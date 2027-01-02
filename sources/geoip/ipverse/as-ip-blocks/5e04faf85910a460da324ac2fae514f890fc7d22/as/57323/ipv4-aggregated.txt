@@ -1,4 +1,0 @@
-# AS57323 (ASKUBANOPTPRODTORG)
-# CJSC Kubanoptprodtorg
-#
-91.231.128.0/22

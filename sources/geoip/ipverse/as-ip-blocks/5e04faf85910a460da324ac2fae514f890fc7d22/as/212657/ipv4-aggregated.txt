@@ -1,4 +1,0 @@
-# AS212657 (SITEKOMP)
-# PPHU Sitekomp Piotr Walkowiak
-#
-78.31.215.0/24

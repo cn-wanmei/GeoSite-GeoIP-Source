@@ -1,4 +1,0 @@
-# AS24593 (ASTELNET)
-# Astelnet LLC
-#
-193.110.162.0/23

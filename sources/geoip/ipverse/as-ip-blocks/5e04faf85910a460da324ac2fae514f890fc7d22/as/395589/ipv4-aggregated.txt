@@ -1,4 +1,0 @@
-# AS395589 (HACC)
-# Harrisburg Area Community College
-#
-199.254.212.0/24

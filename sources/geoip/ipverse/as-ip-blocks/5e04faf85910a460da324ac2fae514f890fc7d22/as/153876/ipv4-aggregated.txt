@@ -1,4 +1,0 @@
-# AS153876 (IDNIC-OMG-AS-ID)
-# PT Oofydi Media Group
-#
-163.227.183.0/24

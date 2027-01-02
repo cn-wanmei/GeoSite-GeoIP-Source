@@ -1,4 +1,0 @@
-# AS57619 (VDC-AS)
-# Varna Data Center EOOD
-#
-77.71.112.0/22

@@ -1,4 +1,0 @@
-# AS41512 (NPO-DESIGN-AS)
-# NPO-Design LLC
-#
-195.78.72.0/23

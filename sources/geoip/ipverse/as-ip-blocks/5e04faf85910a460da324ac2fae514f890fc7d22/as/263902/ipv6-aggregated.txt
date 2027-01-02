@@ -1,4 +1,0 @@
-# AS263902 (JOSE-RILDO-SILVA)
-# José Rildo Da Silva & Cia Ltda
-#
-2804:2774::/32

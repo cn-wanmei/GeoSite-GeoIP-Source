@@ -1,4 +1,0 @@
-# AS206618 (VOLKSWAGEN)
-# Volkswagen AG
-#
-2a01:4dc0::/42

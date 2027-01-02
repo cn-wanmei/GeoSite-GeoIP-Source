@@ -1,4 +1,0 @@
-# AS152370 (IDNIC-BTB-ID)
-# Balai Teknik Bendungan
-#
-103.56.144.0/24

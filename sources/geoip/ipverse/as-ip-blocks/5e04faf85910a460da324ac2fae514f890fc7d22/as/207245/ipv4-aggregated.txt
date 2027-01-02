@@ -1,4 +1,0 @@
-# AS207245 (DSTI-ASN)
-# DSTI Holdings Limited
-#
-185.160.116.0/22

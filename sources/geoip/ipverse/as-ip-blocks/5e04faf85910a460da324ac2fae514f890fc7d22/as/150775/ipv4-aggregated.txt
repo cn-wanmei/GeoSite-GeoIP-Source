@@ -1,5 +1,0 @@
-# AS150775 (ITPL-AS-AP)
-# iVolve Technologies Pvt. Ltd.
-#
-163.52.54.0/23
-165.99.50.0/23

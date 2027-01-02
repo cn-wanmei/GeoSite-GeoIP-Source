@@ -1,4 +1,0 @@
-# AS30477 (SHO)
-# Shorenstein Realty Services
-#
-209.21.65.0/24

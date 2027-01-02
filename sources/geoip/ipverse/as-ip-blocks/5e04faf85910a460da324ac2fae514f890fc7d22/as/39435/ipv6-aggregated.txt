@@ -1,4 +1,0 @@
-# AS39435 (EVOLGOGRAD-AS)
-# JSC ER-Telecom Holding
-#
-2a02:2698:c00::/38

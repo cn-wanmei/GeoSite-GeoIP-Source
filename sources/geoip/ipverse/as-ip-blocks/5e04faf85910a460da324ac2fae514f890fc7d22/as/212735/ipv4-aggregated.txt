@@ -1,4 +1,0 @@
-# AS212735 (ZAMANBANK-AS)
-# Islamic Bank Zaman-Bank JSC
-#
-193.189.102.0/24

@@ -1,4 +1,0 @@
-# AS51473 (MAXISAT-AS)
-# Maxisat Oy
-#
-83.216.0.0/19

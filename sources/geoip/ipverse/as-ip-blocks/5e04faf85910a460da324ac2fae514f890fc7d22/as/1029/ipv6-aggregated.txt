@@ -1,4 +1,0 @@
-# AS1029 (BLACK-MESA-LMN)
-# Black Mesa Corporation
-#
-2602:feda:c0::/47

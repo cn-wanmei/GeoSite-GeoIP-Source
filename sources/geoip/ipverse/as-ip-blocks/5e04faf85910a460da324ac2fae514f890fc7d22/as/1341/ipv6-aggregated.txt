@@ -1,5 +1,0 @@
-# AS1341 (RTX-AS)
-# RTX Corporation
-#
-2620:b4::/48
-2620:1de::/36

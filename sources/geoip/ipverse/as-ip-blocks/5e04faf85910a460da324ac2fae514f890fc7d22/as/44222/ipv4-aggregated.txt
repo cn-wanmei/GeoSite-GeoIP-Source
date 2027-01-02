@@ -1,4 +1,0 @@
-# AS44222 (AS-CLOUDITY)
-# Nuno Felgueiras
-#
-185.83.212.0/23

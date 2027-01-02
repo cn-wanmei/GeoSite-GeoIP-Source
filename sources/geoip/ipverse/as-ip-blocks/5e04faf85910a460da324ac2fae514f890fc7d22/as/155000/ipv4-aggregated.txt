@@ -1,4 +1,0 @@
-# AS155000 (FHDNET)
-# Beian Digital Network Technology Co. Ltd.
-#
-163.52.246.0/23

@@ -1,4 +1,0 @@
-# AS403223 (NITC)
-# Cloud & Network Services LLC
-#
-2602:f2b7::/48

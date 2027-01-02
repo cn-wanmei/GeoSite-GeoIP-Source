@@ -1,3 +1,0 @@
-# AS60701 (MARIADB-AS)
-# MariaDB Bulgaria EOOD
-#

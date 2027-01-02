@@ -1,5 +1,0 @@
-# AS27180 (ACETOMATO)
-# Ace Tomato Company
-#
-23.134.44.0/24
-23.140.44.0/24

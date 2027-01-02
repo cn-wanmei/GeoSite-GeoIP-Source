@@ -1,4 +1,0 @@
-# AS206729 (VINCENT-NET-AS)
-# Vincent Yang
-#
-2a06:a005:1c40::/44

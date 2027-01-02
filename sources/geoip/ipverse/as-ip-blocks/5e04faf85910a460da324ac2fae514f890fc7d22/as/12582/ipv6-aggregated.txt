@@ -1,3 +1,0 @@
-# AS12582 (TSF-DATANET-NGD-AS)
-# Telia Finland Oyj
-#

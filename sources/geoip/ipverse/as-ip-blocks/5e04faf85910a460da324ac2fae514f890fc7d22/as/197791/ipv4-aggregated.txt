@@ -1,4 +1,0 @@
-# AS197791 (DANYLO-TERESHCHENKO)
-# Danylo Tereshchenko
-#
-132.243.200.0/24

@@ -1,4 +1,0 @@
-# AS328870 (SYNBURST-AS)
-# SynBurst (Pty) Ltd
-#
-2c0f:4900::/32

@@ -1,4 +1,0 @@
-# AS37199 (VANILLA)
-# Vanilla
-#
-2c0f:fb18::/32

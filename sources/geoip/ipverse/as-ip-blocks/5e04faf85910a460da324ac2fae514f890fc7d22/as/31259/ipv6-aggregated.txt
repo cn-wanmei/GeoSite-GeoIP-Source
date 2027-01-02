@@ -1,4 +1,0 @@
-# AS31259 (KOMSA-AS)
-# Komsa GmbH
-#
-2a05:57c0::/36

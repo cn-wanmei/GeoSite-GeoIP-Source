@@ -1,4 +1,0 @@
-# AS218802 (NORTHSHIELD)
-# Northshield LLC
-#
-87.76.155.0/24

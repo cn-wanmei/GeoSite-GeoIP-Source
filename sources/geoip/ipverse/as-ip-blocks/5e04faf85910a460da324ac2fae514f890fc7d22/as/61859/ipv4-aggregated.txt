@@ -1,4 +1,0 @@
-# AS61859 (LUUP-TELECOMUNICACOES)
-# Luup Telecomunicações LTDA - ME
-#
-201.149.116.0/22

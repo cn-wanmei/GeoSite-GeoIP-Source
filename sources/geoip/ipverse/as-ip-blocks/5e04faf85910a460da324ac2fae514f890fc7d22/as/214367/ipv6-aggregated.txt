@@ -1,3 +1,0 @@
-# AS214367 (RU-PAYGINE)
-# JSC Pay Engine
-#

@@ -1,3 +1,0 @@
-# AS5743 (ASN-VFPA)
-# Port Metro Vancouver
-#

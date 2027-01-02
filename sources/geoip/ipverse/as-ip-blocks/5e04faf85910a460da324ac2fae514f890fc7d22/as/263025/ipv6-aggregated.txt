@@ -1,4 +1,0 @@
-# AS263025 (ISPTEC-SISTEMAS-COMUNICACAO)
-# ISPTEC Sistemas de Comunicação Eireli
-#
-2804:a24::/32

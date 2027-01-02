@@ -1,4 +1,0 @@
-# AS399292 (UAMTCORP-01)
-# UAM Technologies Corp
-#
-216.169.148.0/24

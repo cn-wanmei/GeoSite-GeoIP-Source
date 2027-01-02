@@ -1,4 +1,0 @@
-# AS212834 (FR-DUREL-AS)
-# Bastien Durel
-#
-2001:678:de8::/48

@@ -1,4 +1,0 @@
-# AS22148 (MPS-INFORMATICA)
-# MPS Informatica
-#
-200.160.16.0/20

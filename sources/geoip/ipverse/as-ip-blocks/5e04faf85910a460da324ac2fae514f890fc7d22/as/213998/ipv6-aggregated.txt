@@ -1,4 +1,0 @@
-# AS213998 (EQUITIA)
-# Piotr R. Antos trading as EQUITIA
-#
-2a14:1ec7:f600::/40

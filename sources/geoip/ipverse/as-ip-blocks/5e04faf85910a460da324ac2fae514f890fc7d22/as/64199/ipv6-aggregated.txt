@@ -1,3 +1,0 @@
-# AS64199 (TCPSHIELD)
-# TCPShield
-#

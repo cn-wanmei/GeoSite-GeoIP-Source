@@ -1,3 +1,0 @@
-# AS32988 (ANALOG-DEVICES)
-# Analog Devices Inc.
-#

@@ -1,4 +1,0 @@
-# AS394100 (ANTHEMCONNECT-LAL)
-# Anthem Broadband
-#
-23.164.148.0/24

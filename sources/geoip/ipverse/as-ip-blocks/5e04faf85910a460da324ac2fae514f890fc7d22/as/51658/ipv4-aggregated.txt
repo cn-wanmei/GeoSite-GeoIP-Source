@@ -1,4 +1,0 @@
-# AS51658 (LUCESEM-AS)
-# lucesem technology GmbH
-#
-185.202.133.0/24

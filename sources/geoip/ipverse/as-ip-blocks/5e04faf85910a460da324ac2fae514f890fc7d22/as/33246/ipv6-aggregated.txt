@@ -1,4 +1,0 @@
-# AS33246 (BLC-AS)
-# Bethany Lutheran College
-#
-2620:36:8000::/48

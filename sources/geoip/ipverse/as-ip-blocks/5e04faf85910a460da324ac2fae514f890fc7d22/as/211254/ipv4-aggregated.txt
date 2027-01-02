@@ -1,4 +1,0 @@
-# AS211254 (OPTO-ASN)
-# OPTOMEDIA Sp. z o.o.
-#
-78.159.80.0/24

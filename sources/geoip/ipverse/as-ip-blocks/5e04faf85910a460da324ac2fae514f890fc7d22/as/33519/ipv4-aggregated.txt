@@ -1,4 +1,0 @@
-# AS33519 (BCU-ASN01)
-# Baxter Credit Union
-#
-192.81.195.0/24

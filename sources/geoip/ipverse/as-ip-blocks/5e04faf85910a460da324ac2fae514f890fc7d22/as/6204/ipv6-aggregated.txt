@@ -1,4 +1,0 @@
-# AS6204 (ZET-NET)
-# ZET Communications S.R.L.
-#
-2a12:3200:f000::/36

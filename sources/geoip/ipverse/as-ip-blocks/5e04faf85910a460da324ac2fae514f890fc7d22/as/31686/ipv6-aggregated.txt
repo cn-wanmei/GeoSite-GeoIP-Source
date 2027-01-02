@@ -1,4 +1,0 @@
-# AS31686 (NETISON-AS)
-# NETisON SRL
-#
-2a14:4440::/29

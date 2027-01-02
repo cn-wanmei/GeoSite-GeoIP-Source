@@ -1,4 +1,0 @@
-# AS33405 (HESS)
-# Hess Corporation
-#
-162.246.32.0/23

@@ -1,4 +1,0 @@
-# AS43183 (SWISSSIGN)
-# SwissSign AG
-#
-2001:67c:8ac::/48

@@ -1,4 +1,0 @@
-# AS42291 (ISTRANET-AS)
-# OOO Istranet
-#
-2a01:4080::/32

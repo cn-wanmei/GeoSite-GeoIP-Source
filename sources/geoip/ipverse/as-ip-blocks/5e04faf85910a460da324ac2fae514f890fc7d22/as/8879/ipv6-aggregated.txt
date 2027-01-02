@@ -1,4 +1,0 @@
-# AS8879 (DTS-SYSTEME)
-# DTS Systeme GmbH
-#
-2a00:1348::/32

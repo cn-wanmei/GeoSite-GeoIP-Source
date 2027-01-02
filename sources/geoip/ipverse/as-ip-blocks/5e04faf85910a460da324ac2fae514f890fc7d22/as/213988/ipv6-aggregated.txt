@@ -1,4 +1,0 @@
-# AS213988 (NEROX)
-# Lars Strandos
-#
-2a01:ffc6::/34

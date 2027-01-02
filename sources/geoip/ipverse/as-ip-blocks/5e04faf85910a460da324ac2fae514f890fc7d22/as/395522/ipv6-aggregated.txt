@@ -1,5 +1,0 @@
-# AS395522 (JNL-MULTI-01)
-# Jeffsworld Networks LLC
-#
-2602:817:b000::/47
-2602:817:b002::/48

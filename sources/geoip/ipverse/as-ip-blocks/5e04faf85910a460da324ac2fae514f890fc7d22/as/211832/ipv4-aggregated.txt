@@ -1,4 +1,0 @@
-# AS211832 (ARTEA-LT)
-# AB Artea bankas
-#
-185.189.155.0/24

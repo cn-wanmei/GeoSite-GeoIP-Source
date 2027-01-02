@@ -1,3 +1,0 @@
-# AS42465 (FORCEPOINT-ANYCAST-AS)
-# Forcepoint UK Limited
-#

@@ -1,5 +1,0 @@
-# AS57536 (MICROLINK)
-# Michal Laszczyk trading as MICROLINK
-#
-91.232.190.0/23
-185.107.65.0/24

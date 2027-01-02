@@ -1,4 +1,0 @@
-# AS38158 (CBN-AS-ID)
-# PT. Cyberindo Aditama
-#
-2402:9800::/32

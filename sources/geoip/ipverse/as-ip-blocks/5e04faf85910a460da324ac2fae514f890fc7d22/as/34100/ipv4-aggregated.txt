@@ -1,4 +1,0 @@
-# AS34100 (STORTINGET-AS)
-# Stortinget
-#
-85.88.64.0/19

@@ -1,4 +1,0 @@
-# AS58580 (FASTRACK)
-# Managed Data Solutions
-#
-2406:1f00::/47

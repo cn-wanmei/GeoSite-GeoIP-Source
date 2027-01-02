@@ -1,3 +1,0 @@
-# AS211983 (COMSEC-NETWORKING)
-# COMSEC Networking SRL
-#

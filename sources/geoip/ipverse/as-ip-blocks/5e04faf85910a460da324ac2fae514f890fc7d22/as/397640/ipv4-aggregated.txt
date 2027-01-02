@@ -1,4 +1,0 @@
-# AS397640 (AS-CORESCI)
-# Core Scientific Inc.
-#
-161.199.56.0/24

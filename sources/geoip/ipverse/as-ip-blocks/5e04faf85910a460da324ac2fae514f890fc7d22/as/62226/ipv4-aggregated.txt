@@ -1,4 +1,0 @@
-# AS62226 (ANAIS-AS)
-# Anais Software Services SRL
-#
-31.14.160.0/24

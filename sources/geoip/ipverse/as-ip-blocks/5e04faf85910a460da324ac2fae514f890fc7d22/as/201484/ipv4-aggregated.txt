@@ -1,4 +1,0 @@
-# AS201484 (SAPTCO)
-# Saudi Public Transport Company JSC
-#
-195.88.204.0/23

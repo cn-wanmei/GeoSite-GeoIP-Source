@@ -1,4 +1,0 @@
-# AS42197 (DDV-AS)
-# DDV Sachsen GmbH
-#
-195.74.44.0/22

@@ -1,4 +1,0 @@
-# AS137891 (BETHEFIRST-AS-AP)
-# Be The First
-#
-103.116.190.0/23

@@ -1,3 +1,0 @@
-# AS141450 (CONNECT-ICT-AS-AP)
-# Connect Communication
-#

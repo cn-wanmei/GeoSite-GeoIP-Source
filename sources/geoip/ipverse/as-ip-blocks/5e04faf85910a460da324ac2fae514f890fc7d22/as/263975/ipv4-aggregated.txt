@@ -1,4 +1,0 @@
-# AS263975 (SMART-LINK-CONSULTORIA)
-# Smart Link Consultoria e serviços em telec. LTDA
-#
-138.255.160.0/22

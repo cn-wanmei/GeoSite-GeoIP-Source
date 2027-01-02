@@ -1,4 +1,0 @@
-# AS63102 (MESSA-AS)
-# Michigan Education Special Services Association
-#
-161.21.0.0/16

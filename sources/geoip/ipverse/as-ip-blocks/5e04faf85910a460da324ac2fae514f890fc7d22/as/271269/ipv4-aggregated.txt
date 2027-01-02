@@ -1,4 +1,0 @@
-# AS271269 (MAIS-NET-SOLUCOES)
-# Mais Net Soluções em Telecomunicações
-#
-190.12.132.0/22

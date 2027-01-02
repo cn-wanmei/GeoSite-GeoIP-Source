@@ -1,4 +1,0 @@
-# AS42276 (EASTWIND-AS)
-# ZAO Eastwind
-#
-193.200.21.0/24

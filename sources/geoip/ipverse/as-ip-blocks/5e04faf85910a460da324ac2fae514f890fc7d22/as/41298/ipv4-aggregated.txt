@@ -1,4 +1,0 @@
-# AS41298 (JURIS-AS)
-# juris GmbH Juristisches Informationssystem fuer die Bundesrepublik Deutschland
-#
-193.178.39.0/24

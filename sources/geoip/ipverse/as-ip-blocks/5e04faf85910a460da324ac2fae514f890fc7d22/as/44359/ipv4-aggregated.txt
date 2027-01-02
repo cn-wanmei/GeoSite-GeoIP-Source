@@ -1,4 +1,0 @@
-# AS44359 (BBK-AS)
-# Kyrgyzkommertsbank OJSC
-#
-93.171.76.0/23

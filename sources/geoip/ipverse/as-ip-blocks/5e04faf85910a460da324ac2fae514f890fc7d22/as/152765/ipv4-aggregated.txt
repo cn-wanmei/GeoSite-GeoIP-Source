@@ -1,4 +1,0 @@
-# AS152765 (IDNIC-HST-AS-ID)
-# PT Haykal Solutions Technology
-#
-157.66.251.0/24

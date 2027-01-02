@@ -1,4 +1,0 @@
-# AS398319 (ANMISA-LLC)
-# Aaron N Martin ISA LLC
-#
-2602:805:a000::/40

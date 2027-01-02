@@ -1,4 +1,0 @@
-# AS141270 (IITI-AS-IN)
-# Indian Institute Of Technology Indore
-#
-103.159.214.0/24

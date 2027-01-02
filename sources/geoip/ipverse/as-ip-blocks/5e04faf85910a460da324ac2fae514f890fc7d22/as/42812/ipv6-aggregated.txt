@@ -1,4 +1,0 @@
-# AS42812 (DT-IT)
-# Internet B.V
-#
-2a05:90c0::/29

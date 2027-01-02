@@ -1,4 +1,0 @@
-# AS219501 (XYTOR-AS)
-# Illia Kravtsov
-#
-2a10:ab80:3f4::/48

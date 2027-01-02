@@ -1,4 +1,0 @@
-# AS138371 (CNGI-QDA-IX-AS-AP)
-# China Education and Research Network (CERNET)
-#
-240b:e002::/32

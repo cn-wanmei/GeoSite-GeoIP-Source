@@ -1,3 +1,0 @@
-# AS154255 (ISOC-AS-AP)
-# Internal Security Operations Command
-#

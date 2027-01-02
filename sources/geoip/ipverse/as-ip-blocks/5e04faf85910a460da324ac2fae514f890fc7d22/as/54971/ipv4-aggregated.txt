@@ -1,4 +1,0 @@
-# AS54971 (BROWN-TECHNOLOGIES)
-# Brown Technologies LLC
-#
-155.103.124.0/23

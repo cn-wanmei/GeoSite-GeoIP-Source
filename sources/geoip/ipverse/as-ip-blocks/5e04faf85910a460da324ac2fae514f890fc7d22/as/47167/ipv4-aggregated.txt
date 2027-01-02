@@ -1,4 +1,0 @@
-# AS47167 (FMV-AS)
-# Eurofiber Nederland BV
-#
-195.216.224.0/24

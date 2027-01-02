@@ -1,4 +1,0 @@
-# AS131149 (YUANJHEN-AS-TW)
-# Yuan-Jhen Info CO. LTD.
-#
-2407:7100::/32

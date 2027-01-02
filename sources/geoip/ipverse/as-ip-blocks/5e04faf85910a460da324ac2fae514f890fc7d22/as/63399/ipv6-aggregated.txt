@@ -1,4 +1,0 @@
-# AS63399 (DIALPAD)
-# Dialpad Inc.
-#
-2a05:e580::/29

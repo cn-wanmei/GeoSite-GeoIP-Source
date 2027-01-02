@@ -1,3 +1,0 @@
-# AS41066 (RTCOMM-SIBIR-AS)
-# JSC RTComm.RU
-#

@@ -1,4 +1,0 @@
-# AS207304 (Y-KZ)
-# Y. Izdeu men Jarnama LLP
-#
-45.138.0.0/24

@@ -1,4 +1,0 @@
-# AS49926 (ALEX-ZERO)
-# Alex XZ Cypher Zero
-#
-2001:678:fb8::/48

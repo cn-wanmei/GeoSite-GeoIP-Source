@@ -1,4 +1,0 @@
-# AS14448 (14448)
-# High Point University
-#
-192.154.46.0/23

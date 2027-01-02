@@ -1,4 +1,0 @@
-# AS215877 (AS-NIX-BEACON)
-# Erwin Alexander Ising
-#
-145.107.0.0/22

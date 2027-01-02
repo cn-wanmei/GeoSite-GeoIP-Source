@@ -1,4 +1,0 @@
-# AS147084 (IDNIC-ANUMNET-AS-ID)
-# PT Anum Nusantara Media
-#
-103.173.133.0/24

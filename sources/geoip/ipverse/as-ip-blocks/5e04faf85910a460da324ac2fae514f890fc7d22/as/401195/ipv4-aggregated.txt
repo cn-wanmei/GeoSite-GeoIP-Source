@@ -1,4 +1,0 @@
-# AS401195 (BSO-ASN-01)
-# Broward Sheriff's Office
-#
-198.202.25.0/24

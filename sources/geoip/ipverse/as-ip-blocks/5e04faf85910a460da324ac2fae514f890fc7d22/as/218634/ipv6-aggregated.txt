@@ -1,4 +1,0 @@
-# AS218634 (DEBIE-AS)
-# Thomas Debie
-#
-2001:678:132c::/48

@@ -1,4 +1,0 @@
-# AS61603 (GOIAS-TELECOMUNICACOES)
-# Goias Telecomunicações SA. - GOIAS TELECOM
-#
-189.51.36.0/22

@@ -1,4 +1,0 @@
-# AS137052 (NZXLIMITED-AS-AP)
-# NZX Limited
-#
-103.103.40.0/23

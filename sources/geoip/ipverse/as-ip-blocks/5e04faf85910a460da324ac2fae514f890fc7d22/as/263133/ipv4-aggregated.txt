@@ -1,4 +1,0 @@
-# AS263133 (LOL-CONECTIVIDADE)
-# LOL Conectividade Ltda
-#
-177.8.220.0/22

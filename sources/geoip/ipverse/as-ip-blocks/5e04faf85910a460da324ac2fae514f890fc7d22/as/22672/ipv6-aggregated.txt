@@ -1,4 +1,0 @@
-# AS22672 (PDKPL-AS-AP)
-# Kinetix Networks
-#
-2402:3820::/32

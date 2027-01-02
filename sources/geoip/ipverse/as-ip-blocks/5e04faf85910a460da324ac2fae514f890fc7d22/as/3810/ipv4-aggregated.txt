@@ -1,5 +1,0 @@
-# AS3810 (VWMX-AS)
-# Volkswagen Group of America Inc.
-#
-148.203.128.0/18
-148.203.247.0/24

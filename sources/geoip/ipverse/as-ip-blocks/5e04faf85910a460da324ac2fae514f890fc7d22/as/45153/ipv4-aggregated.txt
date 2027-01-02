@@ -1,4 +1,0 @@
-# AS45153 (SUTHERLAND-LTD-AS-AP)
-# Sutherland Global Services Private Limited
-#
-203.142.220.0/24

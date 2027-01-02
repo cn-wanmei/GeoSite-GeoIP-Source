@@ -1,4 +1,0 @@
-# AS14263 (SD-NET)
-# South Dakota State Government
-#
-2607:f578::/32

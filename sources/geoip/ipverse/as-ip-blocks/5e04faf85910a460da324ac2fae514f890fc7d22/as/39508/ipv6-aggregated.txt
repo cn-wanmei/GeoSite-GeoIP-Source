@@ -1,4 +1,0 @@
-# AS39508 (AXIANS-AT-DC1-AS)
-# AXIANS ICT Austria GmbH
-#
-2001:678:3dc::/48

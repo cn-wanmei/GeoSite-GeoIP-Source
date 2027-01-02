@@ -1,5 +1,0 @@
-# AS10110 (MIOTAU-AS-AP)
-# Manukau Institute of Technology and Unitec
-#
-202.14.216.0/24
-203.176.154.0/23

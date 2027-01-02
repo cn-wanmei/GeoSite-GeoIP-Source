@@ -1,4 +1,0 @@
-# AS24742 (APAKGROUP-AS)
-# APAK Group Limited
-#
-62.77.0.0/19

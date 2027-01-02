@@ -1,4 +1,0 @@
-# AS213467 (PROADMIN-AS)
-# ProAdmin - Lukasz Piwowarczyk
-#
-5.183.195.0/24

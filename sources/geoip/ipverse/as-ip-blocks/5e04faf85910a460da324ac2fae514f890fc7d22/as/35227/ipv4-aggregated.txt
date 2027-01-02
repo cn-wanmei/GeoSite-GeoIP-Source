@@ -1,4 +1,0 @@
-# AS35227 (ASHSW)
-# Hertener Stadtwerke GmbH
-#
-85.119.208.0/21

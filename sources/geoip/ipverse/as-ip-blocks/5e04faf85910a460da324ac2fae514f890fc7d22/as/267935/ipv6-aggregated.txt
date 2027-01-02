@@ -1,4 +1,0 @@
-# AS267935 (GV-TELECOMUNICACOES)
-# GV telecomunicações LTDA - ME
-#
-2804:5570::/32

@@ -1,5 +1,0 @@
-# AS25317 (AS2-TELEMK)
-# TeleMark Telekommunikationsgesellschaft Mark mbH
-#
-213.244.43.0/24
-213.244.44.0/22

@@ -1,4 +1,0 @@
-# AS151469 (CRIMSONLOGIC-AS-AP-INDIA)
-# CrimsonLogic Pte Ltd
-#
-210.56.140.0/23

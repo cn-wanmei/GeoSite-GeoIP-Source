@@ -1,4 +1,0 @@
-# AS206749 (SCALEPOINT)
-# Scalepoint A/S
-#
-185.114.44.0/22

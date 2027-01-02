@@ -1,4 +1,0 @@
-# AS213885 (WXTANGO-MNT)
-# Wilxite Ltd
-#
-188.92.5.0/24

@@ -1,4 +1,0 @@
-# AS201820 (AIRKHV)
-# JSC Khabarovsky airport
-#
-2001:67c:698::/48

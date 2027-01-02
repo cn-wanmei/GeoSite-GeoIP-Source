@@ -1,4 +1,0 @@
-# AS204173 (KOMPROMISS-AS)
-# Kompromiss LLC
-#
-185.106.106.0/24

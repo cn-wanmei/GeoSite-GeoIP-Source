@@ -1,4 +1,0 @@
-# AS25129 (MONITORING-AS)
-# Scientific-Production Center Monitoring Ltd
-#
-2a04:8b80::/32

@@ -1,4 +1,0 @@
-# AS11775 (CLOUGIX-11775)
-# Semina Tempus LLC
-#
-23.164.104.0/24

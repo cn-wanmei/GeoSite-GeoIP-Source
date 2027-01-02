@@ -1,4 +1,0 @@
-# AS216431 (HOSTPOST-HUNGARY)
-# Kovacs Norbert ev.
-#
-185.221.21.0/24

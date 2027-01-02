@@ -1,4 +1,0 @@
-# AS202128 (FJORDANE-IT)
-# Kleri Norge AS
-#
-2a05:6d40::/29

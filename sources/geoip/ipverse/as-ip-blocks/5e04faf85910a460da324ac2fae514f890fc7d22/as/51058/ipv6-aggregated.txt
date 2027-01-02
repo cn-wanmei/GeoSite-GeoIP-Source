@@ -1,4 +1,0 @@
-# AS51058 (RDNS-AS)
-# Sascha Bielski
-#
-2001:678:c0::/48

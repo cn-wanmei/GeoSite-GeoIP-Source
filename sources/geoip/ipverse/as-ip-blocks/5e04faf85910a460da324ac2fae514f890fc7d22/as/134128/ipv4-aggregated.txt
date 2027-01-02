@@ -1,4 +1,0 @@
-# AS134128 (MEGASPEEDNET-AS)
-# Mega Speed Net
-#
-59.153.28.0/23

@@ -1,4 +1,0 @@
-# AS205712 (WEB-TRACTORINFOR)
-# Tractorinfor LLC
-#
-2a0f:6287:9000::/36

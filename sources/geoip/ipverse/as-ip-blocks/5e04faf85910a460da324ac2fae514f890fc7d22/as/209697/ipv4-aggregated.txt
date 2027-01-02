@@ -1,4 +1,0 @@
-# AS209697 (PARKERBROADBAND)
-# Parker Broadband LLC
-#
-92.113.9.0/24

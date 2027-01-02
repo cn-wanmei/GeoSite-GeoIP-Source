@@ -1,4 +1,0 @@
-# AS394149 (VI-CONCEPTS)
-# VI Concepts Inc.
-#
-199.185.184.0/23

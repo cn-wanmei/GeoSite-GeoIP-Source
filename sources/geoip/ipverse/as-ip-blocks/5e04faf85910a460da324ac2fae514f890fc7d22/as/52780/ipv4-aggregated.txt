@@ -1,5 +1,0 @@
-# AS52780 (MAP-PIUMHI)
-# MAP Piumhi Ltda - ME
-#
-168.205.84.0/22
-177.39.204.0/22

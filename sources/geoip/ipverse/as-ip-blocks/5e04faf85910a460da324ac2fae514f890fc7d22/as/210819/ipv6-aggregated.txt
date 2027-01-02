@@ -1,4 +1,0 @@
-# AS210819 (SERVERHINO)
-# Netversor GmbH
-#
-2a0e:4006::/32

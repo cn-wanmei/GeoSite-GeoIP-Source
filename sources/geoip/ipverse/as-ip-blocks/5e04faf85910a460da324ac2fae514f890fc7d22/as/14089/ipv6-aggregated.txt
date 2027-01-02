@@ -1,3 +1,0 @@
-# AS14089 (CANNET)
-# CanNet Internet Services Inc.
-#

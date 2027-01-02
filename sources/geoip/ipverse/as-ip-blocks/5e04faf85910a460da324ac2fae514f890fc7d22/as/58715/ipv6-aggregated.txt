@@ -1,4 +1,0 @@
-# AS58715 (EARTHTELECOMMUNICATION-AS)
-# Earth Telecommunication ( pvt ) Limited
-#
-2404:4f80::/32

@@ -1,5 +1,0 @@
-# AS43849 (SEVER-SVYAZ-AS)
-# Sever-Svyaz LLC
-#
-146.158.0.0/21
-146.158.8.0/23

@@ -1,4 +1,0 @@
-# AS138027 (YAL-AS-AP)
-# Yancoal Australia Ltd
-#
-103.142.3.0/24

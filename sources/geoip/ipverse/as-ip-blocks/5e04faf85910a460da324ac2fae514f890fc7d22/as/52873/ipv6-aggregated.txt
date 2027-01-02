@@ -1,4 +1,0 @@
-# AS52873 (SOFTDADOS-TELECOMUNICACOES)
-# Softdados Telecomunicações
-#
-2804:890::/32

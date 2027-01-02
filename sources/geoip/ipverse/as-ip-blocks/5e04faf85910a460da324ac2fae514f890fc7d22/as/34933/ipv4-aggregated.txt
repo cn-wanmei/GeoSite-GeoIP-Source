@@ -1,4 +1,0 @@
-# AS34933 (IPSGRP-AS)
-# Aleksandr Tatarets
-#
-193.238.224.0/22

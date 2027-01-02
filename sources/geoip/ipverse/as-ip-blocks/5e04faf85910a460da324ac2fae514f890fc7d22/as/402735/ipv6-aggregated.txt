@@ -1,4 +1,0 @@
-# AS402735 (HOMENETWORKS-01)
-# Home Networks LLC
-#
-2602:f356::/40

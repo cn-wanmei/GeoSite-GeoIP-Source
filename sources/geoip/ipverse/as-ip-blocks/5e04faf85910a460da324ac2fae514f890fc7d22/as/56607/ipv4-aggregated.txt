@@ -1,4 +1,0 @@
-# AS56607 (CHABANOV-AS)
-# Andrii Chabanov
-#
-195.128.139.0/24

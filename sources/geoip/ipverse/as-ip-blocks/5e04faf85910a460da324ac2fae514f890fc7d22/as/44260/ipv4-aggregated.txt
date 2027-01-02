@@ -1,4 +1,0 @@
-# AS44260 (JADROLINIJA)
-# Jadrolinija
-#
-194.1.255.0/24

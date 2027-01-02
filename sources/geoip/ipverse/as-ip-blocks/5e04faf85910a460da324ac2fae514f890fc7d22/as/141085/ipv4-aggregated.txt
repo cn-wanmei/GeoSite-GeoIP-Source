@@ -1,4 +1,0 @@
-# AS141085 (IDNIC-DISKOMINFOSUBANG-AS-ID)
-# Dinas Komunikasi Dan Informatika Kabupaten Subang
-#
-103.156.88.0/24

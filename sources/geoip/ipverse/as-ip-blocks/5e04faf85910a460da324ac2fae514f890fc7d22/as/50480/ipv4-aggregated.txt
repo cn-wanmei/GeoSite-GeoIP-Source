@@ -1,4 +1,0 @@
-# AS50480 (MTTM-AS)
-# Company Urban telecommunications transport networks LLC
-#
-185.155.89.0/24

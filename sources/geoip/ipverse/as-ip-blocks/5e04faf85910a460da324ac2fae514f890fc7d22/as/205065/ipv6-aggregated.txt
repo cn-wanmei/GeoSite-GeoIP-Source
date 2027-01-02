@@ -1,3 +1,0 @@
-# AS205065 (CHIPCARD-AS)
-# Chip Card Ltd Belgrade
-#

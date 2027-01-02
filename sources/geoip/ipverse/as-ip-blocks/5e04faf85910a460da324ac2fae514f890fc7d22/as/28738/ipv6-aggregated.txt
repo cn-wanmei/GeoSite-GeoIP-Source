@@ -1,3 +1,0 @@
-# AS28738 (INTERLAN-AS)
-# LLC Company Interlan Communications
-#

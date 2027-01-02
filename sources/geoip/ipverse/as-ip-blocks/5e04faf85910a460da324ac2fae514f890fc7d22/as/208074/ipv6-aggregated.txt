@@ -1,4 +1,0 @@
-# AS208074 (FR-CARAIBE)
-# Frederic Faraux
-#
-2a0f:b100:300::/40

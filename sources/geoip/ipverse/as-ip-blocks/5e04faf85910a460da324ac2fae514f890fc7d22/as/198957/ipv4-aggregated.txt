@@ -1,5 +1,0 @@
-# AS198957 (SYSTEMFORCE-AS)
-# System Force I.T. Ltd
-#
-46.30.136.0/24
-46.30.140.0/24

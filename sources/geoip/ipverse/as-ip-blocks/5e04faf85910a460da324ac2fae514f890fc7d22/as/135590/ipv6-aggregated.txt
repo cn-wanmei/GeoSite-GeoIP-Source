@@ -1,3 +1,0 @@
-# AS135590 (SEBANET-AS-AP)
-# Seba Net
-#

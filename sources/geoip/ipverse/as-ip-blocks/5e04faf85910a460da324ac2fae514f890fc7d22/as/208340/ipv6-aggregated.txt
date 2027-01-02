@@ -1,4 +1,0 @@
-# AS208340 (SCHRAMM)
-# Tobias Schramm
-#
-2a06:e881:5608::/48

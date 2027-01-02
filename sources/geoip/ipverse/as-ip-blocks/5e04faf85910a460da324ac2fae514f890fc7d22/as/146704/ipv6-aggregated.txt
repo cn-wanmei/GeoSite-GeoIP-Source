@@ -1,4 +1,0 @@
-# AS146704 (CERNET)
-# China Education and Research Network
-#
-240a:afd6::/32

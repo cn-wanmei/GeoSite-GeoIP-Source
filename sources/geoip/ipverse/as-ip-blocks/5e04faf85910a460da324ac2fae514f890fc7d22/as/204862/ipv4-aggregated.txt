@@ -1,4 +1,0 @@
-# AS204862 (ATBIKO-AS)
-# Sekretariat der Oesterreichischen Bischofskonferenz
-#
-185.237.169.0/24

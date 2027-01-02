@@ -1,4 +1,0 @@
-# AS267407 (ELETEL-TECNOLOGIA)
-# Eletel Tecnologia
-#
-45.235.28.0/22

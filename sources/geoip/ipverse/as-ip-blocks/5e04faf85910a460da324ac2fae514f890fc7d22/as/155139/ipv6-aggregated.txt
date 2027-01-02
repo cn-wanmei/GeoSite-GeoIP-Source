@@ -1,4 +1,0 @@
-# AS155139 (BITASERVER-AS-AP)
-# BitaServer
-#
-2001:df7:9e40::/48

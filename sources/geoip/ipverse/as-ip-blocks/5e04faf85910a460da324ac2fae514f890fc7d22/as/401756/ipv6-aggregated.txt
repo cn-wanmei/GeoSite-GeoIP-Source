@@ -1,4 +1,0 @@
-# AS401756 (SWANROE)
-# Swanroe Internet Cooperative LLC
-#
-2602:f61c::/36

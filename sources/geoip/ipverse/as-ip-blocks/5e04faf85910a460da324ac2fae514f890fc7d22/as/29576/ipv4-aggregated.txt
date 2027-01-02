@@ -1,4 +1,0 @@
-# AS29576 (POISK-UA)
-# PP Poisk-Lugansk
-#
-194.146.134.0/24

@@ -1,3 +1,0 @@
-# AS132014 (NETPOLLER-AS-AP)
-# NetPoller Limited
-#

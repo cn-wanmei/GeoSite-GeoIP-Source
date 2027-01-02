@@ -1,4 +1,0 @@
-# AS269103 (CAMILLO-FG)
-# Camillo FG LTDA
-#
-45.179.212.0/22

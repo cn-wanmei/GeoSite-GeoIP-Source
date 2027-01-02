@@ -1,4 +1,0 @@
-# AS203289 (AS-TRTWORLD)
-# TRT Yeni Medya Kanal Koordinatorlugu
-#
-185.139.196.0/22

@@ -1,4 +1,0 @@
-# AS403034 (LAYER9I)
-# Layer9i inc
-#
-2602:f2be::/40

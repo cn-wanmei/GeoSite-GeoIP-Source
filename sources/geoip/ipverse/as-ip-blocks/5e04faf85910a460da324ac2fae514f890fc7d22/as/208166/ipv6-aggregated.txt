@@ -1,5 +1,0 @@
-# AS208166 (SHOPIMIND)
-# ShopyMind SAS
-#
-2a13:41c3::/32
-2a13:41c4::/32

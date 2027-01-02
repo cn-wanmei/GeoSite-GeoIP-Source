@@ -1,4 +1,0 @@
-# AS18069 (SOFTBANK)
-# SoftBank Corp.
-#
-133.217.192.0/24

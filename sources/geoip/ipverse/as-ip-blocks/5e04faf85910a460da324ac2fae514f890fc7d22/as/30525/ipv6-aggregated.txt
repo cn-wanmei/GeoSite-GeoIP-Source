@@ -1,4 +1,0 @@
-# AS30525 (GLS-CLT1-01)
-# Global Linking Solutions
-#
-2602:f88c::/40

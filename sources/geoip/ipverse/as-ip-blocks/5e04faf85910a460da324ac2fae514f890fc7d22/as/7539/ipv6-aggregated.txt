@@ -1,4 +1,0 @@
-# AS7539 (TWAREN-TW)
-# National Center for High-performance Computing
-#
-2001:e10::/32

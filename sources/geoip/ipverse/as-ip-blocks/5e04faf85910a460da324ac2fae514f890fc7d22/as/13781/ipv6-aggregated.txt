@@ -1,4 +1,0 @@
-# AS13781 (ENERGYNET)
-# Hopkinsville Electric System energynet
-#
-2606:6dc0::/32

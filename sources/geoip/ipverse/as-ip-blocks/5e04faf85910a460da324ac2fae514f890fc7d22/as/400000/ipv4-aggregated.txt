@@ -1,4 +1,0 @@
-# AS400000 (PCB)
-# PCB Piezotronics Inc.
-#
-67.209.50.0/24

@@ -1,4 +1,0 @@
-# AS43707 (CNENET)
-# Comision Nacional de los Mercados y la Competencia
-#
-79.170.8.0/21

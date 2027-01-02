@@ -1,4 +1,0 @@
-# AS266453 (ACESSO-NET-SERVICOS)
-# Acesso Net Servicos
-#
-2804:3810::/32

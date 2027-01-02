@@ -1,4 +1,0 @@
-# AS49532 (SERVERHUB-NL)
-# Eonix Corporation
-#
-2a07:440::/32

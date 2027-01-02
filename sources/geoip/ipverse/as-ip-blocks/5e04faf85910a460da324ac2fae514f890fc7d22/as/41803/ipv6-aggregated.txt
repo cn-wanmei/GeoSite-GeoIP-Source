@@ -1,3 +1,0 @@
-# AS41803 (KPMG-AS)
-# KPMG Audit OOD
-#

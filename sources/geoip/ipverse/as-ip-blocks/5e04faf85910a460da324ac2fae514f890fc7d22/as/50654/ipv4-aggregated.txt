@@ -1,4 +1,0 @@
-# AS50654 (LASPI-AS)
-# LLC TK Laspi
-#
-193.105.169.0/24

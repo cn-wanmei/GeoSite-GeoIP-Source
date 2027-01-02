@@ -1,4 +1,0 @@
-# AS43669 (ACSL2)
-# Axia Computer Systems Limited
-#
-91.195.70.0/23

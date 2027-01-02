@@ -1,4 +1,0 @@
-# AS204061 (EOS-IT-AS)
-# EOS Technology Solutions GmbH
-#
-91.213.207.0/24

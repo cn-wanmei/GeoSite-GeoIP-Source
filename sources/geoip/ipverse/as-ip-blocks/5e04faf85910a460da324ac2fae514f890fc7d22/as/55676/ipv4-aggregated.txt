@@ -1,4 +1,0 @@
-# AS55676 (GARUDA-AS-ID)
-# PT. Garuda Media Telematika
-#
-103.105.78.0/23

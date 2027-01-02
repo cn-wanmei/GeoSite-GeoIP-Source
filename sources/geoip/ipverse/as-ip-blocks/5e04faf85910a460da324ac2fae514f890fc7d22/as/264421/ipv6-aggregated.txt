@@ -1,4 +1,0 @@
-# AS264421 (BRUMANET-TELECOM)
-# BrumaNet Telecom
-#
-2804:1e50::/32

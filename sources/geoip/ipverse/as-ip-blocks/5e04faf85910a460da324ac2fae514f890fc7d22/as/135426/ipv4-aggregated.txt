@@ -1,4 +1,0 @@
-# AS135426 (ZTECORPORATION-AS-AP)
-# ZTE Corporation
-#
-160.30.148.0/23

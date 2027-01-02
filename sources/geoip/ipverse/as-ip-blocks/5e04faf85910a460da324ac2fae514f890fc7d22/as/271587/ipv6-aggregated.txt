@@ -1,4 +1,0 @@
-# AS271587 (CONNECT-HOUSE-INFORMATICA)
-# Connect House Informática Ltda-Me
-#
-2804:7ddc::/32

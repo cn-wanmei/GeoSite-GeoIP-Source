@@ -1,4 +1,0 @@
-# AS22746 (LCTS)
-# Lincoln County Telephone System Inc.
-#
-199.241.148.0/22

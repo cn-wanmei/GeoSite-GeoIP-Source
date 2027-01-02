@@ -1,4 +1,0 @@
-# AS32774 (NGK-SPARKPLUGS-USA)
-# NGK Sparkplugs USA
-#
-12.40.103.0/24

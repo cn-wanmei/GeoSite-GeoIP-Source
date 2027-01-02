@@ -1,4 +1,0 @@
-# AS203831 (NEW-POINT-AS)
-# LLC New Point
-#
-37.230.205.0/24

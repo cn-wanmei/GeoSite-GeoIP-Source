@@ -1,4 +1,0 @@
-# AS51365 (BELINVESTBANK-BY)
-# OJSC Belinvestbank
-#
-194.62.64.0/24

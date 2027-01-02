@@ -1,4 +1,0 @@
-# AS199863 (CORCELINK)
-# CorceLink SASU
-#
-82.163.8.0/24

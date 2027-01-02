@@ -1,4 +1,0 @@
-# AS52774 (AMIGA-NET-COM)
-# Amiga Net Com. de Equipamentos e Serviço LTDA.- ME
-#
-2804:2044::/32

@@ -1,4 +1,0 @@
-# AS49446 (NEWMEDIA)
-# Somedia Production AG
-#
-91.213.2.0/24

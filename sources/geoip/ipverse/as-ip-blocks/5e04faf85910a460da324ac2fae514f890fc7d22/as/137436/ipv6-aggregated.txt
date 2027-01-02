@@ -1,5 +1,0 @@
-# AS137436 (CONGPENGBO-AS-AP)
-# Cong Pengbo
-#
-2406:840:fc20::/46
-2406:840:fea6::/48

@@ -1,4 +1,0 @@
-# AS394293 (AMERICAN-FAMILY-CARE-INC)
-# American Family Care Inc.
-#
-66.195.20.0/24

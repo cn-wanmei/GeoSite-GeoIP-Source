@@ -1,4 +1,0 @@
-# AS39540 (COMMUNITYRACK-RMA)
-# CommunityRack.org Verein
-#
-185.95.217.0/24

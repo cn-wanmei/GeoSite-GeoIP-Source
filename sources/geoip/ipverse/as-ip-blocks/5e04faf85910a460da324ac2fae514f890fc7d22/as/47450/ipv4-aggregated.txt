@@ -1,4 +1,0 @@
-# AS47450 (SIMFONY-AS)
-# iBasis IoT Europe B.V.
-#
-217.78.238.0/24

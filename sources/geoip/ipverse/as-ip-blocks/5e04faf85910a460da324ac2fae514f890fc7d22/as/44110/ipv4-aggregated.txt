@@ -1,4 +1,0 @@
-# AS44110 (WALSALL)
-# Walsall Metropolitan Borough Council
-#
-195.88.20.0/23

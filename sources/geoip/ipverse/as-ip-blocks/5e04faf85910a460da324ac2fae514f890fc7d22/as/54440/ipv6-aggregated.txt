@@ -1,3 +1,0 @@
-# AS54440 (PCL-ASN1)
-# Pamir Consulting LLC
-#

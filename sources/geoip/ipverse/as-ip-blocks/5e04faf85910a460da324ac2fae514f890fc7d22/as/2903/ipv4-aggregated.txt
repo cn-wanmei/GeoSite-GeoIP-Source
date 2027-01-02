@@ -1,4 +1,0 @@
-# AS2903 (MORIC)
-# Madison-Oneida BOCES
-#
-168.170.0.0/16

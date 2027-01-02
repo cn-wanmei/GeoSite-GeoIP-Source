@@ -1,4 +1,0 @@
-# AS137828 (NETMAT-AS-AP)
-# Net Matrix
-#
-103.115.72.0/22

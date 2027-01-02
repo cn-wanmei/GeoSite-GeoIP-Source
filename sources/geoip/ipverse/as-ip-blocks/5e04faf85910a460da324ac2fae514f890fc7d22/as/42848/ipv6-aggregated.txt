@@ -1,4 +1,0 @@
-# AS42848 (EC-AS)
-# European Commission
-#
-2a01:7080::/32

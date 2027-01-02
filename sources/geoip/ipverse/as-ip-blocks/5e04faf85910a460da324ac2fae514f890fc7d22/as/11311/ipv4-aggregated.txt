@@ -1,4 +1,0 @@
-# AS11311 (SINECTIS)
-# Sinectis S.A.
-#
-168.226.64.0/20

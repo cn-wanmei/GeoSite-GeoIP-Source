@@ -1,4 +1,0 @@
-# AS218889 (PERBJOERN)
-# Per Bjorn
-#
-193.42.212.0/24

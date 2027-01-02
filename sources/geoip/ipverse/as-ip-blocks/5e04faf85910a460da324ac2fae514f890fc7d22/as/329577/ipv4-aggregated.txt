@@ -1,4 +1,0 @@
-# AS329577 (OLLA-SYSTEMS-LIMITED)
-# Olla Systems Limited
-#
-102.205.106.0/23

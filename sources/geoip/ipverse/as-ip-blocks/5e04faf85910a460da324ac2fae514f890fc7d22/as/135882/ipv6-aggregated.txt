@@ -1,3 +1,0 @@
-# AS135882 (SPARKONLINE-AS-AP)
-# Spark Online
-#

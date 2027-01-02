@@ -1,4 +1,0 @@
-# AS153831 (BAOKHANHICT-VN)
-# Bao Khanh ICT Company Limited
-#
-163.227.162.0/23

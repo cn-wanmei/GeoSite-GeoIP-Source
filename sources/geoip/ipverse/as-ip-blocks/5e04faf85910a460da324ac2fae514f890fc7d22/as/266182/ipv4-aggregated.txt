@@ -1,4 +1,0 @@
-# AS266182 (LCI-EQUIPAMENTOS-INFORMATICA)
-# LCI Equipamentos de Informatica LTDA - LCI Telecom
-#
-45.6.80.0/22

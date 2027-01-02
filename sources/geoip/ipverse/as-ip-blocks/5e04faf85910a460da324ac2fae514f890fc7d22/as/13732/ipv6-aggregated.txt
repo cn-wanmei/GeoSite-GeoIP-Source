@@ -1,4 +1,0 @@
-# AS13732 (CELLNET)
-# CellNet Communications
-#
-2620:de:a000::/48

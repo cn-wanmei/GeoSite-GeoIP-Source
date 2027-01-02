@@ -1,4 +1,0 @@
-# AS395153 (RACKTOPIA)
-# Racktopia Inc.
-#
-2602:f6f6:3::/48

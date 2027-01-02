@@ -1,4 +1,0 @@
-# AS210355 (FIRENETWORKS)
-# Jelle Mulder trading as FireNetworks
-#
-2a06:9801:c1::/48

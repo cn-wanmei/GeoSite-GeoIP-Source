@@ -1,4 +1,0 @@
-# AS206268 (GUIFIBAGES)
-# Associacio Usuaris Guifibages
-#
-185.190.177.0/24

@@ -1,4 +1,0 @@
-# AS59381 (VICEGROUP-AF)
-# Vice Group
-#
-103.235.178.0/23

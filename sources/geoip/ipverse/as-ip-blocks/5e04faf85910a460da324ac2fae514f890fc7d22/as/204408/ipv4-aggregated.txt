@@ -1,4 +1,0 @@
-# AS204408 (OL-DP-UA-AS)
-# Heneralov Yevhenii
-#
-31.148.245.0/24

@@ -1,4 +1,0 @@
-# AS141089 (IDNIC-KALTARAPROV-AS-ID)
-# Pemerintah Provinsi Kalimantan Utara
-#
-103.156.110.0/24

@@ -1,3 +1,0 @@
-# AS35101 (PROXY-AS)
-# Teicee SARL
-#

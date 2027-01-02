@@ -1,4 +1,0 @@
-# AS198488 (NBU-AS)
-# National Bank of Ukraine
-#
-193.17.44.0/24

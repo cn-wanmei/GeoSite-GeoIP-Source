@@ -1,4 +1,0 @@
-# AS328793 (BTL7-AS)
-# BRAND-fi Technologies Ltd
-#
-102.221.192.0/22

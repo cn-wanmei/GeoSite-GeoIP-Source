@@ -1,4 +1,0 @@
-# AS47178 (SOLPOT-AS)
-# Soluzioni Potenza Srl
-#
-2a05:ba80::/29

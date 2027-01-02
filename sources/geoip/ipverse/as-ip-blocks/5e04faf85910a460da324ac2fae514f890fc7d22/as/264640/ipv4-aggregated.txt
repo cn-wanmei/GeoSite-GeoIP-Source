@@ -1,4 +1,0 @@
-# AS264640 (ALTERNATIVE-NETWORKS)
-# Alternative Networks Ltd
-#
-179.63.216.0/21

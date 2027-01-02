@@ -1,4 +1,0 @@
-# AS45136 (SONIC-AS-AP)
-# Sonic Point Limited
-#
-119.235.40.0/21

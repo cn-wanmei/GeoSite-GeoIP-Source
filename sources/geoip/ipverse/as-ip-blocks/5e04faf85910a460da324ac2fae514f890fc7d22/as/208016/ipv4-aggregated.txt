@@ -1,4 +1,0 @@
-# AS208016 (TINC-AS)
-# The Infrastructure Company GmbH
-#
-45.85.48.0/22

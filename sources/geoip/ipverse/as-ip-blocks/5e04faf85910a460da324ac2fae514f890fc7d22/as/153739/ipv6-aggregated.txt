@@ -1,4 +1,0 @@
-# AS153739 (GNET-AS-AP)
-# G-Net IT Systems OPC
-#
-2001:df5:49c0::/48

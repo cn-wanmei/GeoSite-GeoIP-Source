@@ -1,4 +1,0 @@
-# AS202770 (FINSDEKLA-AS)
-# Finsdelka JSC
-#
-95.47.152.0/24

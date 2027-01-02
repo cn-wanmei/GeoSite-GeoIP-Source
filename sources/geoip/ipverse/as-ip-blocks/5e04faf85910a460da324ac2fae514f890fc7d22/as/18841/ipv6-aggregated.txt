@@ -1,4 +1,0 @@
-# AS18841 (TRIMBLE-SNVL)
-# Trimble Inc.
-#
-2620:111:d002::/47

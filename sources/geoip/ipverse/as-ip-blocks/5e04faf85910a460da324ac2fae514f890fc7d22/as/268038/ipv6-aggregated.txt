@@ -1,4 +1,0 @@
-# AS268038 (LG-TELECOMUNICACOES)
-# LG Telecomunicacoes
-#
-2804:5704::/33

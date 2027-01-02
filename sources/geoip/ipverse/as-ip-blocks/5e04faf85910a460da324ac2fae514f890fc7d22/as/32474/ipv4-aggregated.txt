@@ -1,4 +1,0 @@
-# AS32474 (PEERNYC)
-# Peerless Clothing Inc.
-#
-184.74.251.0/24

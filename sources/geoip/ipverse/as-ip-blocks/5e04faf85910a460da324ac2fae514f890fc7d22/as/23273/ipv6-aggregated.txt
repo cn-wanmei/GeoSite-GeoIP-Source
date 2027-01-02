@@ -1,4 +1,0 @@
-# AS23273 (HOSTP-LA)
-# HostPapa
-#
-2605:6f0f::/32

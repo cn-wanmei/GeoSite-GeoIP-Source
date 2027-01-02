@@ -1,4 +1,0 @@
-# AS217919 (ALTIVANETWORKSLTD)
-# Altiva Networks Ltd
-#
-2a0c:b641:10e0::/44

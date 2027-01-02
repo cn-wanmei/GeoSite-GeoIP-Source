@@ -1,4 +1,0 @@
-# AS39839 (DK-PUNKTUM)
-# Punktum dk A/S
-#
-2a01:630::/32

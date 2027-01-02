@@ -1,4 +1,0 @@
-# AS26652 (AIRSTREAM-BNC)
-# Airstream Communications LLC
-#
-2603:b006::/32

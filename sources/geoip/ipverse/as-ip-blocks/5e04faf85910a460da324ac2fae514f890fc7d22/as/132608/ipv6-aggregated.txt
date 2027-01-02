@@ -1,4 +1,0 @@
-# AS132608 (MTSL-ISP-AP)
-# Mango Teleservices Limited (ISP)
-#
-2403:ec00:f018::/45

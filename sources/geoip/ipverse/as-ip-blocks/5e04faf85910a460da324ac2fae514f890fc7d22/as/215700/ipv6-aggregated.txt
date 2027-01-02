@@ -1,3 +1,0 @@
-# AS215700 (MABNADP)
-# Mabna Financial Data Processing PJS
-#

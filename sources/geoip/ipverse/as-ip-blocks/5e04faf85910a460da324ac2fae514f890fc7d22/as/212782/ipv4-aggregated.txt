@@ -1,4 +1,0 @@
-# AS212782 (THREEUK)
-# Circles MVNE International B.V.
-#
-185.222.225.0/24

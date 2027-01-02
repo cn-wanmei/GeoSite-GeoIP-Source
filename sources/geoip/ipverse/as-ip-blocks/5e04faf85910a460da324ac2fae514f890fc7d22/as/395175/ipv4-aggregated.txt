@@ -1,4 +1,0 @@
-# AS395175 (HEIDENTECH)
-# Heiden Technology Solutions
-#
-198.51.97.0/24

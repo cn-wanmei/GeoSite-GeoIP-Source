@@ -1,4 +1,0 @@
-# AS18561 (EPAM)
-# EPAM Systems Inc
-#
-204.153.55.0/24

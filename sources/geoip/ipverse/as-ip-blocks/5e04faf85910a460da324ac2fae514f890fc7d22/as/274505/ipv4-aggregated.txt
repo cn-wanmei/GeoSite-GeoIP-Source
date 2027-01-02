@@ -1,4 +1,0 @@
-# AS274505 (DIOGO-MATEUS-COSTA)
-# Diogo Mateus Costa -ME
-#
-38.225.90.0/24

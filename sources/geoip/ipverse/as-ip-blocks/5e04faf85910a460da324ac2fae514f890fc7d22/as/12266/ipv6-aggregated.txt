@@ -1,4 +1,0 @@
-# AS12266 (SRN-HOSTING)
-# StoreRunner Inc.
-#
-2001:470:2b::/48

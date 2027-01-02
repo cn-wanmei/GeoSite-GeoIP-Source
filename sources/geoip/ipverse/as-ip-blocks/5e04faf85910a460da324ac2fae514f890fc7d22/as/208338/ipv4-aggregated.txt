@@ -1,4 +1,0 @@
-# AS208338 (CYBERNETICA-EE)
-# Cybernetica AS
-#
-45.144.4.0/23

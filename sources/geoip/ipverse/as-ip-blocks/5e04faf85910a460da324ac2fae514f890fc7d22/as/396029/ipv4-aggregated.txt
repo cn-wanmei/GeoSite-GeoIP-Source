@@ -1,4 +1,0 @@
-# AS396029 (ACT-SVCS-01)
-# Account Services
-#
-174.34.241.0/24

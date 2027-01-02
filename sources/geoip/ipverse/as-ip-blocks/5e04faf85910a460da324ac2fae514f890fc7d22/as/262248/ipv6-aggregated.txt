@@ -1,4 +1,0 @@
-# AS262248 (METRO-MPLS)
-# Metro MPLS
-#
-2803:fb00::/32

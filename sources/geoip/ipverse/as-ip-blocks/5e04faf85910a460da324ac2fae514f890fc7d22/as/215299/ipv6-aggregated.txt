@@ -1,4 +1,0 @@
-# AS215299 (HARBERSASP)
-# Harbers Group B.V.
-#
-2a14:3ac0::/29

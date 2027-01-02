@@ -1,4 +1,0 @@
-# AS61843 (ADP-BRASIL)
-# ADP Brasil LTDA
-#
-200.0.72.0/24

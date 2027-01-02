@@ -1,4 +1,0 @@
-# AS210824 (AS-SMARTNET)
-# SmartNet LLC
-#
-85.8.213.0/24

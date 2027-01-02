@@ -1,3 +1,0 @@
-# AS54735 (TTGSI)
-# Peraton Services & Solutions Inc.
-#

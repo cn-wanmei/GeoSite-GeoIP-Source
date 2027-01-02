@@ -1,4 +1,0 @@
-# AS58019 (ARMTEK)
-# A.P.R. Limited Liability Company
-#
-194.85.10.0/24

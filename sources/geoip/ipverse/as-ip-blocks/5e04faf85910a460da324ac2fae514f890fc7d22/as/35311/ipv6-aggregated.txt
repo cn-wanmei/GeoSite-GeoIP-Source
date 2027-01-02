@@ -1,4 +1,0 @@
-# AS35311 (PR-TELECOM-AS)
-# PR-TELECOM Zrt.
-#
-2a02:808::/29

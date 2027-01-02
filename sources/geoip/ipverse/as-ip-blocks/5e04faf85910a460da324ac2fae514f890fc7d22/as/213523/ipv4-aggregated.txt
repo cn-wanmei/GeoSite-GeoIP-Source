@@ -1,4 +1,0 @@
-# AS213523 (GIS-NBGI)
-# National Research Center Kurchatov Institute
-#
-194.85.212.0/24

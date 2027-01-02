@@ -1,4 +1,0 @@
-# AS8052 (TWC-8052-PEAKVIEW)
-# Charter Communications LLC
-#
-2001:1998:890::/44

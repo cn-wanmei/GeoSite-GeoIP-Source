@@ -1,4 +1,0 @@
-# AS154928 (IDNIC-ISTINET-ID)
-# PT Trisuta Teknologi Perwira
-#
-2001:df7:8940::/48

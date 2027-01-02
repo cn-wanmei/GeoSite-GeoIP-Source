@@ -1,4 +1,0 @@
-# AS55291 (HARRIS-COUNTY-AS)
-# Harris County
-#
-162.216.48.0/22

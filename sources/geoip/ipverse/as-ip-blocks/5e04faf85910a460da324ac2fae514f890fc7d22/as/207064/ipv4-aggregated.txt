@@ -1,4 +1,0 @@
-# AS207064 (INPLATLABS-AS)
-# DBS Technologies LLC
-#
-185.125.48.0/23

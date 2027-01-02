@@ -1,7 +1,0 @@
-# AS218914 (DATAGIONET-AS)
-# Datagio Systems Ltd.
-#
-2a0d:d940:10b::/48
-2a0d:d940:a021::/48
-2a10:ab80:3fd::/48
-2a12:dec0:caf0::/48

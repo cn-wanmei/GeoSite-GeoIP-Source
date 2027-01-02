@@ -1,4 +1,0 @@
-# AS206125 (TIMNET)
-# Nicklas Yli-Lantta
-#
-89.190.6.0/24

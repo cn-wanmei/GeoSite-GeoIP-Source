@@ -1,4 +1,0 @@
-# AS152385 (IDNIC-BIASNET-AS-ID)
-# PT Bias Telemedia Sinergi
-#
-157.15.27.0/24

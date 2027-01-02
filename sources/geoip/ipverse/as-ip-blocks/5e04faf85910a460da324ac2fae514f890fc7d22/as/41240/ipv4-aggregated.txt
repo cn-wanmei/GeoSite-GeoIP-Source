@@ -1,5 +1,0 @@
-# AS41240 (SE-ADVANIA-TP)
-# Advania Sverige AB
-#
-192.165.120.0/24
-194.88.234.0/23

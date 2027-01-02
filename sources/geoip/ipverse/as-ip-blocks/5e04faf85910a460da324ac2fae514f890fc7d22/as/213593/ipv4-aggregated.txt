@@ -1,4 +1,0 @@
-# AS213593 (NORDICFIGHTER-AS)
-# Nordic Fighter AB
-#
-198.212.48.0/24

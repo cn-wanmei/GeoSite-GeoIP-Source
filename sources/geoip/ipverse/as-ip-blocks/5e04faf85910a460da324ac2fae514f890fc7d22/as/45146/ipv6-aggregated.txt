@@ -1,4 +1,0 @@
-# AS45146 (RAJASA-AS-ID-AP)
-# PT. Raja Sepadan Abadi
-#
-2407:c200::/32

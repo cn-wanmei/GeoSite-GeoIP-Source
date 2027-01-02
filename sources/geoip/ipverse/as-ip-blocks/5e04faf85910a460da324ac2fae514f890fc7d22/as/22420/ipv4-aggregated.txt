@@ -1,4 +1,0 @@
-# AS22420 (RWNY-AS)
-# Resorts World Casino New York City
-#
-216.236.148.0/24

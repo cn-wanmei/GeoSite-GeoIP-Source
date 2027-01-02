@@ -1,4 +1,0 @@
-# AS152190 (THAIOILPUBLICCOMPANYLIMITED-AS-TH)
-# Thai Oil Public Company Limited
-#
-147.50.62.0/24

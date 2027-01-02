@@ -1,4 +1,0 @@
-# AS402365 (FIVISION)
-# fiVISION
-#
-2602:f3ec::/40

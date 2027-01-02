@@ -1,4 +1,0 @@
-# AS402187 (AANSYS-NET)
-# AANSys Network LLC
-#
-191.96.105.0/24

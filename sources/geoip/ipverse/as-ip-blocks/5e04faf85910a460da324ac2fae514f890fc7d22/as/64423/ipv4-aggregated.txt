@@ -1,4 +1,0 @@
-# AS64423 (GRANAT-AS)
-# Granat Ltd.
-#
-95.46.40.0/22

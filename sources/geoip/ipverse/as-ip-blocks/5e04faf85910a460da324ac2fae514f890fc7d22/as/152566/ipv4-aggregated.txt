@@ -1,4 +1,0 @@
-# AS152566 (ABNISPNET-AS-IN)
-# Abnisp Services Pvt Ltd
-#
-103.204.44.0/23

@@ -1,4 +1,0 @@
-# AS217750 (OTTERNET)
-# Natalie Meindl
-#
-2a06:9801:3560::/48

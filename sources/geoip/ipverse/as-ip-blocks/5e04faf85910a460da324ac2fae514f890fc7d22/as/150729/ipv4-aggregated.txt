@@ -1,4 +1,0 @@
-# AS150729 (MDMIRAZHOSSAIN-AS-AP)
-# Digraj Internet Service Provider
-#
-103.73.184.0/23

@@ -1,4 +1,0 @@
-# AS56619 (KSB)
-# Safety Integrated Systems Ltd
-#
-193.232.201.0/24

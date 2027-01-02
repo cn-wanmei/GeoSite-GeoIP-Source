@@ -1,3 +1,0 @@
-# AS140678 (VHUBNETWORK-AS-AP)
-# vHub Network
-#

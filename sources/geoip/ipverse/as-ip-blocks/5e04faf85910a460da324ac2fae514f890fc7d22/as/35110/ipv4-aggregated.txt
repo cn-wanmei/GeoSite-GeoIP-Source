@@ -1,4 +1,0 @@
-# AS35110 (REGIONE-BASILICATA-AS)
-# Regione Basilicata
-#
-78.40.168.0/22

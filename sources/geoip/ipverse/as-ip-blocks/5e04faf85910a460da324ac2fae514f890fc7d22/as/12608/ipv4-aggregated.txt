@@ -1,4 +1,0 @@
-# AS12608 (IGLG-7F5-DATA)
-# IGLG Network CZ s.r.o.
-#
-89.207.155.0/24

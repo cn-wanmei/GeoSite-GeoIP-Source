@@ -1,4 +1,0 @@
-# AS403249 (K9NET-01)
-# K9 Technologies
-#
-2602:f255::/40

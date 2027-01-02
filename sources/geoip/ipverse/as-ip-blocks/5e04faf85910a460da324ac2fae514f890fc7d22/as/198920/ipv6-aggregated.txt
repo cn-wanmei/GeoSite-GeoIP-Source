@@ -1,3 +1,0 @@
-# AS198920 (MSRV-AS)
-# Yevhen Hreshnykov
-#

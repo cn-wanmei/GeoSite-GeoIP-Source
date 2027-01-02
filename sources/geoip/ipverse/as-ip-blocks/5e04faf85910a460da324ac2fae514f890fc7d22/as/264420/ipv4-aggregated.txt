@@ -1,4 +1,0 @@
-# AS264420 (TURBONET-TELECOM)
-# TurboNet Telecom
-#
-131.221.96.0/22

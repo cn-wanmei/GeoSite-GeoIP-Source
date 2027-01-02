@@ -1,4 +1,0 @@
-# AS199178 (MSYS-AS)
-# Micro Systems Marc Balmer
-#
-46.175.8.0/24

@@ -1,4 +1,0 @@
-# AS23918 (NTTIP-AS-AP)
-# NTT Australia Solutions Pty Ltd
-#
-2402:f00::/32

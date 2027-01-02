@@ -1,4 +1,0 @@
-# AS264007 (ELETRIC-TELECOMUNICACOES-INFORMATICA)
-# Elétric Telecomunicações e Informática LTDA ME
-#
-143.0.180.0/22

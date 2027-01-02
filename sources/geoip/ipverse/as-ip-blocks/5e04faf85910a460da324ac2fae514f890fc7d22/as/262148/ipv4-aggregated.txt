@@ -1,4 +1,0 @@
-# AS262148 (UNIVERSIDAD-APEC)
-# Universidad APEC
-#
-200.14.79.0/24

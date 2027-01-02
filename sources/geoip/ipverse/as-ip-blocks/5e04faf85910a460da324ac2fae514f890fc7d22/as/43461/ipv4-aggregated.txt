@@ -1,4 +1,0 @@
-# AS43461 (HOLCIM-AS)
-# Holcim Romania SA
-#
-193.46.70.0/24

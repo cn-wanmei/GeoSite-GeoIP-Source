@@ -1,4 +1,0 @@
-# AS7341 (VELOCITY)
-# Velocity Network Inc.
-#
-2606:ea80::/32

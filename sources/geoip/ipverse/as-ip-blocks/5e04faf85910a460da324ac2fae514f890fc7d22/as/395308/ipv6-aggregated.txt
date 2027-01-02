@@ -1,4 +1,0 @@
-# AS395308 (ALPINE-INTERNET)
-# Alpine Internet
-#
-2602:f3cc::/36

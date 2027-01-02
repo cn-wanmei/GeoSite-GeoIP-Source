@@ -1,4 +1,0 @@
-# AS215351 (MGADMIN-AS)
-# Mohammadreza Gholami
-#
-2001:678:428::/48

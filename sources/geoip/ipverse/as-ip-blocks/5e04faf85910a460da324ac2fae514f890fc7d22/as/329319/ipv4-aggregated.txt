@@ -1,4 +1,0 @@
-# AS329319 (DISCOVERY-BANK-LTD)
-# Discovery Bank LTD
-#
-102.211.76.0/23

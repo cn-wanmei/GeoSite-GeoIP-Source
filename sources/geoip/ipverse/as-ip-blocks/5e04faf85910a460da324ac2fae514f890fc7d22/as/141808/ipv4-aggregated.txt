@@ -1,4 +1,0 @@
-# AS141808 (DTPLD-AS-IN)
-# Dynowave Technologies Pvt Ltd
-#
-103.167.8.0/24

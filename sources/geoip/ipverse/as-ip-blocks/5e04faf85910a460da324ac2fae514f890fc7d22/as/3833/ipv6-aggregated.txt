@@ -1,4 +1,0 @@
-# AS3833 (WYOMING)
-# wyoming.com
-#
-2604:1300::/32

@@ -1,4 +1,0 @@
-# AS12898 (PSV-HEES-NET)
-# PSV Neo GmbH
-#
-2a00:1928::/32

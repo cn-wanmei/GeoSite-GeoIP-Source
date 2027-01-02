@@ -1,6 +1,0 @@
-# AS25996 (FBICJIS)
-# FBI Criminal Justice Information Services
-#
-149.101.102.0/24
-149.101.118.0/24
-153.31.0.0/16

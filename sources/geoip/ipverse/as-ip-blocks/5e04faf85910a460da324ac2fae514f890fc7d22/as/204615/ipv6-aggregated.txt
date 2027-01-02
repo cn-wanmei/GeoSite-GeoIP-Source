@@ -1,4 +1,0 @@
-# AS204615 (IPFIB-AS)
-# IP Fiber Inc
-#
-2a13:2a00:2::/48

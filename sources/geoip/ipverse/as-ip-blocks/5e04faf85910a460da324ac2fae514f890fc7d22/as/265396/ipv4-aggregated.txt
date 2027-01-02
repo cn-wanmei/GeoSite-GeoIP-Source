@@ -1,4 +1,0 @@
-# AS265396 (MORRO-ONLINE)
-# Morro Online
-#
-168.194.156.0/22

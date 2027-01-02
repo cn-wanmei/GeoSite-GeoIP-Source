@@ -1,4 +1,0 @@
-# AS399597 (BOLD-WJC)
-# Boldyn Networks Higher Ed LLC
-#
-2620:37:c000::/48

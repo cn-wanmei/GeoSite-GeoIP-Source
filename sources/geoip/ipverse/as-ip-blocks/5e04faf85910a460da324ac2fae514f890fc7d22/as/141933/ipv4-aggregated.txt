@@ -1,5 +1,0 @@
-# AS141933 (IDNIC-SID-AS-ID)
-# PT Solusi Internet Desa
-#
-103.166.64.0/23
-202.154.13.0/24

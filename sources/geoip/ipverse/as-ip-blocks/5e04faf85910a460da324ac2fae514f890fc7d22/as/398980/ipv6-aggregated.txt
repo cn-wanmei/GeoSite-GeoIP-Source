@@ -1,4 +1,0 @@
-# AS398980 (OSINET)
-# OSI Holdings LLC
-#
-2602:fad2::/40

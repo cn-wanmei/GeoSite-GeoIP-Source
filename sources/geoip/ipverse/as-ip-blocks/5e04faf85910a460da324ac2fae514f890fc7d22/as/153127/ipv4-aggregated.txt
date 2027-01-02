@@ -1,4 +1,0 @@
-# AS153127 (IDNIC-TOPSETTING-AS-ID)
-# PT Topsetting Sentra Akses
-#
-160.187.150.0/23

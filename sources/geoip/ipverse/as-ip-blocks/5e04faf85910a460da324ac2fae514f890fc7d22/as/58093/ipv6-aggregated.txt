@@ -1,3 +1,0 @@
-# AS58093 (COREIT-SERVICES-AS)
-# coreIT.pl
-#

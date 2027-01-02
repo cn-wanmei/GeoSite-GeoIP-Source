@@ -1,4 +1,0 @@
-# AS264191 (EAGNET-TELECOMUNICACOES-EIRELI)
-# Eagnet Telecomunicações Eireli-Me
-#
-138.97.188.0/22

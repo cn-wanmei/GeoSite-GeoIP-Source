@@ -1,4 +1,0 @@
-# AS138876 (IDNIC-SARANAINDO-AS-ID)
-# CV. Saranaindo
-#
-2001:df0:b580::/48

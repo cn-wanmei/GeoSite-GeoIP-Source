@@ -1,4 +1,0 @@
-# AS51950 (NOVAPOSHTA)
-# Nova Poshta Ltd.
-#
-91.240.48.0/22

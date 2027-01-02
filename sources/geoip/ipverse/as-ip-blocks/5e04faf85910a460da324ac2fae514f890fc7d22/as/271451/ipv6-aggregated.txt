@@ -1,4 +1,0 @@
-# AS271451 (WINLINK-TELECOM)
-# WinLink Telecom
-#
-2804:7bbc::/32

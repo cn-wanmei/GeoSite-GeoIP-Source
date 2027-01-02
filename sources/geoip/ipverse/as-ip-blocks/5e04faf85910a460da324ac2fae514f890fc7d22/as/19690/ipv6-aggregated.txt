@@ -1,4 +1,0 @@
-# AS19690 (HYATT-CORP)
-# Hyatt Corporation
-#
-2620:186:8::/46

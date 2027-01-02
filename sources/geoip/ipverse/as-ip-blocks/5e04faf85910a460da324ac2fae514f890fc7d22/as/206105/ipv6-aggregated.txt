@@ -1,4 +1,0 @@
-# AS206105 (FLOLIVE-AS)
-# floLIVE Bulgaria Ltd.
-#
-2001:67c:c44::/48

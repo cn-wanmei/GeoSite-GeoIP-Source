@@ -1,4 +1,0 @@
-# AS23050 (MORGAN-ASN-EV-1)
-# Morgan Stanley
-#
-205.173.24.0/24

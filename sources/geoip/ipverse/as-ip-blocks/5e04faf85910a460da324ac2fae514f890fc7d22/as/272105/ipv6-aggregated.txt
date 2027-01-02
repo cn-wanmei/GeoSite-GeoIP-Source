@@ -1,4 +1,0 @@
-# AS272105 (MEVATEL-LIMITADA)
-# Mevatel Limitada
-#
-2803:5710::/32

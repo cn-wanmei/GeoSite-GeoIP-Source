@@ -1,4 +1,0 @@
-# AS206373 (ROBUST-ENGINEERING)
-# Robust Engineering - Michal Socha
-#
-103.112.60.0/24

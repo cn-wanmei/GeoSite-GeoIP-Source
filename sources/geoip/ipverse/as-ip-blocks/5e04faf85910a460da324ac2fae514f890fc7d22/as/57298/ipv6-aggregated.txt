@@ -1,3 +1,0 @@
-# AS57298 (RESERVED)
-# RIPE NCC ASN block
-#

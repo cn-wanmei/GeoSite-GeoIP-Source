@@ -1,4 +1,0 @@
-# AS133062 (IDTELKOM-AS-AP)
-# Telekomunikasi Indonesia (PT)
-#
-160.187.16.0/23

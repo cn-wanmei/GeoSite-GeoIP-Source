@@ -1,4 +1,0 @@
-# AS402928 (FULLCONTROL-NET-01)
-# FullControl Network Inc.
-#
-74.114.160.0/24

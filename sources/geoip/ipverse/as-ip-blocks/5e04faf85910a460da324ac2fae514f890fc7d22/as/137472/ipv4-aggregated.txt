@@ -1,4 +1,0 @@
-# AS137472 (FREIGHTWAYS-AS-AP)
-# Freightways Information Services Limited
-#
-202.12.108.0/24

@@ -1,3 +1,0 @@
-# AS56644 (SYNFS-AS)
-# Fundtech Financial Messaging Ltd
-#

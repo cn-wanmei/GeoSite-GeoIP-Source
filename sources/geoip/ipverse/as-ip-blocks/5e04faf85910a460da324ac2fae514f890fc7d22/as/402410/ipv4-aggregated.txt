@@ -1,4 +1,0 @@
-# AS402410 (COMPATIBLE-NETWORK)
-# Compatible Network
-#
-143.203.107.0/24

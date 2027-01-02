@@ -1,4 +1,0 @@
-# AS262329 (HIT-TELECOMUNICACOES)
-# HIT Telecomunicações Ltda.
-#
-2804:7dc::/32

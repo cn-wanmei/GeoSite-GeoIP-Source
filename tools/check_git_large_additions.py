@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Gate: stop new large additions to the Git tree (docs/STORAGE_POLICY.md).
 
-Adopted 2027-01-02 (storage decision B5): the existing Git tree and
-history are left untouched -- nothing is deleted and history is never
-rewritten by this gate -- but new large content must not enter Git.
+Adopted 2027-01-02 (storage decision B5): new large content must not
+enter Git. Slimming update 2027-01-02 (user-approved): the superseded
+ipverse legacy-pin Git-tree copies were removed from the current tree
+(history not rewritten); re-adding an ipverse snapshot directory or
+ipverse manifest JSONL is rejected outright by this gate.
 Large approved archives belong in GitHub Releases (approved only);
 review/restricted content belongs in private storage or metadata-only
 registration. This check inspects files *added* relative to a base
@@ -20,6 +22,7 @@ of ALLOWLISTED_PATHS together with the storage registration change.
 from __future__ import annotations
 
 import argparse
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -28,6 +31,10 @@ GIT_NEW_FILE_MAX_BYTES = 10 * 1024 * 1024
 MAX_ADDED_SOURCE_FILES = 1000
 MAX_ADDED_SOURCE_BYTES = 50 * 1024 * 1024
 ALLOWLISTED_PATHS: frozenset[str] = frozenset()
+# ipverse current pins live in Release assets only; snapshot dirs and
+# per-file manifest JSONL must never re-enter the Git tree.
+IPVERSE_SNAPSHOT_RE = re.compile(r"^sources/geoip/ipverse/[^/]+/[0-9a-f]{40}/")
+IPVERSE_JSONL_RE = re.compile(r"^manifests/generated/geoip/ipverse/.*\.jsonl$")
 
 
 def evaluate_additions(added: list[tuple[str, int]]) -> list[str]:
@@ -38,6 +45,13 @@ def evaluate_additions(added: list[tuple[str, int]]) -> list[str]:
     for path, size in added:
         if path in ALLOWLISTED_PATHS:
             continue
+        if IPVERSE_SNAPSHOT_RE.match(path) or IPVERSE_JSONL_RE.match(path):
+            errors.append(
+                f"added file {path} re-enters ipverse snapshot/manifest "
+                "content into the Git tree; ipverse data belongs in "
+                "immutable Release assets (see "
+                "manifests/ipverse-recovery-manifest.json)"
+            )
         if size > GIT_NEW_FILE_MAX_BYTES:
             errors.append(
                 f"added file {path} is {size} bytes, exceeding the "

@@ -1,3 +1,0 @@
-# AS200589 (FORTINET-FR-AS)
-# Fortinet SARL
-#

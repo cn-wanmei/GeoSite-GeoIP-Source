@@ -1,3 +1,0 @@
-# AS400251 (AS-ONEIDATEL)
-# Oneida Telephone Exchange
-#

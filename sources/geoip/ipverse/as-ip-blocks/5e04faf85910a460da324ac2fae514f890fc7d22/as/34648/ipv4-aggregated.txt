@@ -1,4 +1,0 @@
-# AS34648 (BCIT-AS)
-# Unicredit Bank SA
-#
-217.156.36.0/24

@@ -1,3 +1,0 @@
-# AS50452 (CBACCEPT-AS)
-# Bank Accept JSC
-#

@@ -1,4 +1,0 @@
-# AS60168 (NETSERVICEBG)
-# Net Service BG Ltd
-#
-2a0d:3380::/47

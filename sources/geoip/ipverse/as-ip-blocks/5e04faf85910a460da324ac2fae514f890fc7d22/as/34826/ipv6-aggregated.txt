@@ -1,3 +1,0 @@
-# AS34826 (AUTOPAY-AS)
-# Autopay S.A.
-#

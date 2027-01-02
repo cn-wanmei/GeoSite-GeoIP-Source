@@ -1,4 +1,0 @@
-# AS59609 (JP-SLUZBENI-GLASNIK)
-# DOO Sluzbeni Glasnik
-#
-194.32.150.0/24

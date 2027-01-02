@@ -1,5 +1,0 @@
-# AS17436 (ICICIBANK-AS)
-# ICICI Bank Limited
-#
-2001:df0:2fd::/48
-2001:df7:f400::/46

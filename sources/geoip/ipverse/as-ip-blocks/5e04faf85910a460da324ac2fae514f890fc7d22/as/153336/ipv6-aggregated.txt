@@ -1,4 +1,0 @@
-# AS153336 (ZPNPL-AS-AP)
-# Zero Point Networks
-#
-2401:c5e0::/32

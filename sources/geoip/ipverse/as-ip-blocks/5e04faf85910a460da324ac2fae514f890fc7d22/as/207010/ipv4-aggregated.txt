@@ -1,4 +1,0 @@
-# AS207010 (MATELSO-AS)
-# MaTelSo GmbH
-#
-154.48.197.0/24

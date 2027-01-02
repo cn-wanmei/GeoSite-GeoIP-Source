@@ -1,4 +1,0 @@
-# AS9167 (WEBPARTNER)
-# Norlys Telco A/S
-#
-194.126.250.0/24

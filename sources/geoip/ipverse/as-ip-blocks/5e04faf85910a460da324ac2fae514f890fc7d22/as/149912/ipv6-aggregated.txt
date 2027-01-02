@@ -1,4 +1,0 @@
-# AS149912 (IDNIC-GRAHASUMBERTEKNOLOGI-AS-ID)
-# PT Graha Sumber Teknologi
-#
-2001:df3:2740::/48

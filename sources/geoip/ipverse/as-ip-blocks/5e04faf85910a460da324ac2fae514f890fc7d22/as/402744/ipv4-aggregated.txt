@@ -1,4 +1,0 @@
-# AS402744 (GSA-CLOUD)
-# GRC Solutions Agency LLC
-#
-23.161.124.0/24

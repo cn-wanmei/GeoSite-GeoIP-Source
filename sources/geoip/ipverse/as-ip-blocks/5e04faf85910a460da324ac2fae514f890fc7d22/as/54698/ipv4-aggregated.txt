@@ -1,4 +1,0 @@
-# AS54698 (ALTUM-CAPITAL-MANAGEMENT-LLC)
-# Altum Capital Management LLC
-#
-63.116.211.0/24

@@ -1,4 +1,0 @@
-# AS25631 (GALLAUDET)
-# Gallaudet University
-#
-2620:d2::/48

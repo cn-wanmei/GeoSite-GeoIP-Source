@@ -1,5 +1,0 @@
-# AS45590 (HGCINTNET-AS-AP)
-# HGC Global Communications Limited
-#
-112.137.17.0/24
-112.137.20.0/24

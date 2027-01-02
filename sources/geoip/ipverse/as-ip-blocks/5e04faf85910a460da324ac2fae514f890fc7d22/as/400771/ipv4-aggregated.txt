@@ -1,4 +1,0 @@
-# AS400771 (CODEHOF)
-# Codehof LLC
-#
-23.141.40.0/24

@@ -1,4 +1,0 @@
-# AS47462 (JKDATA-DE)
-# Julius Kaiser
-#
-2001:67c:2708::/48

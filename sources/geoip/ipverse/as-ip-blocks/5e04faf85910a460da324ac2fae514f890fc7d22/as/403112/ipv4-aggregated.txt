@@ -1,4 +1,0 @@
-# AS403112 (ZEROCOPY)
-# ZeroCopy Inc.
-#
-64.204.9.0/24

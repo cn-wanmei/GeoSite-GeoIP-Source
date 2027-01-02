@@ -1,4 +1,0 @@
-# AS203623 (ZEROSPACE)
-# Fiber Services B.V.
-#
-185.127.108.0/22

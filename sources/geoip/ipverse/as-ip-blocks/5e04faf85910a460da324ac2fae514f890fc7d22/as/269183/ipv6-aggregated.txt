@@ -1,4 +1,0 @@
-# AS269183 (SIM-TELECOMUNICACAO-MULTIMIDIA)
-# sim telecomunicação e multimidia
-#
-2804:60ac::/32

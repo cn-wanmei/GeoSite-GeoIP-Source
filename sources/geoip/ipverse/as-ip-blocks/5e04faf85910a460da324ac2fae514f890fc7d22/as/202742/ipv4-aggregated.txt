@@ -1,4 +1,0 @@
-# AS202742 (NETRAFFIC)
-# Tobias Gremmel
-#
-5.175.175.0/24

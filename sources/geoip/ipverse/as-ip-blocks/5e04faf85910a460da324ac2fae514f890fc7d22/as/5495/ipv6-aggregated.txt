@@ -1,4 +1,0 @@
-# AS5495 (ASN-SPBGU)
-# Saint Petersburg State University
-#
-2a02:208::/32

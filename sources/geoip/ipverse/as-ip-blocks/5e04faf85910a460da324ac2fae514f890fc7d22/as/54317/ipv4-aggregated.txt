@@ -1,4 +1,0 @@
-# AS54317 (WOODSROGERSPLC-USA)
-# Woods Rogers PLC
-#
-209.145.81.0/24

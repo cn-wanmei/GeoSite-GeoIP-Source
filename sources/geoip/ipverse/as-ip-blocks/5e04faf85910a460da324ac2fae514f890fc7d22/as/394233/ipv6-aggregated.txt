@@ -1,4 +1,0 @@
-# AS394233 (CLOUDWIFI)
-# Cloudwifi
-#
-2604:b340::/32

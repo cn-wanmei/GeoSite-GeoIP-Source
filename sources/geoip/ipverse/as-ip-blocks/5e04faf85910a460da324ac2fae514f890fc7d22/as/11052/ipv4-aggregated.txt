@@ -1,6 +1,0 @@
-# AS11052 (IHC-NET)
-# Intermountain Health Care Inc.
-#
-159.212.0.0/16
-170.188.8.0/23
-199.249.238.0/24

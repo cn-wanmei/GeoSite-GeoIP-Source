@@ -1,4 +1,0 @@
-# AS272468 (MAVAFE-TELECOMUNICACOES)
-# Mavafe Telecomunicações LTDA
-#
-186.196.78.0/24

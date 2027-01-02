@@ -1,4 +1,0 @@
-# AS49923 (GFFNET)
-# Generale Frigorifique SAS
-#
-193.104.48.0/24

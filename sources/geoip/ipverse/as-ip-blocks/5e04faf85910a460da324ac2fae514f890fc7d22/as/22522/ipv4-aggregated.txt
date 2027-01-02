@@ -1,4 +1,0 @@
-# AS22522 (ULALAUNCH)
-# United Launch Alliance LLC
-#
-147.105.0.0/16

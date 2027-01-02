@@ -1,4 +1,0 @@
-# AS196922 (HOFMEIR-AS)
-# Hofmeir Media GmbH
-#
-2a02:1308::/29

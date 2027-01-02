@@ -1,4 +1,0 @@
-# AS207320 (KOMPLEKS-MEDIA-AS)
-# Kompleks Media LLC
-#
-95.46.105.0/24

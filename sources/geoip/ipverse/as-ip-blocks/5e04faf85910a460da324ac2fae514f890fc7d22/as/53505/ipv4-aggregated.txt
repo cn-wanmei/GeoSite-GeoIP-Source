@@ -1,4 +1,0 @@
-# AS53505 (DRCFA)
-# Huntington Place
-#
-216.234.115.0/24

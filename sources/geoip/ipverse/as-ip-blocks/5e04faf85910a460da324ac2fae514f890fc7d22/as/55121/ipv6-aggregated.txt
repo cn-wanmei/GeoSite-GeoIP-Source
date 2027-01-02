@@ -1,3 +1,0 @@
-# AS55121 (IQVOICE)
-# InterQoS Online Inc.
-#

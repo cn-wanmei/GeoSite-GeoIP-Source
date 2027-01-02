@@ -1,4 +1,0 @@
-# AS41786 (ERTH-YOLA-AS)
-# JSC ER-Telecom Holding
-#
-2a02:2698:2400::/38

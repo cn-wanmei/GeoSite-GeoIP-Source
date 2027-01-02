@@ -1,4 +1,0 @@
-# AS208200 (FASTSERVERS-IT-AS)
-# Konstantin Kirsanov
-#
-45.154.72.0/23

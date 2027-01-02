@@ -1,4 +1,0 @@
-# AS209478 (SYSPROVIDER)
-# Leyre Rivera Martin
-#
-185.250.200.0/22

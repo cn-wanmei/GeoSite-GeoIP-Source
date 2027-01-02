@@ -1,4 +1,0 @@
-# AS398940 (USA-NETWORKING)
-# University of South Alabama
-#
-2607:db40::/32

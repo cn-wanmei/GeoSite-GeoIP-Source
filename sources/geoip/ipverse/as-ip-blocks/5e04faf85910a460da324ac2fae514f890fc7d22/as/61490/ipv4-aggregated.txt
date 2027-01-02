@@ -1,4 +1,0 @@
-# AS61490 (CABLE-NORTE-TV)
-# Cable Norte Tv SA
-#
-131.108.140.0/22

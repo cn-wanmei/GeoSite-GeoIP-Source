@@ -1,5 +1,0 @@
-# AS206754 (ALISTAIR-MACKENZIE)
-# Alistair Mackenzie
-#
-2a0a:4a40::/29
-2a14:5340::/29

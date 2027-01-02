@@ -1,4 +1,0 @@
-# AS138952 (ENDEMOLSHINE-AS-AP)
-# Endemol Shine Australia Pty Ltd
-#
-103.134.224.0/24

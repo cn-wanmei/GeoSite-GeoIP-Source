@@ -1,4 +1,0 @@
-# AS210320 (FEXXIO-DIGITAL)
-# Cedric Hoogendoorn
-#
-157.173.79.0/24

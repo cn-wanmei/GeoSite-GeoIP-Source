@@ -1,4 +1,0 @@
-# AS270803 (COFIBER-MULTIMIDIA)
-# Cofiber Multimídia ltda
-#
-200.219.32.0/22

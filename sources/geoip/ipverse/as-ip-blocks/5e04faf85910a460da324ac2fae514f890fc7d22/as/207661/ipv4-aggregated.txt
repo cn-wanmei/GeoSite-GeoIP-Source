@@ -1,5 +1,0 @@
-# AS207661 (SDMS)
-# Safe Decision Information Technology Company JSC
-#
-194.32.161.0/24
-194.32.163.0/24

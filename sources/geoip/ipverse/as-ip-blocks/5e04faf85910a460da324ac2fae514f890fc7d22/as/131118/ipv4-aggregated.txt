@@ -1,3 +1,0 @@
-# AS131118 (CBN-NETWORKS-AS-ID)
-# Network Access Provider
-#

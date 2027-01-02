@@ -1,4 +1,0 @@
-# AS21529 (NOVVA)
-# NOVVA INC
-#
-2606:1fc0::/38

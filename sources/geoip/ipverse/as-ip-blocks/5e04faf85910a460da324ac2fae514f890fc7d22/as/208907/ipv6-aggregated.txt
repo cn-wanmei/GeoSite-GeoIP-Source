@@ -1,4 +1,0 @@
-# AS208907 (RISING-BRIDGE-TECHNOLOGY)
-# Rising Bridge Technology Ltd
-#
-2001:678:994::/48

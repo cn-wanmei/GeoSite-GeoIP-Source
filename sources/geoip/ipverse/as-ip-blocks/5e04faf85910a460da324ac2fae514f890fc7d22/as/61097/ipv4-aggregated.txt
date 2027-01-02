@@ -1,4 +1,0 @@
-# AS61097 (CLOUDSOFTCAT)
-# Softcat PLC
-#
-130.0.80.0/21

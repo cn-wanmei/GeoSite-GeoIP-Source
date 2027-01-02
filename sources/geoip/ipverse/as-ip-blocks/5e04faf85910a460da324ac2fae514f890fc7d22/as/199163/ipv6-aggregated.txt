@@ -1,8 +1,0 @@
-# AS199163 (UBL-IS-ASN)
-# DATAGROUP Operations GmbH
-#
-2a01:ae40::/32
-2a05:cf40::/29
-2a07:c600::/29
-2a0a:4500::/29
-2a0a:9800::/29

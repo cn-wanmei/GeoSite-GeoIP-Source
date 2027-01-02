@@ -1,4 +1,0 @@
-# AS395417 (KACO)
-# Kaco Systems Inc
-#
-23.179.40.0/24

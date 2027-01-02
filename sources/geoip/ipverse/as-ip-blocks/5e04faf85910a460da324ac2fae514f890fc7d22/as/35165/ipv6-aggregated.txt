@@ -1,4 +1,0 @@
-# AS35165 (ASWEBMAX)
-# Ltd. Web MAX
-#
-2a02:2808:2601::/48

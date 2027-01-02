@@ -1,4 +1,0 @@
-# AS23437 (INFINITY-FL)
-# Infinity Broadband
-#
-2607:49c0::/42

@@ -1,4 +1,0 @@
-# AS40925 (AS-SMU)
-# Saint Mary's University
-#
-2001:410:a014::/48

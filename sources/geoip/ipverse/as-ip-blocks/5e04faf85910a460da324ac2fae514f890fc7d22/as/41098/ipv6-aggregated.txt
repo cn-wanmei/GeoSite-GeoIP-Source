@@ -1,3 +1,0 @@
-# AS41098 (NETFOX-AS)
-# NetFox Ltd.
-#

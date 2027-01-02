@@ -1,4 +1,0 @@
-# AS202437 (PARKAPPSHOUSEIDC)
-# Heo Jun trading as ParkAppsHouse
-#
-2a06:9801:1700::/40

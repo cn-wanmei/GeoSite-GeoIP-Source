@@ -1,4 +1,0 @@
-# AS33943 (CBEZDRAT-AS)
-# Quadruple a.s.
-#
-2a0a:8380::/29

@@ -1,4 +1,0 @@
-# AS264164 (TELECOMUNICACOES-NETCORO)
-# Telecomunicações Netcoro Ltda
-#
-2804:2378::/32

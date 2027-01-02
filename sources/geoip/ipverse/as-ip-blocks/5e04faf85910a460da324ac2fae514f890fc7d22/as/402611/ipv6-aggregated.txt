@@ -1,4 +1,0 @@
-# AS402611 (ROOTNET)
-# RootNet LLC
-#
-2602:f395::/40

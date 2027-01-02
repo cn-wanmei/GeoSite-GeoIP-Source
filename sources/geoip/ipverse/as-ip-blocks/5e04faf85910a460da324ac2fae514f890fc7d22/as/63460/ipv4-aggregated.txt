@@ -1,4 +1,0 @@
-# AS63460 (DIGITALSIMPLISTICS)
-# Digital Simplistics Inc.
-#
-8.48.138.0/24

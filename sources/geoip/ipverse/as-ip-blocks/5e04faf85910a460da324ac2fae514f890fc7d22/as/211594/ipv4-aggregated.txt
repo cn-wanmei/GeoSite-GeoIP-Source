@@ -1,4 +1,0 @@
-# AS211594 (PEERNET)
-# Kleissner Investments s.r.o.
-#
-185.254.123.0/24

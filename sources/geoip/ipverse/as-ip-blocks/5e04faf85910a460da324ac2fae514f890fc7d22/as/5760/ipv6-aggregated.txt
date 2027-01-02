@@ -1,4 +1,0 @@
-# AS5760 (BIDDEFORD1)
-# Great Works Internet
-#
-2606:cc00::/32

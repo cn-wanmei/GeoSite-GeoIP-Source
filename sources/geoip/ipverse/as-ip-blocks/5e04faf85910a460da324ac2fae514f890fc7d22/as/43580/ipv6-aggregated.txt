@@ -1,3 +1,0 @@
-# AS43580 (NOCSERVICE-AS)
-# TOV 'Nocservice'
-#

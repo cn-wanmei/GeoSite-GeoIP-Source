@@ -1,4 +1,0 @@
-# AS56343 (OUTSCALE-KSA)
-# Outscale SASU
-#
-146.183.24.0/21

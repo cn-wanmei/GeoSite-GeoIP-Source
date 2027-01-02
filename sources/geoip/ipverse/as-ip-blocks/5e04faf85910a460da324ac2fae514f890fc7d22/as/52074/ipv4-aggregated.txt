@@ -1,4 +1,0 @@
-# AS52074 (MANDARUN-AS)
-# FOP Hrush Andriy Bogdanovich
-#
-91.221.218.0/23

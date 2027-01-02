@@ -1,4 +1,0 @@
-# AS275799 (TELBIT-TECNOLOGIA-INFORMACAO)
-# Telbit Tecnologia da Informacao Ltda
-#
-187.87.150.0/24

@@ -1,4 +1,0 @@
-# AS200348 (SC-LIMITED)
-# SC IP Limited
-#
-185.179.89.0/24

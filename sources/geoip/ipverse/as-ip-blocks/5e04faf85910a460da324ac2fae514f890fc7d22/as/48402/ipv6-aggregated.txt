@@ -1,4 +1,0 @@
-# AS48402 (SPARTEO)
-# Sparteo SAS
-#
-2a07:2400::/29

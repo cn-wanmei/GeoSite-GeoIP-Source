@@ -1,4 +1,0 @@
-# AS133013 (ABBVIEINC-AS-AP)
-# AbbVie Inc.
-#
-159.180.176.0/21

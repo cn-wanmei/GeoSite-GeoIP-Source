@@ -1,4 +1,0 @@
-# AS26643 (ACEDATACENTERS)
-# Ace Data Centers II L.L.C.
-#
-2.26.212.0/24

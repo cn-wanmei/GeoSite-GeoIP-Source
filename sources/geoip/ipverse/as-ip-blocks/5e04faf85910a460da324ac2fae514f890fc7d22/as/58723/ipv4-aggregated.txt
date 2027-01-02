@@ -1,4 +1,0 @@
-# AS58723 (WORLDVISION-AS-AP)
-# World Vision Australia
-#
-203.27.38.0/24

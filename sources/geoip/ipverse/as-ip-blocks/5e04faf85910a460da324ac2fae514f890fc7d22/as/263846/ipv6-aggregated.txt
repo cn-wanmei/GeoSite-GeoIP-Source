@@ -1,4 +1,0 @@
-# AS263846 (PLANETA-CYBER-TELECOMUNICACOES)
-# Planeta Cyber Telecomunicações LTDA
-#
-2804:26a4::/32

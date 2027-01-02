@@ -1,4 +1,0 @@
-# AS152482 (JASAMTRADERS-AS-AP)
-# Jasam Traders
-#
-157.20.42.0/23

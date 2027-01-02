@@ -1,4 +1,0 @@
-# AS63992 (DSAU-AS-AP)
-# DSAU Pty Ltd
-#
-103.254.4.0/24

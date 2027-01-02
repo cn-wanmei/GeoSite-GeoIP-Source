@@ -1,4 +1,0 @@
-# AS141131 (IDNIC-KOMATSUKUI-AS-ID)
-# PT Komatsu Undercarriage Indonesia
-#
-103.158.143.0/24

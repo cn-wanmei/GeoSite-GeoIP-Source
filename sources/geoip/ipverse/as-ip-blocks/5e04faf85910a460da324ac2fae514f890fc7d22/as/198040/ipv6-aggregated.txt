@@ -1,4 +1,0 @@
-# AS198040 (CHOJNET)
-# CHOJNET sp. z o.o.
-#
-2001:678:e1c::/48

@@ -1,4 +1,0 @@
-# AS56745 (KALNET4U)
-# Kalnet4u Ltd
-#
-2a00:7280::/32

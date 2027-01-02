@@ -1,4 +1,0 @@
-# AS11644 (NUCLEO-INF-COORD)
-# Núcleo de Inf. e Coord. do Ponto BR - NIC.BR
-#
-200.219.154.0/23

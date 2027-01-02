@@ -1,4 +1,0 @@
-# AS215724 (EDGEVANA-AS-RP)
-# Edgevana Inc.
-#
-2a14:7f00:1700::/40

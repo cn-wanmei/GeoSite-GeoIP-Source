@@ -1,4 +1,0 @@
-# AS208188 (PSNL-208188)
-# Puget Sound Networks LLC
-#
-2602:801:8002::/48

@@ -1,4 +1,0 @@
-# AS7650 (EDUHK-AS-AP)
-# Joint Universities Computer Centre Limited
-#
-2001:ce0:2900::/48

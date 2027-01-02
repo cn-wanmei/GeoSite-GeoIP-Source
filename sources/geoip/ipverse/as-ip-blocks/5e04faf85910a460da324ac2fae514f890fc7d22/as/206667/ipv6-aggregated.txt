@@ -1,4 +1,0 @@
-# AS206667 (JOTTA-AS)
-# JOTTA GROUP AS
-#
-2a0a:cc80::/47

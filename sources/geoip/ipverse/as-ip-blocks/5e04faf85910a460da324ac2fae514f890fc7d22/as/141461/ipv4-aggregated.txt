@@ -1,4 +1,0 @@
-# AS141461 (RA-NET)
-# Reconciled Awareness Network
-#
-160.236.116.0/23

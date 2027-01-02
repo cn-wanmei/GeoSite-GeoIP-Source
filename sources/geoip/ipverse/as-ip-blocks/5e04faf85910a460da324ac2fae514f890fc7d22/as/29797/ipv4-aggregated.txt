@@ -1,4 +1,0 @@
-# AS29797 (LIFEYIELD-1)
-# SEI Investments Developments INC
-#
-192.5.241.0/24

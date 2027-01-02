@@ -1,4 +1,0 @@
-# AS14657 (CEC-INET)
-# Crown Equipment Corporation
-#
-71.67.58.0/24

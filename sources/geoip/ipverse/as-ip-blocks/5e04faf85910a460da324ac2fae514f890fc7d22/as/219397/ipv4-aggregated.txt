@@ -1,4 +1,0 @@
-# AS219397 (WENZHOUCLOUD-LLC-AS)
-# Wenzhou Cloud LLC
-#
-87.83.173.0/24

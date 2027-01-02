@@ -1,4 +1,0 @@
-# AS53498 (FORD-FOUNDATION)
-# Ford Foundation
-#
-199.255.152.0/22

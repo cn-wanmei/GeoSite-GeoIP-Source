@@ -1,4 +1,0 @@
-# AS36054 (GLG-AS-GERSON-LEHRMAN-GROUP)
-# Gerson Lehrman Group Inc.
-#
-38.67.21.0/24

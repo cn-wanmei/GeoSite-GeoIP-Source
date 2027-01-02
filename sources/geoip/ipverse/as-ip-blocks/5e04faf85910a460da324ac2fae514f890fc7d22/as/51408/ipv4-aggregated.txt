@@ -1,5 +1,0 @@
-# AS51408 (SIRIUS-AS)
-# OOO Sirius-Project
-#
-62.76.74.0/23
-194.226.137.0/24

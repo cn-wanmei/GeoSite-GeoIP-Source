@@ -1,4 +1,0 @@
-# AS213968 (NETWERKPLEK)
-# Netwerkplek B.V.
-#
-2a01:fb40::/29

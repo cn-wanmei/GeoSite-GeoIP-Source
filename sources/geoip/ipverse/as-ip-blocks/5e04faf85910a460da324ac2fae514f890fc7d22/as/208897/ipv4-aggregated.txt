@@ -1,4 +1,0 @@
-# AS208897 (AS-LASTEL)
-# Lasarte Telecomunicaciones S.L.
-#
-45.15.132.0/22

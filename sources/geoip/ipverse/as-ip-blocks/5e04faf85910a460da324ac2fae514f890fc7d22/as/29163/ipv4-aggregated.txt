@@ -1,4 +1,0 @@
-# AS29163 (BANCAINTESA-BEOGRAD-AS)
-# Banca Intesa AD Beograd
-#
-195.46.52.0/22

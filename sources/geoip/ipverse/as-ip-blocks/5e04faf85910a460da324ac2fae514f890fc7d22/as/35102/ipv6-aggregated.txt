@@ -1,3 +1,0 @@
-# AS35102 (RSBANK-AS)
-# Join Stock Company Russian Standard Bank
-#

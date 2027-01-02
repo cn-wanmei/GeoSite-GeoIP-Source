@@ -1,3 +1,0 @@
-# AS152474 (WEBCONNECTION-AS-AP)
-# Web Connection
-#

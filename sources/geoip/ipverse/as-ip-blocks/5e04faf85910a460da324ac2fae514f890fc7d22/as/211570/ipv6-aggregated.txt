@@ -1,3 +1,0 @@
-# AS211570 (KENTAVR-AS)
-# PE TV and Radio Company Kentavr-TV
-#

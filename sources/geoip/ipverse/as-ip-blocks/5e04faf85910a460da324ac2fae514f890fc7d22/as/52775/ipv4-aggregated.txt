@@ -1,4 +1,0 @@
-# AS52775 (TECLENET-SOLUCOES-TECNOLOGICAS)
-# TecleNet Solucoes Tecnologicas
-#
-177.200.0.0/20

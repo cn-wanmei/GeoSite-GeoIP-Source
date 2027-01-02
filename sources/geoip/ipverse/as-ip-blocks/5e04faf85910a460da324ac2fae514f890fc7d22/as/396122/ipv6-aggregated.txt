@@ -1,4 +1,0 @@
-# AS396122 (BEC-FIBER)
-# BEC Fiber
-#
-2604:32c0::/32

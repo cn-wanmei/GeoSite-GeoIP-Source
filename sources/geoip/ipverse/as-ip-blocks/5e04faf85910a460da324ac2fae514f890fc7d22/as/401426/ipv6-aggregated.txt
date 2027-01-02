@@ -1,4 +1,0 @@
-# AS401426 (MARSHALL-HEALTH-NETWORK-02)
-# St. Mary's Medical Center Inc.
-#
-2602:f7ce::/40

@@ -1,4 +1,0 @@
-# AS16608 (KENTEC)
-# Kentec Communications Inc.
-#
-2604:5f80::/32

@@ -1,4 +1,0 @@
-# AS197574 (EXPRESSHOST)
-# ExpressHost Ltd
-#
-2a14:6e40:4::/46

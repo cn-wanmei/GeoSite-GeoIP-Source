@@ -1,3 +1,0 @@
-# AS199438 (W2O-ANYCAST-AS)
-# web2objects GmbH
-#

@@ -1,5 +1,0 @@
-# AS218421 (MINEGUARD)
-# Olga Nikolaevna Kulichenko trading as MineGuard
-#
-2a02:2fc0:1e::/48
-2a02:2fc0:2f::/48

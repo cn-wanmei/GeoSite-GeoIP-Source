@@ -1,4 +1,0 @@
-# AS266185 (SPIN-TELECOMUNICACOES)
-# Spin Telecomunicações
-#
-45.6.96.0/22

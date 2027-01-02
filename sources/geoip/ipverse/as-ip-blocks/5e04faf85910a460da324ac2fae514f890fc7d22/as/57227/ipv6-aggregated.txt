@@ -1,3 +1,0 @@
-# AS57227 (ASSUBNET05)
-# Subnet LLC
-#

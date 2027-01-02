@@ -1,4 +1,0 @@
-# AS135806 (RTPL-AS)
-# Kalpavruksha Communication Services Pvt.ltd
-#
-2400:f5e0::/32

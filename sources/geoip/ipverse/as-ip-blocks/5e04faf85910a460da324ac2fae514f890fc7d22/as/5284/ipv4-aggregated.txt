@@ -1,4 +1,0 @@
-# AS5284 (DNIC-ASBLK-05120-05376)
-# United States Department of Defense (DoD)
-#
-215.65.2.0/23

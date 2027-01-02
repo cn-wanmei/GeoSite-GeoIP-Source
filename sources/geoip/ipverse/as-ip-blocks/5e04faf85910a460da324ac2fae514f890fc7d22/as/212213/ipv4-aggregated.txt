@@ -1,4 +1,0 @@
-# AS212213 (AVOSEND-DL)
-# PS Processing LLC
-#
-185.59.217.0/24

@@ -1,4 +1,0 @@
-# AS42227 (AIRWIRE-AS)
-# Airwire Ltd
-#
-2a02:278::/32

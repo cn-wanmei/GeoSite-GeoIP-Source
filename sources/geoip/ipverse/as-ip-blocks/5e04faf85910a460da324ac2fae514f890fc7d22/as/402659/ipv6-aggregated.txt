@@ -1,4 +1,0 @@
-# AS402659 (USA-FED-ASN-01)
-# Entrust Corporation
-#
-2602:f37d:1::/48

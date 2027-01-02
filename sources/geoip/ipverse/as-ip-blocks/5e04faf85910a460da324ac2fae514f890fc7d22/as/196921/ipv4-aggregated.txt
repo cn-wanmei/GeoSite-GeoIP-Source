@@ -1,4 +1,0 @@
-# AS196921 (BWIRELESS-KUWAIT)
-# Wireless Mobile Data Company KSCC
-#
-94.187.160.0/19

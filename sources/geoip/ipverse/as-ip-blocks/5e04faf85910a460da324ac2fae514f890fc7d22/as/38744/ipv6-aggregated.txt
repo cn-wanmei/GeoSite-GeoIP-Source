@@ -1,4 +1,0 @@
-# AS38744 (AONB-AS-AP)
-# Always On Network Bangladesh Ltd.
-#
-2404:b580::/32

@@ -1,4 +1,0 @@
-# AS264117 (PROVEDOR-FIBRAMAIS)
-# Provedor Fibramais Ltda
-#
-2804:22b4::/32

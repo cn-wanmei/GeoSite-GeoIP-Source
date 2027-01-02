@@ -1,4 +1,0 @@
-# AS394552 (TRSTPT-AS)
-# TrustPoint International
-#
-64.84.3.0/24

@@ -1,3 +1,0 @@
-# AS12330 (MPYNET-AS)
-# MPY Telecom Oy
-#

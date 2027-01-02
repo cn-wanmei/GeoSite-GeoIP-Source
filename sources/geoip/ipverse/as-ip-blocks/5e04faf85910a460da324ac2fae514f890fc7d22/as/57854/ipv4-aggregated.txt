@@ -1,4 +1,0 @@
-# AS57854 (ALTERNA-AS)
-# ACTUAL I.T. d.d.
-#
-91.235.242.0/24

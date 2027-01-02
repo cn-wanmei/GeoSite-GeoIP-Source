@@ -1,5 +1,0 @@
-# AS6775 (FINK-TELECOM-SERVICES)
-# Andreas Fink
-#
-2001:4b28::/29
-2a01:528::/29

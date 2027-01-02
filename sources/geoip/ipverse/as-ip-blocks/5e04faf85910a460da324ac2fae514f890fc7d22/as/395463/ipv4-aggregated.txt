@@ -1,4 +1,0 @@
-# AS395463 (MURFDATA1)
-# Murfreesboro Data LLC
-#
-8.47.34.0/24

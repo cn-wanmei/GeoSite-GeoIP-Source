@@ -1,3 +1,0 @@
-# AS135082 (LVS-AS-AP)
-# Labvantage Solutions Pvt. Ltd.
-#

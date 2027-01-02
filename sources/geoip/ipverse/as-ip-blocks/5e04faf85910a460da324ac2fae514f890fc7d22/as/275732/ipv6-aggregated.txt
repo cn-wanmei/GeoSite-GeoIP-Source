@@ -1,4 +1,0 @@
-# AS275732 (NEWVOX-TELECOMUNICACOES)
-# Newvox Telecomunicações LTDA
-#
-2804:98b8::/32

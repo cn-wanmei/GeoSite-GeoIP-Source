@@ -1,4 +1,0 @@
-# AS30830 (HSCG-AS)
-# Network Operations B.V
-#
-2a01:5140::/32

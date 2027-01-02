@@ -1,3 +1,0 @@
-# AS401925 (GRAPE-AWS-1)
-# Grapevine Labs LLC
-#

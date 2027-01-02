@@ -1,4 +1,0 @@
-# AS396250 (CATAWBA-ASN)
-# 550 Montgomery Investments LLC
-#
-2607:e940::/32

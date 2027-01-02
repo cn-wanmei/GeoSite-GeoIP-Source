@@ -1,4 +1,0 @@
-# AS140850 (MAA1-AS-AP)
-# Maa Internet Service Provider
-#
-103.152.142.0/23

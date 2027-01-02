@@ -1,3 +1,0 @@
-# AS56684 (OSCARS-AS)
-# Oscar Downstream SRL
-#

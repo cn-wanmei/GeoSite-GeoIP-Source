@@ -1,3 +1,0 @@
-# AS34416 (FDX-AS)
-# Full Duplex SRL
-#

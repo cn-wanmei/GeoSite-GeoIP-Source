@@ -1,5 +1,0 @@
-# AS32889 (SOUTHWESTERN-WIRELESS)
-# Southwestern Wireless Inc.
-#
-192.243.31.0/24
-199.195.170.0/24

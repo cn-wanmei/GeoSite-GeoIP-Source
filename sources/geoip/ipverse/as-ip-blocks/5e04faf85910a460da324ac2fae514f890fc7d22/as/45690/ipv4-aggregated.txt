@@ -1,4 +1,0 @@
-# AS45690 (JCTV-NET)
-# Nihon Central TV Co. Inc.
-#
-27.96.0.0/20

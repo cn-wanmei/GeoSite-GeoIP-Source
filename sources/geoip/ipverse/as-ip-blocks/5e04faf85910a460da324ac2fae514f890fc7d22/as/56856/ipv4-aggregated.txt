@@ -1,4 +1,0 @@
-# AS56856 (ARMEEC)
-# Insurance JSC Armeec
-#
-212.21.139.0/24

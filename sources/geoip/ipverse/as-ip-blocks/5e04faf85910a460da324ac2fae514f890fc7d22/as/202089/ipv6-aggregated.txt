@@ -1,4 +1,0 @@
-# AS202089 (UNIMEDIA-AS)
-# Unimedia Services SAS
-#
-2a02:4200::/29

@@ -1,4 +1,0 @@
-# AS215353 (ATROPOLHOSTING)
-# Josef Hrabe
-#
-2a13:9500:bf::/48

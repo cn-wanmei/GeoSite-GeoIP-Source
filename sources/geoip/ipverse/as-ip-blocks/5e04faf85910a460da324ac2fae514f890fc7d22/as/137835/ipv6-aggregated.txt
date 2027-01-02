@@ -1,4 +1,0 @@
-# AS137835 (NATCHAN-AS)
-# Nathaniel Chan Jie Le
-#
-2406:840:f44f::/48

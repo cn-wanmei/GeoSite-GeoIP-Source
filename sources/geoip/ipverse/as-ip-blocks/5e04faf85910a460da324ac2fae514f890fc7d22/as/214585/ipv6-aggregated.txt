@@ -1,3 +1,0 @@
-# AS214585 (IBM-QUANTUM-ASN)
-# IBM Deutschland GmbH
-#

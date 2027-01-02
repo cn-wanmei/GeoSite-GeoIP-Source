@@ -1,4 +1,0 @@
-# AS213313 (CTS-AS)
-# Cyber Test Systems SAS
-#
-2a09:34c0::/29

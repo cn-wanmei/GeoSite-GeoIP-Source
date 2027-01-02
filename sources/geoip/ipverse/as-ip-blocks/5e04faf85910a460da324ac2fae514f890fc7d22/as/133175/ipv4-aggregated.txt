@@ -1,4 +1,0 @@
-# AS133175 (OZTELL-AS-AP)
-# Knowledge by Design Pty Ltd
-#
-203.31.79.0/24

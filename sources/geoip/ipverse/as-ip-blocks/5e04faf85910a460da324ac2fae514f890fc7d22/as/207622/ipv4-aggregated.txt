@@ -1,4 +1,0 @@
-# AS207622 (WEILIGMANN)
-# Robin Weiligmann
-#
-44.31.136.0/24

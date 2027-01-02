@@ -1,4 +1,0 @@
-# AS214917 (ZEROIZE)
-# Zeroize
-#
-2a12:ff00::/29

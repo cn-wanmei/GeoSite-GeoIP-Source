@@ -1,4 +1,0 @@
-# AS32879 (NV-LEG-01)
-# State of Nevada Legislature
-#
-2605:6e80::/32

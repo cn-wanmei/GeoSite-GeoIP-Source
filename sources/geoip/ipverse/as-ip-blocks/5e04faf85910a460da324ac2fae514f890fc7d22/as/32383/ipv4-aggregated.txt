@@ -1,4 +1,0 @@
-# AS32383 (ROME-NET)
-# ROME Sverdrup
-#
-216.54.121.0/24

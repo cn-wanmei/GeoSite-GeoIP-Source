@@ -1,4 +1,0 @@
-# AS31032 (CCIG-AS)
-# CCIG Group Sp. z o.o
-#
-194.246.124.0/23

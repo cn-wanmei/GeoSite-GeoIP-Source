@@ -1,4 +1,0 @@
-# AS45554 (VNNICANYCASTDNS-AS-VN)
-# Vietnam Internet network information center (VNNIC)
-#
-202.47.142.0/24

@@ -1,4 +1,0 @@
-# AS30461 (QNACO-AS004)
-# QnA Consulting
-#
-8.224.176.0/23

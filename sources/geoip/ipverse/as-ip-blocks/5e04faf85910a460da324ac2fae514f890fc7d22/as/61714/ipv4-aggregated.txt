@@ -1,4 +1,0 @@
-# AS61714 (SUPERCORE-TECNOLOGIA-INFORMATICA)
-# supercore tecnologia e informatica eirelli
-#
-131.0.244.0/22

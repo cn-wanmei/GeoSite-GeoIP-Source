@@ -1,4 +1,0 @@
-# AS56437 (ASVDC-NETWORK)
-# Modus LLC
-#
-91.225.192.0/23

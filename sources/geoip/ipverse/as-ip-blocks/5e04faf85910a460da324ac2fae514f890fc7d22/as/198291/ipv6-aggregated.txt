@@ -1,4 +1,0 @@
-# AS198291 (NEXTDATA)
-# Next Data S.r.l
-#
-2a04:dc40::/29

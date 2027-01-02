@@ -1,4 +1,0 @@
-# AS139239 (BOGRAINFOCOM-AS-AP)
-# BograInfo.com
-#
-103.140.62.0/23

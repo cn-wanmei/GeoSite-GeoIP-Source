@@ -1,4 +1,0 @@
-# AS212701 (HOSTINUX-AS)
-# Hostinux Limited
-#
-2a0d:d940:12::/48

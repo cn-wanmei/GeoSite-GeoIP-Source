@@ -1,4 +1,0 @@
-# AS19748 (SECTORLINK)
-# Sector Link LLC.
-#
-2604:bac0::/32

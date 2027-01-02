@@ -1,4 +1,0 @@
-# AS269154 (TURBONET-FIBRAS)
-# TurboNet Fibras Ltda
-#
-45.180.188.0/22

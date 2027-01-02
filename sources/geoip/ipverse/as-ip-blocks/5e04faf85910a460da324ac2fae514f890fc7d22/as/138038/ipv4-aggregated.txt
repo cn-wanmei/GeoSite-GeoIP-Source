@@ -1,3 +1,0 @@
-# AS138038 (WOLFLAB-AS-AP)
-# Wolf Network Lab
-#

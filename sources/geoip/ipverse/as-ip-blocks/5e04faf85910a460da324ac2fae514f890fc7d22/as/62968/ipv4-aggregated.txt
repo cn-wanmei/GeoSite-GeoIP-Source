@@ -1,4 +1,0 @@
-# AS62968 (AS-CMC)
-# Central Michigan Communication Co.
-#
-67.133.144.0/22

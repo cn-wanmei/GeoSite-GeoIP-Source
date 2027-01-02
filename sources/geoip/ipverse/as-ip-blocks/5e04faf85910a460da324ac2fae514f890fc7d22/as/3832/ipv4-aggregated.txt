@@ -1,3 +1,0 @@
-# AS3832 (CINE-NET)
-# Cinenet Communications
-#

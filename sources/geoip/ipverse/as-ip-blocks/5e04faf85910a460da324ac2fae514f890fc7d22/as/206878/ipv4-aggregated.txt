@@ -1,4 +1,0 @@
-# AS206878 (JHAH)
-# Johns Hopkins Aramco Healthcare LLC
-#
-185.164.188.0/22

@@ -1,3 +1,0 @@
-# AS140942 (IPCORENETWORK-AS-AP)
-# IP Core Network
-#

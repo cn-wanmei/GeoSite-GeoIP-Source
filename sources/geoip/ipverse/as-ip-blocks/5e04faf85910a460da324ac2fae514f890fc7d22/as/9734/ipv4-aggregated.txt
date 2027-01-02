@@ -1,4 +1,0 @@
-# AS9734 (SENSATIONINTERNETSERVICES-AS-AP)
-# Sensation Internet Services
-#
-203.20.114.0/24

@@ -1,4 +1,0 @@
-# AS205122 (PLANISWARE2)
-# Planisware SA
-#
-45.92.52.0/22

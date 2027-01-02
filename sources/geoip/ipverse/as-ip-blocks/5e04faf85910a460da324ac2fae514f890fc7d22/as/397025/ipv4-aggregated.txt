@@ -1,5 +1,0 @@
-# AS397025 (ALSTOM)
-# Alstom Transport SA
-#
-81.31.28.0/24
-160.223.180.0/24

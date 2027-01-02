@@ -1,4 +1,0 @@
-# AS206910 (BESTCONNECT-AS)
-# Janusz Ciurus trading as Bestconnect
-#
-2a0b:b00::/29

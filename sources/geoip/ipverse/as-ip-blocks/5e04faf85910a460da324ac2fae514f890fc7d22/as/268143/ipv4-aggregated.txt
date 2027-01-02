@@ -1,4 +1,0 @@
-# AS268143 (IDELINK-INTERNET)
-# Idelink Internet LTDA
-#
-45.170.68.0/22

@@ -1,3 +1,0 @@
-# AS17914 (SECUREDGG-02)
-# Gameserverkings
-#

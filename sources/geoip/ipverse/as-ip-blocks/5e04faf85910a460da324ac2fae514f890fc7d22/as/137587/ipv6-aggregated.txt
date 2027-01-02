@@ -1,4 +1,0 @@
-# AS137587 (VMOBB-AS-IN)
-# Vmo Broadband Pvt Ltd
-#
-2001:df3:bb40::/48

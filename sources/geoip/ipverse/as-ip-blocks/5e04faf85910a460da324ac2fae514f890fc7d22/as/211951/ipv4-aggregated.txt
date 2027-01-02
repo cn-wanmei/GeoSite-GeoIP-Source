@@ -1,4 +1,0 @@
-# AS211951 (LOCALNET-AS)
-# LocalNet+ OOO
-#
-46.8.142.0/23

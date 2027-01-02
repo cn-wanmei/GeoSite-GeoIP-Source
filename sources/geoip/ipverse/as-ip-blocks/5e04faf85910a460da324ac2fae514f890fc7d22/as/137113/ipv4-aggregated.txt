@@ -1,4 +1,0 @@
-# AS137113 (SIMPLEX-AS-IN)
-# Simplex Broadband Private Limited
-#
-103.110.148.0/22

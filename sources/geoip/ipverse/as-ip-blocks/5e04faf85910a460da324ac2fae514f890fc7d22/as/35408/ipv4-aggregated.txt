@@ -1,4 +1,0 @@
-# AS35408 (TRANSEU-WROC)
-# Trans.eu Group S.A.
-#
-185.13.172.0/24

@@ -1,4 +1,0 @@
-# AS48467 (PRANET-AS)
-# Pronet LLC
-#
-185.46.44.0/22

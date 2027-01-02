@@ -1,4 +1,0 @@
-# AS197558 (MUTH)
-# Muth Citynetz Halle GmbH
-#
-2a00:6400::/32

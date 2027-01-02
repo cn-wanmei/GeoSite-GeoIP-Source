@@ -1,4 +1,0 @@
-# AS63172 (VENTURE-COMM)
-# Venture Communications Cooperative
-#
-2605:4900::/32

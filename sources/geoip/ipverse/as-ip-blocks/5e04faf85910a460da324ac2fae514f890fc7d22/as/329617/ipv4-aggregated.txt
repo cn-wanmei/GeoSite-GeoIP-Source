@@ -1,4 +1,0 @@
-# AS329617 (C-SQUARED)
-# C-Squared Limited
-#
-154.72.16.0/22

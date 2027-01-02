@@ -1,3 +1,0 @@
-# AS56933 (ASDATAGRAM)
-# Datagram s.r.o.
-#

@@ -1,4 +1,0 @@
-# AS141338 (AS-INFODEX-IN)
-# Infodex Solutions Pvt. Ltd.
-#
-103.158.54.0/23

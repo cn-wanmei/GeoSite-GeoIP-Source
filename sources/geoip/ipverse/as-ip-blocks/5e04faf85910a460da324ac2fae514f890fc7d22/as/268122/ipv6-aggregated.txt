@@ -1,4 +1,0 @@
-# AS268122 (LINK-NET-TELECOMUNICACOES)
-# Link Net Telecomunicacoes Ltda
-#
-2804:5854::/32

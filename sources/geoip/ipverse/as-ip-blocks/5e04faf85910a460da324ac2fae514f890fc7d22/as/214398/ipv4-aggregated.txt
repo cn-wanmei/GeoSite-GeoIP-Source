@@ -1,4 +1,0 @@
-# AS214398 (SIEMENS-ENERGY-AG-AS)
-# Omterra Management GmbH trading as Omterra Global GmbH & Co. KG
-#
-143.99.192.0/24

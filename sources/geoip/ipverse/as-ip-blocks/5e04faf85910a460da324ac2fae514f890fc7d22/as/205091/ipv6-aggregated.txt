@@ -1,4 +1,0 @@
-# AS205091 (EURONET)
-# EuroNet Internet Ltd
-#
-2a12:81c0::/29

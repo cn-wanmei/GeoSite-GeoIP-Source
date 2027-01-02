@@ -1,4 +1,0 @@
-# AS328278 (WIBERSOLUTIONS-AS)
-# WiberSolutions (Pty) Ltd
-#
-102.165.64.0/19

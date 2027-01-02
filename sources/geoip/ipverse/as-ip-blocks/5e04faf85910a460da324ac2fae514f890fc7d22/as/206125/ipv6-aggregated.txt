@@ -1,4 +1,0 @@
-# AS206125 (TIMNET)
-# Nicklas Yli-Lantta
-#
-2001:67c:ecc::/48

@@ -1,4 +1,0 @@
-# AS137234 (DAVIDJONESPTYLTD-AS-AP)
-# David Jones Pty Limited
-#
-103.105.168.0/23

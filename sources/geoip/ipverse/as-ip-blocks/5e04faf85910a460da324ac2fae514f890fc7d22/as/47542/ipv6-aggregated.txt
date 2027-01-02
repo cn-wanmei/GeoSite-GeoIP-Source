@@ -1,4 +1,0 @@
-# AS47542 (VKONTAKTE-MSK-CDN-AS)
-# LLC VK
-#
-2a00:bdc0:f000::/36

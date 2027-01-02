@@ -1,4 +1,0 @@
-# AS141405 (NYT-AS)
-# NYT Hong Kong Limited
-#
-170.149.230.0/23

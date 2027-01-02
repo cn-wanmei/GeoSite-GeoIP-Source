@@ -5,6 +5,12 @@
 > 私有对象存储暂缓、manifest `storage` 字段先行落地、Git 只停
 > 新增不删不改写历史。本政策落地的是**登记与门禁**，不迁移
 > 任何存量字节、不删除数据、不改写 Git 历史、不开启公开导出。
+> **瘦身更新（2027-01-02，用户批准单独决策）**：已被当前 pin
+> 取代的 ipverse 旧 pin Git 树副本（294,818 文件）与旧 manifest
+> JSONL（4 文件）已从**当前树**移除，合计 294,822 文件 /
+> 227,994,255 bytes；不改写历史、不删 Release，恢复登记见
+> `manifests/ipverse-recovery-manifest.json`。sing legacy SRS
+> 与 v2fly/china-list 等小体量存量未动。
 >
 > 底线不变：review/restricted/blocked 数据不得进入公开分发；
 > `public_export=false` 不是访问控制，公开仓库中的任何内容都
@@ -20,7 +26,7 @@
 | B2 | 大体量 approved 公开 Release 形态 | 接受，**限 `license_status=approved`**，manifest SHA256 兜底校验 | §3 Release 策略 + 校验门禁 |
 | B3 | 私有对象存储选型与费用 | 暂缓：review/restricted 继续 metadata-only + 本地内部存储，零费用、零密钥治理 | §2 第 3 层；`object-storage` 只许 private 登记，选型另行批准 |
 | B4 | manifest `storage` 字段 | 落地：kind/locator/visibility/retention + review→private 门禁，向后兼容 minor（schema 1.1.0 / catalog 1.1.0） | §4 字段与校验 + 存量登记 |
-| B5 | Git 大体量副本与历史 | 认可默认：只停新增、不删当前树、不改写历史；删除/改写须单独批准 | §5 停新增门禁 |
+| B5 | Git 大体量副本与历史 | 认可默认：只停新增、不删当前树、不改写历史；删除/改写须单独批准。2027-01-02 用户单独批准删除 ipverse 旧 pin 当前树副本（历史不改写） | §5 停新增门禁 + 瘦身记录 |
 
 决策依据与量化现状见 `docs/STORAGE_DECISION_PACK.md`
 （原始归档 300,452 文件约 171 MiB + manifest 约 53 MiB）。
@@ -35,13 +41,16 @@
 | — | Git LFS、分仓归档 | 不作主方案（个案须单独批准） | — |
 | — | Actions artifact | 仅 CI 短期传递，非归档；公开仓 artifact 可公开下载 | public，仅限 approved |
 
-存量如实登记：已在公开 Git 树中的字节（11 个来源：7 个
-GeoSite 快照含 sing stable/unstable review 各 2,032 SRS，
-加 ipverse 四产品 CC0）登记为 `kind=git`、`visibility=public`、
-`legacy=true`。`legacy` 只表示「政策前存量如实登记」，不授权
-任何新增公开存储、分发或公开导出；Git 历史无法抹除，如实
-记录。其余 27 个来源登记为 `kind=metadata-only`、
-`visibility=private`、`locator=null`。
+存量如实登记：已在公开 Git 树中的字节（7 个 GeoSite 快照，
+含 sing stable/unstable review 各 2,032 SRS）登记为
+`kind=git`、`visibility=public`、`legacy=true`；ipverse 四产品
+当前 pin 登记为 `kind=github-release`（r2 资产），Git 树只留
+summary JSON、3 个试点样本与恢复 manifest，旧 pin 副本已于
+2027-01-02 从当前树移除（见文首瘦身更新）。`legacy` 只表示
+「政策前存量如实登记」，不授权任何新增公开存储、分发或公开
+导出；Git 历史无法抹除，如实记录。其余来源登记为
+`kind=metadata-only`、`visibility=private`、`locator=null`
+（catalog 共 38 来源，以 `manifests/upstream-sources.json` 为准）。
 
 ## 3. Release 策略（限 approved）
 
@@ -54,10 +63,11 @@ GeoSite 快照含 sing stable/unstable review 各 2,032 SRS，
    时逐文件校验，校验失败 fail-closed 并保留上一版。
 3. `storage.locator` 格式为 `<tag>#<asset-name>`，不得含密钥、
    签名参数、查询串或 URL。
-4. ipverse（CC0）字节现已在公开 Git 树中，未来试点移至公开
-   Release 不新增暴露面；但试点本身（打包、Database 取回层
-   双读、对账、回滚演练）是独立 PR，未在本政策落地中执行，
-   试点前 Git 内副本不删除。
+4. ipverse（CC0）当前 pin 已在公开 Release r2 资产中，
+   Database/Rules 构建均稀疏检出（不含 ipverse Git 树）+
+   下载资产解压消费；旧 pin Git 树副本已于 2027-01-02 经
+   用户批准从当前树移除，恢复路径见
+   `manifests/ipverse-recovery-manifest.json`。
 5. 公开 Release 是存储形态，不是公开导出批准：Rules 公开
    分发仍关闭，须用户单独批准。
 
@@ -98,16 +108,23 @@ GeoSite 快照含 sing stable/unstable review 各 2,032 SRS，
 - 大体量 approved 新数据走 Release（§3）；review/restricted
   新数据只许 metadata-only 登记 + 内部存储，不得以任何公开
   形态（Git / 公开 Release / 公开 LFS / 公开 artifact）存放。
-- **不删、不改写**：当前树大体量副本与 Git 历史保持原样，
-  既有 pin 全部有效；删除当前树副本或改写历史回收体积须
-  用户单独批准（决策包 §7 步骤 5），本政策不授权。
+- **不删、不改写（默认）**：当前树大体量副本与 Git 历史保持
+  原样，既有 pin 全部有效；删除当前树副本或改写历史回收体积
+  须用户单独批准（决策包 §7 步骤 5）。2027-01-02 已获批准并
+  执行 ipverse 旧 pin 当前树副本删除（不改写历史）；其余存量
+  （sing legacy SRS 等）仍须各自单独批准，不得类推。
+- **防回流**：`tools/check_git_large_additions.py` 拒绝新增
+  `sources/geoip/ipverse/<product>/<40hex>/` 快照目录与
+  `manifests/generated/geoip/ipverse/**/*.jsonl`；
+  `tests/test_ipverse_slim_guard.py` 断言当前树无 ipverse
+  快照目录/JSONL、恢复 manifest 与 catalog/summary 一致。
 - 例外须用户明确批准，并在同一 PR 中修订门禁 allowlist 与
   storage 登记，记录于 `DEVELOPMENT_LOG.md`。
 
 ## 6. 后续（未执行，逐项独立批准/PR）
 
-1. Release 试点：选一个 ipverse 产品打包上 Release，
-   Database 取回层双读 + 逐文件 SHA256/计数对账 + 回滚演练。
+1. Release 试点：**已完成**（四产品 r2 资产，Database/Rules
+   资产下载消费）；ipverse 旧 pin 当前树副本已移除（2027-01-02）。
 2. 私有对象存储选型与费用上限（B3 解冻时）：访问控制实测、
    删除义务生命周期、密钥进安全存储后才迁 review 数据。
-3. Git 瘦身（删当前树副本/改写历史）：单独决策，默认不做。
+3. Git 瘦身：ipverse 旧 pin 当前树副本已删（2027-01-02，用户批准）；改写历史仍默认不做，sing legacy 处置仍待单独决策。

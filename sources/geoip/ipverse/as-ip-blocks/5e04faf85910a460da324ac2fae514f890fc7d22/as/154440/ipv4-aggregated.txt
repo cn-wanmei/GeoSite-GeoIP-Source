@@ -1,4 +1,0 @@
-# AS154440 (IDNIC-DISKOMINFOCIMAHI-ID)
-# Dinas Komunikasi & Informatika Kota Cimahi
-#
-144.79.64.0/24

@@ -1,4 +1,0 @@
-# AS31619 (CITYSTARS-AS)
-# City Stars
-#
-84.205.96.0/19

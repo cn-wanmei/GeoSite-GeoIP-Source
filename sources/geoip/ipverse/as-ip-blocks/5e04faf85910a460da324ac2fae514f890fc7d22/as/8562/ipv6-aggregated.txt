@@ -1,4 +1,0 @@
-# AS8562 (LICPLUS-AS)
-# A1 Telekom Austria AG
-#
-2001:890:c000::/34

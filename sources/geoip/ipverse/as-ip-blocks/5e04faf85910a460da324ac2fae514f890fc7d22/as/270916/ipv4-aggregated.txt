@@ -1,4 +1,0 @@
-# AS270916 (REDFIBER-TELECOMUNICACOES)
-# Redfiber Telecomunicações Ltda.
-#
-177.200.140.0/22

@@ -1,3 +1,0 @@
-# AS329839 (PATA-WIFI)
-# PATA-WIFI
-#

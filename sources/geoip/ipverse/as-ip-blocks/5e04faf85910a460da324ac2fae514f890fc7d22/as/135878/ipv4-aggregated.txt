@@ -1,4 +1,0 @@
-# AS135878 (BINARYELEMENTS-AS-AP)
-# Binary Elements
-#
-103.78.194.0/24

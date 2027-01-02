@@ -1,4 +1,0 @@
-# AS35387 (SYNERGY-AS)
-# Synergy University
-#
-194.147.107.0/24

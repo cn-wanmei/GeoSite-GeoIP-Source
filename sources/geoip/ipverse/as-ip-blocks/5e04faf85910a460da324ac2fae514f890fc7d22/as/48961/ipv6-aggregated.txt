@@ -1,4 +1,0 @@
-# AS48961 (WARWICKNET)
-# Glide Student & Residential Limited
-#
-2a00:13d0::/32

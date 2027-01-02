@@ -1,4 +1,0 @@
-# AS132856 (KU-AS-NP)
-# Kathmandu University
-#
-2404:2c00:600::/47

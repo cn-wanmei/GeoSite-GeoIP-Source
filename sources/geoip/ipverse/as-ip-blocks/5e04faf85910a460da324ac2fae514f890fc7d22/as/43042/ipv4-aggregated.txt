@@ -1,4 +1,0 @@
-# AS43042 (BST-AS)
-# JSC Business Solutions and Technologies
-#
-193.200.189.0/24

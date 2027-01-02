@@ -1,4 +1,0 @@
-# AS46572 (COWBOY-HOSTING)
-# Cowboy Hosting LLC
-#
-2631:6000::/32

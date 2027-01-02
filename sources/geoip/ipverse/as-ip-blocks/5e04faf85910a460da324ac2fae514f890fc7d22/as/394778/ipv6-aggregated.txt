@@ -1,4 +1,0 @@
-# AS394778 (NEMR)
-# Northeast Missouri Rural Telephone Co.
-#
-2607:44c0::/32

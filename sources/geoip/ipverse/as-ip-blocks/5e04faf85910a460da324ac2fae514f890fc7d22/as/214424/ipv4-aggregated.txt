@@ -1,4 +1,0 @@
-# AS214424 (NFORTO-AS)
-# nForto Ltd
-#
-45.129.170.0/24

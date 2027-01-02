@@ -1,4 +1,0 @@
-# AS24289 (KBN)
-# Kagawa T.V Broadcast Network Co .Ltd
-#
-2401:dd40:1::/48

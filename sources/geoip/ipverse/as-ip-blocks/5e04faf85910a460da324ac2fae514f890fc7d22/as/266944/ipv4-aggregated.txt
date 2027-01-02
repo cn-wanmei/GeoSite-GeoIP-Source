@@ -1,4 +1,0 @@
-# AS266944 (CANALBR-TELECOM)
-# CanalBR Telecom
-#
-45.225.144.0/22

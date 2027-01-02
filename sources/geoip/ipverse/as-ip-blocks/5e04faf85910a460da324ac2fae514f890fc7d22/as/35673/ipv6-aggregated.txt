@@ -1,4 +1,0 @@
-# AS35673 (KASPI-BANK-AS)
-# JSC Kaspi Bank
-#
-2a11:aa80::/47

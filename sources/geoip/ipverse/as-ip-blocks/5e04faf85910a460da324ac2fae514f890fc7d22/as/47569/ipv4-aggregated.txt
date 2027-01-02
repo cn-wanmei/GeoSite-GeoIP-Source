@@ -1,4 +1,0 @@
-# AS47569 (ERLANG-AS)
-# Erlang company Ltd.
-#
-79.110.240.0/20

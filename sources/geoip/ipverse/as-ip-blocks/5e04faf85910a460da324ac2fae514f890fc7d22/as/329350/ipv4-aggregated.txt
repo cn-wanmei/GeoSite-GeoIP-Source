@@ -1,4 +1,0 @@
-# AS329350 (MTD-NETWORX)
-# MTD Networx
-#
-102.210.210.0/23

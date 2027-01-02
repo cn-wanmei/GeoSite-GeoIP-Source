@@ -1,4 +1,0 @@
-# AS211815 (LANDSVIRKJUN-AS)
-# Landsvirkjun
-#
-185.236.130.0/24

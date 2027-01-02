@@ -1,3 +1,0 @@
-# AS134564 (NETFACTORY-AS-AP)
-# Netfactory Network and Data Solution
-#

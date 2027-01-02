@@ -1,4 +1,0 @@
-# AS58740 (HOSTAWAYPTYLTD-AS-AP)
-# HostAway Pty Ltd
-#
-2402:9f00::/32

@@ -1,4 +1,0 @@
-# AS268831 (M-M-TELECOMUNICACOES)
-# M & M telecomunicações e Multimidia
-#
-45.173.144.0/22

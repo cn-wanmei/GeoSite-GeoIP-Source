@@ -1,4 +1,0 @@
-# AS31965 (RXO-31965)
-# RXO Corporate Solutions LLC
-#
-162.247.249.0/24

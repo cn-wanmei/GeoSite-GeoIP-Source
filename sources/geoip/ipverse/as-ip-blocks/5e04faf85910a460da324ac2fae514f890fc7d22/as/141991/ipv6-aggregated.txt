@@ -1,4 +1,0 @@
-# AS141991 (BENAPOLENET-AS-AP)
-# Benapole Net
-#
-2001:df6:3780::/48

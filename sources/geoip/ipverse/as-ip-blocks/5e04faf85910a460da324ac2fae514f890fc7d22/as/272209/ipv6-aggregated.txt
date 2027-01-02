@@ -1,4 +1,0 @@
-# AS272209 (REAL-FIBRA-TELECOM)
-# Real Fibra Telecom LTDA
-#
-2804:83a0::/32

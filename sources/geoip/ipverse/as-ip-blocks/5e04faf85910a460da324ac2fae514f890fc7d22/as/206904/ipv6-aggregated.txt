@@ -1,4 +1,0 @@
-# AS206904 (CITILINK-AS)
-# LLC Citilink
-#
-2001:678:bb8::/48

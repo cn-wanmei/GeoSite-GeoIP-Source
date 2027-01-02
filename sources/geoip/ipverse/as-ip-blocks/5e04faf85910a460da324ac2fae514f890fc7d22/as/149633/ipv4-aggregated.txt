@@ -1,4 +1,0 @@
-# AS149633 (TURAGNET-AS-AP)
-# Turag net
-#
-103.183.16.0/24

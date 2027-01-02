@@ -1,4 +1,0 @@
-# AS150811 (KHULNAONLINE-AS-AP)
-# Khulna Online
-#
-2001:df1:c9c0::/48

@@ -1,4 +1,0 @@
-# AS137918 (CMCL-AS-AP)
-# CUHK Medical Centre Limited
-#
-103.155.102.0/23

@@ -1,5 +1,0 @@
-# AS54268 (CAPITALHEALTH)
-# Capital Health System Inc
-#
-107.0.161.0/24
-131.239.28.0/24

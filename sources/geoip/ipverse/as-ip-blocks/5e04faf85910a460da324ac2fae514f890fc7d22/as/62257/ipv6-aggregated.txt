@@ -1,4 +1,0 @@
-# AS62257 (KARDOX)
-# Mohsen Nikkhah
-#
-2a10:ab00::/29

@@ -1,4 +1,0 @@
-# AS263496 (NETPEU-TECNOLOGIA-INTERNET)
-# Netpeu Tecnologia e Internet Ltda
-#
-2804:12c0::/32

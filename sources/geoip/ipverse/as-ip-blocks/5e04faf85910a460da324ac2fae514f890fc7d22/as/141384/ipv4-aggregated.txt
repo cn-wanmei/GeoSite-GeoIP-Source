@@ -1,4 +1,0 @@
-# AS141384 (ISAL-AS-AP)
-# Internet Society Asia Limited
-#
-103.162.142.0/24

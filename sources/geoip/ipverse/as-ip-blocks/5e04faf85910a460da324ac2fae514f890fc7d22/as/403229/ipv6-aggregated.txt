@@ -1,4 +1,0 @@
-# AS403229 (SULPHANIC)
-# Sulphanic LLC
-#
-2602:800:3000::/44

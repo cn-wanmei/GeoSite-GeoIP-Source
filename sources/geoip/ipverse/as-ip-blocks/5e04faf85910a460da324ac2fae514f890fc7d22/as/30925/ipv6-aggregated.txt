@@ -1,4 +1,0 @@
-# AS30925 (SPEEDXS-AS)
-# DELTA Fiber Nederland B.V.
-#
-2a02:988::/32

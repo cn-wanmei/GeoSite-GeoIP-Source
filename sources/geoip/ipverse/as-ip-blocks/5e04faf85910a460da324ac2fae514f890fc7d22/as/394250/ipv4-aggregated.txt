@@ -1,4 +1,0 @@
-# AS394250 (PDS-DC1)
-# Pacific Dental Services
-#
-128.136.37.0/24

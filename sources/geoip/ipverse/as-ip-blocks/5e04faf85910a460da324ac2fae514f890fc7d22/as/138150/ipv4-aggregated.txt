@@ -1,4 +1,0 @@
-# AS138150 (SHONGZOGBDNET-AS-AP)
-# Shongzog BD Net
-#
-103.121.105.0/24

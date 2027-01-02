@@ -1,3 +1,0 @@
-# AS41596 (WGSL-AS)
-# Willis Group Services Ltd
-#

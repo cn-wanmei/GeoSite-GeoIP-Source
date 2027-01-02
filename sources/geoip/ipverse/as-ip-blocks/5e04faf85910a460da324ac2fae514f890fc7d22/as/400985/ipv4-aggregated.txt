@@ -1,4 +1,0 @@
-# AS400985 (TRCAS)
-# Three Rivers Casino and Resort
-#
-71.92.140.0/24

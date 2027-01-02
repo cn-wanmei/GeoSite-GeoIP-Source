@@ -1,4 +1,0 @@
-# AS36528 (SRAM-CORPORATION)
-# SRAM Corporation
-#
-68.255.220.0/24

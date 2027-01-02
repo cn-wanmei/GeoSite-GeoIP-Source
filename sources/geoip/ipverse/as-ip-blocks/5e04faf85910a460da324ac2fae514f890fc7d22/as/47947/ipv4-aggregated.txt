@@ -1,4 +1,0 @@
-# AS47947 (WEHANDS-AS)
-# Edgenix LTD
-#
-92.63.224.0/24

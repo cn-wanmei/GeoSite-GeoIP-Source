@@ -1,4 +1,0 @@
-# AS141248 (JETWAYL-AS-IN)
-# Jetway 3i Services Llp
-#
-103.157.232.0/23

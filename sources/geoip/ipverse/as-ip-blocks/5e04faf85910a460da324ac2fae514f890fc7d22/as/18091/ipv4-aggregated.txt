@@ -1,4 +1,0 @@
-# AS18091 (TEIKYO-U)
-# Teikyo University
-#
-202.253.108.0/22

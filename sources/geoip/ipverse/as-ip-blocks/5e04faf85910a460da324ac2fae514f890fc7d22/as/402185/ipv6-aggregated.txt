@@ -1,4 +1,0 @@
-# AS402185 (NSCL-ASN)
-# Nova Superior Computing LLC
-#
-2620:c4:9000::/48

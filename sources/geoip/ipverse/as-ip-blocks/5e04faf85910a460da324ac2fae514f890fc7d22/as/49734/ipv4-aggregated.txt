@@ -1,4 +1,0 @@
-# AS49734 (NOOH-MEDIA-AS)
-# Nooh Media SRL
-#
-89.46.240.0/24

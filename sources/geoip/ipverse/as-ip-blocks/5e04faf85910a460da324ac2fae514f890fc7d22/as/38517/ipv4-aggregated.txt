@@ -1,4 +1,0 @@
-# AS38517 (MAXMEDIA-AS-ID)
-# PT.Bangsawan Cyberindo
-#
-103.214.52.0/22

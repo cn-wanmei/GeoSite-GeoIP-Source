@@ -1,4 +1,0 @@
-# AS204231 (SYSTEMATIC-AS)
-# Systematica LLC
-#
-37.18.85.0/24

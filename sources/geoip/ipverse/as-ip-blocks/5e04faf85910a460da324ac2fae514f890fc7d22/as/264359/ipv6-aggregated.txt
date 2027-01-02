@@ -1,4 +1,0 @@
-# AS264359 (START-TELECOMUNICACOES-EIRELI)
-# Start Telecomunicações EIRELI
-#
-2804:1d4c::/32

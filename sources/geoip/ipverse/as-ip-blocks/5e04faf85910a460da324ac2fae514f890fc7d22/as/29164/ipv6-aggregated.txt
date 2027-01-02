@@ -1,4 +1,0 @@
-# AS29164 (IOMARTHOSTING-EU)
-# Iomart Group Plc
-#
-2a02:17e0::/32

@@ -1,4 +1,0 @@
-# AS327871 (ANPTIC)
-# Agence Nationale de Promotion des TIC (ANPTIC)
-#
-2001:43f8:a50::/48

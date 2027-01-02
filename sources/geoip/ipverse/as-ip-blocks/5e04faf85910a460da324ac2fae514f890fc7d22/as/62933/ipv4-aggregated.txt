@@ -1,4 +1,0 @@
-# AS62933 (SMC-AS)
-# Statewide Central Station
-#
-198.96.215.0/24

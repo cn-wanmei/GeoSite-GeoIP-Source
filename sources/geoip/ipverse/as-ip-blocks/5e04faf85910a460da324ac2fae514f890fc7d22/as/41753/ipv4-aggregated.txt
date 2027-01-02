@@ -1,3 +1,0 @@
-# AS41753 (TELELOCATION)
-# InfraCom QoS AB
-#

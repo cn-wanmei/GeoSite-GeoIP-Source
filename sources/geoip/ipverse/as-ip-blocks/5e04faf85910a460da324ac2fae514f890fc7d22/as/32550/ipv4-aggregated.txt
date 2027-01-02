@@ -1,4 +1,0 @@
-# AS32550 (EQUINIX-EC-SE)
-# Equinix Inc.
-#
-198.32.111.0/24

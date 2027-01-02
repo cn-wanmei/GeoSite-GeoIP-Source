@@ -1,5 +1,0 @@
-# AS40806 (GRAPHENEOS)
-# GrapheneOS Foundation
-#
-23.149.124.0/23
-206.220.120.0/24

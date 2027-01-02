@@ -1,4 +1,0 @@
-# AS329677 (TELXER-ENTERPRISE)
-# Telxer Enterprise Limited
-#
-2c0f:320::/32

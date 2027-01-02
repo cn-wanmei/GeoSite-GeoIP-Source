@@ -1,3 +1,0 @@
-# AS8687 (PPP-AS)
-# PPP Internetdienstleistungen GmbH
-#

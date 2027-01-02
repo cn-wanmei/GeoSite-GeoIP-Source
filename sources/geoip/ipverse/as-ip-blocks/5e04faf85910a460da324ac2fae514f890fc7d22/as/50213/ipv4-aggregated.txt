@@ -1,4 +1,0 @@
-# AS50213 (UNDERWORLD-AS)
-# Underworld
-#
-91.213.203.0/24

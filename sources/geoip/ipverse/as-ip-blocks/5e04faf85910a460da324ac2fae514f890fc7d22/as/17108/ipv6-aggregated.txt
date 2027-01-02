@@ -1,4 +1,0 @@
-# AS17108 (HONOS-DATA-EXCHANGE)
-# Honos Data Exchange Informática Ltda
-#
-2804:10f0::/32

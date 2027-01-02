@@ -1,4 +1,0 @@
-# AS37479 (TELVIVA-AS)
-# Telviva (Pty) Ltd
-#
-197.155.248.0/21

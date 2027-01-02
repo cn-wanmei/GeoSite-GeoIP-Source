@@ -1,4 +1,0 @@
-# AS15178 (EVOLVE-IP-LLC)
-# Evolve IP LLC.
-#
-216.115.88.0/24

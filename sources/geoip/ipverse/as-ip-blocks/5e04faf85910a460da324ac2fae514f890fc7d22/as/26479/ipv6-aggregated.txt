@@ -1,4 +1,0 @@
-# AS26479 (SDC-AS)
-# Point Broadband Fiber Holding LLC
-#
-2606:7900::/32

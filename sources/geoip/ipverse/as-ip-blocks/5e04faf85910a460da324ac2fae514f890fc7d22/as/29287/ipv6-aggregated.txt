@@ -1,4 +1,0 @@
-# AS29287 (AT-WZN-AS)
-# Wien Energie GmbH
-#
-2a00:98c0::/32

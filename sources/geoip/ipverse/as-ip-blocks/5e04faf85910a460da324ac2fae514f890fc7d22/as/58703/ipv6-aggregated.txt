@@ -1,4 +1,0 @@
-# AS58703 (AMRITANET-IN)
-# Amrita Vishwa Vidyapeetham
-#
-2401:f480::/32

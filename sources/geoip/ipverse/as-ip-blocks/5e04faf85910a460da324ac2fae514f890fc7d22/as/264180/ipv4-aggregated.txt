@@ -1,4 +1,0 @@
-# AS264180 (FERNANDO-NET-TELECOMUNICACOES)
-# Fernando Net e Telecomunicações Ltda
-#
-138.94.164.0/22

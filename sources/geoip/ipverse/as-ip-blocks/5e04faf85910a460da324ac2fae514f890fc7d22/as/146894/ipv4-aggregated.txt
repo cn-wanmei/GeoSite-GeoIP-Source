@@ -1,4 +1,0 @@
-# AS146894 (AS146894-AS-IN)
-# Au Networks Pvt Ltd
-#
-103.173.42.0/23

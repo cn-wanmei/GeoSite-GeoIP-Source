@@ -1,4 +1,0 @@
-# AS30725 (ESKOM-AS)
-# ESKOM IT Sp. z o.o.
-#
-85.232.244.0/24

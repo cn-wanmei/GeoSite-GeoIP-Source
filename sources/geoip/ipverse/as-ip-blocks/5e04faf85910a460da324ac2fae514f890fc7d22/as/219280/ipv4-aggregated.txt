@@ -1,4 +1,0 @@
-# AS219280 (ASTRONDO-AS)
-# Astrondo Ltd
-#
-195.140.190.0/24

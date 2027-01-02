@@ -1,4 +1,0 @@
-# AS396330 (HORIZON-HOBBY)
-# Horizon Hobby
-#
-192.241.54.0/24

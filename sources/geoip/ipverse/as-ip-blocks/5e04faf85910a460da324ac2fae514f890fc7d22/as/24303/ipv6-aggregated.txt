@@ -1,4 +1,0 @@
-# AS24303 (GOLDCORP-AS-AU)
-# Gold Corporation
-#
-2001:df5:3780::/48

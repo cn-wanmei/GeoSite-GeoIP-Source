@@ -1,4 +1,0 @@
-# AS18220 (AUS-DEFENCE-AS-AP)
-# Australian Defence Organisation
-#
-2401:6bfd::/32

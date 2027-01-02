@@ -1,4 +1,0 @@
-# AS53999 (AS-PRIORITYCOLO2)
-# Priority Colo Inc
-#
-2607:f699::/32

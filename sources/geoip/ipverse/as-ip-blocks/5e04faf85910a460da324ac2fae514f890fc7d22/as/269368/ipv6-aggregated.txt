@@ -1,4 +1,0 @@
-# AS269368 (PROVIDERS-SERVICOS-EM)
-# Providers Serviços em Telecomunicações LTDA
-#
-2804:638c::/32

@@ -1,3 +1,0 @@
-# AS46338 (CPCL-ASN1)
-# CPC Logistics Inc
-#

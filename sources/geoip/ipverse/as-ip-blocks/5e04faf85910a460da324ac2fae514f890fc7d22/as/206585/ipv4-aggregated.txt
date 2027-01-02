@@ -1,4 +1,0 @@
-# AS206585 (MOSENERGO)
-# Mosenergo PJSC
-#
-62.181.60.0/23

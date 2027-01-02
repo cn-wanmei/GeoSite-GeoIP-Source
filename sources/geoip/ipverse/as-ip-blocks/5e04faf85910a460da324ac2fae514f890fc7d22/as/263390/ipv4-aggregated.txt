@@ -1,4 +1,0 @@
-# AS263390 (FNT-TELECOMUNICACOES-ACESSO)
-# FNT Telecomunicações e Acesso a Redes de Internet
-#
-177.222.176.0/20

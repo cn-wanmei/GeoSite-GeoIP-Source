@@ -1,4 +1,0 @@
-# AS9474 (SMARTONE-AS-AP)
-# Smartone Mobile Comm. Limited
-#
-2403:fa00::/32

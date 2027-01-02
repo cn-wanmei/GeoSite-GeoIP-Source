@@ -1,5 +1,0 @@
-# AS53320 (INTERACTIVE-INTELLIGENCE-INC)
-# Genesys Telecommunications Laboratories Inc.
-#
-135.39.164.0/24
-135.39.178.0/24

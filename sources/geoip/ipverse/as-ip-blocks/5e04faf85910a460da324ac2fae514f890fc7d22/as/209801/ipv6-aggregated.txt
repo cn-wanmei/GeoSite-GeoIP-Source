@@ -1,4 +1,0 @@
-# AS209801 (VF)
-# Virtual Future sp. z o.o.
-#
-2001:678:8a4::/48

@@ -1,4 +1,0 @@
-# AS154585 (IDNIC-MOROTON-AS-ID)
-# PT Moroton Cipta Teknologi
-#
-163.128.138.0/24

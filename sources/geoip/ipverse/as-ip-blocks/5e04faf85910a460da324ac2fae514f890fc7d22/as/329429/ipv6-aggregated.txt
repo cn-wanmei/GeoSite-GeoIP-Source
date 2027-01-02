@@ -1,4 +1,0 @@
-# AS329429 (DSCP1)
-# Data Sciences Corporation Pty Ltd
-#
-2c0f:3540::/32

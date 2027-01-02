@@ -1,4 +1,0 @@
-# AS395765 (NP-ASN-1)
-# Nullpoint Inc.
-#
-2602:f452::/36

@@ -1,3 +1,0 @@
-# AS48505 (KYLOS-AS)
-# Kylos sp. z o.o.
-#

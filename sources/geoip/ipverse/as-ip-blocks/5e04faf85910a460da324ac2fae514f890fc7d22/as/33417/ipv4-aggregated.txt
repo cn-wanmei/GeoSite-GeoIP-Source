@@ -1,4 +1,0 @@
-# AS33417 (AMERICAN-SAFETY-RAZOR)
-# American Safety Razor
-#
-204.126.200.0/24

@@ -1,4 +1,0 @@
-# AS402760 (DANISSANIELS)
-# Daniel T Daniels
-#
-23.161.180.0/24

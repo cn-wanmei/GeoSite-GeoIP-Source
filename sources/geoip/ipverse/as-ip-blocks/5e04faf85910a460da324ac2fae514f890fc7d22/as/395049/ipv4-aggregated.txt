@@ -1,4 +1,0 @@
-# AS395049 (PROXIMUS-1)
-# Proximus Information Technology
-#
-44.30.192.0/23

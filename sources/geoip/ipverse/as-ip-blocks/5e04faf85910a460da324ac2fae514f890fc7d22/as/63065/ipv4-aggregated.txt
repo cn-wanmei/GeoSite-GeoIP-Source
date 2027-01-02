@@ -1,5 +1,0 @@
-# AS63065 (HIBOO-NETWORKS)
-# Hiboo Networks Inc.
-#
-64.65.40.0/23
-64.65.56.0/22

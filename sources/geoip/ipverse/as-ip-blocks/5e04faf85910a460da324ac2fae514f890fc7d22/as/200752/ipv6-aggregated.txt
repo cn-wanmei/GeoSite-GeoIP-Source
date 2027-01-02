@@ -1,3 +1,0 @@
-# AS200752 (SPINNAKER-AS)
-# Spinnaker S.r.l.
-#

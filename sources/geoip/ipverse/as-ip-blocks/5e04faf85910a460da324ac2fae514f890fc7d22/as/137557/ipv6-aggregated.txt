@@ -1,4 +1,0 @@
-# AS137557 (IGCL-AS-AP)
-# International gateway co. Ltd
-#
-2402:b740::/32

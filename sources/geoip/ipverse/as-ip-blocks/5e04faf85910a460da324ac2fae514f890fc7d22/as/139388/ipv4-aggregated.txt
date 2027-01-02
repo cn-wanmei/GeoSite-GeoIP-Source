@@ -1,4 +1,0 @@
-# AS139388 (IDNIC-ABHINAWA-AS-ID)
-# PT Abhinawa Sumberdaya Asia
-#
-160.20.223.0/24

@@ -1,3 +1,0 @@
-# AS217781 (DEDISWITCH)
-# Dediswitch Datacentre Provider - FZCO
-#

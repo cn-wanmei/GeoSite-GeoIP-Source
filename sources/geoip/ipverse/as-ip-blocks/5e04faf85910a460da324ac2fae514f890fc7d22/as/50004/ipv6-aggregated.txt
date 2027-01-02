@@ -1,4 +1,0 @@
-# AS50004 (DKS-AS)
-# FO-P Gromov Evgeniy Viktorovich
-#
-2001:678:1f4::/48

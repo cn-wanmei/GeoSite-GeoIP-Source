@@ -1,4 +1,0 @@
-# AS132856 (KU-AS-NP)
-# Kathmandu University
-#
-101.251.6.0/23

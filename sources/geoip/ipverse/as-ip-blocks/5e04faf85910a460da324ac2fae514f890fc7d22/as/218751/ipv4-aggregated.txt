@@ -1,4 +1,0 @@
-# AS218751 (FONTAINE)
-# Fontaine LLC
-#
-87.192.41.0/24

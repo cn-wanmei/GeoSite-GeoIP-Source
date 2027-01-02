@@ -1,3 +1,0 @@
-# AS142058 (FASTNETWORK-AS-AP)
-# Fast Network
-#

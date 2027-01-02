@@ -1,3 +1,0 @@
-# AS3911 (MIS-AS)
-# Micron Technology Inc.
-#

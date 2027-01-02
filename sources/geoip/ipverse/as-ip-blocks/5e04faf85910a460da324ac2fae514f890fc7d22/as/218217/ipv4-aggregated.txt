@@ -1,4 +1,0 @@
-# AS218217 (PSYKOTIC-AS)
-# Psykotic Products Ltd
-#
-85.93.21.0/24

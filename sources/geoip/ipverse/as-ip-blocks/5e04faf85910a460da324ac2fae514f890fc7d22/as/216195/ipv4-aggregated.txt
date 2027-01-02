@@ -1,4 +1,0 @@
-# AS216195 (EGGIE)
-# Egbert Verhage
-#
-194.180.250.0/24

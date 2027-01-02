@@ -1,4 +1,0 @@
-# AS141322 (WYRIS-AS-IN)
-# Wyris Network Pvt Ltd
-#
-2406:d840::/32

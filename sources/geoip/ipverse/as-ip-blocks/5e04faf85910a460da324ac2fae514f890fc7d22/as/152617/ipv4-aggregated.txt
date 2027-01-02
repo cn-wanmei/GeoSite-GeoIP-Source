@@ -1,5 +1,0 @@
-# AS152617 (HYPERNET)
-# Hyper Network Technology LTD
-#
-43.242.6.0/24
-203.18.156.0/23

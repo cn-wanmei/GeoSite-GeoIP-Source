@@ -1,3 +1,0 @@
-# AS24280 (HIS-TKIDC)
-# Hitachi Systems Ltd.
-#

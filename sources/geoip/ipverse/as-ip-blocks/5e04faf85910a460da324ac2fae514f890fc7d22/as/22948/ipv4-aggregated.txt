@@ -1,4 +1,0 @@
-# AS22948 (WVUSD)
-# Walnut Valley Unified School District
-#
-216.172.224.0/19

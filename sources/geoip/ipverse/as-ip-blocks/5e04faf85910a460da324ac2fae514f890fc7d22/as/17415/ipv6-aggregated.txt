@@ -1,4 +1,0 @@
-# AS17415 (MINGYITEA-AS-TW)
-# Ming Yi Tea Farm
-#
-2406:3540::/48

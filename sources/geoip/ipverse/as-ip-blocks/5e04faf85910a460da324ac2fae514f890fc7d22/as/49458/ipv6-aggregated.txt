@@ -1,3 +1,0 @@
-# AS49458 (INTELLIN-AS)
-# JSC Intellin
-#

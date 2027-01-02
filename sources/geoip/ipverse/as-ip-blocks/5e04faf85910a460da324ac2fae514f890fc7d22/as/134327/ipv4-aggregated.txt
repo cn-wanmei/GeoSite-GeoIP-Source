@@ -1,4 +1,0 @@
-# AS134327 (FUTURISTICIDC-AS)
-# Futuristic Idc Pvt Ltd
-#
-103.36.104.0/22

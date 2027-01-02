@@ -1,4 +1,0 @@
-# AS208587 (ARKATEK-AS-2)
-# OOO ZVI Telecom
-#
-45.87.244.0/24

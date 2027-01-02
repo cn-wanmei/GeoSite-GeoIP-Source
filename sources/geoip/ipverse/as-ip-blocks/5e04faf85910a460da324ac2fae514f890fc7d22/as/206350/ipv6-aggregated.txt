@@ -1,4 +1,0 @@
-# AS206350 (OMREN)
-# Oman Research and education Network (OMREN)
-#
-2a0b:d580::/29

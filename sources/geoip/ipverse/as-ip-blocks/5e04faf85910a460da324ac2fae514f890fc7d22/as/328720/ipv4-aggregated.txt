@@ -1,4 +1,0 @@
-# AS328720 (XPEDITE-SYSTEMS)
-# Xpedite Systems (Pty) Ltd
-#
-102.222.108.0/22

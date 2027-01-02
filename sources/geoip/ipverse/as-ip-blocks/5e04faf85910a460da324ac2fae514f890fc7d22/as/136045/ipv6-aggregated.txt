@@ -1,3 +1,0 @@
-# AS136045 (DOWNSTREAM-AS-AP)
-# Downstream Connect
-#

@@ -1,3 +1,0 @@
-# AS45136 (SONIC-AS-AP)
-# Sonic Point Limited
-#

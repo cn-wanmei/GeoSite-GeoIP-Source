@@ -1,4 +1,0 @@
-# AS27566 (EQUINIX-EC-NY)
-# Equinix Inc.
-#
-198.32.110.0/24

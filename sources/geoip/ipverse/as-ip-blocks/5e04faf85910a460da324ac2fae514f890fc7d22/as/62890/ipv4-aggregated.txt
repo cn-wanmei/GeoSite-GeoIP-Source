@@ -1,4 +1,0 @@
-# AS62890 (DREAM-IN-CODE)
-# Dream in Code LLC
-#
-23.145.104.0/24

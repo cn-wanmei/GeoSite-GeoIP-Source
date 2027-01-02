@@ -1,4 +1,0 @@
-# AS34671 (TOMSKNEFTEHIM-AS)
-# Tomskneftehim Ltd.
-#
-91.193.88.0/23

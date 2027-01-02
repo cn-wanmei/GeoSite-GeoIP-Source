@@ -1,4 +1,0 @@
-# AS207471 (SOKOLHOSTING)
-# Sokol Media LTD
-#
-93.115.60.0/23

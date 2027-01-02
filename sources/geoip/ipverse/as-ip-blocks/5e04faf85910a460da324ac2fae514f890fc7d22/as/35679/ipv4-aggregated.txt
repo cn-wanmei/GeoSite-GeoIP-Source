@@ -1,4 +1,0 @@
-# AS35679 (OFFENBACH-AS)
-# Stadtverwaltung Offenbach
-#
-86.111.232.0/21

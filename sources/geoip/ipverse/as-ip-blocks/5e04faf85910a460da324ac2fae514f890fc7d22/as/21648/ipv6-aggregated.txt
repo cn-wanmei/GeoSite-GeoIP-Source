@@ -1,3 +1,0 @@
-# AS21648 (SNINET-1)
-# SageNet
-#

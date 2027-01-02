@@ -1,4 +1,0 @@
-# AS202668 (LIKENET-AS)
-# Karelova Olena Viktorivna
-#
-146.158.30.0/24

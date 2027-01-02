@@ -1,5 +1,0 @@
-# AS205700 (ASIT-SWF)
-# TeleMark Telekommunikationsgesellschaft Mark mbH
-#
-153.92.41.0/24
-153.92.47.0/24

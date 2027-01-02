@@ -1,4 +1,0 @@
-# AS47060 (BMA)
-# Bermuda Monetary Authority
-#
-74.114.240.0/22

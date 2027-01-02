@@ -1,4 +1,0 @@
-# AS63046 (BRAVE)
-# Brave Software Inc.
-#
-209.135.183.0/24

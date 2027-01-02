@@ -1,4 +1,0 @@
-# AS142031 (JUNAIRANETWORK-AS-AP)
-# Junaira Network
-#
-160.250.52.0/23

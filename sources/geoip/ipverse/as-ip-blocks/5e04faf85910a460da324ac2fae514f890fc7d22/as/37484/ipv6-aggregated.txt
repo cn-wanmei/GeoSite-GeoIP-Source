@@ -1,4 +1,0 @@
-# AS37484 (LASERNET)
-# Lasernet (Pty) Ltd
-#
-2c0f:f838::/32

@@ -1,4 +1,0 @@
-# AS200315 (AE-NETCONNECT)
-# NetConnect Innovations LLC
-#
-185.194.188.0/22

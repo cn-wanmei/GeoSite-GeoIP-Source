@@ -1,4 +1,0 @@
-# AS37053 (RSAWEB-AS)
-# RSAWEB (PTY) LTD
-#
-2c0f:f800::/28

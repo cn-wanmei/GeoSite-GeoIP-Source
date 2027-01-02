@@ -1,4 +1,0 @@
-# AS141130 (IDNIC-DWG-AS-ID)
-# PT Dinar Wahana Gemilang
-#
-103.158.96.0/23

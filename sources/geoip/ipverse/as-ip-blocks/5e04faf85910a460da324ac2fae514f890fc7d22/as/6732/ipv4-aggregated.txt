@@ -1,4 +1,0 @@
-# AS6732 (ZWIEBELRING-AS)
-# Patrick Velder
-#
-193.247.146.0/24

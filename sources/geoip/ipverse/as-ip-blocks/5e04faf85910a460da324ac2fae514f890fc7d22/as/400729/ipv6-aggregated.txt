@@ -1,3 +1,0 @@
-# AS400729 (AS-BWLOG)
-# Bandwidth Logic Inc.
-#

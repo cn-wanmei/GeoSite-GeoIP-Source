@@ -1,4 +1,0 @@
-# AS132494 (UTHM-AS-AP)
-# Universiti Tun Hussein Onn Malaysia
-#
-103.31.34.0/23

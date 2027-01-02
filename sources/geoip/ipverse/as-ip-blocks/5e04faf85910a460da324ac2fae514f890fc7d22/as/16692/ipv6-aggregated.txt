@@ -1,4 +1,0 @@
-# AS16692 (HHMI)
-# Howard Hughes Medical Institute
-#
-2620:110:1::/48

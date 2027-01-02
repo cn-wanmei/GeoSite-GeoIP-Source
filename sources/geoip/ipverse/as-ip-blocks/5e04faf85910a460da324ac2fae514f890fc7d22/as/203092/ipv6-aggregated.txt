@@ -1,3 +1,0 @@
-# AS203092 (FLIGHTRADAR24)
-# Flightradar24 AB
-#

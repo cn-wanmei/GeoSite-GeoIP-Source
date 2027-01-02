@@ -1,4 +1,0 @@
-# AS211508 (DOS)
-# Educational Fund Talent and success
-#
-176.208.128.0/19

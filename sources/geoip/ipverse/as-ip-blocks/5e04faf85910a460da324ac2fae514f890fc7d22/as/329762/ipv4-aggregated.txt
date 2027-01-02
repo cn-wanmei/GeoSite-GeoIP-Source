@@ -1,4 +1,0 @@
-# AS329762 (MAIL2-INTERNET)
-# 2Mail Internet (Pty) Ltd
-#
-102.202.55.0/24

@@ -1,4 +1,0 @@
-# AS153720 (MARKDELANY-AS-AP)
-# Mark Delany
-#
-2001:df5:1bc0::/48

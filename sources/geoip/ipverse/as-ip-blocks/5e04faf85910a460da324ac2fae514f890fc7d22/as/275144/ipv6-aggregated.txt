@@ -1,4 +1,0 @@
-# AS275144 (NUETEL)
-# NUETEL S.R.L.
-#
-2803:6cb0::/32

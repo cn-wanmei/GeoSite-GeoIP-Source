@@ -1,4 +1,0 @@
-# AS393595 (INFOZILLION-BD)
-# IPvision
-#
-104.193.39.0/24

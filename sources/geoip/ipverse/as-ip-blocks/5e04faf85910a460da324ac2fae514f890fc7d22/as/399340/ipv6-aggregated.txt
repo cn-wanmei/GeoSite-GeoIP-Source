@@ -1,3 +1,0 @@
-# AS399340 (IHMEAGLE-EAGLEWIRELESS)
-# Eagle Wireless
-#

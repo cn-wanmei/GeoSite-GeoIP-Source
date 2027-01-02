@@ -1,4 +1,0 @@
-# AS204464 (SHRDSERV)
-# SharedServ Ltd
-#
-38.17.112.0/22

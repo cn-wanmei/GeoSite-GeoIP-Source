@@ -1,4 +1,0 @@
-# AS399325 (APOG-GMU)
-# Boldyn Networks Higher Ed LLC
-#
-76.78.140.0/23

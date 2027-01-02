@@ -1,5 +1,0 @@
-# AS32856 (HAEMONETICS-CANADA-LTD)
-# Haemonetics Canada Ltd
-#
-208.118.90.0/24
-216.6.201.0/24

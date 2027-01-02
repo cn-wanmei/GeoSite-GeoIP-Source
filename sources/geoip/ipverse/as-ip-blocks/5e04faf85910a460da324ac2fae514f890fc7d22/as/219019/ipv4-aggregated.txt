@@ -1,4 +1,0 @@
-# AS219019 (ETEBARSANJI-IRAN)
-# Etebarsanji Iran PJSC
-#
-212.80.29.0/24

@@ -1,4 +1,0 @@
-# AS137065 (TAIPAN1-AS-AP)
-# Taipan Networx Pty Ltd
-#
-103.187.138.0/23

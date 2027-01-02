@@ -1,4 +1,0 @@
-# AS262361 (DEZNET-TELECOM)
-# Deznet Telecom Ltda.
-#
-2804:844::/38

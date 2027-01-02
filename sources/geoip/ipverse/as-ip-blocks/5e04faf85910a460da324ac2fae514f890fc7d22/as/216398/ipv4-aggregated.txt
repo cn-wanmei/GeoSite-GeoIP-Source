@@ -1,4 +1,0 @@
-# AS216398 (HPI)
-# Hasso Plattner Institut fuer Digital Engineering gGmbH
-#
-193.25.173.0/24

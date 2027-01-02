@@ -1,4 +1,0 @@
-# AS59135 (IDNIC-SDK-AS-ID)
-# PT Suraloka Digital Kreatif
-#
-103.7.226.0/23

@@ -1,4 +1,0 @@
-# AS208272 (VR-AS-FI)
-# VR-Group Ltd
-#
-2a0b:7980::/29

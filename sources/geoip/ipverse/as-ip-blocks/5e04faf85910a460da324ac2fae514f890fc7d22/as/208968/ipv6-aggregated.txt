@@ -1,5 +1,0 @@
-# AS208968 (AVACON-CONNECT-DE)
-# Avacon Connect GmbH
-#
-2a0e:ab05::/32
-2a0e:ab06::/31

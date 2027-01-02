@@ -1,4 +1,0 @@
-# AS57260 (FERATEL-CH-AS)
-# feratel Schweiz AG
-#
-193.41.136.0/23

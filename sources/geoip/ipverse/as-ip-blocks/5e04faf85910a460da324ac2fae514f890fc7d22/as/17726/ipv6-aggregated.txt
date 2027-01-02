@@ -1,4 +1,0 @@
-# AS17726 (CAMNET-AS)
-# Telecom Cambodia (T.C.)
-#
-2401:a700::/32

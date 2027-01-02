@@ -1,4 +1,0 @@
-# AS2547 (BMENET-AS)
-# Budapest University of Technology and Economics
-#
-152.66.0.0/16

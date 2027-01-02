@@ -1,3 +1,0 @@
-# AS50577 (INTELSC-AS)
-# Intelsc Ltd.
-#

@@ -1,4 +1,0 @@
-# AS141473 (JESSOREIT-AS-AP)
-# Jessore IT
-#
-2406:d9c0::/32

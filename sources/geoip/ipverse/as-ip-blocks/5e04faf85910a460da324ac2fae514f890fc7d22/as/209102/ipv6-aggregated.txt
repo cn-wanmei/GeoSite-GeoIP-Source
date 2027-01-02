@@ -1,4 +1,0 @@
-# AS209102 (ALFASERVICE)
-# Alfa Service s.r.l.
-#
-2a09:c3c0::/29

@@ -1,3 +1,0 @@
-# AS50396 (FORMAT-C-AS)
-# LLC Format-center
-#

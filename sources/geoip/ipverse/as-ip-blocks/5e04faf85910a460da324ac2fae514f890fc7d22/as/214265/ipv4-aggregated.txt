@@ -1,4 +1,0 @@
-# AS214265 (YAKO-AS)
-# Yako Telecom SRL
-#
-89.18.30.0/23

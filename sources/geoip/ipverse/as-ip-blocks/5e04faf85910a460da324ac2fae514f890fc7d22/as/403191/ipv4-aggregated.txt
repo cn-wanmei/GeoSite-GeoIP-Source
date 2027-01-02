@@ -1,4 +1,0 @@
-# AS403191 (YUGNET-CORE)
-# Yugandhar Veeramachaneni
-#
-23.141.152.0/24

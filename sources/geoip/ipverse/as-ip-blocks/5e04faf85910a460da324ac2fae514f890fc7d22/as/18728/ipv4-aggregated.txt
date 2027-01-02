@@ -1,4 +1,0 @@
-# AS18728 (ISINJ)
-# Instructional Systems Inc.
-#
-63.115.50.0/24

@@ -1,4 +1,0 @@
-# AS204762 (AYEDO)
-# Ayedo Cloud Solutions GmbH
-#
-2a14:2440::/47

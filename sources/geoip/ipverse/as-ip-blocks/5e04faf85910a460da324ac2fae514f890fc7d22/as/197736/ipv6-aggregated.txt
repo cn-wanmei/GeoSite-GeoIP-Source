@@ -1,4 +1,0 @@
-# AS197736 (MB)
-# Matteo Berrettoni
-#
-2a06:9801:2f3::/48

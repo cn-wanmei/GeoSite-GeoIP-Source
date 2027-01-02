@@ -1,4 +1,0 @@
-# AS215419 (KARIZANTA)
-# Karizanta LTD
-#
-194.61.3.0/24

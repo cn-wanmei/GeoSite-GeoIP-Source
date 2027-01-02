@@ -1,4 +1,0 @@
-# AS42211 (MDE-AS)
-# Ministerio de Defensa
-#
-193.33.2.0/23

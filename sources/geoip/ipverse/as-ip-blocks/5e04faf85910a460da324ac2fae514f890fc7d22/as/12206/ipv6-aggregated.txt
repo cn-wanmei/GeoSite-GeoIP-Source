@@ -1,4 +1,0 @@
-# AS12206 (DNPNE)
-# DNP Networks
-#
-2602:f315::/40

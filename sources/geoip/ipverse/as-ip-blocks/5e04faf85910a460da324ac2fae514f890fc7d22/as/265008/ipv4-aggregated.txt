@@ -1,4 +1,0 @@
-# AS265008 (TI-CONNECT)
-# T.I Connect LTDA
-#
-170.0.60.0/22

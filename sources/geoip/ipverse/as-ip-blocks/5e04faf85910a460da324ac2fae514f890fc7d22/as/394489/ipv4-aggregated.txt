@@ -1,4 +1,0 @@
-# AS394489 (LAMINAR-NETWORKS-01)
-# Laminar Networks LLC
-#
-199.184.96.0/22

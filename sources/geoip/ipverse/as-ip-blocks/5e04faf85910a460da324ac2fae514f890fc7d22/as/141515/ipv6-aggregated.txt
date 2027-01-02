@@ -1,4 +1,0 @@
-# AS141515 (CPF2013-AS)
-# Cyber Peace Foundation
-#
-2001:df4:dac0::/48

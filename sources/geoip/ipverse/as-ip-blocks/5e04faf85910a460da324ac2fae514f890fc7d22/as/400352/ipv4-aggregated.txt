@@ -1,4 +1,0 @@
-# AS400352 (AFS-TX-01)
-# AFS Logistics LLC
-#
-199.88.206.0/24

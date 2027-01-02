@@ -1,4 +1,0 @@
-# AS153043 (LINKLYPTYLTD-AS-AP)
-# Linkly Pty Ltd
-#
-160.25.16.0/24

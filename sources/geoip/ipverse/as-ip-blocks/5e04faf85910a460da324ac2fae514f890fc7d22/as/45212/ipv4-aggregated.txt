@@ -1,4 +1,0 @@
-# AS45212 (SECCOM-SYD-AS-AP)
-# Seccom Networks Pty Ltd
-#
-116.66.224.0/21

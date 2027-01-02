@@ -1,4 +1,0 @@
-# AS219088 (F6-INNOVATIONS)
-# JSC F6 Innovations
-#
-153.80.248.0/24

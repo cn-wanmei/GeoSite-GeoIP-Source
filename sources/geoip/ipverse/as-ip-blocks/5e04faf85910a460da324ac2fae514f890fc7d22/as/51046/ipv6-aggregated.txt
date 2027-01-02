@@ -1,4 +1,0 @@
-# AS51046 (BRINGOIE)
-# Bringo Limited
-#
-2a13:24c0::/32

@@ -1,4 +1,0 @@
-# AS202928 (Z-IX-AS)
-# Armin Fisslthaler
-#
-44.31.213.0/24

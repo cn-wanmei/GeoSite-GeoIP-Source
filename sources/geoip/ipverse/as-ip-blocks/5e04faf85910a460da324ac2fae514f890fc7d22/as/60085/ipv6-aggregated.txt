@@ -1,3 +1,0 @@
-# AS60085 (CONNECT-AS)
-# LLC Connect
-#

@@ -1,5 +1,0 @@
-# AS27180 (ACETOMATO)
-# Ace Tomato Company
-#
-2602:f6f5::/40
-2602:f712::/40

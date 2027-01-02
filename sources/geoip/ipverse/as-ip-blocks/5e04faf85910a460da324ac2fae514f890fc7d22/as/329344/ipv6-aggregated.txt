@@ -1,4 +1,0 @@
-# AS329344 (RIGHT-ADVANCED-BUSINESS-CO-LTD)
-# right advanced business co ltd
-#
-2c0f:1e40::/32

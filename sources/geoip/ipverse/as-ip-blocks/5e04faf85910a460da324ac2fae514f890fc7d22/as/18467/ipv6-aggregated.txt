@@ -1,4 +1,0 @@
-# AS18467 (AXIOM-TECH)
-# Axiom Technologies LLC
-#
-2607:3440::/32

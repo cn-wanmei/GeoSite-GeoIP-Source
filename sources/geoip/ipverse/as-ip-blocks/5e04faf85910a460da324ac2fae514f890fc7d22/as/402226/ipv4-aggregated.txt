@@ -1,4 +1,0 @@
-# AS402226 (ONLYSCANS)
-# OnlyScans LLC
-#
-68.69.177.0/24

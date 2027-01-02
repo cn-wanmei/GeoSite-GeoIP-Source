@@ -1,4 +1,0 @@
-# AS265497 (ALTAVISTA-TELECOMUNICACOES)
-# AltaVista Telecomunicações LTDA
-#
-168.197.184.0/22

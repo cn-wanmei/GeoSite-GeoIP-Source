@@ -1,4 +1,0 @@
-# AS264997 (DIRECT-TELECOM)
-# Direct Telecom Ltda
-#
-2804:3128::/32

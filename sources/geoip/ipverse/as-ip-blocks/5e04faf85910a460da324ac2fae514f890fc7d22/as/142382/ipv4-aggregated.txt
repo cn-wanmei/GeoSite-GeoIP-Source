@@ -1,7 +1,0 @@
-# AS142382 (IDNIC-KLINIKTECH-ID)
-# PT Klinik Digital Indonesia
-#
-31.56.74.0/24
-31.56.121.0/24
-31.56.199.0/24
-103.172.18.0/23

@@ -1,4 +1,0 @@
-# AS134870 (BNIPL-AS)
-# Broad Net India Private Limited
-#
-103.134.128.0/22

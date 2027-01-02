@@ -1,4 +1,0 @@
-# AS274357 (A-J-OLIVEIRA-NETVELOX)
-# A J Oliveira Netvelox LTDA
-#
-177.185.109.0/24

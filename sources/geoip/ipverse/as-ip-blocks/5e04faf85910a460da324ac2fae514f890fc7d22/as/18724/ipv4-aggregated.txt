@@ -1,4 +1,0 @@
-# AS18724 (BHR)
-# Blue Hills Regional Vocational Technical School
-#
-38.111.53.0/24

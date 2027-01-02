@@ -1,4 +1,0 @@
-# AS141602 (IDNIC-INOVASIPINTAR-AS-ID)
-# PT Inovasi Teknologi Pintar
-#
-2401:3a0::/32

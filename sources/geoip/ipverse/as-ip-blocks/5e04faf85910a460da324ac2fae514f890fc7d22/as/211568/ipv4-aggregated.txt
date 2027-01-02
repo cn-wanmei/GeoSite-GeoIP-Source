@@ -1,4 +1,0 @@
-# AS211568 (DPDDE)
-# DPD Deutschland GmbH
-#
-185.224.242.0/24

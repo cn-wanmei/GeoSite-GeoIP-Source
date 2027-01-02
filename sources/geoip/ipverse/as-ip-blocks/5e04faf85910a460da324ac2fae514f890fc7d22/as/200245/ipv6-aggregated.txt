@@ -1,4 +1,0 @@
-# AS200245 (MANCHENUMOP-ASN)
-# Syndicat Mixte Manche Numerique
-#
-2a13:2240::/29

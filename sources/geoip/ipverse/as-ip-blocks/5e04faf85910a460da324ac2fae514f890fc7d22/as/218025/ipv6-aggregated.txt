@@ -1,4 +1,0 @@
-# AS218025 (NETRUM-CLOUD)
-# Sandro Kvekveskiri
-#
-2a14:7583:ef47::/48

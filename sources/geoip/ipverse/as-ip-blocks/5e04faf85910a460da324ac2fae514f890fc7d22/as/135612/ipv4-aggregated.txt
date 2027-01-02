@@ -1,5 +1,0 @@
-# AS135612 (HYDROELECTRIC-AS-AP)
-# Hydro-Electric Corporation
-#
-103.76.176.0/23
-203.2.158.0/23

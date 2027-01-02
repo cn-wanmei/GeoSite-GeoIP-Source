@@ -1,4 +1,0 @@
-# AS45871 (RWTS-AS-AP)
-# Real World Technology Solutions Pty Ltd
-#
-180.94.232.0/22

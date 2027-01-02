@@ -1,4 +1,0 @@
-# AS401983 (BINGHAM-MEMORIAL-HOSPITAL)
-# Bingham Memorial Hospital
-#
-161.108.211.0/24

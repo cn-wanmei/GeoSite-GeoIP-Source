@@ -1,4 +1,0 @@
-# AS41271 (ELDIK-BANK-AS)
-# Eldik Bank OJSC
-#
-93.170.178.0/23

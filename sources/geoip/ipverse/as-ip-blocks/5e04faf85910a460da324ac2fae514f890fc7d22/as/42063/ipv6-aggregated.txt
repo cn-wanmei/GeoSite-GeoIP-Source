@@ -1,4 +1,0 @@
-# AS42063 (ISKV)
-# BITMARCK GmbH
-#
-2001:67c:2fdc::/48

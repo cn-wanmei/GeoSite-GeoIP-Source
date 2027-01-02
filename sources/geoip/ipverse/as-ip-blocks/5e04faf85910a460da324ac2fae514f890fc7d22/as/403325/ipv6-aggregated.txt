@@ -1,4 +1,0 @@
-# AS403325 (PACKETPAPER)
-# PacketPaper LLC
-#
-2602:f228::/40

@@ -1,4 +1,0 @@
-# AS199546 (MOSCOMNET-AS)
-# Moscomnet LLC
-#
-2a01:f880::/29

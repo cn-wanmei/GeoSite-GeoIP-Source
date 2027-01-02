@@ -1,3 +1,0 @@
-# AS22342 (GCSOM)
-# Geisinger System Services
-#

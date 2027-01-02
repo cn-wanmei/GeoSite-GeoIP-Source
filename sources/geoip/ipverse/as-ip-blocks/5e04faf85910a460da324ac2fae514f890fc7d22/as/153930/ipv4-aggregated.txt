@@ -1,4 +1,0 @@
-# AS153930 (TUNETALKSDNBHD-AS-AP)
-# Tune Talk Sdn. Bhd
-#
-165.99.144.0/23

@@ -1,4 +1,0 @@
-# AS205947 (NDC-ICT-SOLUTIONS)
-# NDC ICT Solutions s.r.o.
-#
-85.217.167.0/24

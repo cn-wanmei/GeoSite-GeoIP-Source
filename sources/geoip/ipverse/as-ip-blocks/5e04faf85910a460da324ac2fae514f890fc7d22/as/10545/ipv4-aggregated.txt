@@ -1,4 +1,0 @@
-# AS10545 (LCOL)
-# University of Lynchburg
-#
-206.168.12.0/24

@@ -1,4 +1,0 @@
-# AS151420 (IDNIC-BUKEFIBER-AS-ID)
-# PT Alakkon Fiber Indonesia
-#
-160.236.55.0/24

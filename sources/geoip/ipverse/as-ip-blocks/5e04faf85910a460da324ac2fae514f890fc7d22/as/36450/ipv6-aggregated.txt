@@ -1,3 +1,0 @@
-# AS36450 (UTSYSADM-AS-1)
-# The University of Texas System
-#

@@ -1,4 +1,0 @@
-# AS271388 (WEB-PROVEDOR)
-# WEB Provedor
-#
-2804:7ab8::/32

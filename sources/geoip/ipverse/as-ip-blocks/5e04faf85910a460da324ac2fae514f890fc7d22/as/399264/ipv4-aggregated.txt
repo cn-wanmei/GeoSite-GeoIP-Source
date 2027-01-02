@@ -1,4 +1,0 @@
-# AS399264 (AS-DATACOM-CA)
-# DataCom Network Services Inc.
-#
-205.210.148.0/24

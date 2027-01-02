@@ -1,4 +1,0 @@
-# AS16725 (PHILLYIX-CACHES)
-# Philadelphia Internet Exchange
-#
-2602:fa68::/40

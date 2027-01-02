@@ -1,3 +1,0 @@
-# AS51541 (BITFACTOR-AS)
-# Bitfactor SRL
-#

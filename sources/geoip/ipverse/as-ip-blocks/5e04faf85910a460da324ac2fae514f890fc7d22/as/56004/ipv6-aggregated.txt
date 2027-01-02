@@ -1,4 +1,0 @@
-# AS56004 (SHRX)
-# Shanghai Online Information Network Co. Ltd
-#
-2405:d900::/32

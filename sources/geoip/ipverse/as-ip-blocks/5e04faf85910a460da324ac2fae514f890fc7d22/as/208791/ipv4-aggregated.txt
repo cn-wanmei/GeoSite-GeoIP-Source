@@ -1,4 +1,0 @@
-# AS208791 (KOSTIK-AS)
-# Kostik Yuri
-#
-45.85.36.0/22

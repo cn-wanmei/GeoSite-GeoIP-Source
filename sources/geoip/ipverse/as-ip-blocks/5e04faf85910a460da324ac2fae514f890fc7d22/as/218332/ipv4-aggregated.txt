@@ -1,4 +1,0 @@
-# AS218332 (BIMAS-AS)
-# BIM Birlesik Magazalar A.S
-#
-153.56.212.0/24

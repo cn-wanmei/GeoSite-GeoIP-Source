@@ -1,4 +1,0 @@
-# AS396836 (LYMEFIBER-01)
-# LymeFiber
-#
-2604:24e0::/32

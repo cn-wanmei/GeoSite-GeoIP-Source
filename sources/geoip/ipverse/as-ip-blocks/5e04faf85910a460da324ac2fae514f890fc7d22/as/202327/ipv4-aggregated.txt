@@ -1,4 +1,0 @@
-# AS202327 (MOZOLUK-AS)
-# FOP Mozoluk Vladimir Arkadievich
-#
-185.235.217.0/24

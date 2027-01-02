@@ -1,4 +1,0 @@
-# AS399574 (RCCD-ASN)
-# Riverside Community College District
-#
-209.129.0.0/23

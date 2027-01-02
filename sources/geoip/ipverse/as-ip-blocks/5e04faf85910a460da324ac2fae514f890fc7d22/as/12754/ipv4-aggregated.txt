@@ -1,4 +1,0 @@
-# AS12754 (COOLNET)
-# Coolnet New Communication Provider
-#
-188.225.128.0/17

@@ -1,4 +1,0 @@
-# AS201000 (WHIZZY-FTTX)
-# Js Whizzy Internet Limited
-#
-2a03:8260::/32

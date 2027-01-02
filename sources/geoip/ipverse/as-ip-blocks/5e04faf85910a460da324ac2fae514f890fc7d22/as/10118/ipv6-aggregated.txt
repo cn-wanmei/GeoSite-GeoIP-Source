@@ -1,4 +1,0 @@
-# AS10118 (HTCL-IAS-HK-AP)
-# HGC Global Communications Limited
-#
-2407:3100::/32

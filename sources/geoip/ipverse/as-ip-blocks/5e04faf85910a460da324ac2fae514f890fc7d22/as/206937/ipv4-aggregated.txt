@@ -1,4 +1,0 @@
-# AS206937 (INTER-TEAM)
-# Inter-Team sp. z o.o.
-#
-157.25.150.0/24

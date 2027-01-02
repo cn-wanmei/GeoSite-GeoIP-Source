@@ -1,4 +1,0 @@
-# AS6700 (BEOTEL-AS)
-# TELEKOM SRBIJA a.d.
-#
-2a02:e40::/32

@@ -1,4 +1,0 @@
-# AS207920 (FEREIDOON-HEDAYATINIA)
-# Fereidoon Hedayatinia
-#
-194.53.118.0/23

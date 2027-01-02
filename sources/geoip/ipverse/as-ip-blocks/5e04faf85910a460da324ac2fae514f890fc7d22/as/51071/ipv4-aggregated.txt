@@ -1,4 +1,0 @@
-# AS51071 (SIBTELEKOM-AS)
-# SibTeleCom Ltd.
-#
-91.216.129.0/24

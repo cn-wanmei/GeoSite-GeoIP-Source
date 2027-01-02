@@ -1,4 +1,0 @@
-# AS35339 (CZ-AS)
-# AtNOC GmbH
-#
-2a02:b18::/32

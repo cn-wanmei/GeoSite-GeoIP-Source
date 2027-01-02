@@ -1,4 +1,0 @@
-# AS153105 (IDNIC-NADAFREEDOM-AS-ID)
-# PT Nada Freedom Indonesia
-#
-160.25.236.0/23

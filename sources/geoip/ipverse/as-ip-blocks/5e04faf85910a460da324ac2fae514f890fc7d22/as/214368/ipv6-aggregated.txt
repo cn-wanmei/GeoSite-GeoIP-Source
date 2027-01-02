@@ -1,4 +1,0 @@
-# AS214368 (SCAMP)
-# Oleksandr Radchenko
-#
-2a01:ea05::/32

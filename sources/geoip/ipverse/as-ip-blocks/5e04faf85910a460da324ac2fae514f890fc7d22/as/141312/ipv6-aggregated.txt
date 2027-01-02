@@ -1,5 +1,0 @@
-# AS141312 (ASPIRAR-AS)
-# Aspirare Technologies Private Limited
-#
-2400:cc20:1::/48
-2400:cc20:2::/48

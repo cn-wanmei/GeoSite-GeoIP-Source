@@ -1,4 +1,0 @@
-# AS402955 (SHS-VMS-01)
-# Varian Medical Systems
-#
-206.208.0.0/24

@@ -1,3 +1,0 @@
-# AS11377 (SENDGRID)
-# SendGrid Inc.
-#

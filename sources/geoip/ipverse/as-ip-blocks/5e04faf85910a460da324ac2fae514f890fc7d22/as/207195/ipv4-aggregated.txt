@@ -1,4 +1,0 @@
-# AS207195 (IPWHOLESALE)
-# Intelligent Exchanges Limited
-#
-185.163.68.0/22

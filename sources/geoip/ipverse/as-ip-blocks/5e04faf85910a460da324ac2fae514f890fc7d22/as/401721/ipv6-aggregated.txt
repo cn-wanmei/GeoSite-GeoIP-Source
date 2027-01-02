@@ -1,4 +1,0 @@
-# AS401721 (EVOLUTIONFIBER-US-TX)
-# Evolution Fiber LLC
-#
-2602:f655:80::/42

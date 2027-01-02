@@ -1,4 +1,0 @@
-# AS139360 (E2-CLOUD-AS-AP)
-# Blue Apache Pty Ltd
-#
-202.47.124.0/24

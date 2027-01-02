@@ -1,3 +1,0 @@
-# AS39907 (BACKUP-PL-AS)
-# BACKUP.PL Sp. z o.o.
-#

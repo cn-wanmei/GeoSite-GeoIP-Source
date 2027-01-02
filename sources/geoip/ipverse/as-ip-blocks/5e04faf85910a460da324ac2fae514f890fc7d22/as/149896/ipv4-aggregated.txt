@@ -1,4 +1,0 @@
-# AS149896 (IDNIC-AZKYAL-AS-ID)
-# PT Azkyal Network Madina
-#
-103.189.112.0/23

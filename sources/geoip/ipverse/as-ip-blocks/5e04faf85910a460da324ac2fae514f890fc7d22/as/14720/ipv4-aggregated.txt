@@ -1,4 +1,0 @@
-# AS14720 (GAMMANETWORKING-EAST)
-# Gamma Networking Inc.
-#
-66.152.64.0/19

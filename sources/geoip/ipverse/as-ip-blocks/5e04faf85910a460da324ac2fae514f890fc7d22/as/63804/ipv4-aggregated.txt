@@ -1,4 +1,0 @@
-# AS63804 (DOVA-YFM-NET)
-# DOVA Corporation
-#
-101.78.4.0/23

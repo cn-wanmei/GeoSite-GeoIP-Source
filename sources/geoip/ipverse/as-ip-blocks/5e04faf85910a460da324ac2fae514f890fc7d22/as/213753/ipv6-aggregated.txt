@@ -1,4 +1,0 @@
-# AS213753 (INTEREDGE)
-# InterEdge B.V.
-#
-2a00:9c20::/32

@@ -1,4 +1,0 @@
-# AS232 (OPENAI)
-# OpenAI OpCo LLC
-#
-2604:f24:8001::/48

@@ -1,3 +1,0 @@
-# AS12979 (TSINET)
-# JSC Transinfoset
-#

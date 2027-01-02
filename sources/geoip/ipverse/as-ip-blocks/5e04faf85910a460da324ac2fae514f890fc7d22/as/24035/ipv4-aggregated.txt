@@ -1,4 +1,0 @@
-# AS24035 (MOFA-AS-VN)
-# Ministry of Foreign Affairs of Vietnam - MOFA
-#
-202.6.2.0/24

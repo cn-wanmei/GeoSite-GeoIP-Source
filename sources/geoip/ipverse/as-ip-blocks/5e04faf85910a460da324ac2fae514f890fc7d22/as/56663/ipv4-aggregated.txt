@@ -1,4 +1,0 @@
-# AS56663 (SVAROG-AS)
-# Partner Yug LLC
-#
-91.226.132.0/22

@@ -1,5 +1,0 @@
-# AS393448 (LIBERALLY-CLOUD)
-# Liberally Network LLC
-#
-66.235.110.0/24
-160.22.156.0/24

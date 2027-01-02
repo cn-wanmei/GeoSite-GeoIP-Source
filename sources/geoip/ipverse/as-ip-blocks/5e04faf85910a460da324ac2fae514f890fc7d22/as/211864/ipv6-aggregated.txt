@@ -1,4 +1,0 @@
-# AS211864 (NESSUS-RESIDENTIAL)
-# Nessus GmbH
-#
-2602:fed2:7043::/48

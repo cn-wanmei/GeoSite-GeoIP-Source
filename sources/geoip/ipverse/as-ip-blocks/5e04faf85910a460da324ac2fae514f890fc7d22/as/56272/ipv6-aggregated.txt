@@ -1,4 +1,0 @@
-# AS56272 (PULSE-IN)
-# Pulse Telesystems Pvt Ltd
-#
-2404:5440::/44

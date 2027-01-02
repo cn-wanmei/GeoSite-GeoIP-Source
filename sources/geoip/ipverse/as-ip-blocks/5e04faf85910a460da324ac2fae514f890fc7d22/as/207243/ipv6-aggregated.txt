@@ -1,4 +1,0 @@
-# AS207243 (DE-MIELE-AS207243)
-# Miele & Cie. KG
-#
-2a09:6f80::/29

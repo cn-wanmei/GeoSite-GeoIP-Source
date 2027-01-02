@@ -1,4 +1,0 @@
-# AS209763 (IKINVESTOR-AS)
-# IK Investor JSC
-#
-2a11:8945::/32

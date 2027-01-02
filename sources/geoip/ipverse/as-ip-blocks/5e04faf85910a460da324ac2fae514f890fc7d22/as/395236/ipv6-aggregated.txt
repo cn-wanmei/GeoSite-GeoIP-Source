@@ -1,4 +1,0 @@
-# AS395236 (STARTELCO)
-# Star Communications
-#
-2604:bd40::/32

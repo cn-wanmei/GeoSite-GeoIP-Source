@@ -1,3 +1,0 @@
-# AS55119 (DG-ASN1)
-# Digital Guardian Inc.
-#

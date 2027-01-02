@@ -1,4 +1,0 @@
-# AS218366 (FR-THEOMICHELGR-20261015)
-# Theo Michel Grandmontagne Pavlovic trading as Qoriz Hosting
-#
-2a0c:b641:f00::/44

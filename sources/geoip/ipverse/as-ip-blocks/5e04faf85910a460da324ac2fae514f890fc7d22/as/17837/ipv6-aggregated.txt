@@ -1,3 +1,0 @@
-# AS17837 (KCP-AS)
-# NHN KCP Corp.
-#

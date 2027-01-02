@@ -1,4 +1,0 @@
-# AS262381 (NETCOMET-COMERCIO-SERVICOS)
-# NETCOMET Comércio e Serviços Ltda.
-#
-2804:89c::/32

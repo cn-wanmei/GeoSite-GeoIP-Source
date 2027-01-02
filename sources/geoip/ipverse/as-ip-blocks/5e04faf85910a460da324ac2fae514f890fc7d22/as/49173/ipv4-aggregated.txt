@@ -1,5 +1,0 @@
-# AS49173 (ASN-TELECABLE)
-# Olivenet Network S.L.
-#
-185.141.242.0/24
-194.146.28.0/22

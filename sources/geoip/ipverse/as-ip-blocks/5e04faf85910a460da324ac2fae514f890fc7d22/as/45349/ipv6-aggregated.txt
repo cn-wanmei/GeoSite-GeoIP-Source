@@ -1,4 +1,0 @@
-# AS45349 (TFL-AS-AP)
-# InterNet Services Telecom Fiji Ltd.
-#
-2406:f800::/32

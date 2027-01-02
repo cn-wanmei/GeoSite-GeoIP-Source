@@ -1,4 +1,0 @@
-# AS264859 (COMUNICACIONES-CABLEVISION)
-# Comunicaciones Cablevision Ltda.
-#
-2803:c980::/32

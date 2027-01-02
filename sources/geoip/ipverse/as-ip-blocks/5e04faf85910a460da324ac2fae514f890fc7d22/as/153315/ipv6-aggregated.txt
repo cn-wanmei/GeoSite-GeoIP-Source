@@ -1,4 +1,0 @@
-# AS153315 (UNIBEAM-AS-AP)
-# Unibeam Networks Pty Ltd
-#
-2401:c0e0::/40

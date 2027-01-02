@@ -1,4 +1,0 @@
-# AS394760 (SAUCESERVERSCORP-01)
-# Sauce Servers LLC
-#
-2602:fb30::/40

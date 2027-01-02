@@ -1,4 +1,0 @@
-# AS137495 (SKN-NZ-AS)
-# Skyline Networks NZ Ltd
-#
-103.105.20.0/23

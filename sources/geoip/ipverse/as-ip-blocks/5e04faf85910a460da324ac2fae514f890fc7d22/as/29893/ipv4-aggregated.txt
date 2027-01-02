@@ -1,4 +1,0 @@
-# AS29893 (CHATANGO)
-# Chatango LLC
-#
-208.93.228.0/22

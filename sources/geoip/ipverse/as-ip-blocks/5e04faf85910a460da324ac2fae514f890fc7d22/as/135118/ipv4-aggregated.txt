@@ -1,4 +1,0 @@
-# AS135118 (TCOTCOA-AS-AP)
-# The Corporation of the City of Adelaide
-#
-103.209.191.0/24

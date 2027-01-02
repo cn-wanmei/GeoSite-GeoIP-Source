@@ -1,4 +1,0 @@
-# AS197362 (FIKSNETWORK)
-# Fiks Networks SH.P.K.
-#
-201.3.233.0/24

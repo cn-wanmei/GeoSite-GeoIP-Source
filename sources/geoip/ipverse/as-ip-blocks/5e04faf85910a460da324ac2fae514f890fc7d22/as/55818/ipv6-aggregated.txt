@@ -1,4 +1,0 @@
-# AS55818 (MCIX-AS-AP)
-# MC-IX Matrix Internet Exchange RS-1
-#
-2404:c000::/32

@@ -1,4 +1,0 @@
-# AS21654 (BOLD-SKIDMORE)
-# Boldyn Networks Higher Ed LLC
-#
-204.137.250.0/24

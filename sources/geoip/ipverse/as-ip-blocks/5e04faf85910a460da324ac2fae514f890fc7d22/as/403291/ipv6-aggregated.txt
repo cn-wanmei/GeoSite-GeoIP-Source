@@ -1,4 +1,0 @@
-# AS403291 (AS-MAXHQ)
-# MaxHQ Networks
-#
-2620:3:c000::/48

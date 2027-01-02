@@ -1,4 +1,0 @@
-# AS142122 (NETZONECOMPUTERS-AS-AP)
-# Netzone Computers
-#
-103.166.152.0/23

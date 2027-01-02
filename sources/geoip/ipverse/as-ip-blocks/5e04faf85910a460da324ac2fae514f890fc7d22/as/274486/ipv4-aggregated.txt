@@ -1,4 +1,0 @@
-# AS274486 (RAPIDANET-TECNOLOGIAS)
-# Rapidanet Tecnologias Ltda
-#
-186.195.170.0/23

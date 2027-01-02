@@ -1,4 +1,0 @@
-# AS206613 (TIPSPORT-NET-AS)
-# Tipsport.net a.s.
-#
-2001:678:320::/48

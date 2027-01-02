@@ -1,3 +1,0 @@
-# AS396184 (MSCC-SOC)
-# Microsemi Corporation
-#

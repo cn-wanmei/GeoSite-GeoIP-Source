@@ -1,4 +1,0 @@
-# AS328725 (ADVANLINK-AS)
-# Advanlink Lda
-#
-102.222.92.0/22

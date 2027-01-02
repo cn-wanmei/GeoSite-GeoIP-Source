@@ -1,4 +1,0 @@
-# AS19344 (BESOV)
-# Sovereign-Sol LLC
-#
-216.10.30.0/24

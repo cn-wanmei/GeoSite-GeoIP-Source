@@ -1,4 +1,0 @@
-# AS263927 (MARCIO-MORGUENROTH)
-# Marcio Morguenroth EPP
-#
-138.219.32.0/22

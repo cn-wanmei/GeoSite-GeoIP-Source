@@ -1,4 +1,0 @@
-# AS272774 (GLAUBER-SANTOS-NOVAES)
-# Glauber Santos de Novaes ME - IRAQUARANET FIBRA
-#
-2804:887c::/32

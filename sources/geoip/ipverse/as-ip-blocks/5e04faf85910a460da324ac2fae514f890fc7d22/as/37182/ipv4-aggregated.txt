@@ -1,4 +1,0 @@
-# AS37182 (TERNET)
-# Tanzania Education And Research Network
-#
-41.93.0.0/17

@@ -1,4 +1,0 @@
-# AS138336 (POTATO)
-# The Potato
-#
-2403:b840::/32

@@ -1,4 +1,0 @@
-# AS214533 (FIRSTROUTE)
-# Sebastian Fenske
-#
-2a0c:b641:e00::/47

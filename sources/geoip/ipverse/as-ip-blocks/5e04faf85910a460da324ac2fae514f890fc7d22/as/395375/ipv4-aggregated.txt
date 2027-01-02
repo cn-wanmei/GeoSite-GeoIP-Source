@@ -1,4 +1,0 @@
-# AS395375 (AMC-ASN)
-# Athens Micro
-#
-192.104.13.0/24

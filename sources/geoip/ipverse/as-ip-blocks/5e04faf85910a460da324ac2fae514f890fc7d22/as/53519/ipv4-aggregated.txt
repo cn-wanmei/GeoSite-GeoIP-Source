@@ -1,6 +1,0 @@
-# AS53519 (CMHC-ASN)
-# Central Maine Medical Family
-#
-206.208.202.0/24
-206.208.205.0/24
-206.208.206.0/23

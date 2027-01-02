@@ -1,4 +1,0 @@
-# AS32559 (AMHERST-COLLEGE)
-# Amherst College
-#
-148.85.192.0/18

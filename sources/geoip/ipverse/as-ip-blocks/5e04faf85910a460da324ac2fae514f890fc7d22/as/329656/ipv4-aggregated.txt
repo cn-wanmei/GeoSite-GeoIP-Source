@@ -1,4 +1,0 @@
-# AS329656 (SKYSURF)
-# Skysurf Limited
-#
-102.204.14.0/24

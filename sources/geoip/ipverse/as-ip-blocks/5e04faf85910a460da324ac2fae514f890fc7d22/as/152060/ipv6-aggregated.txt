@@ -1,4 +1,0 @@
-# AS152060 (IDNIC-SBLNET-AS-ID)
-# PT Surya Bestari Lestari
-#
-2a06:9f44:100::/40

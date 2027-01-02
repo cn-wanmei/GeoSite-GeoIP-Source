@@ -1,4 +1,0 @@
-# AS56200 (GCC-NETOPS-GU)
-# Guam Community College
-#
-203.215.52.0/22

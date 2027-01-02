@@ -1,4 +1,0 @@
-# AS206190 (HORIZON-SCOPE-IQ)
-# Alathrae Company for Information Technology Limited
-#
-185.194.10.0/23

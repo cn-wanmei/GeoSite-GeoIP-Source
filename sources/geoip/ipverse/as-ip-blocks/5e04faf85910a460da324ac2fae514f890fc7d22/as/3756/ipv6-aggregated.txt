@@ -1,4 +1,0 @@
-# AS3756 (NYSERNET3-AS)
-# NYSERNet
-#
-2620:f:1::/48

@@ -1,3 +1,0 @@
-# AS35780 (LOGIX-AS)
-# Logix Telecom LLC
-#

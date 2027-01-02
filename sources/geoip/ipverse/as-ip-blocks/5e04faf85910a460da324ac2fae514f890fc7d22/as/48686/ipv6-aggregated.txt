@@ -1,4 +1,0 @@
-# AS48686 (SOLTECH-ASN)
-# oRe Networks Limited
-#
-2001:678:8a8::/48

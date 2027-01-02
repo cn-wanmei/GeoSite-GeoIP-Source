@@ -1,4 +1,0 @@
-# AS152631 (XYHELPER-AS-AP)
-# Xyhelper Inc
-#
-2406:840:fecb::/48

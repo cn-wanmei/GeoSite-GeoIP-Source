@@ -1,4 +1,0 @@
-# AS329408 (MARVELTEC)
-# Marveltec
-#
-102.209.156.0/22

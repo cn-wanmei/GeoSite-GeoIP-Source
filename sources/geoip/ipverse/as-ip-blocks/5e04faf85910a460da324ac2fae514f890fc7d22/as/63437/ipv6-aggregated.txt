@@ -1,4 +1,0 @@
-# AS63437 (ARBOREAL-STUDIOS-01)
-# Arboreal Studios Inc.
-#
-2602:f94a::/48

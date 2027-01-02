@@ -1,4 +1,0 @@
-# AS403157 (MISCONFIGURED)
-# Misconfigured LLC
-#
-104.234.203.0/24

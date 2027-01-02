@@ -1,4 +1,0 @@
-# AS202096 (MUSEECONFLUENCE)
-# Musee des Confluences EPCC
-#
-185.53.136.0/22

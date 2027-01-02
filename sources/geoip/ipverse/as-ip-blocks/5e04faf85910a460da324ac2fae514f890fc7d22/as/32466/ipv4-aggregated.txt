@@ -1,4 +1,0 @@
-# AS32466 (HSMC-STOWE-VT)
-# Statewide Central Station
-#
-216.57.120.0/24

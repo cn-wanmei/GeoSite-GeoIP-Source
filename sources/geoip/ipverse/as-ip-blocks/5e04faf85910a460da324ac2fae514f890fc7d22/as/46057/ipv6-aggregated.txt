@@ -1,4 +1,0 @@
-# AS46057 (UMM-AS-ID)
-# Universitas Muhammadiyah Malang
-#
-2406:efc0::/32

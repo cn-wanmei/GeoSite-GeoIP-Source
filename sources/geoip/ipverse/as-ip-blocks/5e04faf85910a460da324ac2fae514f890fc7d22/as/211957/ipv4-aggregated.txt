@@ -1,4 +1,0 @@
-# AS211957 (COMMUNEDELYON)
-# Commune De Lyon
-#
-185.235.8.0/24

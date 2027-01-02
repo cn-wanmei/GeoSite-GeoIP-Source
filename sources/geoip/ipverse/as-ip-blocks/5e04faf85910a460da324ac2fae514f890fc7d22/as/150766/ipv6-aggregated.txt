@@ -1,4 +1,0 @@
-# AS150766 (COCODIGIT-LTD)
-# CoCoDigit Ltd
-#
-2401:5da0::/35

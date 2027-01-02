@@ -1,4 +1,0 @@
-# AS203137 (NORMBENZ)
-# Orlen Hungary Kft
-#
-185.130.179.0/24

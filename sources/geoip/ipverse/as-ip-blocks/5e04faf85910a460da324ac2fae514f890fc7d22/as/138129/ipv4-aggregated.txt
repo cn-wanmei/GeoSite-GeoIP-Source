@@ -1,4 +1,0 @@
-# AS138129 (SIAPNET-AS-ID)
-# PT Sinergi Inti Andalan Prima
-#
-103.132.236.0/22

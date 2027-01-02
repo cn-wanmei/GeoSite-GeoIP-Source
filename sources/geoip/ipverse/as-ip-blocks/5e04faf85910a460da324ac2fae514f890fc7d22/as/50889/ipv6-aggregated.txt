@@ -1,3 +1,0 @@
-# AS50889 (GFN-EMEA)
-# NVIDIA Ltd
-#

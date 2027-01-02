@@ -1,3 +1,0 @@
-# AS12240 (ACCUWEATHER)
-# Accuweather
-#

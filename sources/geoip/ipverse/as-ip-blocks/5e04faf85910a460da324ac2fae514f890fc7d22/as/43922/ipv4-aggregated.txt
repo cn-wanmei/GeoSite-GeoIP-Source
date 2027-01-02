@@ -1,4 +1,0 @@
-# AS43922 (MALMO)
-# City of Malmo
-#
-161.52.0.0/16

@@ -1,3 +1,0 @@
-# AS48955 (IRM-AS)
-# Internet Resources Management SRL
-#

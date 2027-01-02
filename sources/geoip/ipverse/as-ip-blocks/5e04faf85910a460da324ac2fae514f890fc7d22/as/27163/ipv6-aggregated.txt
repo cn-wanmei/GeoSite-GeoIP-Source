@@ -1,3 +1,0 @@
-# AS27163 (INTERACTIVE-BROKERS-CORP)
-# Interactive Brokers Corp
-#

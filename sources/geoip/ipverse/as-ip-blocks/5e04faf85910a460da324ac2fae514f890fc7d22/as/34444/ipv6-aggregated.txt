@@ -1,3 +1,0 @@
-# AS34444 (EUTELSAT-BACKBONE-AS)
-# Eutelsat S.A.
-#

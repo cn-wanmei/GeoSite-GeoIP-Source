@@ -1,4 +1,0 @@
-# AS329593 (MOVEON-TELECOMS)
-# Moveon Telecoms Limited
-#
-102.205.40.0/22

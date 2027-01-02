@@ -1,4 +1,0 @@
-# AS1017 (MYSTIC-UNLIMITED)
-# Mystic Unlimited
-#
-208.97.227.0/24

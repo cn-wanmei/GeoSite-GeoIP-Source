@@ -1,5 +1,0 @@
-# AS219040 (BREEZENODES)
-# Breezenodes Ltd
-#
-2a06:9801:f73::/48
-2a10:a340:1::/48

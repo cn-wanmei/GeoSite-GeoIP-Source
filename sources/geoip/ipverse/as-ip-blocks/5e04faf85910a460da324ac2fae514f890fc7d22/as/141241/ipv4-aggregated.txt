@@ -1,4 +1,0 @@
-# AS141241 (TWAYNET-AS-IN)
-# T-way Network
-#
-103.157.133.0/24

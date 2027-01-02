@@ -1,5 +1,0 @@
-# AS50917 (DIEDERIK-AS)
-# Diederik Focko de Zee
-#
-2001:678:7ec::/48
-2a10:9903:201::/48

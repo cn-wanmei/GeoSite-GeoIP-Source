@@ -1,4 +1,0 @@
-# AS56753 (ZAKATAS)
-# Zakat-House
-#
-195.254.170.0/23

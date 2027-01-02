@@ -1,4 +1,0 @@
-# AS219183 (MYCHEAPHOST)
-# Artem Vilyevich Filippov
-#
-177.28.7.0/24

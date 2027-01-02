@@ -1,4 +1,0 @@
-# AS400047 (APOG-SRU)
-# Boldyn Networks Higher Ed LLC
-#
-76.78.176.0/24

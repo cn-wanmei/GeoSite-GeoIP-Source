@@ -1,4 +1,0 @@
-# AS9153 (BURSTFIRE-EU)
-# Burstfire Networks Ltd
-#
-2001:4088::/32

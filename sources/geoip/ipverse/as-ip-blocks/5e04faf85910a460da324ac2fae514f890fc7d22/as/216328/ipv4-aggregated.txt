@@ -1,4 +1,0 @@
-# AS216328 (TSERVICE-AS)
-# Telecom Service LLC
-#
-45.9.164.0/23

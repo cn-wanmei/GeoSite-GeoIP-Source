@@ -1,4 +1,0 @@
-# AS271078 (VEM-TECNOLOGIA-EM)
-# VEM Tecnologia em Informatica LTDA
-#
-2804:75ec::/32

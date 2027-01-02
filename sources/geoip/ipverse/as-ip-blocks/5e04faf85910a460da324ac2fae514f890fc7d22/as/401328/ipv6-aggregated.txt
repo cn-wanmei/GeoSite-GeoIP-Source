@@ -1,4 +1,0 @@
-# AS401328 (FASTWIRELESSLLC)
-# Fast Wireless LLC
-#
-2602:f769:1::/48

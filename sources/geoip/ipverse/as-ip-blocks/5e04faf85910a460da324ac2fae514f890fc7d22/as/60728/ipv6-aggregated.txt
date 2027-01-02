@@ -1,4 +1,0 @@
-# AS60728 (FINK)
-# Andreas Fink
-#
-2a04:1d40::/29

@@ -1,4 +1,0 @@
-# AS56239 (GASTRANET-AS-ID)
-# PT Graha Anugrah Sejahtera
-#
-2407:ff40::/32

@@ -1,3 +1,0 @@
-# AS62785 (AMAZON-FC)
-# Amazon.com Services LLC
-#

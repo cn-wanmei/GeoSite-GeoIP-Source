@@ -1,4 +1,0 @@
-# AS274368 (SWISS-FIBER)
-# Swiss Fiber LTDA
-#
-2804:96e8::/32

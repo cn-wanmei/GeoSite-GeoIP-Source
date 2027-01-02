@@ -1,4 +1,0 @@
-# AS147126 (IDNIC-PTPASTI-AS-ID)
-# PT Patra Sinar Teknologi
-#
-103.174.64.0/23

@@ -1,4 +1,0 @@
-# AS202551 (INERA)
-# INERA.CZ s.r.o.
-#
-2a07:c000::/29

@@ -1,4 +1,0 @@
-# AS402500 (GCL-01)
-# Gecko Consulting LLC
-#
-208.71.254.0/24

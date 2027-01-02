@@ -1,4 +1,0 @@
-# AS46971 (FIBXTERNALIP)
-# First Interstate Bank
-#
-74.114.2.0/23

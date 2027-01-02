@@ -1,4 +1,0 @@
-# AS32100 (METROLOOP)
-# Xplore Inc.
-#
-2607:bf80::/32

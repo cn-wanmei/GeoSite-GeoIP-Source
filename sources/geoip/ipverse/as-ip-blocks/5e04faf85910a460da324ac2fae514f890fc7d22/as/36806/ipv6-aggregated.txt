@@ -1,3 +1,0 @@
-# AS36806 (AERIS-SJCORP-BGPNET)
-# Aeris Communications, Inc.
-#

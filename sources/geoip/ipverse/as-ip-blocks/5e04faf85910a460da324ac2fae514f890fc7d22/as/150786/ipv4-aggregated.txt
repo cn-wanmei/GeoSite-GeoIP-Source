@@ -1,4 +1,0 @@
-# AS150786 (MAHARLIKACONNECTINC-AS-PH)
-# Maharlika Connect Inc
-#
-198.175.170.0/24

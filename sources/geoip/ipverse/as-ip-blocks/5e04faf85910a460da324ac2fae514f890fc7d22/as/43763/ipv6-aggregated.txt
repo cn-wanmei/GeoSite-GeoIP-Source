@@ -1,4 +1,0 @@
-# AS43763 (HAUT-RHIN-TELECOM-AS)
-# Societe Francaise Du Radiotelephone - SFR SA
-#
-2a00:ba80::/32

@@ -1,3 +1,0 @@
-# AS211078 (ORSAVIA)
-# JSC Online Reservation System
-#

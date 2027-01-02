@@ -1,4 +1,0 @@
-# AS56802 (DPKGSOFT-AS)
-# Global Data Bridge LLC
-#
-2a01:ecc0:7::/48

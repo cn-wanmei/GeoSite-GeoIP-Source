@@ -1,4 +1,0 @@
-# AS200638 (JH-COMPUTERS-AS)
-# JH-Computers GmbH
-#
-2a13:3640::/29

@@ -1,4 +1,0 @@
-# AS395859 (INTERNETCONNECT)
-# Internet Connect LLC.
-#
-23.167.160.0/24

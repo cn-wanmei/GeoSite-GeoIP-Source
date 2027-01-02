@@ -1,3 +1,0 @@
-# AS57595 (NETLOGIC-AS)
-# Netlogic doo
-#

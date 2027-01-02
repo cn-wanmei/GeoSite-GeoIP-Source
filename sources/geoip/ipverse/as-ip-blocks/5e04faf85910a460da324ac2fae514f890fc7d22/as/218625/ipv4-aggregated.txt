@@ -1,5 +1,0 @@
-# AS218625 (COMMUNICATION-DYNAMICS)
-# Communication Dynamics Ltd
-#
-87.254.24.0/24
-188.220.51.0/24

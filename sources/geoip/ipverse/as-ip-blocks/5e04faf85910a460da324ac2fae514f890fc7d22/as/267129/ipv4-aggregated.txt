@@ -1,4 +1,0 @@
-# AS267129 (PIMENTEL-NETWORK-SERVICOS)
-# Pimentel Network Serviços de Telecomunicação
-#
-45.229.160.0/22

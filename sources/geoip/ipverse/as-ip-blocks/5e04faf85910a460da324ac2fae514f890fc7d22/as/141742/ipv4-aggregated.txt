@@ -1,4 +1,0 @@
-# AS141742 (MAGNAHOSTINGLTD-AS-AP)
-# Magna Hosting Ltd
-#
-43.246.216.0/22

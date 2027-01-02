@@ -1,3 +1,0 @@
-# AS400745 (VC-ASN-1)
-# Vista Computing LLC
-#

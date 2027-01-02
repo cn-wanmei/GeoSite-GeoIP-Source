@@ -1,3 +1,0 @@
-# AS142558 (BINARYMATRIXBD-AS-AP)
-# Binary Matrix BD
-#

@@ -1,3 +1,0 @@
-# AS52257 (TELCONET)
-# Telconet S.A
-#

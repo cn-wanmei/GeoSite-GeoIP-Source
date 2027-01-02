@@ -1,4 +1,0 @@
-# AS47585 (YIGITHOSTING)
-# Yigit Hosting Bilisim E-Ticaret Gida Sanayi Ticaret Limited Sirketi
-#
-78.135.111.0/24

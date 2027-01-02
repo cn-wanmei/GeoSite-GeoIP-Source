@@ -1,4 +1,0 @@
-# AS203659 (PROVENDO)
-# Provendo AS
-#
-2a06:cc80::/29

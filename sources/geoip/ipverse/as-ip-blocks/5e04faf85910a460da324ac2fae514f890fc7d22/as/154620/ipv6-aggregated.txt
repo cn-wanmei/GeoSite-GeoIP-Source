@@ -1,3 +1,0 @@
-# AS154620 (AHSL-AS-AP)
-# Array Health
-#

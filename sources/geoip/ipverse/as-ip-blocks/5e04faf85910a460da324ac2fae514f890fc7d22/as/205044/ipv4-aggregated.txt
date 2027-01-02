@@ -1,4 +1,0 @@
-# AS205044 (MOSES)
-# MOSES Internet s.r.o.
-#
-185.231.236.0/22

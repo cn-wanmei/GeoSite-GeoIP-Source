@@ -1,4 +1,0 @@
-# AS30998 (NAL-AS)
-# Netcom Africa Limited
-#
-2001:4270::/32

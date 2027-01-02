@@ -1,4 +1,0 @@
-# AS56262 (USATV-DAGUPAN-AS-AP)
-# Dagupan Urban Satellite Vision Inc.
-#
-2400:9d00::/32

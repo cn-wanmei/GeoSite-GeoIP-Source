@@ -1,4 +1,0 @@
-# AS139269 (SRIIPL-AS-AP)
-# Samsung R&D Institute India-Bangalore Private Limited
-#
-103.140.160.0/24

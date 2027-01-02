@@ -1,4 +1,0 @@
-# AS51926 (P1C-AS)
-# PageOne Communications Ltd
-#
-91.220.160.0/24

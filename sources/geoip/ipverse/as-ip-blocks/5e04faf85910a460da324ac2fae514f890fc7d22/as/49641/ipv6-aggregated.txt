@@ -1,4 +1,0 @@
-# AS49641 (ALFACOM-AS)
-# OOO Alfacom
-#
-2a03:2980::/32

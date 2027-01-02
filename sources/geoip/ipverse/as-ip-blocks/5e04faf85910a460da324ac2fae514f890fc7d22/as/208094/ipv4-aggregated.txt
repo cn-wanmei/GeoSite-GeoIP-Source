@@ -1,4 +1,0 @@
-# AS208094 (EDV-SCHERER)
-# Christoph Scherer trading as EDV-SCHERER
-#
-45.141.55.0/24

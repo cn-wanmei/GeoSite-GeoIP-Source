@@ -1,4 +1,0 @@
-# AS266502 (TIMERNET-TELECOM)
-# TimerNet Telecom
-#
-2804:38cc::/32

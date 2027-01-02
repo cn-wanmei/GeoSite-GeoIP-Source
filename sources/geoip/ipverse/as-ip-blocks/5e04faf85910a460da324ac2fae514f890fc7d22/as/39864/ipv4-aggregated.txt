@@ -1,4 +1,0 @@
-# AS39864 (TENSORCOMP-AS)
-# Company Tensor LLC
-#
-91.232.94.0/23

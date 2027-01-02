@@ -1,4 +1,0 @@
-# AS34553 (NATHANSALES)
-# Packetframe
-#
-45.59.140.0/23

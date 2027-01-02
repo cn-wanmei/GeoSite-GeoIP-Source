@@ -1,4 +1,0 @@
-# AS26791 (BADC-CLOUD)
-# Synopsys Inc.
-#
-149.117.56.0/23

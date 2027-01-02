@@ -1,3 +1,0 @@
-# AS56939 (CREDOS)
-# Credo-S Ltd.
-#

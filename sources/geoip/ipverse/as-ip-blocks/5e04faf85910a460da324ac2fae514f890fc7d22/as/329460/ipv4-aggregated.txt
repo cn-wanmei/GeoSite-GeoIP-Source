@@ -1,4 +1,0 @@
-# AS329460 (LINKORG-NETWORKS-LTD)
-# Linkorg Networks LTD
-#
-102.208.112.0/22

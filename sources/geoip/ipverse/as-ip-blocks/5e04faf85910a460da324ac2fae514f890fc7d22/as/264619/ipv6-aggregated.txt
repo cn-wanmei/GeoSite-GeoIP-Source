@@ -1,4 +1,0 @@
-# AS264619 (WIRELESS-PROVIDER)
-# Wireless Provider
-#
-2803:7e40::/32

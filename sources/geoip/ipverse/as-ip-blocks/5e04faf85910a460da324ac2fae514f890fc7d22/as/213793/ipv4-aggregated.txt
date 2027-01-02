@@ -1,4 +1,0 @@
-# AS213793 (OUC)
-# Open University of Cyprus
-#
-195.137.173.0/24

@@ -1,4 +1,0 @@
-# AS17324 (ALNET)
-# Yeshiva University
-#
-129.98.0.0/16

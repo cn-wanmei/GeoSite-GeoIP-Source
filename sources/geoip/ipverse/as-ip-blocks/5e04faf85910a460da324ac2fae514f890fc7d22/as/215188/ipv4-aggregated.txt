@@ -1,3 +1,0 @@
-# AS215188 (KALLSYMS)
-# Nicholas Gregory
-#

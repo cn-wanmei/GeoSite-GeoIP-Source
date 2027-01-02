@@ -1,4 +1,0 @@
-# AS214781 (RAPID)
-# Rapid Solutions ApS
-#
-82.40.20.0/24

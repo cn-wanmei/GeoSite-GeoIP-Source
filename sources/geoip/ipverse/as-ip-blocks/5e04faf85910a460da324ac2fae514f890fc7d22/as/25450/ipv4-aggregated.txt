@@ -1,4 +1,0 @@
-# AS25450 (AS-TBEU)
-# Toyota Boshoku Europe N.V.
-#
-185.105.52.0/22

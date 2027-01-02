@@ -1,4 +1,0 @@
-# AS18228 (NCSHUB-SG-AP)
-# NCS Pte Ltd
-#
-2402:4800::/32

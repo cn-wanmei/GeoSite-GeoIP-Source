@@ -1,3 +1,0 @@
-# AS11135 (CROSS-DEVELOPMENT-MONTGOMERY)
-# Cross Development/Montgomery LP
-#

@@ -1,4 +1,0 @@
-# AS61956 (TCC)
-# TCC The Computer Company B.V.
-#
-185.47.120.0/22

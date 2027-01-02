@@ -1,3 +1,0 @@
-# AS212222 (CENTRALNIC-ANYCAST-I)
-# CentralNic Ltd
-#

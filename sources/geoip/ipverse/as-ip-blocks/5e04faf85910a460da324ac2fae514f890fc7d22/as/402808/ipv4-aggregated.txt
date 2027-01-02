@@ -1,4 +1,0 @@
-# AS402808 (GAI-WINDSOR-AS01)
-# GlobalAI Holdings Inc.
-#
-206.109.24.0/24

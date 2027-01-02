@@ -1,4 +1,0 @@
-# AS47106 (PAAR-AS)
-# Anton Paar GmbH
-#
-193.46.209.0/24

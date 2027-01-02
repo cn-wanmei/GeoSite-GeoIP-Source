@@ -1,4 +1,0 @@
-# AS208224 (GALAXYWEB-AG)
-# Galaxyweb AG
-#
-92.42.206.0/24

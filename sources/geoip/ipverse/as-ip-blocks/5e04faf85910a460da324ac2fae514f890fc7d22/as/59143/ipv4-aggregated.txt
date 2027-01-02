@@ -1,4 +1,0 @@
-# AS59143 (IDNIC-WIKA-AS-ID)
-# PT. Wijaya Karya
-#
-103.25.196.0/23

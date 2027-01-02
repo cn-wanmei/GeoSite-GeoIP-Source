@@ -1,3 +1,0 @@
-# AS32468 (CMSSTL)
-# Correctional Medical Services
-#

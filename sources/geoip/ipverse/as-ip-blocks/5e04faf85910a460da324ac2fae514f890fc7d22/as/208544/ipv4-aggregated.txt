@@ -1,5 +1,0 @@
-# AS208544 (PAUTINA05)
-# Shahaev Gadzhi Abdurahmanovich
-#
-45.129.200.0/22
-188.130.248.0/24

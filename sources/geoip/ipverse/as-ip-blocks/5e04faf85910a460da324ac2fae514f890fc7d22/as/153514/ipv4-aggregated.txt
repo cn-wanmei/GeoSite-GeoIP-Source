@@ -1,4 +1,0 @@
-# AS153514 (IDNIC-TELNUSA-AS-ID)
-# PT Telekomunikasi Perdana Nusantara
-#
-160.250.168.0/24

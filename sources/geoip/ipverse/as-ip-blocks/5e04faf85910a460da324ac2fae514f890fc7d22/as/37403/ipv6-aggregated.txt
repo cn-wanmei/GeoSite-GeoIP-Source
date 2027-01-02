@@ -1,4 +1,0 @@
-# AS37403 (INFOGRO)
-# Info-Gro (PTY) Ltd
-#
-2c0f:faf8::/32

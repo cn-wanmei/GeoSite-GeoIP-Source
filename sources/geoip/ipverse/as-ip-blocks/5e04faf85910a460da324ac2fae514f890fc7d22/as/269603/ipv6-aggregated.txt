@@ -1,4 +1,0 @@
-# AS269603 (LYNN-TELECOM)
-# lynn telecom
-#
-2804:6718::/32

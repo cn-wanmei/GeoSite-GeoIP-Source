@@ -1,4 +1,0 @@
-# AS398750 (SIMMONS-BANK)
-# Simmons Bank
-#
-199.71.180.0/24

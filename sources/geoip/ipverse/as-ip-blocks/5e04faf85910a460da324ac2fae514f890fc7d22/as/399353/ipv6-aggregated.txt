@@ -1,4 +1,0 @@
-# AS399353 (NETAFY-INC)
-# Netafy Inc.
-#
-2602:f94e::/40

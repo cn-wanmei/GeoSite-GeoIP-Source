@@ -1,4 +1,0 @@
-# AS50635 (SKYNETTELECOMLLC)
-# Skynet Telecom LLC
-#
-2001:678:ca4::/48

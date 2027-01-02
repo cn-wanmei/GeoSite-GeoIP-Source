@@ -1,4 +1,0 @@
-# AS206071 (EA-DE-COLOGNE)
-# Electronic Arts Limited
-#
-159.153.181.0/24

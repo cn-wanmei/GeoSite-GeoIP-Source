@@ -1,4 +1,0 @@
-# AS262459 (OSIRNET-INFO-TELECOM)
-# Osirnet Info Telecom Ltda.
-#
-2804:4b0::/32

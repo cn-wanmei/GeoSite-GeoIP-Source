@@ -1,4 +1,0 @@
-# AS51560 (GRESCHITZ)
-# Greschitz Management GmbH
-#
-2a07:1800::/29

@@ -1,4 +1,0 @@
-# AS18200 (OPT-NC-AS-AP)
-# Office des Postes et des Telecomm. de Nouvelle Caledonie
-#
-2404:2200::/32

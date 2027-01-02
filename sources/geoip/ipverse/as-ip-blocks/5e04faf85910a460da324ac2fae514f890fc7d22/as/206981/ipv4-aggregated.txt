@@ -1,4 +1,0 @@
-# AS206981 (TERITUMDEVELOPMENT)
-# Christopher Mountford
-#
-87.83.112.0/24

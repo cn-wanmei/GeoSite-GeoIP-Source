@@ -1,4 +1,0 @@
-# AS137435 (WINKCOMMUNICATION-AS-AP)
-# Wink Communication
-#
-103.108.112.0/22

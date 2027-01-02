@@ -1,4 +1,0 @@
-# AS30825 (SCHWARTAUER-WERKE-AS)
-# Schwartauer Werke GmbH & Co. KG
-#
-193.28.238.0/24

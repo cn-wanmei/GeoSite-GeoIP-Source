@@ -1,4 +1,0 @@
-# AS35304 (KHB-AVIA-CENTER-AS)
-# JSC Dalnevostochnoe aviacionnoe agentstvo Spectr Avia Service
-#
-194.213.12.0/24

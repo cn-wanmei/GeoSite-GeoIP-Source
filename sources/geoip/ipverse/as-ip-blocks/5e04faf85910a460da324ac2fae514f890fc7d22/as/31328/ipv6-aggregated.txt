@@ -1,3 +1,0 @@
-# AS31328 (SCHNEIDER-AS)
-# Schneider Electric Industries SAS
-#

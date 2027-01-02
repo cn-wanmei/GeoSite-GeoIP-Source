@@ -1,4 +1,0 @@
-# AS26095 (BLUEBIT)
-# BlueBit Networks LLC
-#
-2604:72c0::/32

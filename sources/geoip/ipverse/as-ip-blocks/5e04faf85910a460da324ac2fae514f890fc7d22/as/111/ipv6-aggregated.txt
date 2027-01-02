@@ -1,4 +1,0 @@
-# AS111 (BOSTONU-AS)
-# Boston University
-#
-2631:5000::/28

@@ -1,4 +1,0 @@
-# AS211119 (RIGNET-NG-AS)
-# Rignet AS
-#
-185.126.24.0/23

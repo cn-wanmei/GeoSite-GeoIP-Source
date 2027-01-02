@@ -1,4 +1,0 @@
-# AS26141 (CUBEPATH)
-# CubePath
-#
-2607:a2c0::/32

@@ -1,4 +1,0 @@
-# AS63538 (ACNET-CN)
-# Accenture (China) Co. Ltd
-#
-157.10.35.0/24

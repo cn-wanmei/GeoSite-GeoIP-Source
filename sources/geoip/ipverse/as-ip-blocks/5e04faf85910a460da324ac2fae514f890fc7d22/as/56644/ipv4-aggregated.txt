@@ -1,4 +1,0 @@
-# AS56644 (SYNFS-AS)
-# Fundtech Financial Messaging Ltd
-#
-91.226.24.0/23

@@ -1,3 +1,0 @@
-# AS10972 (NF-CANET2)
-# Memorial University NF CAnet 2 gigaPOP
-#

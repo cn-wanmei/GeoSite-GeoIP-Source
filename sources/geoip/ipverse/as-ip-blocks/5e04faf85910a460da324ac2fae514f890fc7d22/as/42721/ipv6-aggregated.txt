@@ -1,4 +1,0 @@
-# AS42721 (VIDEOMAXAVS)
-# VideoMaxAVS Ltd.
-#
-2a09:6340::/44

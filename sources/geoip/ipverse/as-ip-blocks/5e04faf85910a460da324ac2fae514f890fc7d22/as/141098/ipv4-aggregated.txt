@@ -1,4 +1,0 @@
-# AS141098 (MULTIMEDIALINKTECH-AS-ID)
-# PT Multimedia Link Technology
-#
-103.156.232.0/23

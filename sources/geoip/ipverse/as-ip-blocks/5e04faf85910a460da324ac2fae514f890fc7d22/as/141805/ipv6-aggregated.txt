@@ -1,4 +1,0 @@
-# AS141805 (HUBCOM-AS-IN)
-# Hubcom Techno System Llp
-#
-2001:df6:6b80::/48

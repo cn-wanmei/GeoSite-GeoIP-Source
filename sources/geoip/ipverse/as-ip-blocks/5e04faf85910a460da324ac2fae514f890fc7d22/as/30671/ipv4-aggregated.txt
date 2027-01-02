@@ -1,4 +1,0 @@
-# AS30671 (DATABRIDGE)
-# Data Bridge Limited
-#
-23.160.24.0/24

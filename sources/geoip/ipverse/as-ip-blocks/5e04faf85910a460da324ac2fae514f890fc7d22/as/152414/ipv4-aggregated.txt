@@ -1,4 +1,0 @@
-# AS152414 (IDNIC-VICTORIACCESS-AS-ID)
-# PT Pelita Akses Teknologi
-#
-157.20.130.0/23

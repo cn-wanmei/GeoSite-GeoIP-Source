@@ -1,4 +1,0 @@
-# AS265933 (CONNECTX-SERVICOS-TELECOMUNICACOES)
-# connectx serviços de telecomunicações ltda
-#
-2804:4014::/32

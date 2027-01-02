@@ -1,3 +1,0 @@
-# AS49691 (NETINFO-AS)
-# Netinfo SRL
-#

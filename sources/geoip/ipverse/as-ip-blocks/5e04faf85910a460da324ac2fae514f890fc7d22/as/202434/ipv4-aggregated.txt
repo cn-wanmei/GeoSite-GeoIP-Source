@@ -1,4 +1,0 @@
-# AS202434 (ZIBED-AS)
-# Dariusz Zietara trading as Zibed
-#
-194.39.196.0/22

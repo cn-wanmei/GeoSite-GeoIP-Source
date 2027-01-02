@@ -1,4 +1,0 @@
-# AS199531 (DESEM)
-# Desem Turizm ve Ticaret Limited Sirketi
-#
-2a0d:9841::/48

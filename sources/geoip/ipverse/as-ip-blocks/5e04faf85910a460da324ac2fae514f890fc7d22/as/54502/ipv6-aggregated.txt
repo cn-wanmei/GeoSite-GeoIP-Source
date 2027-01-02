@@ -1,4 +1,0 @@
-# AS54502 (MEREO-FIBER)
-# Mereo Fiber
-#
-2606:7640::/32

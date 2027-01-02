@@ -1,4 +1,0 @@
-# AS147133 (IDNIC-JMS-AS-ID)
-# PT Jafati Mitra Solusindo
-#
-103.176.180.0/23

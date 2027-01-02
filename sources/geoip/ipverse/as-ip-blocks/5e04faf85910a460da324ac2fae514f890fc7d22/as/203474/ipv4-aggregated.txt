@@ -1,4 +1,0 @@
-# AS203474 (DFM)
-# Gemeente De Fryske Marren
-#
-185.114.196.0/24

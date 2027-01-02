@@ -1,4 +1,0 @@
-# AS203052 (TELETEK-ASN)
-# Infracom Communications AB
-#
-185.146.140.0/22

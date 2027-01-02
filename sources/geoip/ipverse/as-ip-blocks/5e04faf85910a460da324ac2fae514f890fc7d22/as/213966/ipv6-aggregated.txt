@@ -1,4 +1,0 @@
-# AS213966 (ADRESEAU)
-# ADReseau SAS
-#
-2a01:fcc0::/29

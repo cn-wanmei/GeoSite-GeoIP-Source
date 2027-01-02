@@ -1,4 +1,0 @@
-# AS57344 (TELEHOUSE-AS)
-# Telehouse AD
-#
-2a01:8740::/32

@@ -1,4 +1,0 @@
-# AS395812 (HCBE)
-# Haralson County Board of Education
-#
-168.9.120.0/24

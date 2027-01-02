@@ -1,4 +1,0 @@
-# AS58505 (KOHENTECH-AS-AP)
-# Kohen Technology Group Pty Ltd
-#
-2001:df0:26b::/48

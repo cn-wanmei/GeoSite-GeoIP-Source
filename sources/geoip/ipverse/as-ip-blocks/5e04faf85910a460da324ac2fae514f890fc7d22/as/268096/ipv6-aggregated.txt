@@ -1,4 +1,0 @@
-# AS268096 (INFOBR-TELECOMUNICACOES)
-# InfoBR Telecomunicações
-#
-2804:57f0:1000::/48

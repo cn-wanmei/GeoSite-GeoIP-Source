@@ -1,4 +1,0 @@
-# AS672 (DNIC-AS-00672)
-# Headquarters USAISC
-#
-155.85.161.0/24

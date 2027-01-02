@@ -1,3 +1,0 @@
-# AS48543 (WNP-AS)
-# DATAGROUP BIT GmbH
-#

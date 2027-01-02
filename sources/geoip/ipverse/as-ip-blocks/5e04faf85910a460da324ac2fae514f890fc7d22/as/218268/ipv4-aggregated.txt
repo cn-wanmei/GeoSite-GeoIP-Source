@@ -1,4 +1,0 @@
-# AS218268 (FR-UNIOHOSTASSO-20261024)
-# UnioHost Association declaree
-#
-178.93.188.0/24

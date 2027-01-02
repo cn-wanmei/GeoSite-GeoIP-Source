@@ -1,4 +1,0 @@
-# AS21268 (LJOSLEIDARINN)
-# Ljosleidarinn ehf
-#
-85.197.192.0/18

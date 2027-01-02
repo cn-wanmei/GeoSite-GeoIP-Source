@@ -1,4 +1,0 @@
-# AS132023 (TNETPH-AS-AP)
-# tNet Network and Data Solution
-#
-162.4.184.0/23

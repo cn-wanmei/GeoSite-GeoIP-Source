@@ -1,4 +1,0 @@
-# AS197391 (TOBACNA-LJUBLJANA-SI-AS)
-# Tobacna Ljubljana d.o.o.
-#
-91.220.119.0/24

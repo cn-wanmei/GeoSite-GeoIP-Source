@@ -1,5 +1,0 @@
-# AS211007 (AS-NETZLEIPZIG)
-# Netz Leipzig GmbH
-#
-2001:67c:2ec::/48
-2a10:1f40::/29

@@ -1,3 +1,0 @@
-# AS14915 (BFS-49-14915)
-# Broadridge Financial Solutions Inc.
-#

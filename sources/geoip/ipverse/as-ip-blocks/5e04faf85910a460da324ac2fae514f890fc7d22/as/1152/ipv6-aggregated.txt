@@ -1,4 +1,0 @@
-# AS1152 (SIVON-AS)
-# SURF B.V.
-#
-2a0f:d980::/32

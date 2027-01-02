@@ -1,4 +1,0 @@
-# AS54544 (WM-549-01)
-# Woodward McCoach Inc.
-#
-209.160.109.0/24

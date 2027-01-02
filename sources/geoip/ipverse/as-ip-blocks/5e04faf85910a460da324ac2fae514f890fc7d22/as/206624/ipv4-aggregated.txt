@@ -1,4 +1,0 @@
-# AS206624 (KAMSTRUP)
-# Kamstrup A/S
-#
-185.181.20.0/22

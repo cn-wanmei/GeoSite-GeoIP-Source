@@ -1,4 +1,0 @@
-# AS41203 (GEOPOST)
-# DPDgroup UK Ltd
-#
-89.207.48.0/21

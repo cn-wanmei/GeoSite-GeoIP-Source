@@ -1,4 +1,0 @@
-# AS213232 (RADWARE)
-# Radware Ltd
-#
-94.188.135.0/24

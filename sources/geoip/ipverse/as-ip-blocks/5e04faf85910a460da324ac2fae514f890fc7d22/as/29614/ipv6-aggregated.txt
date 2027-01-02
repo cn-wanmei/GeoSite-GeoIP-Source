@@ -1,4 +1,0 @@
-# AS29614 (GHANATEL-AS)
-# Ghana Telecommunications Company Limited
-#
-2c0f:f430::/32

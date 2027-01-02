@@ -1,3 +1,0 @@
-# AS26898 (CONNECT-ASN)
-# Connect
-#

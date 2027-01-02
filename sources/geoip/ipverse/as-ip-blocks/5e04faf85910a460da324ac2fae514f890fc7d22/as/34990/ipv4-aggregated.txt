@@ -1,4 +1,0 @@
-# AS34990 (SKYINET-AS)
-# Cypher Ltd
-#
-91.210.148.0/22

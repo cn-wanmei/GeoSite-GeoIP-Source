@@ -1,4 +1,0 @@
-# AS1911 (DNIC-ASBLK-01910-01914)
-# United States Department of Defense (DoD)
-#
-214.6.108.0/24

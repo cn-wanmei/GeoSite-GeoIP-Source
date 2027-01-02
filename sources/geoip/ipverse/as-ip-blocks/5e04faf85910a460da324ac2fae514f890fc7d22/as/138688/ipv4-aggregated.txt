@@ -1,4 +1,0 @@
-# AS138688 (BONDHONONLINENETWORK-AS-AP)
-# Bondhon Online Network
-#
-103.136.156.0/23

@@ -1,4 +1,0 @@
-# AS45969 (INIVAN-AS)
-# INICIS Co. Ltd
-#
-211.105.73.0/24

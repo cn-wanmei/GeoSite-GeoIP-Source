@@ -1,4 +1,0 @@
-# AS135572 (ACTINT-AS-AP)
-# ACT International Telecom Limited
-#
-2405:e9c0::/32

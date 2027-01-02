@@ -1,4 +1,0 @@
-# AS263897 (ESDRAS-JUNIOR)
-# Esdras Junior
-#
-138.204.112.0/22

@@ -1,4 +1,0 @@
-# AS37187 (SKYBAND)
-# Inq. Digital Limited
-#
-2c0f:fd50::/32

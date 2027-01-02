@@ -1,4 +1,0 @@
-# AS206969 (HPE-CIC)
-# Hewlett-Packard International Sarl
-#
-185.170.48.0/22

@@ -1,3 +1,0 @@
-# AS135002 (SGX-AS-AP)
-# Singapore Exchange Limited
-#

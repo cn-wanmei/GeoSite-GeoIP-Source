@@ -1,5 +1,0 @@
-# AS57521 (SIMPLYSOFT-AS)
-# Simplysoft GmbH
-#
-2a13:bc1::/32
-2a13:bc2::/48

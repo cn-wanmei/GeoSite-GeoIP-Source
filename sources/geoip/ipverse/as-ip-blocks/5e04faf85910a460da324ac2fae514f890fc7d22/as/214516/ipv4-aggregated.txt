@@ -1,4 +1,0 @@
-# AS214516 (FUSP)
-# Fundacion Universitaria San Pablo-CEU
-#
-185.224.92.0/24

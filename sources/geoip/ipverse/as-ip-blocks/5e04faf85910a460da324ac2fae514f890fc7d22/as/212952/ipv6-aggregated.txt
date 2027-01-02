@@ -1,4 +1,0 @@
-# AS212952 (SACHSENENERGIE-AS)
-# SachsenEnergie AG
-#
-2a00:fda4::/30

@@ -1,4 +1,0 @@
-# AS57423 (NEXTNETWORKS-AS)
-# Sigterm AS
-#
-193.150.121.0/24

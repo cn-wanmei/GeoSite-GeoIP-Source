@@ -1,6 +1,0 @@
-# AS208425 (YONCU)
-# Osbil Technology Ltd.
-#
-2a01:a420::/29
-2a0a:3900::/29
-2a0f:d500::/29

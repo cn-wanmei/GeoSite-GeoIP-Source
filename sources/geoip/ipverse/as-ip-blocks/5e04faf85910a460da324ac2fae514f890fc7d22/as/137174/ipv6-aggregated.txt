@@ -1,5 +1,0 @@
-# AS137174 (AIRWIRE-AS)
-# Airwire Infocom Private Limited
-#
-2400:e4e0::/46
-2400:e4e0:4::/48

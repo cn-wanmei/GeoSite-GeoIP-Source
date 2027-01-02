@@ -1,4 +1,0 @@
-# AS15787 (MAGO-AS)
-# Powszechna Agencja Informacyjna S.A.
-#
-212.69.77.0/24

@@ -1,4 +1,0 @@
-# AS400831 (PINGITS)
-# Ping ITS LLC
-#
-98.158.239.0/24

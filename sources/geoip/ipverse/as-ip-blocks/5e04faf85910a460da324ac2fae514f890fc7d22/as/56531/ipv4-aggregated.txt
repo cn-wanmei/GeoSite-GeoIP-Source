@@ -1,4 +1,0 @@
-# AS56531 (FRITIDSRESOR)
-# TUI Sverige AB
-#
-91.223.92.0/24

@@ -1,4 +1,0 @@
-# AS29028 (COMPUKOS-AS)
-# DirectVPS B.V.
-#
-2a02:2308::/32

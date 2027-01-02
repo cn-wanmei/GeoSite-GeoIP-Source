@@ -1,4 +1,0 @@
-# AS43937 (PTNET)
-# Playtech Software Ltd
-#
-2a02:7980::/32

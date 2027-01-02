@@ -1,4 +1,0 @@
-# AS400124 (BOLD-ITHACA-COLLEGE)
-# Boldyn Networks Higher Ed LLC
-#
-76.78.72.0/23

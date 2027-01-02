@@ -1,4 +1,0 @@
-# AS63882 (GPL-AS-ID)
-# PT Giga Prima Lestari
-#
-2401:9540::/32

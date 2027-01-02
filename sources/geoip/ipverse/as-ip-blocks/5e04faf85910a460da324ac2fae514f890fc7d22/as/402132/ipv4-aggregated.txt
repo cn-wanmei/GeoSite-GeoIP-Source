@@ -1,4 +1,0 @@
-# AS402132 (MIXHITS-RADIO)
-# Mixhits Radio LLC
-#
-206.109.63.0/24

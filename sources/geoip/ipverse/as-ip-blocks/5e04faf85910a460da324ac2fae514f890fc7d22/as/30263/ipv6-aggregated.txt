@@ -1,4 +1,0 @@
-# AS30263 (COTNET)
-# Cal-Ore Telephone Co.
-#
-2607:1000::/32

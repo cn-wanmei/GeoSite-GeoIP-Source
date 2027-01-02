@@ -1,4 +1,0 @@
-# AS23999 (VNA-AS-VN)
-# Vietnam News Agency
-#
-2001:df0:e::/48

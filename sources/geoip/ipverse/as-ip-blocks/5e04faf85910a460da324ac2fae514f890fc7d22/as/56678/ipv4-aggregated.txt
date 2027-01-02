@@ -1,4 +1,0 @@
-# AS56678 (GYDROZO-AS)
-# LLC Gydrozo
-#
-91.220.211.0/24

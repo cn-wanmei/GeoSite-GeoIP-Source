@@ -1,4 +1,0 @@
-# AS329169 (MB1-AS)
-# Maxinet Broadband
-#
-102.214.88.0/24

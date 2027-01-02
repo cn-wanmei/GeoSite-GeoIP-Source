@@ -1,3 +1,0 @@
-# AS62542 (VMW-SEA3-COLO)
-# Avago Technologies U.S. Inc.
-#

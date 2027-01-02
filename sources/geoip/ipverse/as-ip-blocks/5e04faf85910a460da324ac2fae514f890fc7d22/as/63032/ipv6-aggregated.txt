@@ -1,3 +1,0 @@
-# AS63032 (DICOMGRID)
-# DICOM Grid Inc
-#

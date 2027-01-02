@@ -1,4 +1,0 @@
-# AS394864 (PCO-AS)
-# PC OPEN Incorporated
-#
-160.20.210.0/24

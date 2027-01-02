@@ -1,4 +1,0 @@
-# AS153093 (SURYANET-AS-ID)
-# PT Surya Network Connection
-#
-160.25.158.0/23

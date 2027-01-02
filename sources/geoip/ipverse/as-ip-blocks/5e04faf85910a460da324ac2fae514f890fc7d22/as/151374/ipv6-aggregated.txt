@@ -1,4 +1,0 @@
-# AS151374 (IWK-WORKS)
-# IX-layers Inc.
-#
-2400:ac00::/32

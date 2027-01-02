@@ -1,4 +1,0 @@
-# AS218782 (SATTY-ZHULDYZ)
-# Satty Zhuldyz JSC
-#
-82.38.92.0/24

@@ -1,4 +1,0 @@
-# AS401638 (BATHURST)
-# City of Bathurst
-#
-142.202.198.0/24

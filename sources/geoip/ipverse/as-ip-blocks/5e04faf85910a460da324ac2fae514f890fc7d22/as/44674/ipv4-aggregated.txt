@@ -1,4 +1,0 @@
-# AS44674 (MEGALINE-RU-AS)
-# MegaLine Ltd.
-#
-91.202.148.0/22

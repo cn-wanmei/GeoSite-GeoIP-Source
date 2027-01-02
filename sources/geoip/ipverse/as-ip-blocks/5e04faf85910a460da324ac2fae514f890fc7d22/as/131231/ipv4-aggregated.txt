@@ -1,4 +1,0 @@
-# AS131231 (WPPNET-AS-AP)
-# WPP Malaysia Campus
-#
-199.229.102.0/23

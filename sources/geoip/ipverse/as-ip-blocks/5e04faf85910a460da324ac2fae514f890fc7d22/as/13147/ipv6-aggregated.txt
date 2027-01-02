@@ -1,3 +1,0 @@
-# AS13147 (NETINFO)
-# Net Info JSCo
-#

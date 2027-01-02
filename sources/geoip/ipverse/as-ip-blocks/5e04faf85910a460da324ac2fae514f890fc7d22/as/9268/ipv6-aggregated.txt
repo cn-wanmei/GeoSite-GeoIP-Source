@@ -1,3 +1,0 @@
-# AS9268 (OVERTHEWIRE-AS-AP)
-# Over the Wire Pty Ltd
-#

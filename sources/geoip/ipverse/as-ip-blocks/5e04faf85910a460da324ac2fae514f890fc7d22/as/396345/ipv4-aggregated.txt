@@ -1,4 +1,0 @@
-# AS396345 (FOXGUARD-SOLUTIONS-INC)
-# FoxGuard Solutions Inc.
-#
-204.238.37.0/24

@@ -1,3 +1,0 @@
-# AS59206 (CENET-AS-AP)
-# CEnet
-#

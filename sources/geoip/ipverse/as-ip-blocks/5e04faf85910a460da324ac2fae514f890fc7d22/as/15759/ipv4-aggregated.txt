@@ -1,4 +1,0 @@
-# AS15759 (DIN-AS)
-# PJSC Rostelecom
-#
-217.18.152.0/24

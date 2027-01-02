@@ -1,4 +1,0 @@
-# AS34437 (COVERTHART-AS-34437)
-# Planet Networks
-#
-209.46.0.0/24

@@ -1,4 +1,0 @@
-# AS134322 (TIFR-AS-IN)
-# Tata Institute of Fundamental Research
-#
-158.144.178.0/23

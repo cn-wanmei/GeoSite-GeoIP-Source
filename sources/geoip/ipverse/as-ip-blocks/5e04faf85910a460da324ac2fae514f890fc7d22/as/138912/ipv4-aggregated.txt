@@ -1,4 +1,0 @@
-# AS138912 (GHATAILONLINE-AS-AP)
-# Ghatail Online
-#
-103.137.6.0/23

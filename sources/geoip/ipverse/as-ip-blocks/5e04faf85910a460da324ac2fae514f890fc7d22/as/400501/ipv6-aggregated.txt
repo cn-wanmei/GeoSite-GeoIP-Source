@@ -1,3 +1,0 @@
-# AS400501 (EXCHANGETECH-1)
-# Exchange Technology Services
-#

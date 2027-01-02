@@ -1,4 +1,0 @@
-# AS218266 (DIGITALTECHNOLOGIESGMBH)
-# 4rce.com Digital Technologies GmbH
-#
-2a0c:9a40:e1b0::/48

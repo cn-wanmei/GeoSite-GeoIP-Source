@@ -1,3 +1,0 @@
-# AS394255 (BELLMTSDC-DC01)
-# Equinix, Inc.
-#

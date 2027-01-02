@@ -1,4 +1,0 @@
-# AS401314 (GOLDENVM-LLC)
-# GoldenVM LLC
-#
-192.5.71.0/24

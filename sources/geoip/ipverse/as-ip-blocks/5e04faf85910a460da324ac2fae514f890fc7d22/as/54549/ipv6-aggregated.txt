@@ -1,4 +1,0 @@
-# AS54549 (VIP-FIBER)
-# City of Vallejo A municipal corporation
-#
-2606:ff40::/32

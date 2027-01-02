@@ -1,5 +1,0 @@
-# AS202573 (VALENTIN-GIRARD)
-# Valentin Girard
-#
-2a13:1c47:f801::/48
-2a13:1c47:f802::/48

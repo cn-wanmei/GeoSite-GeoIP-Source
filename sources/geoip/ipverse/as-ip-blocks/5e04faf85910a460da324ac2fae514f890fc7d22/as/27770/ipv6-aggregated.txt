@@ -1,4 +1,0 @@
-# AS27770 (UNIVERSIDAD-NACIONAL-RIO)
-# Universidad Nacional de Rio Cuarto
-#
-2800:1c0::/32

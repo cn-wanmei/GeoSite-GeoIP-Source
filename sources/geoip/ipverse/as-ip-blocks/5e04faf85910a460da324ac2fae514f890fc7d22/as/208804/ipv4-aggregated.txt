@@ -1,4 +1,0 @@
-# AS208804 (TECHNOLOGICAL)
-# Technological Services Limited
-#
-45.13.152.0/22

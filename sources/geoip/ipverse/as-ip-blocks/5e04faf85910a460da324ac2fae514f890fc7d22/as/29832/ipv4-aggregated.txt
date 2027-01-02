@@ -1,4 +1,0 @@
-# AS29832 (METTLER-TOLEDO-AM-NOC-ASN)
-# Mettler-Toledo LLC
-#
-208.85.168.0/22

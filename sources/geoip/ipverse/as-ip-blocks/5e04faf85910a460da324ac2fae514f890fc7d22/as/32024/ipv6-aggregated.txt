@@ -1,4 +1,0 @@
-# AS32024 (BLUEFI-AS-1)
-# Blueficity
-#
-2607:69c0::/32

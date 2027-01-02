@@ -1,4 +1,0 @@
-# AS204025 (CMD)
-# Centre de Telecommunications et Teleinformatiques Luxembourgeois s.a.
-#
-185.71.56.0/22

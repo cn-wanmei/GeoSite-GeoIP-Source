@@ -1,4 +1,0 @@
-# AS63420 (NETACTUATE)
-# NetActuate Inc
-#
-2a00:dd80:60a::/48

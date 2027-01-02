@@ -1,4 +1,0 @@
-# AS135091 (AYAANCOMMUNICATION-AS-AP)
-# Ayaan communication
-#
-160.250.190.0/23

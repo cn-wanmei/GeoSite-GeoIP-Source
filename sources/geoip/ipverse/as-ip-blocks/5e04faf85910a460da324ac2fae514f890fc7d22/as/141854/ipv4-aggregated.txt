@@ -1,4 +1,0 @@
-# AS141854 (SWAMINET-AS-IN)
-# Swami Net Services
-#
-103.156.206.0/23

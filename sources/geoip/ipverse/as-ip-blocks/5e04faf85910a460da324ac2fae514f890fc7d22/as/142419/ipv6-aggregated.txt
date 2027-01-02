@@ -1,3 +1,0 @@
-# AS142419 (SNDCCOM-AS-AP)
-# Sndc Communication
-#

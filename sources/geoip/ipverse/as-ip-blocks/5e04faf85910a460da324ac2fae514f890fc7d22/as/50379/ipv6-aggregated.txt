@@ -1,3 +1,0 @@
-# AS50379 (ISCNET-AS)
-# Internet Services and Communications AD
-#

@@ -1,4 +1,0 @@
-# AS137133 (BBNLFNET-AS)
-# Billa Broadband Network Pvt Ltd
-#
-103.110.42.0/24

@@ -1,5 +1,0 @@
-# AS214494 (OYKARLFAZERAB)
-# Oy Karl Fazer Ab
-#
-185.196.4.0/23
-185.196.6.0/24

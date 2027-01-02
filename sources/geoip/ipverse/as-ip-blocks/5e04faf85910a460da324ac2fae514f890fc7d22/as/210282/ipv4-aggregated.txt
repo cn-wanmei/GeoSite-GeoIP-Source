@@ -1,4 +1,0 @@
-# AS210282 (FRONTIERDC-AS)
-# Frontier Technology Limited
-#
-185.29.227.0/24

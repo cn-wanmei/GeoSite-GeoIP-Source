@@ -1,4 +1,0 @@
-# AS395841 (TAMCLOUD)
-# tamCloud Incorporated
-#
-2604:7c0::/36

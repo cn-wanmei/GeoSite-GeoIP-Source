@@ -1,4 +1,0 @@
-# AS62270 (ASPH)
-# asphericon GmbH
-#
-2a10:8080::/29

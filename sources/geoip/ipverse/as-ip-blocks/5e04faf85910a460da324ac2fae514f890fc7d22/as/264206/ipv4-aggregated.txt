@@ -1,4 +1,0 @@
-# AS264206 (MIXCONECT-TELECOM)
-# Mixconect Telecom Ltda Eireli
-#
-138.97.180.0/22

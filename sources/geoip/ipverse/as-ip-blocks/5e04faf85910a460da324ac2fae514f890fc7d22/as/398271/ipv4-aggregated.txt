@@ -1,3 +1,0 @@
-# AS398271 (HVPN)
-# HardenedVPN.com LLC
-#

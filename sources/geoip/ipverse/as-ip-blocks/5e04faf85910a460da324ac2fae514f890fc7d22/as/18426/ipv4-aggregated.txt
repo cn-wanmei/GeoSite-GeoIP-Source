@@ -1,4 +1,0 @@
-# AS18426 (STPI-AS-TW)
-# National Applied Research Laboratories
-#
-203.145.192.0/21

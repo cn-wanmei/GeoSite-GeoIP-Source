@@ -1,5 +1,0 @@
-# AS61817 (HALLEY-TELECOM-COMERCIO)
-# Halley Telecom Comercio & Serviço Ltda
-#
-38.56.0.0/20
-201.150.148.0/22

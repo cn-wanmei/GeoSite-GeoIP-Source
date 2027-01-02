@@ -1,4 +1,0 @@
-# AS201659 (APHM)
-# Centre Hospitalier Regional de Marseille
-#
-185.61.160.0/22

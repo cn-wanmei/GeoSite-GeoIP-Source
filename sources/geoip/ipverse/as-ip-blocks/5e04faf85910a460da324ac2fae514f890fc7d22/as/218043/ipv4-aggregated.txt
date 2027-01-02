@@ -1,4 +1,0 @@
-# AS218043 (TROIHOST)
-# TroiHost UG (haftungsbeschraenkt)
-#
-135.126.9.0/24

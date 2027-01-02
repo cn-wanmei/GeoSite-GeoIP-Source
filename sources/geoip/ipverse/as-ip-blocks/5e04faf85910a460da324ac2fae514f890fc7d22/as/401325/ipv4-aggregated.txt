@@ -1,4 +1,0 @@
-# AS401325 (LOGAN-ALUMINUM)
-# Logan Aluminum Inc.
-#
-209.178.203.0/24

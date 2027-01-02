@@ -1,4 +1,0 @@
-# AS218569 (PODRIL1AK2-AS)
-# Viktor Nesmeianov
-#
-191.217.235.0/24

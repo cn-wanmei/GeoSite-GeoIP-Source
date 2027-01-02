@@ -1,4 +1,0 @@
-# AS208255 (STREAMS-GMBH)
-# Streams Telecommunicationsservices GmbH
-#
-45.143.64.0/22

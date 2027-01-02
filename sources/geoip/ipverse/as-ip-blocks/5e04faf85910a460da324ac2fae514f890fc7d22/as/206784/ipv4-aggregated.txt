@@ -1,4 +1,0 @@
-# AS206784 (JOSEFOV)
-# Internet Praha Josefov s.r.o.
-#
-185.176.136.0/22

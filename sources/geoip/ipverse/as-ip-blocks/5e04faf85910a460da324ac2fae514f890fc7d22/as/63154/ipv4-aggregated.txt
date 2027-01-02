@@ -1,4 +1,0 @@
-# AS63154 (DCCC)
-# Delaware County Community College
-#
-104.218.40.0/22

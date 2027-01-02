@@ -1,4 +1,0 @@
-# AS43128 (DHH-AS)
-# Webtasy d.o.o.
-#
-2a02:ec::/32

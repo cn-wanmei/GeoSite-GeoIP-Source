@@ -1,4 +1,0 @@
-# AS43238 (OPTIBIT-CDN)
-# Optizon Ltd
-#
-185.161.34.0/24

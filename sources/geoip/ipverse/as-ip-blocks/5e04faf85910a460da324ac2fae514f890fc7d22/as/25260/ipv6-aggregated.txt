@@ -1,4 +1,0 @@
-# AS25260 (QUALITYHOSTING-AS)
-# QualityHosting GmbH
-#
-2a02:13f8::/32

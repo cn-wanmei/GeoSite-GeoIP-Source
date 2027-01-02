@@ -1,3 +1,0 @@
-# AS42410 (PTP-AS)
-# Point To Point Ltd.
-#

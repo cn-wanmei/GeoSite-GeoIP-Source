@@ -1,4 +1,0 @@
-# AS10030 (CELCOMNET-AP)
-# Celcom Axiata Berhad
-#
-2404:160::/32

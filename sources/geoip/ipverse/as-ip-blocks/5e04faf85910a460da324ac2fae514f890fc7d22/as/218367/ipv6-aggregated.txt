@@ -1,3 +1,0 @@
-# AS218367 (GRAFANALABS)
-# Grafana Labs Ireland Limited
-#

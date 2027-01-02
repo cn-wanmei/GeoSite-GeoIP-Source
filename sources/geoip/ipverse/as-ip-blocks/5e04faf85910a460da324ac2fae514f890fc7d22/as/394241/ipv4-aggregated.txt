@@ -1,4 +1,0 @@
-# AS394241 (CUSD186)
-# Murphysboro Community Unit School District No. 186
-#
-207.68.196.0/22

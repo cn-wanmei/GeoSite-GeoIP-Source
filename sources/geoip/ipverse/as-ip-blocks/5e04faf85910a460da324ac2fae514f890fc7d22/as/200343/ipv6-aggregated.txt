@@ -1,3 +1,0 @@
-# AS200343 (BMC-TLV)
-# BMC Software Israel Ltd.
-#

@@ -1,4 +1,0 @@
-# AS153378 (ORBITAL-AS-AP)
-# Orbital Net
-#
-2001:df4:8340::/48

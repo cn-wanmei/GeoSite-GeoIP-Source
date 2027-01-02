@@ -1,4 +1,0 @@
-# AS155140 (BAYCOMMUNICATION-AS-AP)
-# Bay Communication
-#
-2402:8520::/32

@@ -1,4 +1,0 @@
-# AS200641 (VIAXOFT-AS)
-# Viaxoft SAS
-#
-185.74.96.0/22

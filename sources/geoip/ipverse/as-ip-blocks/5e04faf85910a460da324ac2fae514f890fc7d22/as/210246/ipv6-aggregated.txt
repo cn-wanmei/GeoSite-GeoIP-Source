@@ -1,4 +1,0 @@
-# AS210246 (FUZ-AS)
-# ADAM ROJEK
-#
-2a0d:6040::/29

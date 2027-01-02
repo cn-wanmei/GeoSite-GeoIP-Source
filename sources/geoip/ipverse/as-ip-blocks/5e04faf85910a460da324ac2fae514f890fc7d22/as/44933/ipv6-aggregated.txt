@@ -1,4 +1,0 @@
-# AS44933 (MARLINK-ASN)
-# Marlink AS
-#
-2a02:6604:3::/48

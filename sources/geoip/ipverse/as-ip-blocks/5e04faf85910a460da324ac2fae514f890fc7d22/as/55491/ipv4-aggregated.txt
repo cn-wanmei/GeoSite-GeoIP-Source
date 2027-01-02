@@ -1,4 +1,0 @@
-# AS55491 (KANGAN-AU)
-# Kangan Institute
-#
-146.196.0.0/19

@@ -1,4 +1,0 @@
-# AS14793 (API-DIGITAL)
-# NeoNova Network Services LLC
-#
-76.164.173.0/24

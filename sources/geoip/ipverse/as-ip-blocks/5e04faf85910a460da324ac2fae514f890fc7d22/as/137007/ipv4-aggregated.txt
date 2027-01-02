@@ -1,4 +1,0 @@
-# AS137007 (PENTAGLOBALLIMITED-AS-AP)
-# Penta Global Limited
-#
-151.158.100.0/24

@@ -1,4 +1,0 @@
-# AS152107 (FICSC-AS-AP)
-# Fiberbro Internet Communication Services Corp.
-#
-2401:9160::/32

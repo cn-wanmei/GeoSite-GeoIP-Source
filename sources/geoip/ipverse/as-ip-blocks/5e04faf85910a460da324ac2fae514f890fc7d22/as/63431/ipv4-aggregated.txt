@@ -1,4 +1,0 @@
-# AS63431 (K-LOVE)
-# EMF Broadcasting
-#
-192.100.255.0/24

@@ -1,5 +1,0 @@
-# AS210772 (NEWPUSH)
-# NewPush Europe Kft.
-#
-2a02:6080::/32
-2a09:740::/32

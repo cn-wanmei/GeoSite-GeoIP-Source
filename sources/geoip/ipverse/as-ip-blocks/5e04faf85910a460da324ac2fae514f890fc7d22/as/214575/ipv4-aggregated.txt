@@ -1,4 +1,0 @@
-# AS214575 (CUNET)
-# Curious Universe (Chongqing) Technology Co. Ltd
-#
-44.32.192.0/24

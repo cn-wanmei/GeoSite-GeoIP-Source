@@ -1,4 +1,0 @@
-# AS205727 (ARUBAPL-AS)
-# Aruba S.p.A.
-#
-2a00:6d47::/36

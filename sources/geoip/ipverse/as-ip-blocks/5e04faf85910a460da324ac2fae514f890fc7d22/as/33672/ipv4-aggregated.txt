@@ -1,4 +1,0 @@
-# AS33672 (TITAN-LABS-AI-01)
-# Titan Labs USA LLC
-#
-154.59.156.0/22

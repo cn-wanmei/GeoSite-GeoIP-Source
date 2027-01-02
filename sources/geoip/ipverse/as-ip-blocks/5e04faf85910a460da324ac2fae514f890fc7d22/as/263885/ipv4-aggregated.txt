@@ -1,4 +1,0 @@
-# AS263885 (CENTRAL-NET)
-# Central NET
-#
-138.204.100.0/23

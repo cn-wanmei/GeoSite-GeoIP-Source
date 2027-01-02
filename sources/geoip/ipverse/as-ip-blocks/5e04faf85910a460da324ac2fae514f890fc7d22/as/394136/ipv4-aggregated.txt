@@ -1,3 +1,0 @@
-# AS394136 (VMW-PIVOTAL-AS)
-# Avago Technologies U.S. Inc.
-#

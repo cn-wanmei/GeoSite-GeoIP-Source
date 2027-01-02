@@ -1,4 +1,0 @@
-# AS151126 (CAPITAL-AS-IN)
-# Capital Net Private Limited
-#
-103.133.156.0/23

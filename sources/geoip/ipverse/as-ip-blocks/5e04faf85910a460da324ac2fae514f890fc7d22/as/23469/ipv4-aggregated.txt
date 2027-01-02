@@ -1,4 +1,0 @@
-# AS23469 (HIGHWOODS)
-# Highwoods Properties Inc.
-#
-64.128.70.0/24

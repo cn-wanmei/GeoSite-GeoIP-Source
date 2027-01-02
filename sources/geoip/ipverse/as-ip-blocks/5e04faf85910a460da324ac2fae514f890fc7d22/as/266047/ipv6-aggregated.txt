@@ -1,4 +1,0 @@
-# AS266047 (CHAPNET-SERVICOS-COMUNICACAO)
-# Chapnet Serviços de Comunicação Ltda
-#
-2804:39bc::/32

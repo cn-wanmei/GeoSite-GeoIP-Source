@@ -1,4 +1,0 @@
-# AS153469 (LTNI-AS-AP)
-# Linkserve Telecommunications Network Inc.
-#
-2401:dce0::/32

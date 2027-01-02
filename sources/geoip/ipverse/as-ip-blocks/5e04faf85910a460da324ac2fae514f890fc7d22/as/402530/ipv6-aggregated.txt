@@ -1,4 +1,0 @@
-# AS402530 (FELWARE)
-# Felware
-#
-2602:f3ba::/36

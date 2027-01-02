@@ -1,4 +1,0 @@
-# AS59465 (SCIENER-AS)
-# LLC Sciener
-#
-91.240.222.0/24

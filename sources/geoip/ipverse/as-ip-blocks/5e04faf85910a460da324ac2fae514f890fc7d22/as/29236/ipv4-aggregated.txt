@@ -1,4 +1,0 @@
-# AS29236 (SCHWEICKERT-DE-WDF-AS)
-# Schweickert GmbH
-#
-194.55.159.0/24

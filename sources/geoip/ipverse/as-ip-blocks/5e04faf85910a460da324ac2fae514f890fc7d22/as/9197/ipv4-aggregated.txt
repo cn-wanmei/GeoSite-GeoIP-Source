@@ -1,6 +1,0 @@
-# AS9197 (BECOMGMBH-AS)
-# becom Systemhaus Verwaltungs-GmbH
-#
-195.226.65.0/24
-195.226.76.0/24
-195.226.81.0/24

@@ -1,4 +1,0 @@
-# AS215032 (BORZTELECOM-AS)
-# Elmurzaev Islambek
-#
-93.171.180.0/24

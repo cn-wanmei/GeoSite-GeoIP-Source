@@ -1,4 +1,0 @@
-# AS199393 (CLOUD8)
-# Cloud 8 Cloud Computing Ltd.
-#
-2a13:c480::/46

@@ -1,4 +1,0 @@
-# AS56384 (AVANTEL)
-# JSC ER-Telecom Holding
-#
-62.68.148.0/22

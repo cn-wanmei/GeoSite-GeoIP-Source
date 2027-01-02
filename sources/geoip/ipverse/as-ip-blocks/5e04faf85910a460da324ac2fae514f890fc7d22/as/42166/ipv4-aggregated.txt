@@ -1,4 +1,0 @@
-# AS42166 (EON-HANSE-WAERME-AS)
-# HanseWerk Natur GmbH
-#
-194.0.149.0/24

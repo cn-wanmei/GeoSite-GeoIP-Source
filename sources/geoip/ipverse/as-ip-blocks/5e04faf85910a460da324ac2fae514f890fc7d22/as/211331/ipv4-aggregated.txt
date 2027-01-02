@@ -1,4 +1,0 @@
-# AS211331 (WIRTGEN-GROUP-AS)
-# Wirtgen GmbH
-#
-185.119.10.0/23

@@ -1,3 +1,0 @@
-# AS328918 (FISL-AS)
-# Fibrehub Internetworking Services Ltd
-#

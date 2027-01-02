@@ -1,4 +1,0 @@
-# AS132023 (TNETPH-AS-AP)
-# tNet Network and Data Solution
-#
-2402:5fe0::/32

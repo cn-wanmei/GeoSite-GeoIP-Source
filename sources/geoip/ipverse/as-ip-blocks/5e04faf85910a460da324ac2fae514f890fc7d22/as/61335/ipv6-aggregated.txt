@@ -1,4 +1,0 @@
-# AS61335 (OOO-SYSMEDIA-AS)
-# PE Denis Podolskii
-#
-2a12:6300::/48

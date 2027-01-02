@@ -1,4 +1,0 @@
-# AS211222 (WE-LINK)
-# FRANCESCO GAGLIANO trading as WE LINK
-#
-2a0a:ccc0::/32

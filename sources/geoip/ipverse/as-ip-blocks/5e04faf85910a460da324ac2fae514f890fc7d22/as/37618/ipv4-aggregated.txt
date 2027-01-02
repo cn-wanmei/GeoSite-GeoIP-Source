@@ -1,4 +1,0 @@
-# AS37618 (TELEMEDIA-AS)
-# Telemedia (PTY) Ltd
-#
-154.73.0.0/22

@@ -1,4 +1,0 @@
-# AS394858 (UNIVERSITY-OF-NEW-HAVEN)
-# University of New Haven
-#
-2620:bc:4000::/48

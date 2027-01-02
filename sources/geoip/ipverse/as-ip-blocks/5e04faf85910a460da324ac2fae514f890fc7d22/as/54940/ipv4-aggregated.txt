@@ -1,3 +1,0 @@
-# AS54940 (BFS-49-54940)
-# Broadridge Financial Solutions Inc.
-#

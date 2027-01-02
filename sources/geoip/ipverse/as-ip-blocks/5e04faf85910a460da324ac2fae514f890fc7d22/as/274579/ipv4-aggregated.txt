@@ -1,3 +1,0 @@
-# AS274579 (CONNECT-MASTER)
-# Connect Master
-#

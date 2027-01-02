@@ -1,4 +1,0 @@
-# AS199530 (VIZA-4)
-# Telecompany Viza-2 Ltd.
-#
-37.230.202.0/23

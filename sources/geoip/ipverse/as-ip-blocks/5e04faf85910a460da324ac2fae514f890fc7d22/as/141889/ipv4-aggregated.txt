@@ -1,5 +1,0 @@
-# AS141889 (IDNIC-SIMTEL-AS-ID)
-# PT Solusi Media Telekomunikasi
-#
-103.163.13.0/24
-162.4.243.0/24

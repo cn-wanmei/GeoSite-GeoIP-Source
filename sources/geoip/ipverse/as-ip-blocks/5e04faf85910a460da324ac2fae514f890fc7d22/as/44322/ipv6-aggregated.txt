@@ -1,4 +1,0 @@
-# AS44322 (RCNTEC-AS)
-# RCNTEC LLC
-#
-2a05:a000::/29

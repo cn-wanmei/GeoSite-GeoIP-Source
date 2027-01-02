@@ -1,4 +1,0 @@
-# AS219498 (TRIFONOV-AS)
-# Artem Kovalchuk
-#
-2a0d:d940:9009::/48

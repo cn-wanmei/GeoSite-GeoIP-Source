@@ -1,3 +1,0 @@
-# AS15868 (NALTEL-AS)
-# Nalchik-Telecom Ltd
-#

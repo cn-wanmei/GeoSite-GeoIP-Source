@@ -1,4 +1,0 @@
-# AS329407 (UCAD1)
-# Universite Cheikh Anta DIOP de DAKAR
-#
-2001:43fe:7000::/48

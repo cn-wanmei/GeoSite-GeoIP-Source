@@ -1,4 +1,0 @@
-# AS35508 (TERANET)
-# Defence.me LLC
-#
-81.27.244.0/24

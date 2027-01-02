@@ -1,4 +1,0 @@
-# AS213150 (INDIGO-SYS)
-# Laurence White
-#
-185.216.11.0/24

@@ -1,4 +1,0 @@
-# AS270186 (JORGE-LUIS-TORRES-FERNANDEZ)
-# Jorge Luis Torres Fernandez
-#
-2806:3f4::/32

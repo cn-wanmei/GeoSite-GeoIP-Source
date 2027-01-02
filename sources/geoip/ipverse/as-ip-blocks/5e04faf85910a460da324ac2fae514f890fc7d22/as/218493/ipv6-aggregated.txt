@@ -1,3 +1,0 @@
-# AS218493 (OFNET-AS)
-# OFNET LLP
-#

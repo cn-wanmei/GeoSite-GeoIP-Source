@@ -1,4 +1,0 @@
-# AS272666 (DCONEKTE-MULTIMIDIA)
-# Dconekte Multimidia LTDA
-#
-45.177.191.0/24

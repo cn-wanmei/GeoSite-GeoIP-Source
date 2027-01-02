@@ -1,3 +1,0 @@
-# AS200035 (UNITECSYS-AS)
-# JSC Preprocessing Settlement Center
-#

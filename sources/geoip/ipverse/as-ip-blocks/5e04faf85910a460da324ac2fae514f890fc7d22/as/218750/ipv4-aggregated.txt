@@ -1,4 +1,0 @@
-# AS218750 (CHEESE-AS)
-# Egor Belanov
-#
-89.106.90.0/24

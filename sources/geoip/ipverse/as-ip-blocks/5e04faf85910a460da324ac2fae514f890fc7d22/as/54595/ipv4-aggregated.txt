@@ -1,4 +1,0 @@
-# AS54595 (DELCO)
-# Delaware County
-#
-216.116.135.0/24

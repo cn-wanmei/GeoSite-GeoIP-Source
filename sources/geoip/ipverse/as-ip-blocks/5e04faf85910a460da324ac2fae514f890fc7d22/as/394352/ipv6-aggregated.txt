@@ -1,4 +1,0 @@
-# AS394352 (FLEXNETWORKS-MDU)
-# FlexNetworks
-#
-2602:fe57::/36

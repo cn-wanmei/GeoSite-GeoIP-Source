@@ -1,3 +1,0 @@
-# AS394305 (JLINK-ASN)
-# Jlink Inc
-#

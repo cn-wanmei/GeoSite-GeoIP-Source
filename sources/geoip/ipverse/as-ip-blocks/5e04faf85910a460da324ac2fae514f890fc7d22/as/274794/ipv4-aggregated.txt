@@ -1,4 +1,0 @@
-# AS274794 (HIPER-TELECOM)
-# Hiper Telecom
-#
-209.236.221.0/24

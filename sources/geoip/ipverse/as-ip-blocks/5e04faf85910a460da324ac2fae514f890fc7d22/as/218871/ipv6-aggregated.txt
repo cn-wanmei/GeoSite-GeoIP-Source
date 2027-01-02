@@ -1,4 +1,0 @@
-# AS218871 (YATSNET)
-# Kazuto Nishio
-#
-2a14:ae00:70::/44

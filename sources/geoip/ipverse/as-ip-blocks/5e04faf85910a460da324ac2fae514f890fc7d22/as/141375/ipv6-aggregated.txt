@@ -1,3 +1,0 @@
-# AS141375 (CIL-AS-AP)
-# Central Internet Link
-#

@@ -1,4 +1,0 @@
-# AS150157 (CARTRACK-AS-AP)
-# Cartrack
-#
-103.15.227.0/24

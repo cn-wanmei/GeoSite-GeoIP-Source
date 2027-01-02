@@ -1,4 +1,0 @@
-# AS43545 (TELEDATA)
-# Datum Datacentres Limited
-#
-2a02:24d0::/32

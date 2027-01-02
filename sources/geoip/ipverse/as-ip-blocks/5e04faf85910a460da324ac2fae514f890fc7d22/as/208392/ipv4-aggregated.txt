@@ -1,4 +1,0 @@
-# AS208392 (ITSAP-AS)
-# It Saport Ltd.
-#
-103.173.126.0/23

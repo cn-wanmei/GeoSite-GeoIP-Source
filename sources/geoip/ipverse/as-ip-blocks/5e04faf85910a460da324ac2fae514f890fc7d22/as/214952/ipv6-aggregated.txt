@@ -1,4 +1,0 @@
-# AS214952 (MJANIK-AS)
-# mjanik.net s.r.o.
-#
-2a01:9646::/32

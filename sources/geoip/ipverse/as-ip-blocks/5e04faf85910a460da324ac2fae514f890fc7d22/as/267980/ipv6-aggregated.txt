@@ -1,4 +1,0 @@
-# AS267980 (CITY-TURBO-TELECOM)
-# City Turbo Telecom
-#
-2804:5628::/32

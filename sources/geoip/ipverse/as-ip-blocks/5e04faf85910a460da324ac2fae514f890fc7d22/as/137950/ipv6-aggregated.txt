@@ -1,4 +1,0 @@
-# AS137950 (STEELE-AS-AP)
-# Better Broadband
-#
-2402:23e0::/32

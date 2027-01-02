@@ -1,4 +1,0 @@
-# AS57460 (ASLINKNET)
-# Scherban Evgeniy Aleksandrovich
-#
-176.100.56.0/21

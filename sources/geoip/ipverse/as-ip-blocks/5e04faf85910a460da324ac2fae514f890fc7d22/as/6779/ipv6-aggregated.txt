@@ -1,3 +1,0 @@
-# AS6779 (ICLNET-AS)
-# Fujitsu Services Ltd.
-#

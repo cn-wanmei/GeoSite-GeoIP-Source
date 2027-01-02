@@ -1,4 +1,0 @@
-# AS138638 (FENIEASYNET-AS-AP)
-# Feni Easy Net
-#
-103.135.88.0/23

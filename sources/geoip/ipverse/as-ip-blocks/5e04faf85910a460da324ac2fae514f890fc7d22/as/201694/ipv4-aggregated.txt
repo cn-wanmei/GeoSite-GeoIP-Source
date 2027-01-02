@@ -1,4 +1,0 @@
-# AS201694 (RETHINKTS)
-# Rethink Technology Solutions Ltd
-#
-155.117.140.0/24

@@ -1,4 +1,0 @@
-# AS401624 (OMNISSA-BLR)
-# Omnissa LLC
-#
-192.30.67.0/24

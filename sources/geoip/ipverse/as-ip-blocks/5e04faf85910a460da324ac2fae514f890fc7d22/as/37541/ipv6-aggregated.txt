@@ -1,4 +1,0 @@
-# AS37541 (CHINGUITEL)
-# Chinguitel S.A
-#
-2c0f:2540::/32

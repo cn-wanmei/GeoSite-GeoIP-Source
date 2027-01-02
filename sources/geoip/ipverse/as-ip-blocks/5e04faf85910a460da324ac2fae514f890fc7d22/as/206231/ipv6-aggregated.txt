@@ -1,4 +1,0 @@
-# AS206231 (NETLOGIX)
-# netlogix GmbH & Co. KG
-#
-2a0a:19c0::/29

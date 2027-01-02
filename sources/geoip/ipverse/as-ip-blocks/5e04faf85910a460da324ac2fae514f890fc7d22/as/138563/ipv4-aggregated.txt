@@ -1,4 +1,0 @@
-# AS138563 (LITTLEMAN-AS-AP)
-# LittleMan Pty Ltd
-#
-103.133.2.0/24

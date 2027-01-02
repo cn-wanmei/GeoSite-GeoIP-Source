@@ -1,3 +1,0 @@
-# AS207291 (SENDER-AS)
-# UAB Sender.lt
-#

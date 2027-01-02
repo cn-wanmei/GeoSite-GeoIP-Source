@@ -1,4 +1,0 @@
-# AS15418 (IONOS-ANYCAST)
-# Fasthosts Internet Limited
-#
-185.132.32.0/22

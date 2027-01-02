@@ -1,4 +1,0 @@
-# AS53988 (DIGIDESERT)
-# Digi Desert LLC
-#
-2620:12d:4000::/44

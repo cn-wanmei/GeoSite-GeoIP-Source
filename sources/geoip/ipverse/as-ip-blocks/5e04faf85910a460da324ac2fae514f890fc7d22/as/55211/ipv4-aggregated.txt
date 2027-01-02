@@ -1,4 +1,0 @@
-# AS55211 (AS-EDGEUNO-NETWORK)
-# EdgeUno
-#
-76.72.160.0/20

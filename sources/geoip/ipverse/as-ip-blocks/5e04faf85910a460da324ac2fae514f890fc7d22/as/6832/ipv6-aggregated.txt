@@ -1,3 +1,0 @@
-# AS6832 (DPU-AS)
-# Daugavpils university
-#

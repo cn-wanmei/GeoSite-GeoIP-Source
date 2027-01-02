@@ -1,4 +1,0 @@
-# AS199061 (KM-NET-AS)
-# Marek Sobol
-#
-2001:67c:618::/48

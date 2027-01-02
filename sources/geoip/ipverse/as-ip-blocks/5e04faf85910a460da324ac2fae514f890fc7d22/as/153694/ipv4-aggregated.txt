@@ -1,4 +1,0 @@
-# AS153694 (SPL-AS-AP)
-# Silverlining Private Limited
-#
-163.223.98.0/23

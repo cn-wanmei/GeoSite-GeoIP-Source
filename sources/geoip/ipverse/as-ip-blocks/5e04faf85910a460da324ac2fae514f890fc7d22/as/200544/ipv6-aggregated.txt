@@ -1,4 +1,0 @@
-# AS200544 (SWISS-DEFENCE-AFCSO)
-# Swiss Armed Forces - AFCSO
-#
-2a07:ad00::/31

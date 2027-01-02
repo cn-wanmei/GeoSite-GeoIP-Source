@@ -1,5 +1,0 @@
-# AS48811 (ATILIM-AS)
-# Atilim Universitesi
-#
-193.255.70.0/23
-193.255.72.0/24

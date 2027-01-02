@@ -1,4 +1,0 @@
-# AS208962 (NEXTREMUM)
-# Nextremum s.r.o.
-#
-2a12:fe40::/29

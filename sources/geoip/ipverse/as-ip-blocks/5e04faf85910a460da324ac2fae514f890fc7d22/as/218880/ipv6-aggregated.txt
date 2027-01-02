@@ -1,4 +1,0 @@
-# AS218880 (TURBYTE)
-# Turbyte LLC
-#
-2a06:9801:15c2::/48

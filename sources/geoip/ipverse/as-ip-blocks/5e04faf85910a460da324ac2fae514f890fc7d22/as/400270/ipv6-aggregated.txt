@@ -1,3 +1,0 @@
-# AS400270 (TML)
-# Target Microsystems LLC
-#

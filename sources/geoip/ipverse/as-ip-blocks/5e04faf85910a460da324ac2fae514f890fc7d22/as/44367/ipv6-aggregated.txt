@@ -1,3 +1,0 @@
-# AS44367 (BEEPER-ASN)
-# Beeper Communications Israel Ltd.
-#

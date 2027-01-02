@@ -1,4 +1,0 @@
-# AS145406 (CERNET)
-# China Education and Research Network
-#
-240a:aac4::/32

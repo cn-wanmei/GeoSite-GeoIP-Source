@@ -1,4 +1,0 @@
-# AS22713 (CAC-HQ2)
-# Credit Acceptance Corporation
-#
-199.217.96.0/23

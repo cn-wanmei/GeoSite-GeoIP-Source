@@ -1,4 +1,0 @@
-# AS42366 (TERRATRANSIT-AS)
-# TerraTransit AG
-#
-2a01:6f0::/32

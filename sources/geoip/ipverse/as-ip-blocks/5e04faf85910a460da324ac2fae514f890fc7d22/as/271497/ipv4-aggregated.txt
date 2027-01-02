@@ -1,4 +1,0 @@
-# AS271497 (CONFIBER-TELCOMUNICACOES)
-# Confiber Telcomunicações ltda
-#
-181.233.184.0/22

@@ -1,5 +1,0 @@
-# AS214273 (METAQUOTES)
-# MetaQuotes Ltd
-#
-2a01:f680:10::/46
-2a01:f680:20::/47

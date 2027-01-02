@@ -1,5 +1,0 @@
-# AS50883 (NTHILL-AS)
-# Ninetreehill Broadband Ltd
-#
-91.216.6.0/24
-178.216.112.0/21

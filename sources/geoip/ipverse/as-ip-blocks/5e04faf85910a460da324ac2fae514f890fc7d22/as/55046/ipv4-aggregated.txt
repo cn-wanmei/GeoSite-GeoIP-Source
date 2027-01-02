@@ -1,4 +1,0 @@
-# AS55046 (NGS-SDC)
-# Wellpoint Federal Solutions Inc.
-#
-204.29.60.0/23

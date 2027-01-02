@@ -1,4 +1,0 @@
-# AS401473 (MKSYS)
-# Marcus Systems LLC
-#
-23.128.220.0/24

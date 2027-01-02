@@ -1,4 +1,0 @@
-# AS15465 (SIEMENSDE)
-# Siemens AG
-#
-2a00:ad87:1300::/48

@@ -1,4 +1,0 @@
-# AS8952 (NTT-EUROPE)
-# NTT United Kingdom Ltd
-#
-165.254.10.0/23

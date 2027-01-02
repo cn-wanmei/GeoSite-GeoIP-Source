@@ -1,4 +1,0 @@
-# AS149488 (APOLLO-AS-AP)
-# Apollo Labs Pty. Ltd.
-#
-103.187.239.0/24

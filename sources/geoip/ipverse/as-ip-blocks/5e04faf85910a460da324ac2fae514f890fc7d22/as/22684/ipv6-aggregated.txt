@@ -1,4 +1,0 @@
-# AS22684 (SSIMICRO)
-# SSI Micro Ltd.
-#
-2606:4580::/32

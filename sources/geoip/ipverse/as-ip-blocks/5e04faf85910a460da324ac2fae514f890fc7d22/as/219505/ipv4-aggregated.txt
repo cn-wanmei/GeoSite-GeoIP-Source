@@ -1,4 +1,0 @@
-# AS219505 (GERNOTH)
-# Michael Gernoth
-#
-44.30.187.0/24

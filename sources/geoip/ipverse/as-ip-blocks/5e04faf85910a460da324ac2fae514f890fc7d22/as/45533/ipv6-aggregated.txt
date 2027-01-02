@@ -1,4 +1,0 @@
-# AS45533 (CGD-AS-TH-AP)
-# The Comptroller General's Department
-#
-2001:df6:b000::/48

@@ -1,3 +1,0 @@
-# AS1012 (MOE-BGP)
-# Moe BGP Co.
-#

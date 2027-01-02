@@ -1,4 +1,0 @@
-# AS214085 (JUNIPERCIRCUIT-AS)
-# Eugene Lapidous
-#
-2a0f:9400:614a::/48

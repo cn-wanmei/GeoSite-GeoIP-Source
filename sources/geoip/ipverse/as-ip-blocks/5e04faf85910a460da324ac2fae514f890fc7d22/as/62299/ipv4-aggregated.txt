@@ -1,5 +1,0 @@
-# AS62299 (BLUEMATRIX-AS)
-# Bluematrix Research LTD
-#
-185.203.248.0/24
-185.203.250.0/24

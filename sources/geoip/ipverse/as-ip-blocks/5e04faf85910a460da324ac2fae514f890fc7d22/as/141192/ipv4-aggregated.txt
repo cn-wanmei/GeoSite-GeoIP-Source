@@ -1,4 +1,0 @@
-# AS141192 (DHRUBOSOFTLIMITED-AS-AP)
-# Dhrubosoft Limited
-#
-103.131.136.0/23

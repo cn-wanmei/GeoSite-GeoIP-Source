@@ -1,4 +1,0 @@
-# AS395404 (SEAKR)
-# RTX Corporation
-#
-198.169.8.0/24

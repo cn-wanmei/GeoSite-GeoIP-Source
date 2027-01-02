@@ -1,4 +1,0 @@
-# AS218791 (BETTERNETWORX)
-# BetterNetworx GmbH
-#
-2001:678:1314::/48

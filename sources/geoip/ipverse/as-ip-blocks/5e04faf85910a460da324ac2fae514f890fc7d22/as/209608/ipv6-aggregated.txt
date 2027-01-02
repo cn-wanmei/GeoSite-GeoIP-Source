@@ -1,4 +1,0 @@
-# AS209608 (CITYOFATHENS)
-# Municipality of Athens
-#
-2a0d:76c0::/48

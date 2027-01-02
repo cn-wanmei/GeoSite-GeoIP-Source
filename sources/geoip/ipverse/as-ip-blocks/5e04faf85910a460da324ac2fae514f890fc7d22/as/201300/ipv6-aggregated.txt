@@ -1,4 +1,0 @@
-# AS201300 (AZV6)
-# Mirkamal Emiraslanov
-#
-2a06:9801:a::/48

@@ -1,4 +1,0 @@
-# AS210896 (IX-1-AS-SERVICES)
-# Private entrepreneur Barsky Dmitro Oleksandrovych
-#
-2a13:f780::/29

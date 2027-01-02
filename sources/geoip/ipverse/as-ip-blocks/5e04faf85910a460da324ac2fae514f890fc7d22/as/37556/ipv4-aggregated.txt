@@ -1,4 +1,0 @@
-# AS37556 (CILIXSOFT-ASN)
-# Cilix Software
-#
-197.231.216.0/22

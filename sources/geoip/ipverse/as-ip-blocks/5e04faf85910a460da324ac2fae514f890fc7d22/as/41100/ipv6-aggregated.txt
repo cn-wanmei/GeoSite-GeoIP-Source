@@ -1,3 +1,0 @@
-# AS41100 (IT-ENET-IGPDECAUX)
-# IGP Decaux spa
-#

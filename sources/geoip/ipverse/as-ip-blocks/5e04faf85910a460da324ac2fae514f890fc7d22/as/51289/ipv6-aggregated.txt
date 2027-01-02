@@ -1,4 +1,0 @@
-# AS51289 (SKYDNS-AS)
-# SkyDNS Ltd
-#
-2001:67c:20c::/48

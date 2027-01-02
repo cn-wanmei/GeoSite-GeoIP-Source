@@ -1,4 +1,0 @@
-# AS211894 (UNGLEICH-GENAUSO)
-# ungleich GmbH
-#
-2a0a:5480::/32

@@ -1,4 +1,0 @@
-# AS54835 (SAFE-NET)
-# SafeNet Corporation
-#
-2602:fddc::/36

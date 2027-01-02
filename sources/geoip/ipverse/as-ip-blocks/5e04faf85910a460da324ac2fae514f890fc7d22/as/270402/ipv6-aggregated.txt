@@ -1,4 +1,0 @@
-# AS270402 (DAVET-SOLUCOES-EM-TI)
-# Davet Soluções em TI LTDA
-#
-2804:6b78::/32

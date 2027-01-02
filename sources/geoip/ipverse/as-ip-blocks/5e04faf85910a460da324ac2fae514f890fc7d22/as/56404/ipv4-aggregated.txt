@@ -1,4 +1,0 @@
-# AS56404 (NORMA4-AS)
-# Little Enterprise Independent Television Company Norma-4 LTD
-#
-46.175.160.0/21

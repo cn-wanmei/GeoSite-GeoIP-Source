@@ -1,4 +1,0 @@
-# AS205305 (PANDEM-NETWORK)
-# Gabriel Peron
-#
-145.79.170.0/24

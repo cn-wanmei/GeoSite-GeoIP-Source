@@ -1,4 +1,0 @@
-# AS28665 (PREDLINK-REDE-TELECOMUNICCOES)
-# Predlink Rede de Telecomunicções Ltda
-#
-2804:f88::/32

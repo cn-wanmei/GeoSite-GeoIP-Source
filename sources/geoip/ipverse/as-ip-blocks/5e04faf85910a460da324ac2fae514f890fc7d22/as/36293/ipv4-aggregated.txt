@@ -1,4 +1,0 @@
-# AS36293 (NHVAS)
-# North Hunterdon-Voorhees Regional High School District
-#
-206.192.112.0/24

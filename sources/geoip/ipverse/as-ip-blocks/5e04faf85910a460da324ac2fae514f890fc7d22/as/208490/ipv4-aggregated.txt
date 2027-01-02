@@ -1,4 +1,0 @@
-# AS208490 (IOTUNLIMITED)
-# IOT Unlimited B.V.
-#
-45.133.184.0/22

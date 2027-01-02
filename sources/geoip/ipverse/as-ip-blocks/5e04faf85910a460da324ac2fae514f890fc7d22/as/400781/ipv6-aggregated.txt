@@ -1,3 +1,0 @@
-# AS400781 (XTC-NA-ASN-01)
-# XenTegra Connect
-#

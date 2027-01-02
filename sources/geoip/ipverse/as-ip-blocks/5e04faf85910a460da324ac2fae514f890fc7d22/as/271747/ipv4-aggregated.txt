@@ -1,4 +1,0 @@
-# AS271747 (LIFENET-PROVEDORES)
-# LifeNet Provedores LTDA
-#
-200.234.4.0/22

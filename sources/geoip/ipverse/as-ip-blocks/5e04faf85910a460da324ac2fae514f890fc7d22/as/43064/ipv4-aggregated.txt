@@ -1,4 +1,0 @@
-# AS43064 (TEIXEIRAEDUARTE-AS)
-# Teixeira Duarte - Engenharia e Construcoes S.A.
-#
-192.104.37.0/24

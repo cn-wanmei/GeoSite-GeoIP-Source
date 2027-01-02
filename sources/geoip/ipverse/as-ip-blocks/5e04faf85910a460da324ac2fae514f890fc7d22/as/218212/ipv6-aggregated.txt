@@ -1,4 +1,0 @@
-# AS218212 (GUERNSEYONLINE)
-# Hosting Ltd.
-#
-2a0f:3046::/48

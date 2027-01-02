@@ -1,4 +1,0 @@
-# AS43199 (UEH-AS)
-# AO Edinaya Evropa - Holding
-#
-77.108.86.0/24

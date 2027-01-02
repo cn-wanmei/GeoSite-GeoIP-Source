@@ -1,4 +1,0 @@
-# AS263118 (CELULOSE-NIPO-BRASILEIRA)
-# Celulose Nipo-Brasileira S.A - CENIBRA
-#
-177.190.244.0/23

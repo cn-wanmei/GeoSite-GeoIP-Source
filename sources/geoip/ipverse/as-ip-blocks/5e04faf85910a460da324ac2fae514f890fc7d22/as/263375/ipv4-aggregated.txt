@@ -1,4 +1,0 @@
-# AS263375 (JEFFERSON-PAULA-SANTOS)
-# Jefferson de Paula Santos-ME
-#
-191.37.232.0/21

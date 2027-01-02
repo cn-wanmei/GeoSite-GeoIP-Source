@@ -1,4 +1,0 @@
-# AS59173 (IQTERA-AS-IN)
-# Iqtera Communication Pvt Ltd
-#
-2001:df0:fc00::/47

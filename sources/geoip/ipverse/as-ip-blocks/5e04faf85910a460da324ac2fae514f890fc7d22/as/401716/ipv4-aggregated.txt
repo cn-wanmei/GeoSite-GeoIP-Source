@@ -1,4 +1,0 @@
-# AS401716 (CAL-STO)
-# State Treasurer's Office
-#
-161.108.166.0/24

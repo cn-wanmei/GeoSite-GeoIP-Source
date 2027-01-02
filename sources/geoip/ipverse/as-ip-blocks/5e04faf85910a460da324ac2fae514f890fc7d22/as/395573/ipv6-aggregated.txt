@@ -1,4 +1,0 @@
-# AS395573 (IBTCONNECT)
-# IBT Connect LLC
-#
-2602:f3cd::/36

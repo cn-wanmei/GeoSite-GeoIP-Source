@@ -1,4 +1,0 @@
-# AS271108 (AS-INFORMATICA)
-# As Informática LTDA
-#
-45.228.200.0/23

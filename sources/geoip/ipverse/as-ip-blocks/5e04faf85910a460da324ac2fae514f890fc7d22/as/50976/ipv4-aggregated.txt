@@ -1,4 +1,0 @@
-# AS50976 (MSW-MD-AS)
-# JSC Moldova Steel Works
-#
-91.216.21.0/24

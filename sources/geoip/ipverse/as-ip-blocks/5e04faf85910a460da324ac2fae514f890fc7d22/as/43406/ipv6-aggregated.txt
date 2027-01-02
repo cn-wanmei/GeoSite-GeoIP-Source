@@ -1,4 +1,0 @@
-# AS43406 (LIGHTHOUSE-AS)
-# Lighthouse Networks Limited
-#
-2a01:bc00::/29

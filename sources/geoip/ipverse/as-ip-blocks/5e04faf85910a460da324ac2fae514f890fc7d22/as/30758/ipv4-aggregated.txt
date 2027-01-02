@@ -1,4 +1,0 @@
-# AS30758 (CTURK-POP-PEERING)
-# DT Iletisim Hizmetleri A.S.
-#
-185.48.25.0/24

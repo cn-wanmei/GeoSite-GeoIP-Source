@@ -1,4 +1,0 @@
-# AS56462 (DESTINY)
-# Destiny.Games LLC
-#
-91.225.236.0/22

@@ -1,4 +1,0 @@
-# AS9858 (KRNICNET)
-# Korea Internet Security Agency
-#
-2001:c98::/32

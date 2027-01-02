@@ -1,4 +1,0 @@
-# AS39602 (TCG-AS)
-# The Cent.re Group Limited
-#
-2a0c:3340::/29

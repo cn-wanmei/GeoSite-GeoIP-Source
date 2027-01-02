@@ -1,3 +1,0 @@
-# AS9831 (UNIGATE-AS-AP)
-# Unigate Telecom Inc.
-#

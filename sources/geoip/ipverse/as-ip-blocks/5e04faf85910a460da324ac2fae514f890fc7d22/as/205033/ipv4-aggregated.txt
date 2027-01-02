@@ -1,4 +1,0 @@
-# AS205033 (STADT-REGENSBURG)
-# Stadt Regensburg
-#
-185.219.244.0/22

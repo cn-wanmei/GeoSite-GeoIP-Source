@@ -1,4 +1,0 @@
-# AS10587 (FIBERPIPE)
-# Fiberpipe Inc.
-#
-2607:f670::/32

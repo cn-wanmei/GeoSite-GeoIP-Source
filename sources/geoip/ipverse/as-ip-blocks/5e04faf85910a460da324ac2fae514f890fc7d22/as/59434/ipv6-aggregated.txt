@@ -1,3 +1,0 @@
-# AS59434 (AUCTIONHOUSE-AS)
-# JSC The Auction house of the Russian Federation
-#

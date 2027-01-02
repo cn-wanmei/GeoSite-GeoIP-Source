@@ -1,4 +1,0 @@
-# AS30537 (NUMERICACU)
-# Numerica Credit Union
-#
-71.4.22.0/24

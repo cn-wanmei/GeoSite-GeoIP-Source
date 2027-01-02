@@ -1,4 +1,0 @@
-# AS152055 (IDNIC-MONSADATA-AS-ID)
-# PT Monsadata Nuansa Teknologi
-#
-210.79.138.0/23

@@ -1,4 +1,0 @@
-# AS48111 (WESTNETZ)
-# Westnetz w.V.
-#
-2a07:2ec0::/32

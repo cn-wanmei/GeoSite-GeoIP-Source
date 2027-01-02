@@ -1,4 +1,0 @@
-# AS38481 (JPMORGAN-TRANSIT-AS-SG-AP)
-# JP Morgan Chase & Co.
-#
-2407:e500:20::/43

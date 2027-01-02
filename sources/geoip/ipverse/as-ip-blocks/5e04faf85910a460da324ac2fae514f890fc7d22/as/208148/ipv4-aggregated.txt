@@ -1,5 +1,0 @@
-# AS208148 (JORIST)
-# Jordanian Experts for Information Security LLC
-#
-89.38.152.0/23
-91.217.45.0/24

@@ -1,4 +1,0 @@
-# AS26515 (CFM-CFMPD)
-# City of Fort Myers
-#
-170.117.201.0/24

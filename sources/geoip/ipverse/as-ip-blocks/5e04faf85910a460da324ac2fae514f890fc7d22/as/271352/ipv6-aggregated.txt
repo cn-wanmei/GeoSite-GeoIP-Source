@@ -1,4 +1,0 @@
-# AS271352 (STARSAT-TELECOM-COMERCIO)
-# Starsat Telecom Comercio e Serviços LTDA
-#
-2804:7a2c::/32

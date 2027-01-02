@@ -1,4 +1,0 @@
-# AS150752 (IDNIC-CSI-AS-ID)
-# PT Campereniq Solusi Intermedia
-#
-160.236.152.0/24

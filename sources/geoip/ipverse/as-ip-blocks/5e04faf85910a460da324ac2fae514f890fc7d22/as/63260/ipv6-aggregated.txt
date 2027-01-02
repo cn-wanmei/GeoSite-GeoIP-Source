@@ -1,4 +1,0 @@
-# AS63260 (ALYESKA)
-# Alyeska Inc.
-#
-2602:f48d::/36

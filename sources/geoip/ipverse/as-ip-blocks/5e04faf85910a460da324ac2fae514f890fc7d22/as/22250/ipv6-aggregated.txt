@@ -1,4 +1,0 @@
-# AS22250 (ABRANET-ASSOCIACAO-BRASILEIRA)
-# ABRANET- Associação Brasileira de Internet
-#
-2804:478::/32

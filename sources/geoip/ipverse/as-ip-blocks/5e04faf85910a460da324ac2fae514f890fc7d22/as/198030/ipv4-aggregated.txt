@@ -1,4 +1,0 @@
-# AS198030 (BEST-BROADBAND-ISP)
-# Private Entrepreneur Shantyr Yuriy
-#
-91.228.236.0/24

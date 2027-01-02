@@ -1,4 +1,0 @@
-# AS39037 (MTO)
-# Metal Trade Overseas AG
-#
-193.188.11.0/24

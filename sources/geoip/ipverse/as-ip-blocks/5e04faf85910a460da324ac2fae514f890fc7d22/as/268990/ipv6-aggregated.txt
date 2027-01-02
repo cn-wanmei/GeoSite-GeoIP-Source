@@ -1,4 +1,0 @@
-# AS268990 (INFORFELIXNET-TELECOMUNICACOES)
-# Inforfelixnet Telecomunicaçoes Ltda ME
-#
-2804:5dbc::/32

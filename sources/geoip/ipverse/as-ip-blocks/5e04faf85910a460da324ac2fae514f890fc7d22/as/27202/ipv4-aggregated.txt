@@ -1,5 +1,0 @@
-# AS27202 (CBK-AS)
-# City of Bardstown Kentucky
-#
-67.215.208.0/24
-208.45.201.0/24

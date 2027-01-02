@@ -1,4 +1,0 @@
-# AS10508 (UARK-FAYETTEVILLE)
-# University of Arkansas
-#
-130.184.0.0/16

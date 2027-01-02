@@ -1,4 +1,0 @@
-# AS15471 (SNR-RO)
-# S.N. Radiocomunicatii S.A.
-#
-2a03:fa80::/32

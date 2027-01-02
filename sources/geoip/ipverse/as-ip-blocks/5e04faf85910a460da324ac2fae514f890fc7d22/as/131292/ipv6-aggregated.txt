@@ -1,4 +1,0 @@
-# AS131292 (HCSPL-AS-AP)
-# Hub Computing Services Pty Ltd
-#
-2405:e680::/32

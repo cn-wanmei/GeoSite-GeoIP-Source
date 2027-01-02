@@ -1,5 +1,0 @@
-# AS46109 (ARDENT-NETWORKS)
-# Ardent Wireless LLC
-#
-23.156.248.0/23
-142.249.45.0/24

@@ -1,4 +1,0 @@
-# AS201303 (CENTRALNIC-ANYCAST-F)
-# CentralNic Ltd
-#
-212.18.249.0/24

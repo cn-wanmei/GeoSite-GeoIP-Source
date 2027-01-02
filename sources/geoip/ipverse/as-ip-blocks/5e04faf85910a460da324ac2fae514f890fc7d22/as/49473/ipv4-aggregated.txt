@@ -1,4 +1,0 @@
-# AS49473 (AZV-SH)
-# AZV- Suedholstein AoeR
-#
-185.137.184.0/22

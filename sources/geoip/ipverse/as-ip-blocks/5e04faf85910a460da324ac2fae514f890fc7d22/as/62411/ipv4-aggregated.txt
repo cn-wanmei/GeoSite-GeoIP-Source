@@ -1,4 +1,0 @@
-# AS62411 (SOLYTRON)
-# ALSO Bulgaria EOOD
-#
-92.247.188.0/24

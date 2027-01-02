@@ -1,4 +1,0 @@
-# AS397326 (SFN-ASN)
-# South Front Networks
-#
-2620:13e:3000::/40

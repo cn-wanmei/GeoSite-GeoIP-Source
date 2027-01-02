@@ -1,4 +1,0 @@
-# AS141991 (BENAPOLENET-AS-AP)
-# Benapole Net
-#
-103.164.38.0/23

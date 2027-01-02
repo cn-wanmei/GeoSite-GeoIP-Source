@@ -1,4 +1,0 @@
-# AS218947 (PRIENTEGROUP)
-# Priente Software Yazilim Anonim Sirketi
-#
-2a05:1f00::/32

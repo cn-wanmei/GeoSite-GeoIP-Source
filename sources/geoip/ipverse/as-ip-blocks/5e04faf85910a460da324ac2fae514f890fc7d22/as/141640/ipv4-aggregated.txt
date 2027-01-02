@@ -1,4 +1,0 @@
-# AS141640 (IDNIC-LPS-AS-ID)
-# Lembaga Penjamin Simpanan
-#
-103.162.19.0/24

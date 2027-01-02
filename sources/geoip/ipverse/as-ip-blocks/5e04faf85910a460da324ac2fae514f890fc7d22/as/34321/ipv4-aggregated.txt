@@ -1,4 +1,0 @@
-# AS34321 (LDK-AS)
-# Institute of strategic marks
-#
-195.242.94.0/23

@@ -1,3 +1,0 @@
-# AS36344 (ADVAN-CAST)
-# Virtuozzo Inc.
-#

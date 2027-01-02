@@ -1,5 +1,0 @@
-# AS48921 (VEROTEL-AS)
-# Yoursafe Holding B.V.
-#
-83.223.48.0/22
-195.20.32.0/24

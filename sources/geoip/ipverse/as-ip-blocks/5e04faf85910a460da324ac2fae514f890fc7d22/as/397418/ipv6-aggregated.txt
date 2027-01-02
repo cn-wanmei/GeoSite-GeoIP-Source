@@ -1,4 +1,0 @@
-# AS397418 (QUORTEX)
-# Quortex Vividtec Holdings Inc.
-#
-2602:fdf3::/36

@@ -1,5 +1,0 @@
-# AS29471 (WEBJANSSEN-DE)
-# WebJanssen ISP ltd & Co KG
-#
-195.140.208.0/22
-195.225.208.0/22

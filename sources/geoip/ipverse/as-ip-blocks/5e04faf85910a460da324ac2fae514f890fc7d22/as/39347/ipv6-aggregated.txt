@@ -1,4 +1,0 @@
-# AS39347 (SELL-AS)
-# STYLISH BY A&L SRL
-#
-2a14:b00:18::/48

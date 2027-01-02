@@ -1,3 +1,0 @@
-# AS56538 (ASN-NETACCESS)
-# Blix Group AS
-#

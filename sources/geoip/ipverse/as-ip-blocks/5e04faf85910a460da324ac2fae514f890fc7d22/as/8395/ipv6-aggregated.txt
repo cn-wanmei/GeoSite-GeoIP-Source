@@ -1,4 +1,0 @@
-# AS8395 (EAST-AS)
-# East Telecom Ltd.
-#
-2a04:dbc0::/30

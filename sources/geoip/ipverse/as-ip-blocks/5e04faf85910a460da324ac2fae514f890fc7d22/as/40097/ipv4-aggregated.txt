@@ -1,4 +1,0 @@
-# AS40097 (PRINTINGFORLESS)
-# Printingforless.com Inc.
-#
-209.137.224.0/24

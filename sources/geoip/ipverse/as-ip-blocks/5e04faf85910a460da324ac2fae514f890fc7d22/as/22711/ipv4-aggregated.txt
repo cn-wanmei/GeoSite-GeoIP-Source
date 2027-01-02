@@ -1,4 +1,0 @@
-# AS22711 (GNA-CORP-GENWORTH-FINANCIAL)
-# Genworth North America Corporation
-#
-206.83.160.0/20

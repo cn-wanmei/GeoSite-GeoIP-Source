@@ -1,4 +1,0 @@
-# AS54953 (CALIBER-NODE)
-# Caliber Node LLC
-#
-23.136.172.0/24

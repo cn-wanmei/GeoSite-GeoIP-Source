@@ -1,4 +1,0 @@
-# AS31971 (UHC-SV)
-# Columbia Bank
-#
-192.131.140.0/24

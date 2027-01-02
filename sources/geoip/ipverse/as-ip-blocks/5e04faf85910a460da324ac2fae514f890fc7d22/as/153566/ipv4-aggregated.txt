@@ -1,4 +1,0 @@
-# AS153566 (RWTPL-AS-AP)
-# Rem Work Technologies Private Limited
-#
-163.61.40.0/23

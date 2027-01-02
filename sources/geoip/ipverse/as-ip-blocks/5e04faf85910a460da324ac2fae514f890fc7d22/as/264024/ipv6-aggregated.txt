@@ -1,4 +1,0 @@
-# AS264024 (WNET-TELECOM-INFORMATICA)
-# Wnet Telecom e Informática EIRELI
-#
-2804:2998::/32

@@ -1,4 +1,0 @@
-# AS16339 (VI-UK)
-# Virtual Internet (UK) Limited
-#
-212.78.79.0/24

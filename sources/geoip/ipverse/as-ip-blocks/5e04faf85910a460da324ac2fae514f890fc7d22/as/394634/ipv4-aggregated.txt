@@ -1,4 +1,0 @@
-# AS394634 (H5-DATA-CENTERS)
-# H5 Data Centers
-#
-74.116.53.0/24

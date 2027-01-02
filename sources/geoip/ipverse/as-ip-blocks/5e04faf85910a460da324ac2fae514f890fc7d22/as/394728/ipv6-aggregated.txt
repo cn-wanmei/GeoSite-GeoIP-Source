@@ -1,4 +1,0 @@
-# AS394728 (MILES)
-# Miles Cooperative Telephone Association Inc.
-#
-2602:fd82::/36

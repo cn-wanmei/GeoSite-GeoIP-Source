@@ -1,4 +1,0 @@
-# AS46217 (BOLD-MSUMANKATO)
-# Boldyn Networks Higher Ed LLC
-#
-69.80.148.0/24

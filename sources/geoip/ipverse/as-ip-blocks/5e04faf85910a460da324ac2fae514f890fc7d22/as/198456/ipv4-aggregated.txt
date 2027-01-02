@@ -1,4 +1,0 @@
-# AS198456 (INNOSTAGE-AS)
-# Innostage LLC
-#
-185.17.86.0/24

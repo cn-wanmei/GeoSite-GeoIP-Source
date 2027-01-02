@@ -1,4 +1,0 @@
-# AS16010 (MAGTICOMAS)
-# Magticom Ltd.
-#
-2a0b:6200::/29

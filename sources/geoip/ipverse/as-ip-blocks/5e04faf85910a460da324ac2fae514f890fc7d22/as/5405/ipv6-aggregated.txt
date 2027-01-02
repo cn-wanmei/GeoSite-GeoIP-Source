@@ -1,5 +1,0 @@
-# AS5405 (INTERDOTLINK)
-# Inter.link GmbH
-#
-2001:67c:9a0::/48
-2a11:4140::/29

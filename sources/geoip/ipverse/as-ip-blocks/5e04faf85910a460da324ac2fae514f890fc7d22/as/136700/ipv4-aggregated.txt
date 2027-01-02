@@ -1,4 +1,0 @@
-# AS136700 (SEFARO-AS)
-# Sefaro Networks Private Limited
-#
-103.102.96.0/22

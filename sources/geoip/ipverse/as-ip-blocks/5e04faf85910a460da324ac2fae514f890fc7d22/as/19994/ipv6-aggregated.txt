@@ -1,4 +1,0 @@
-# AS19994 (RACKSPACE)
-# Rackspace Hosting
-#
-2001:4801::/32

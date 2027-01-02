@@ -1,3 +1,0 @@
-# AS41238 (DAA-AS-1)
-# DAA PLC
-#

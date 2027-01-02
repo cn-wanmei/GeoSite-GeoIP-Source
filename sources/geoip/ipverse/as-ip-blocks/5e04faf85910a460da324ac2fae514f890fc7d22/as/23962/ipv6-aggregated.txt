@@ -1,4 +1,0 @@
-# AS23962 (VNIX-AS-VN)
-# Vietnam Internet Network Information Center
-#
-2001:dc8:3000::/48

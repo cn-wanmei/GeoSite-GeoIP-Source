@@ -1,4 +1,0 @@
-# AS53687 (DNI-AS)
-# DataComm Networks Inc.
-#
-199.59.152.0/22

@@ -1,4 +1,0 @@
-# AS45318 (IDNIC-ITERA-AS-ID)
-# Institut Teknologi Sumatera
-#
-2001:df1:2200::/48

@@ -1,4 +1,0 @@
-# AS45406 (AJU-AS)
-# AJU Internet Technology
-#
-211.196.209.0/24

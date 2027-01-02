@@ -1,4 +1,0 @@
-# AS15806 (ORG-IG30-RIPE)
-# Irish Government
-#
-2a01:88::/32

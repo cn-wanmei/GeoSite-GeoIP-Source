@@ -1,3 +1,0 @@
-# AS12942 (NRB-AS)
-# Network Research Belgium S.A.
-#

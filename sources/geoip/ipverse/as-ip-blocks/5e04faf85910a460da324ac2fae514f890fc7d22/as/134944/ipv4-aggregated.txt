@@ -1,4 +1,0 @@
-# AS134944 (JIFFY-AS)
-# Sri Lakshmi Networks Private Limited
-#
-103.126.228.0/22

@@ -1,4 +1,0 @@
-# AS398666 (PCS)
-# Tellier Electronics Ltd.
-#
-198.163.111.0/24

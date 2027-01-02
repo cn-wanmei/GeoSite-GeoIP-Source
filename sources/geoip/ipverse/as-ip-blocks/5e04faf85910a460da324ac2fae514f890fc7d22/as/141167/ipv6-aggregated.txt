@@ -1,4 +1,0 @@
-# AS141167 (AGOTOZHKLIMITED-AS-AP)
-# AgotoZ HK Limited
-#
-2001:df7:7380::/48

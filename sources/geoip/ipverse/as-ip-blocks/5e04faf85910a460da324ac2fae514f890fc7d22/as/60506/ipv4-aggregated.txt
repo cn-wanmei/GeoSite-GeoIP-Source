@@ -1,4 +1,0 @@
-# AS60506 (OUTHTECH)
-# 21 Enterprises LLC
-#
-81.199.24.0/23

@@ -1,4 +1,0 @@
-# AS153114 (IDNIC-MUSIKINTERNET-AS-ID)
-# PT Musik Internet Indonesia
-#
-103.60.97.0/24
