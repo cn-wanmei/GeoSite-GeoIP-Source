@@ -1,0 +1,116 @@
+name: 真机报错
+description: 在真实设备/App/核心中导入或运行规则时报错、崩溃或不生效（上游数据采集与归档（v2fly / ipverse / china-list 等 pin 与 manifest））
+title: "[真机报错] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        真机问题请尽量给出可复现信息：设备、系统、App/核心版本、完整链接与报错原文。Egern/Surge/Loon 等真机系统矩阵尚在完善，你的报告就是验证证据。
+        截图与日志请脱敏，不要包含订阅地址、节点、账号等隐私信息。
+  - type: dropdown
+    id: client
+    attributes:
+      label: 客户端
+      description: 出问题或涉及的客户端；与客户端无关选「不涉及客户端」
+      options:
+        - Mihomo
+        - sing-box
+        - Egern
+        - Surge
+        - Loon
+        - V2Ray
+        - Xray
+        - Shadowrocket
+        - Quantumult X
+        - 其他
+        - 不涉及客户端
+    validations:
+      required: true
+  - type: input
+    id: client-version
+    attributes:
+      label: 客户端版本
+      placeholder: "如 Mihomo v1.19.36 / sing-box v1.14.13 / Surge iOS 6.1.1；不涉及填「无」"
+    validations:
+      required: true
+  - type: input
+    id: os-device
+    attributes:
+      label: 系统与设备
+      placeholder: "如 iOS 26 / Android 16 / macOS 26 / Windows 11 / Linux x86_64；不涉及填「无」"
+    validations:
+      required: false
+  - type: input
+    id: ruleset
+    attributes:
+      label: 规则集 / 类别
+      placeholder: "如 geosite/google、geosite/china-list、rir-country/cn、geosite.dat 的 cn 类别"
+    validations:
+      required: true
+  - type: textarea
+    id: link
+    attributes:
+      label: 使用的链接（完整 URL）
+      description: 请贴完整链接并注明通道（Raw dist / Raw tag / jsDelivr @dist / jsDelivr @tag / Release）
+      placeholder: "粘贴实际使用的完整链接，如 https://raw.githubusercontent.com/cn-wanmei/GeoSite-GeoIP-Rules/dist/... 或 jsDelivr/tag 链接；不要贴订阅地址与节点信息"
+    validations:
+      required: true
+  - type: input
+    id: dist-version
+    attributes:
+      label: 分发版本（tag / build_id）
+      placeholder: "如 rules-20270102-r3 / 20270101-a44bb2a0cd79d8a3；不知道填「dist 最新」"
+    validations:
+      required: false
+  - type: dropdown
+    id: import-method
+    attributes:
+      label: 导入 / 使用方式
+      options:
+        - 远程规则订阅（URL）
+        - 本地文件导入
+        - geosite.dat 本地加载
+        - 配置片段合并
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期行为
+      placeholder: "预期导入成功 / 规则生效的表现"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际行为（含报错原文）
+      placeholder: "实际报错原文、崩溃、规则不生效或分流错误的表现；有截图请一并上传"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 复现步骤
+      placeholder: "1. ...\n2. ...\n3. ...（注明是否每次必现）"
+    validations:
+      required: true
+  - type: dropdown
+    id: regression
+    attributes:
+      label: 回退到上一版 / 固定 tag 是否正常
+      options:
+        - 未尝试
+        - 回退后正常（新版引入）
+        - 回退后仍报错
+        - 不适用
+    validations:
+      required: true
+  - type: textarea
+    id: config-snippet
+    attributes:
+      label: 相关配置片段（脱敏）
+      placeholder: "贴与该规则集相关的配置片段，删去节点/订阅/账号信息"
+    validations:
+      required: false
