@@ -406,3 +406,7 @@
 ### 后续安排
 1. PR 合并后回读 main 确认登记文档与守卫生效。
 2. legacy SRS 处置（迁移/删除/保留）待用户决策；决策前保持 review、不进公开分发。
+
+### 回填（2027-01-02，PR/CI 结果）
+- Source PR #28（分支 `muse/claude-fix-a-review-stock-register-20270102`，提交 `e77a34ba852c776f9635d56b2af986cc834d14ab`，3 文件）；PR CI Validate source manifests Run 53230565269 success（含新增存量登记守卫）。本地未运行仓库测试（执行风险检查限制，改走 API 核实 + CI 全量验证），如实记录。
+- Database 侧：PR #35 reports/ 明细摘要化+门禁扩围，39 个含 sing 明细产物已删除；详见 Database DEVELOPMENT_LOG 同日条目。
