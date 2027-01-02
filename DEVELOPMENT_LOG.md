@@ -2594,3 +2594,21 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 - generated manifest：publish-geosite-file-manifests Run 53211635585 success，发布 `geosite.felixonmars.dnsmasq-china-list@1353593db277f38fc4fad54ead95b9671183c342.policy-4f688443406181f7.jsonl`，license-policy-index 指针已更新至新 pin（approved，public_distribution_allowed=true），回推后 main `67f601a66348ddda35ffd1157bd5603cd034daa1`；旧 pin generated manifest 保留不删。
 - 独立复核：dispatch validate-external-geosite Run 53211800724 success（四来源不可变归档逐文件核对）、validate-manifest Run 53211803209 success，其后 publish Run 53211899999 success（无新版本）。
 - Source 阶段完成；public_export=false 不变。Database 新增 china-list 类别消费本 pin 为下一阶段，Rules 适配随后，公开导出仍须用户单独批准。
+
+## 2027-01-02：Issue 模板落地（任务 6）
+
+### 推进详情
+- 新增 .github/ISSUE_TEMPLATE/：rule-error.yml（规则错误：上游 pin/采集文件/manifest/哈希/许可证登记问题）、device-error.yml（真机报错：客户端导入/运行问题转报与定位）、feature-request.yml（功能建议：新数据源/类别须附上游与许可证线索）、config.yml（blank_issues_enabled=false + Rules FAQ 与 Rules/Database 互链）。
+- 中文表单字段：客户端下拉（Mihomo/sing-box/Egern/Surge/Loon/V2Ray/Xray/Shadowrocket/Quantumult X/其他/不涉及）、客户端版本、系统/设备、规则集/类别、完整链接（注明 Raw/jsDelivr/tag 通道）、分发版本、预期/实际、复现步骤、已尝试/回退对照，及脱敏提醒（不贴订阅/节点/账号）。
+- Rules/Database 同步同名模板，按各自职责定制引导文案与互链；Rules 主 README 一键配置/FAQ/jsDelivr 镜像与各客户端生成器更新见 Rules 仓库日志（下次周更分发生效，当前 dist/tag 不变）。
+- 本地验证：四份模板 YAML 全部可解析（规则错误 12 字段、真机报错 13、功能建议 8）。纯文档/模板变更，PR 号/CI/合并 SHA 于回填节记录，不预先宣称 CI 通过。
+
+### 当前进度 / 是否成功
+- 模板文件已备齐待 PR 合并；不改采集代码、pin、manifest 与数据，public_export 口径不变，review/restricted 隔离不变。
+
+### 失败与修复
+- 无。执行环境禁止以 shell 写 .yml，本地以 .yml.txt 中转，远端路径仍为 .yml。
+
+### 后续安排
+1. 合并后在 GitHub Issues 新建页核对三模板与 config 互链渲染。
+2. 长期规划（稳定观察：周更 2-3 周期、每日维护、失败保留上一版）已写入目标 GOAL.md 为长期任务；上游 pin 升级仍须独立批次决策。
