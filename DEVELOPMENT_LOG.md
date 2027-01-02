@@ -464,3 +464,8 @@
 
 1. PR 合并后回读 main：跟踪文件数、ipverse 目录仅样本、summary/恢复 manifest 在位；Database/Rules 下次构建继续走 r2 资产（pin 未变，无需改下游）。
 2. sing legacy SRS 处置仍待用户单独决策；Git 历史体积不回收（改写历史默认不做），clone 历史仍含旧副本，如实记录。
+
+### 回填（2027-01-02，PR/CI/合并结果）
+
+- Source PR #31（分支 `muse/source-slim-ipverse-20270102`，提交 `f1e2531c33534315e0c850a739640574a64e8a73`，单提交删 294,822 文件 + 改 7 文件 + 新增 2 文件）；PR CI Validate source manifests Run 53244887010 success（含新增瘦身守卫与存储门禁，checkout 已为瘦身后树）。已合并，合并提交 `b3dc6953620f988ada12004f51cdbe0414a61d1a`；main push CI Validate source manifests Run 53245014336 与 Validate licensed external GeoSite snapshots Run 53245014347 均 success。
+- 合并后回读：跟踪文件 5,847（移除前 300,667），`sources/geoip/ipverse/` 仅 3 个试点样本，ipverse manifest JSONL 为 0，summary 与恢复 manifest 在位，sing SRS 仍 4,064 未动。本地未运行仓库测试（执行风险检查限制，改走 API 核实 + CI 全量验证），如实记录。
