@@ -2612,3 +2612,7 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 ### 后续安排
 1. 合并后在 GitHub Issues 新建页核对三模板与 config 互链渲染。
 2. 长期规划（稳定观察：周更 2-3 周期、每日维护、失败保留上一版）已写入目标 GOAL.md 为长期任务；上游 pin 升级仍须独立批次决策。
+
+### 回填（2027-01-02，任务 6 合并）
+- Source PR #22（分支 `muse/issue-templates-20270102`，head `aeeaa1bab8e04f5b27dfed2f2a82e3642ed985d6`）已合并，合并提交 `c6a95724ab27994e8bff6c38c5bbaff282459a35`；无 CI check runs（文档/模板路径未触发 workflow），不宣称 CI 通过。
+- Rules PR #29 合并 `3eff168176d09334751e1c5a09638aacfcfae23f`（PR CI Run 53220162370、main Run 53220287113 均 success）、Database PR #29 合并 `f0971b3bc743f0fcf442e655a031f7097c5a77ac`；三仓模板已在 main 核对存在。
