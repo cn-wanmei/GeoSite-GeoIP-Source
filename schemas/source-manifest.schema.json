@@ -203,7 +203,8 @@
             "retain-immutable",
             "metadata-only",
             "temporary-processing-only",
-            "reference-only"
+            "reference-only",
+            "delete-per-obligations"
           ]
         },
         "checksums_scope": {

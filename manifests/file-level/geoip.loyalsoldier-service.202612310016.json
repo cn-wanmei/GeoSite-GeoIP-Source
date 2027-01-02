@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.1.0",
+  "source_id": "geoip.loyalsoldier.geoip",
+  "dataset_kind": "geoip",
+  "service_or_category": "geoip-service",
+  "upstream": {
+    "repository": "Loyalsoldier/geoip",
+    "web_url": "https://github.com/Loyalsoldier/geoip",
+    "web_file_url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/5f9d62ce7792bc54d7ce7597baed6194d9519b3a/text/google.txt",
+    "ref_type": "release",
+    "ref_name": "202612310016",
+    "commit_sha": "5f9d62ce7792bc54d7ce7597baed6194d9519b3a",
+    "source_path": "text/{google,netflix,telegram,twitter}.txt",
+    "upstream_default_branch": "master",
+    "content_format": "text-cidr",
+    "upstream_license_file": "LICENSE"
+  },
+  "snapshot": {
+    "immutable": false,
+    "captured_at": "2027-01-02T01:48:42Z",
+    "tree_or_blob_sha": null,
+    "etag": null,
+    "last_modified": null
+  },
+  "artifact": {
+    "artifact_type": "raw-source-file",
+    "file_name": "text/{google,netflix,telegram,twitter}.txt",
+    "sha256": "f59963cf66e54d310ebd7ba32a02928a963ea1f8f1990026747c10131f951f41",
+    "sha256_status": "verified",
+    "checksums": {},
+    "content_retention": "delete-per-obligations",
+    "size_bytes": 139942
+  },
+  "provenance": [],
+  "license_review": {
+    "status": "approved-with-obligations",
+    "declared_license": "CC-BY-SA-4.0 AND GPL-3.0-only",
+    "license_scope": "repository",
+    "evidence_urls": [
+      "https://github.com/Loyalsoldier/geoip/blob/master/README.md",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://www.maxmind.com/en/geolite/eula"
+    ],
+    "obligations": [
+      "署名 Loyalsoldier/geoip 并保留 CC-BY-SA-4.0 与 GPL-3.0 两份许可证全文（上游未划分适用范围）。",
+      "保留 MaxMind 署名句：This product includes GeoLite2 data created by MaxMind, available from https://www.maxmind.com.",
+      "share-alike：改编物同许可分发，下游承担相同或实质相似义务。",
+      "仅分发最新版；旧版在新版发布后 30 天内停止使用并销毁（GeoLite EULA）。"
+    ],
+    "review_notes": "用户 2027-01-02 确认按上游许可纳入 GEOIP 四类别。固定发行 202612310016（release commit 5f9d62ce7792bc54d7ce7597baed6194d9519b3a）：google 6,733 / netflix 122 / telegram 12 / twitter 20，合计 6,887 条 CIDR，逐文件 SHA-256 与条数 pin 校验。署名全链（文件头/catalog/README/manifest/ATTRIBUTION）由 Database/Rules 门禁强制，缺失即拒绝分发。",
+    "reviewed_at": "2027-01-02"
+  },
+  "collection_policy": {
+    "fetch_allowed": true,
+    "retain_allowed": true,
+    "public_distribution_allowed": true,
+    "retention_days": 30,
+    "required_attribution": "GeoIP service prefix sets by Loyalsoldier/geoip (CC-BY-SA-4.0 / GPL-3.0); This product includes GeoLite2 data created by MaxMind, available from https://www.maxmind.com.",
+    "policy_notes": "CC-BY-SA-4.0/GPL-3.0 双许可 + MaxMind GeoLite2 EULA 义务：署名、share-alike、下游同等义务、最新版分发、旧版 30 天销毁。geoip-service 为服务前缀集，与 geoip-country/rir-country 严格分开。"
+  },
+  "storage": {
+    "kind": "git",
+    "locator": "sources/geoip/loyalsoldier/service/202612310016",
+    "visibility": "public",
+    "retention": "delete-per-obligations"
+  },
+  "tags": [
+    "geoip",
+    "loyalsoldier",
+    "geoip-service",
+    "202612310016",
+    "cc-by-sa-4.0",
+    "gpl-3.0",
+    "maxmind-geolite2",
+    "latest-only",
+    "sha256-collected"
+  ]
+}

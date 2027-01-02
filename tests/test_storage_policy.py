@@ -158,12 +158,16 @@ class CatalogRegistrationTests(unittest.TestCase):
         # and ipverse (large approved) re-registered github-release; the
         # remaining Git registrations are the 5 small approved geosite
         # snapshots plus DB-IP Country Lite 2027-01 (CC BY 4.0, 4.2 MiB
-        # csv.gz, below the 10 MiB new-file gate, non-legacy).
+        # csv.gz, below the 10 MiB new-file gate, non-legacy) plus
+        # Loyalsoldier GEOIP service sets (google/netflix/telegram/
+        # twitter only, CC-BY-SA-4.0/GPL-3.0 + MaxMind attribution,
+        # latest version only, below the gate, non-legacy).
         # Legacy Git bytes of sing/ipverse old pins are retained
         # untouched (stop-new, never delete/rewrite).
-        self.assertEqual(len(git_sources), 6)
+        self.assertEqual(len(git_sources), 7)
         for source in git_sources:
-            if source["source_id"] == "geoip.dbip.lite":
+            if source["source_id"] in ("geoip.dbip.lite",
+                                       "geoip.loyalsoldier.geoip"):
                 self.assertFalse(source["storage"].get("legacy", False))
                 self.assertEqual(source["license_status"],
                                  "approved-with-obligations")

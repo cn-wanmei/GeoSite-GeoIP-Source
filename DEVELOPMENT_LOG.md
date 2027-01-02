@@ -410,3 +410,21 @@
 ### 回填（2027-01-02，PR/CI 结果）
 - Source PR #28（分支 `muse/claude-fix-a-review-stock-register-20270102`，提交 `e77a34ba852c776f9635d56b2af986cc834d14ab`，3 文件）；PR CI Validate source manifests Run 53230565269 success（含新增存量登记守卫）。本地未运行仓库测试（执行风险检查限制，改走 API 核实 + CI 全量验证），如实记录。
 - Database 侧：PR #35 reports/ 明细摘要化+门禁扩围，39 个含 sing 明细产物已删除；详见 Database DEVELOPMENT_LOG 同日条目。
+
+## 2027-01-02：Loyalsoldier/geoip GEOIP 服务类 202612310016 采集（Source 阶段，geoip-service / CC-BY-SA+GPL+MaxMind 署名全链）
+
+### 推进详情
+- 用户确认 Claude 审查修复并批准 GEOIP google/netflix/telegram/twitter 按上游许可全链纳入：Source 采集、Database 标准化为 geoip-service 命名空间（与 rir-country/geoip-country 严格区分）、Rules 全客户端渲染与重新分发；署名全链，逐条对账。
+- 固定上游最新版 202612310016（release 分支 commit `5f9d62ce7792bc54d7ce7597baed6194d9519b3a`，master `18316e94e87170d4888258b87d1920e05ff2b721`）：google 6,733（IPv4 3,036/IPv6 3,697）、netflix 122（36/86）、telegram 12（8/4）、twitter 20（17/3），合计 6,887 条 CIDR，逐文件 SHA-256/条数/规范形 pin 校验。
+- 许可证证据：上游 LICENSE（CC-BY-SA-4.0）与 LICENSE-GPL（GPL-3.0）双文件未划分代码/数据范围，README 并列两者并附 MaxMind 署名句；两份全文随归档，catalog 由 review 改为 approved-with-obligations，storage=git/public/delete-per-obligations。
+- 保留口径：仅最新版分发，旧版只归档不分发且在新版发布后 30 天内销毁（GeoLite EULA）；Source 只保留最新版目录，pin 升级同提交移除旧版目录，dist 旧 tag 按 docs/GEOIP_SERVICE.md 在 30 天内删除；Git 历史无法抹除如实记录。
+
+### 当前进度
+- Source 采集工具 collect_loyalsoldier_geoip_service.py + workflow collect-loyalsoldier-geoip-service.yml 落地；PR/CI/合并 SHA 于回填节核对，不预先宣称通过。
+
+### 是否成功、失败与修复
+- 采集 fail-closed：pin 哈希/条数/家族拆分/许可证文本/catalog 决策不一致均拒绝；同发行重跑幂等跳过；旧版目录未移除时拒绝采集新版。
+
+### 后续安排
+1. Database 解析为 geoip-service canonical（snapshot schema 1.4.0、八来源），与 geoip-country/rir-country 命名/目录严格分开。
+2. Rules 全客户端渲染 + 署名全链（文件头/catalog/README/manifest/ATTRIBUTION），新门禁全量验证后重新分发 dist 新 tag 并 Raw 回验；失败保留上一版。sing review 仍不分发。
