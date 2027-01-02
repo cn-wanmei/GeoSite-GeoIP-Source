@@ -114,7 +114,7 @@ GeoSite 已完成 v2fly、sing-geosite stable/unstable，以及 MetaCubeX 三个
 - country-ip-blocks 表示 RIR 注册国家，不是实际地理位置；geo-ip-blocks 表示注册国家网络范围，也不等于流量定位。
 - 四个产品的 CC0 许可范围仅按各自发布产品登记，不向底层 BGP/RIR/第三方数据源扩张。
 
-**其他 GeoIP 来源仍未全部完成。** DB-IP Country Lite 2027-01（CSV，664,531 条区间，CC BY 4.0）已采集归档于 `sources/geoip/dbip/country-lite/2027-01/`，官方 MD5/SHA1（解压 payload）核验一致，署名义务（IP Geolocation by DB-IP — https://db-ip.com）随 catalog/file-level manifest/UPSTREAM_NOTICE 全链登记，下游为独立 `geoip-country` 类别（IP 地理位置国家，与 RIR 注册国家 `rir-country` 严格分开，见 docs/DBIP_COUNTRY_LITE.md）；Potaroo、五大 RIR、RIPE RIS、RouteViews、Cloudflare、Google、Fastly、Telegram、Tor、AWS 等来源继续按各自许可状态隔离。MaxMind GeoLite2 仍 restricted。GeoIP 公开分发须逐来源、逐产物通过 Database 与 Rules 的许可门禁。
+**其他 GeoIP 来源仍未全部完成。** DB-IP Country Lite 2027-01（CSV，664,531 条区间，CC BY 4.0）已采集归档于 `sources/geoip/dbip/country-lite/2027-01/`，官方 MD5/SHA1（解压 payload）核验一致，署名义务（IP Geolocation by DB-IP — https://db-ip.com）随 catalog/file-level manifest/UPSTREAM_NOTICE 全链登记，下游为独立 `geoip-country` 类别（IP 地理位置国家，与 RIR 注册国家 `rir-country` 严格分开，见 docs/DBIP_COUNTRY_LITE.md）；Potaroo、五大 RIR、RIPE RIS、RouteViews、Cloudflare、Google、Fastly、Telegram、Tor、AWS 等来源继续按各自许可状态隔离。Loyalsoldier/geoip GEOIP 服务类 google/netflix/telegram/twitter（发行 202612310016，合计 6,887 条 CIDR）已按上游 CC-BY-SA-4.0/GPL-3.0 双许可+MaxMind GeoLite2 署名采集归档于 `sources/geoip/loyalsoldier/service/202612310016/`，下游为独立 `geoip-service` 类别（与 `geoip-country`/`rir-country` 严格分开）；仅最新版分发、旧版 30 天销毁，见 docs/GEOIP_SERVICE.md。MaxMind GeoLite2 镜像源仍 restricted。GeoIP 公开分发须逐来源、逐产物通过 Database 与 Rules 的许可门禁。
 
 ## 数据来源与许可证
 
