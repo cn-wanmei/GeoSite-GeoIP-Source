@@ -157,11 +157,18 @@ class CatalogRegistrationTests(unittest.TestCase):
         # 2027-01-02 pin upgrade: sing (review) re-registered metadata-only
         # and ipverse (large approved) re-registered github-release; the
         # remaining Git registrations are the 5 small approved geosite
-        # snapshots. Legacy Git bytes of sing/ipverse old pins are retained
+        # snapshots plus DB-IP Country Lite 2027-01 (CC BY 4.0, 4.2 MiB
+        # csv.gz, below the 10 MiB new-file gate, non-legacy).
+        # Legacy Git bytes of sing/ipverse old pins are retained
         # untouched (stop-new, never delete/rewrite).
-        self.assertEqual(len(git_sources), 5)
+        self.assertEqual(len(git_sources), 6)
         for source in git_sources:
-            self.assertTrue(source["storage"]["legacy"], source["source_id"])
+            if source["source_id"] == "geoip.dbip.lite":
+                self.assertFalse(source["storage"].get("legacy", False))
+                self.assertEqual(source["license_status"],
+                                 "approved-with-obligations")
+            else:
+                self.assertTrue(source["storage"]["legacy"], source["source_id"])
             self.assertEqual(source["storage"]["visibility"], "public")
             self.assertTrue(source["storage"]["locator"].startswith("sources/"))
         review_git = {s["source_id"] for s in git_sources

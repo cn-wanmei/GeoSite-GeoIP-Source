@@ -1,6 +1,6 @@
 {
   "catalog_version": "1.1.0",
-  "generated_at": "2027-01-01T22:47:30Z",
+  "generated_at": "2027-01-02T00:10:00Z",
   "status": "provisional-audit-snapshot",
   "notice": "Source-level registry only. It is not a file-level provenance manifest and does not grant redistribution rights. Every upstream file must receive its own immutable commit/path/blob SHA/SHA256/license decision before collection or publication. dependency_source_ids records explicit source-to-input dependency edges; dynamic inputs remain metadata-only until immutable snapshots and license decisions are complete. Catalog 1.1.0 (2027-01-02) adds a storage registration (kind/locator/visibility/retention) to every source per docs/STORAGE_POLICY.md; stock bytes already in this public Git tree are registered truthfully as kind=git with legacy=true, all other sources as metadata-only/private. Registration does not move bytes, does not grant redistribution rights, and public export remains closed.",
   "sources": [
@@ -255,19 +255,26 @@
       "source_id": "geoip.dbip.lite",
       "dataset_kind": "geoip",
       "repository": "DB-IP official download portal",
-      "ref": "2026-12",
+      "ref": "2027-01",
       "commit_sha": null,
-      "path": "https://download.db-ip.com/free/dbip-country-lite-2026-12.mmdb.gz",
+      "path": "https://download.db-ip.com/free/dbip-country-lite-2027-01.csv.gz",
       "license": "CC-BY-4.0",
       "license_status": "approved-with-obligations",
-      "reason": "Official DB-IP Country Lite December 2026 release. CC BY 4.0 permits use and redistribution with DB-IP attribution; public publication remains gated until attribution is integrated into every applicable distribution format.",
+      "reason": "Official DB-IP Country Lite January 2027 CSV release (664,531 ranges). CC BY 4.0 permits use and redistribution with attribution to DB-IP.com and a link back on web pages that display or use the data; the full chain (Source archive, Database geoip-country category, Rules client rendering and dist ATTRIBUTION/catalog/README/file headers) carries the attribution, and downstream gates fail closed without it. IP geolocation country, strictly separate from RIR registration country.",
       "collection_mode": "controlled-fetch-with-attribution",
       "storage": {
-        "kind": "metadata-only",
-        "locator": null,
-        "visibility": "private",
-        "retention": "temporary-processing-only"
-      }
+        "kind": "git",
+        "locator": "sources/geoip/dbip/country-lite/2027-01",
+        "visibility": "public",
+        "retention": "retain-immutable"
+      },
+      "license_scope": "dataset",
+      "evidence_urls": [
+        "https://db-ip.com/db/download/ip-to-country-lite",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "required_attribution": "IP Geolocation by DB-IP — https://db-ip.com",
+      "license_file": "LICENSE-CC-BY-4.0.txt"
     },
     {
       "source_id": "geoip.fastly-agent-relay-prefixes",

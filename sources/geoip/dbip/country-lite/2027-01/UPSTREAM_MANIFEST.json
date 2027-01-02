@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "source_id": "geoip.dbip.lite",
+  "project_name": "DB-IP Country Lite",
+  "upstream_repository": "DB-IP official download portal",
+  "upstream_url": "https://db-ip.com/db/download/ip-to-country-lite",
+  "download_url": "https://download.db-ip.com/free/dbip-country-lite-2027-01.csv.gz",
+  "release": "2027-01",
+  "license": "CC-BY-4.0",
+  "license_scope": "dataset",
+  "license_status": "approved-with-obligations",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_file": "LICENSE-CC-BY-4.0.txt",
+  "license_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+  "license_size_bytes": 18657,
+  "attribution": "IP Geolocation by DB-IP — https://db-ip.com",
+  "required_attribution": "IP Geolocation by DB-IP — https://db-ip.com",
+  "captured_at": "2027-01-02T00:10:00Z",
+  "official_checksums_scope": "decompressed-csv-payload",
+  "official_md5": "629b99de5caab77cc682752cc523efb7",
+  "official_sha1": "42c8f11488eef072164a26e04e0054519b86e6c5",
+  "file_count": 1,
+  "files": [
+    {
+      "path": "dbip-country-lite-2027-01.csv.gz",
+      "sha256": "32c5e232f1a27a68f27dfb6695aa20402ab1291ca4fd2eff36572b31e72820a3",
+      "size_bytes": 4241027,
+      "decompressed_sha256": "cb0cb6a93729a1520e10bc97c76143ab1be2a1e443635f6eaaa741c05b01764b",
+      "decompressed_size_bytes": 28081821,
+      "record_count": 664531,
+      "range_count_ipv4": 373805,
+      "range_count_ipv6": 290726,
+      "country_count": 251,
+      "cidr_count": 1318583,
+      "unknown_zz_ranges": 18
+    }
+  ],
+  "semantics": "IP geolocation country (DB-IP estimate), category geoip-country; strictly separate from RIR registration country (rir-country). ZZ = unknown/reserved.",
+  "notice": "按 CC BY 4.0 归档；再分发必须署名 DB-IP 并保留许可证与来源链接，Web 展示须回链 https://db-ip.com。"
+}

@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.1.0",
+  "source_id": "geoip.dbip.lite",
+  "dataset_kind": "geoip",
+  "service_or_category": "country-lite",
+  "upstream": {
+    "repository": "DB-IP official download portal",
+    "web_url": "https://db-ip.com/db/download/ip-to-country-lite",
+    "web_file_url": "https://download.db-ip.com/free/dbip-country-lite-2027-01.csv.gz",
+    "ref_type": "release",
+    "ref_name": "2027-01",
+    "commit_sha": null,
+    "source_path": "https://download.db-ip.com/free/dbip-country-lite-2027-01.csv.gz",
+    "upstream_default_branch": null,
+    "content_format": "csv.gz",
+    "upstream_license_file": null
+  },
+  "snapshot": {
+    "immutable": true,
+    "captured_at": "2027-01-02T00:10:00Z",
+    "tree_or_blob_sha": null,
+    "etag": null,
+    "last_modified": null
+  },
+  "artifact": {
+    "artifact_type": "raw-source-file",
+    "file_name": "dbip-country-lite-2027-01.csv.gz",
+    "sha256": "32c5e232f1a27a68f27dfb6695aa20402ab1291ca4fd2eff36572b31e72820a3",
+    "sha256_status": "verified",
+    "checksums": {
+      "md5": "629b99de5caab77cc682752cc523efb7",
+      "sha1": "42c8f11488eef072164a26e04e0054519b86e6c5"
+    },
+    "content_retention": "retain-immutable",
+    "checksums_scope": "decompressed-payload",
+    "size_bytes": 4241027,
+    "decompressed_payload": {
+      "sha256": "cb0cb6a93729a1520e10bc97c76143ab1be2a1e443635f6eaaa741c05b01764b",
+      "size_bytes": 28081821
+    }
+  },
+  "provenance": [],
+  "license_review": {
+    "status": "approved-with-obligations",
+    "declared_license": "CC BY 4.0",
+    "license_scope": "dataset",
+    "evidence_urls": [
+      "https://db-ip.com/db/download/ip-to-country-lite",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "obligations": [
+      "在分发或使用数据时明确署名 DB-IP.com，并保留许可证及来源链接。",
+      "Web 应用在展示或使用数据库结果的页面提供指向 https://db-ip.com 的链接。"
+    ],
+    "review_notes": "DB-IP 官方 Country Lite 页面确认 2027-01 月度发行、CC BY 4.0、CSV 格式、664,531 条记录及官方 MD5/SHA1（对应解压 CSV payload，2027-01-02 复核）。下载 .csv.gz SHA-256=32c5e232f1a27a68f27dfb6695aa20402ab1291ca4fd2eff36572b31e72820a3，大小=4241027 bytes；解压 CSV SHA-256=cb0cb6a93729a1520e10bc97c76143ab1be2a1e443635f6eaaa741c05b01764b，大小=28081821 bytes；区间 664531 条（IPv4 373805、IPv6 290726），251 个国家/地区代码，最小 CIDR 分解 1318583 条。署名全链（文件头/catalog/README/manifest/ATTRIBUTION）由 Database/Rules 门禁强制，缺失即拒绝分发。",
+    "reviewed_at": "2027-01-02"
+  },
+  "collection_policy": {
+    "fetch_allowed": true,
+    "retain_allowed": true,
+    "public_distribution_allowed": true,
+    "retention_days": null,
+    "required_attribution": "IP Geolocation by DB-IP — https://db-ip.com",
+    "policy_notes": "CC BY 4.0：允许再分发，前提是全链署名 DB-IP 并保留许可证/来源链接，Web 展示回链 https://db-ip.com。artifact.sha256/size_bytes 对应下载的 .csv.gz，官方 MD5/SHA1 的 checksums_scope 为 decompressed-payload。geoip-country 为 IP 地理位置国家，与 rir-country（RIR 注册国家）严格分开。"
+  },
+  "storage": {
+    "kind": "git",
+    "locator": "sources/geoip/dbip/country-lite/2027-01",
+    "visibility": "public",
+    "retention": "retain-immutable"
+  },
+  "tags": [
+    "geoip",
+    "dbip-lite",
+    "country",
+    "2027-01",
+    "cc-by-4.0",
+    "official-monthly-release",
+    "sha256-collected",
+    "geoip-country"
+  ]
+}
