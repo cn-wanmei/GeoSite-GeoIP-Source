@@ -308,7 +308,6 @@ def collect(input_dir: Path, repo_root: Path, captured_at: str) -> dict:
             "checksums": {},
             "content_retention": "delete-per-obligations",
             "size_bytes": sum(f["size_bytes"] for f in files),
-            "decompressed_payload": None,
         },
         "provenance": [],
         "license_review": {
