@@ -53,14 +53,16 @@
 ## 3. catalog 全量状态与公开树实际存量对照
 
 `manifests/upstream-sources.json` 共 38 个来源：approved 10、
-approved-with-obligations 1（DB-IP CC BY）、review 26、restricted 1
-（MaxMind GeoLite2）。
+approved-with-obligations 2（DB-IP CC BY；Loyalsoldier/geoip GEOIP
+服务类 CC-BY-SA/GPL+MaxMind，2027-01-02 用户批准纳入，见
+docs/GEOIP_SERVICE.md）、review 25、restricted 1（MaxMind GeoLite2）。
 
-- review/restricted 共 27 个来源在 catalog 中均为
+- review/restricted 共 26 个来源在 catalog 中均为
   `storage.kind=metadata-only / visibility=private`；经公开树核对，除上文
-  sing legacy SRS 与 sing manifest 元数据外，**其余 25 个 review/restricted
+  sing legacy SRS 与 sing manifest 元数据外，**其余 24 个 review/restricted
   来源无数据文件存量进入公开树**（`sources/` 下仅有 approved 的
-  v2fly/felixonmars/gfwlist/crazy-max/metacubex 配置文件、ipverse 与 DB-IP）。
+  v2fly/felixonmars/gfwlist/crazy-max/metacubex 配置文件、ipverse、DB-IP
+  与 approved-with-obligations 的 Loyalsoldier GEOIP 服务类最新版）。
 - Actions 产物：本仓库未过期产物 186 个，名称均为
   source-file-manifest-dry-run / ipverse / dbip / label-coverage 类，
   无 sing 规则明细产物（Database 侧含 sing 明细的 39 个产物已于本轮删除，
