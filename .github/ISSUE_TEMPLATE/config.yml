@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 使用说明与 FAQ（Rules README）
+    url: https://github.com/cn-wanmei/GeoSite-GeoIP-Rules#一键配置示例复制即用
+    about: 一键配置示例、jsDelivr 镜像与 FAQ，提交 Issue 前请先查阅
+  - name: GeoSite-GeoIP-Rules（客户端规则/分发链接问题）
+    url: https://github.com/cn-wanmei/GeoSite-GeoIP-Rules/issues/new/choose
+    about: 客户端规则/分发链接问题请到该仓库提交
+  - name: GeoSite-GeoIP-Database（解析/标准化/mapping 问题）
+    url: https://github.com/cn-wanmei/GeoSite-GeoIP-Database/issues/new/choose
+    about: 解析/标准化/mapping 问题请到该仓库提交
