@@ -29,8 +29,7 @@
     "sha256_status": "verified",
     "checksums": {},
     "content_retention": "delete-per-obligations",
-    "size_bytes": 139942,
-    "decompressed_payload": null
+    "size_bytes": 139942
   },
   "provenance": [],
   "license_review": {
