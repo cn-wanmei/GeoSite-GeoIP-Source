@@ -217,7 +217,7 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 - [x] 审计 Rules 全部 2 次运行：1 failure 已由修复后 1 success 闭环。
 - [x] 读取代表性失败 Job logs，确认 schema、manifest、parser、fixture、checksum 等根因与修复提交。
 - [x] 复核 Source manifest 113/113、live ASN 7/7、DB-IP checksum、Database 10/10、Rules 7/7 的最新成功验收。
-- [x] 生成根目录 CI_FAILURE_AUDIT.md，保留所有历史失败，不篡改 GitHub 记录。
+- [x] 生成 CI_FAILURE_AUDIT.md（2027-01-02 已移至 docs/archive/CI_FAILURE_AUDIT.md），保留所有历史失败，不篡改 GitHub 记录。
 - [ ] 后续单独升级 GitHub Actions 至 Node.js 24 兼容版本，消除弃用警告。
 - [ ] 继续新增 GeoSite 上游的固定版本采集自动化；先核对许可和来源，不把 review 来源纳入自动归档。
 - [ ] 继续 GeoSite 标签覆盖审计，并将已批准输入交给 Database 设计只读导入映射。
@@ -300,14 +300,14 @@ P0 审查未完成前，不将未经审查的数据自动公开分发；不把�
 - [ ] MetaCubeX generator config 依赖矩阵和规则内容许可审查仍需继续。
 - [ ] 规则内容 parser、跨源语义归一化、冲突审查和 Rules 分发仍未完成。
 
-Source Actions 最新总量：238 次，142 success、96 historical failure；Source 八个 workflow 的最新运行均成功。详情见根目录 CI_FAILURE_AUDIT.md。
+Source Actions 最新总量：238 次，142 success、96 historical failure；Source 八个 workflow 的最新运行均成功。详情见 docs/archive/CI_FAILURE_AUDIT.md。
 
 
 ## 2027-01-01：当前三仓库状态对账
 - [x] 复核 Source main HEAD 与全部 238 次 Actions runs：142 success / 96 historical failure；八个 workflow 最新运行均成功。
 - [x] 复核 Database 全部 63 次 Actions runs：45 success / 18 historical failure；最新 canonical build Run 52990324520 success。
 - [x] 复核 Rules 全部 2 次 Actions runs：1 success / 1 historical failure；最新 Run 52959293437 success。
-- [x] 修正本仓库 CI_FAILURE_AUDIT.md 中关联 Database 旧统计（原误留 1 次运行，现改为 63 次完整统计）。
+- [x] 修正本仓库 CI_FAILURE_AUDIT.md（现位于 docs/archive/） 中关联 Database 旧统计（原误留 1 次运行，现改为 63 次完整统计）。
 - [ ] GeoIP 全量采集、许可审查和长期归档策略仍待完成；不得将临时 RIR/Potaroo 技术验证视为许可批准。
 - [ ] 后续升级 Node.js 24 兼容 GitHub Actions，消除非阻断弃用警告。
 
