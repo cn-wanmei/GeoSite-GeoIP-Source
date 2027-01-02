@@ -24,6 +24,24 @@ class DocsGovernanceTest(unittest.TestCase):
         self.assertIn("cn-wanmei", lic)
         self.assertIn("does not relicense", lic)
 
+    def test_readme_modern_skeleton(self):
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        for token in ("actions/workflows/validate-manifest.yml/badge.svg",
+                      "## 特性", "## 快速开始", "## 目录结构",
+                      "## 数据来源与许可证", "## License",
+                      "docs/archive/CI_FAILURE_AUDIT.md"):
+            self.assertIn(token, readme)
+
+    def test_log_archive_and_audit_location(self):
+        log = (ROOT / "DEVELOPMENT_LOG.md").read_text(encoding="utf-8")
+        self.assertIn("docs/archive/development-log/2026-12-31.md", log)
+        self.assertIn("docs/archive/development-log/2027-01-01.md", log)
+        for rel in ("docs/archive/development-log/2026-12-31.md",
+                    "docs/archive/development-log/2027-01-01.md",
+                    "docs/archive/CI_FAILURE_AUDIT.md"):
+            self.assertTrue((ROOT / rel).is_file(), rel)
+        self.assertFalse((ROOT / "CI_FAILURE_AUDIT.md").exists())
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,16 +1,58 @@
 # GeoSite-GeoIP-Source
 
-> 全球 GeoSite / GeoIP 上游数据收集与来源归档项目。
+[![Validate source manifests](https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/workflows/validate-manifest.yml/badge.svg)](https://github.com/cn-wanmei/GeoSite-GeoIP-Source/actions/workflows/validate-manifest.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-## 项目职责
+> 全球 GeoSite / GeoIP 上游数据收集与来源归档项目：原样留存、来源独立、版本可追溯、授权先审查。
 
-本仓库负责发现、登记、采集并保存 GeoSite 与 GeoIP 上游原始数据。核心原则是**原样留存、来源独立、版本可追溯、授权先审查**。本仓库不承担跨源规则合并和客户端格式转换。
+本仓库是三项目流水线的第一环，只负责发现、登记、采集并保存上游原始数据，不做跨源规则合并，也不做客户端格式转换：
+
+```text
+GeoSite-GeoIP-Source（本仓库：上游采集与归档）
+  → GeoSite-GeoIP-Database（解析、标准化、合并与审计）
+    → GeoSite-GeoIP-Rules（多客户端规则适配与分发）
+```
+
+## 特性
+
+- **固定版本归档**：每个快照记录来源 URL、仓库、分支、commit、采集时间、逐文件 SHA256、Git blob SHA、许可证与审查状态；同名文件跨上游互不覆盖，原始标签名与内容原样保留。
+- **许可证先行**：许可证不明确的数据只登记和隔离（review/restricted），不得自动进入公开分发链路；技术规则相同不代表许可证允许合并。
+- **不可变清单**：file-level JSONL manifest 以 `source_id@commit_sha` 命名、固定版本不覆盖，下游按清单消费。
+- **失败不覆盖**：采集失败不得覆盖最后一次有效快照；历史 CI 失败保留原始结论，审计见 [docs/archive/CI_FAILURE_AUDIT.md](docs/archive/CI_FAILURE_AUDIT.md)。
+- **语义不冒充**：RIR 注册国家只表示注册信息，不冒充真实 IP 地理位置。
 
 ## 数据范围
 
 - GeoSite：以 v2fly 全部基础标签为主干；同时收录 sing-geosite 的同名标签、属性变体及独有标签；MetaCubeX 等来源独立归档。
 - GeoIP：与 GeoSite 分开管理，覆盖国家/地区、ASN、网络组织及云、CDN、Hosting、ISP、安全服务商等来源。
 - 目录范围为 all。服务目录按实际发现的数据动态生成，不以手工静态名单限制采集范围。
+
+## 快速开始
+
+本仓库面向下游 Database 消费与审计复核，不提供面向终端用户的订阅地址（公开导出保持关闭，开启须单独批准；客户端规则见 GeoSite-GeoIP-Rules）。
+
+```bash
+git clone https://github.com/cn-wanmei/GeoSite-GeoIP-Source.git
+cd GeoSite-GeoIP-Source
+python -m pip install -r requirements.txt
+python -m unittest discover -s tests -v   # 全量回归测试
+```
+
+采集与发布由 GitHub Actions 的 `workflow_dispatch` 工作流按固定 pin 执行（见 `.github/workflows/`），不在本地直接改写 `sources/` 快照。
+
+## 目录结构
+
+```text
+sources/      上游原始数据快照（按来源独立目录，互不覆盖）
+manifests/    source catalog 与不可变 file-level 清单
+schemas/      manifest / 快照 JSON Schema 契约
+tools/        采集、校验与清单生成工具
+tests/        回归与守卫测试（含文档治理一致性守卫）
+docs/         现行规范与审计文档；docs/archive/ 为历史归档
+reports/      阶段性报告
+```
+
+详见 [目录结构](docs/DIRECTORY_STRUCTURE.md) 与 [数据规范](docs/DATA_SPECIFICATION.md)。开发记录见 [DEVELOPMENT_LOG.md](DEVELOPMENT_LOG.md)（含归档索引），路线图见 [DEVELOPMENT_PLAN.md](DEVELOPMENT_PLAN.md)。
 
 ## 关键约束
 
@@ -19,10 +61,6 @@
 3. 每个快照记录来源 URL、仓库、分支、commit、采集时间、文件 SHA256、许可证与审查状态。
 4. 许可证不明确的数据可以登记和隔离，但不得自动进入公开分发链路。
 5. 采集失败不得覆盖最后一次有效快照。
-
-## 目录规划
-
-详见 [目录结构](docs/DIRECTORY_STRUCTURE.md) 与 [数据规范](docs/DATA_SPECIFICATION.md)。
 
 ## 当前进度（历史里程碑，当前真值见文末「当前状态」）
 
@@ -39,7 +77,6 @@
 - [x] P3：固定 commit 的不可变 file-level JSONL manifest 已发布；Database 已消费主干清单并导入 5,636 条标签元数据（metadata-only）；随后完成 v2fly/sing 规则全量解析、include 展开、stable/unstable 差异、canonical candidates 和 2,032 条映射候选（均未批准公开）。
 
 GeoSite 已完成 v2fly、sing-geosite stable/unstable，以及 MetaCubeX 三个可许可外部输入源的固定版本归档；目前共 5,646 个原始文件、7,243,170 bytes，包含逐文件 SHA256、Git blob SHA、许可证文本和来源鸣谢。GeoIP 方面，ipverse 四个 CC0 产品已完成固定 commit 全量采集（新 pin 294,767 个数据文件，Release r2 资产存储，见下表；此前「仅为小样本」的旧结论已作废），但这不代表所有 GeoIP 来源均已完成，其余来源仍按许可状态隔离推进。下游已消费本仓库固定版本：Database 以 Source commit `477a118e52442c645a323eee95131cb1728d2cd8` 构建基础内部 snapshot（build_id `20270101-ee51cd50a5cb7881`，public_export=false，仅 v2fly+ipverse）；mapping 治理批准 active 2,005 项、pending 30 项，内部合并 snapshot 185,655 条（public_export=false，只存内部），已批准项的 sing 侧规则仅以合并结果进入该内部 snapshot，license_status=review 与公开隔离不变。Rules 阶段 3/4 多客户端内部适配已完成并全量对账，产物未公开、无订阅地址。
-
 
 ## GeoSite 新增第三方原始来源（2026-12-31）
 - dnsmasq-china-list（WTFPL v2）：3 个文件，3,952,294 bytes。
@@ -58,7 +95,6 @@ GeoSite 已完成 v2fly、sing-geosite stable/unstable，以及 MetaCubeX 三个
 - 当前发布 7 份清单，共 5,646 条文件级元数据：v2fly 1,572、sing stable 2,032、sing unstable 2,032、其他已批准外部输入 10。
 - Publisher 工作流：Run 52975864361 首次发布成功；Run 52975867069 重复执行 7/7 unchanged，证明幂等。
 - Database 已从三份主干清单实际导入 5,636 条标签元数据，Run 52976238093 success（当时尚未解析规则内容；现已完成全量解析、mapping 治理与内部合并 snapshot，仍无可公开分发规则，见文末当前状态）。
-
 
 ## GeoIP 当前真实状态（2027-01-01）
 
@@ -80,6 +116,21 @@ GeoSite 已完成 v2fly、sing-geosite stable/unstable，以及 MetaCubeX 三个
 
 **其他 GeoIP 来源仍未全部完成。** DB-IP Country Lite 2027-01（CSV，664,531 条区间，CC BY 4.0）已采集归档于 `sources/geoip/dbip/country-lite/2027-01/`，官方 MD5/SHA1（解压 payload）核验一致，署名义务（IP Geolocation by DB-IP — https://db-ip.com）随 catalog/file-level manifest/UPSTREAM_NOTICE 全链登记，下游为独立 `geoip-country` 类别（IP 地理位置国家，与 RIR 注册国家 `rir-country` 严格分开，见 docs/DBIP_COUNTRY_LITE.md）；Potaroo、五大 RIR、RIPE RIS、RouteViews、Cloudflare、Google、Fastly、Telegram、Tor、AWS 等来源继续按各自许可状态隔离。MaxMind GeoLite2 仍 restricted。GeoIP 公开分发须逐来源、逐产物通过 Database 与 Rules 的许可门禁。
 
+## 数据来源与许可证
+
+- 上游逐项登记见 `manifests/upstream-sources.json` 与 [docs/LICENSE_REVIEW_MATRIX.md](docs/LICENSE_REVIEW_MATRIX.md)；每个来源附许可证文本、固定 commit 与鸣谢，CC0 等许可仅按各自发布产品口径登记，不向底层原始输入扩张。
+- 根目录 [`LICENSE`](LICENSE) 为 MIT（Copyright cn-wanmei），仅覆盖本仓库自有代码与文档，不重新许可归档的上游数据；review/restricted 数据不因该文件获得额外权利。
+
+## 更新与回滚
+
+- 上游升级走同批次 pin 升级流程：新固定版本采集、逐文件哈希复核、manifest 发布，旧 pin 快照保留可回溯。
+- 大体积已批准归档走 GitHub Release 资产，Git 树停止新增大文件（存储门禁见 docs/STORAGE_POLICY.md）；批准前不迁移、不删数据。
+
+## 参与贡献
+
+- 规则错误、来源建议与许可证线索请通过 Issue 模板提交（见 `.github/ISSUE_TEMPLATE/`）。
+- 提交前请运行全量测试；涉及状态数字变更时，须同步更新文末「当前状态」单一事实源段与 `tests/test_docs_governance.py` 守卫断言。
+
 ## 当前状态（2027-01-02，单一事实源）
 
 - **本仓库职责不变**：上游原始数据采集与归档。v2fly 1,572 文件（MIT）、sing-geosite stable/unstable 新 pin 各 2,035 SRS（license_status=review，metadata-only 登记+内部归档，legacy Git 快照保留旧 pin；2027-01-02 三上游同批次 pin 升级执行中，ipverse 新快照走 Release 资产待 CI 发布）、ipverse 四产品 294,806 文件（CC0 发布产品口径）等固定版本归档与 file-level manifest 已完成；其余 GeoIP 来源按许可状态隔离推进，未完成者不冒充完成。
@@ -87,3 +138,7 @@ GeoSite 已完成 v2fly、sing-geosite stable/unstable，以及 MetaCubeX 三个
 - **许可证**：根目录 `LICENSE` 为 MIT（Copyright cn-wanmei），仅覆盖本仓库自有代码与文档，不重新许可归档的上游数据；review/restricted 数据不因该文件获得额外权利，sing-geosite 继续 review 隔离。
 - **存储**：存储决策包已成文（docs/STORAGE_DECISION_PACK.md，只决策不迁移），待用户决策；批准前不迁移、不删数据。
 - **底线**：公开导出保持关闭，开启须用户单独批准；RIR 注册国家不冒充真实 IP 地理位置。
+
+## License
+
+[MIT](LICENSE) © cn-wanmei（仅覆盖本仓库自有代码与文档；上游数据权利归各自权利人，见上文「数据来源与许可证」）。
