@@ -2616,3 +2616,21 @@ Manifest schema、基础 validator、source catalog 和 CI 均已建立并通过
 ### 回填（2027-01-02，任务 6 合并）
 - Source PR #22（分支 `muse/issue-templates-20270102`，head `aeeaa1bab8e04f5b27dfed2f2a82e3642ed985d6`）已合并，合并提交 `c6a95724ab27994e8bff6c38c5bbaff282459a35`；无 CI check runs（文档/模板路径未触发 workflow），不宣称 CI 通过。
 - Rules PR #29 合并 `3eff168176d09334751e1c5a09638aacfcfae23f`（PR CI Run 53220162370、main Run 53220287113 均 success）、Database PR #29 合并 `f0971b3bc743f0fcf442e655a031f7097c5a77ac`；三仓模板已在 main 核对存在。
+
+## 2027-01-02：DB-IP Country Lite 2027-01 采集（Source 阶段，geoip-country / CC BY 4.0 署名全链）
+
+### 推进详情
+- 用户批准 DB-IP Country Lite 全链接入：Source 采集、Database 解析为 geoip-country 类别（与 rir-country 严格分开）、Rules 各客户端渲染与重新分发；署名全链，逐条对账。
+- 官方页面（https://db-ip.com/db/download/ip-to-country-lite，2027-01-02 复核）：2027-01 发行、CC BY 4.0、CSV 664,531 条记录，官方 MD5/SHA1 对应解压 CSV payload；署名义务为署名 DB-IP.com、保留许可证/来源链接，Web 展示回链 https://db-ip.com。
+- 归档 `sources/geoip/dbip/country-lite/2027-01/dbip-country-lite-2027-01.csv.gz`（4241027 bytes，sha256 `32c5e232f1a27a68f27dfb6695aa20402ab1291ca4fd2eff36572b31e72820a3`；解压 28081821 bytes，sha256 `cb0cb6a93729a1520e10bc97c76143ab1be2a1e443635f6eaaa741c05b01764b`，MD5 `629b99de5caab77cc682752cc523efb7`、SHA1 `42c8f11488eef072164a26e04e0054519b86e6c5` 与官方一致）+ CC BY 4.0 legalcode 全文 + UPSTREAM_MANIFEST/NOTICE；catalog pin 2026-12 → 2027-01，storage=git/public/retain-immutable（4.2 MiB，低于 10 MiB 新文件门禁），file-level manifest 新增 `geoip.dbip-country-lite.2027-01.json`（public_distribution_allowed=true，署名义务随附；2026-12 历史 manifest 不改）。
+- 数据核查：区间 664531 条（IPv4 373805、IPv6 290726）、251 个国家/地区代码（含 ZZ 未知 18 条）、无重叠、最小 CIDR 分解 1318583 条（Database canonical 口径）。
+
+### 当前进度
+- Source 采集由 collect-dbip-country-lite workflow 在 CI 执行并回推；PR/CI/合并 SHA 于回填节核对，不预先宣称通过。
+
+### 是否成功、失败与修复
+- 采集工具 fail-closed：官方 MD5/SHA1/记录数不一致、区间重叠/倒置、国家代码非法、许可证文本缺失均拒绝；同发行重跑幂等跳过。
+
+### 后续安排
+1. Database 解析为 geoip-country canonical（snapshot schema 1.2.0、七来源），与 rir-country 命名/目录严格分开。
+2. Rules 各客户端渲染 + 能力矩阵/unsupported 登记 + 署名全链（文件头/catalog/README/manifest/ATTRIBUTION），重新分发 dist 新 tag 并 Raw 回验。sing review 仍不分发。

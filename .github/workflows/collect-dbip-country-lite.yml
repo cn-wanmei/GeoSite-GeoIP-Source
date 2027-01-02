@@ -1,113 +1,73 @@
-# [ARCHIVED 2027-01-02] 一次性/钉版历史 workflow：已移除 push 触发，仅保留 workflow_dispatch。
-# 原因：钉版合并同时改动全部 workflow 文件时，paths 触发全批一次性 workflow 并发回推 main，
-# 引发 non-fast-forward / rebase 文档追加冲突 / ref lock 竞态，且不可变证据守卫拒绝重跑覆盖。
-# 证据保留：本文件、历史 run 记录与已入库报告/快照均不删除。确需重跑时由维护者手动 dispatch，
-# 并预期不可变守卫可能拒绝覆盖既有证据（fail-closed，不得绕过）。更新 pin 后亦手动 dispatch。
-name: Controlled DB-IP Country Lite verification
+name: Collect pinned DB-IP Country Lite (CC BY 4.0)
+
+# Monthly-release refresh for the pinned DB-IP Country Lite CSV
+# (geoip-country category; CC BY 4.0 with DB-IP attribution).
+# Replaces the archived 2026-12 verification-only workflow
+# (2027-01-02): the attribution chain is now integrated end to end
+# (Source archive -> Database geoip-country -> Rules rendering/dist),
+# so collection archives the pinned release instead of deleting it.
+# Updating the release pin requires a reviewed PR that updates the
+# official checksums/record count in tools/collect_dbip_country_lite.py
+# together with the Database pinned counts; dispatch alone can never
+# change the pin. Same-release reruns are idempotent (no commit).
 
 on:
   workflow_dispatch:
+
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
-  group: dbip-country-lite-2026-12
+  group: source-main-writeback
   cancel-in-progress: false
   queue: max
 
 jobs:
-  verify:
+  collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
-      - name: Download official DB-IP release
-        shell: bash
-        run: |
-          set -euo pipefail
-          mkdir -p evidence
-          curl --fail --location --silent --show-error --retry 2 \
-            "https://download.db-ip.com/free/dbip-country-lite-2026-12.mmdb.gz" \
-            --output /tmp/dbip-country-lite-2026-12.mmdb.gz
-      - name: Verify official checksums and calculate SHA-256
-        id: verify
-        shell: bash
-        run: |
-          set -euo pipefail
-          GZ_FILE=/tmp/dbip-country-lite-2026-12.mmdb.gz
-          MMDB_FILE=/tmp/dbip-country-lite-2026-12.mmdb
-          EXPECTED_MD5=7e1ded689363cdb717d68a6fa678accb
-          EXPECTED_SHA1=4b021e5c70e810a04ef3eee0eafe85b4b232dd9c
-
-          # DB-IP publishes MD5/SHA1 for the uncompressed MMDB payload.
-          # The URL downloads a gzip transport wrapper; never compare its
-          # compressed bytes against the page's MMDB checksums.
-          gzip --test "$GZ_FILE"
-          gzip -dc "$GZ_FILE" > "$MMDB_FILE"
-
-          ACTUAL_MD5="$(md5sum "$MMDB_FILE" | awk '{print $1}')"
-          ACTUAL_SHA1="$(sha1sum "$MMDB_FILE" | awk '{print $1}')"
-          GZ_SHA256="$(sha256sum "$GZ_FILE" | awk '{print $1}')"
-          MMDB_SHA256="$(sha256sum "$MMDB_FILE" | awk '{print $1}')"
-          GZ_SIZE="$(stat -c '%s' "$GZ_FILE")"
-          MMDB_SIZE="$(stat -c '%s' "$MMDB_FILE")"
-
-          echo "Downloaded gzip bytes: $GZ_SIZE"
-          echo "Decompressed MMDB bytes: $MMDB_SIZE"
-          echo "Actual MMDB MD5: $ACTUAL_MD5"
-          echo "Expected MMDB MD5: $EXPECTED_MD5"
-          echo "Actual MMDB SHA1: $ACTUAL_SHA1"
-          echo "Expected MMDB SHA1: $EXPECTED_SHA1"
-          echo "Compressed gzip SHA256: $GZ_SHA256"
-          echo "Uncompressed MMDB SHA256: $MMDB_SHA256"
-
-          if [[ "$ACTUAL_MD5" != "$EXPECTED_MD5" ]]; then
-            echo "::error::DB-IP uncompressed MMDB MD5 mismatch: expected=$EXPECTED_MD5 actual=$ACTUAL_MD5"
-            exit 1
-          fi
-          if [[ "$ACTUAL_SHA1" != "$EXPECTED_SHA1" ]]; then
-            echo "::error::DB-IP uncompressed MMDB SHA1 mismatch: expected=$EXPECTED_SHA1 actual=$ACTUAL_SHA1"
-            exit 1
-          fi
-
-          cat > evidence/dbip-country-lite-2026-12-verification.txt <<EOF
-          source=https://download.db-ip.com/free/dbip-country-lite-2026-12.mmdb.gz
-          release=2026-12
-          license=CC-BY-4.0
-          official_checksum_scope=decompressed-mmdb-payload
-          official_md5=$ACTUAL_MD5
-          official_sha1=$ACTUAL_SHA1
-          downloaded_gzip_sha256=$GZ_SHA256
-          decompressed_mmdb_sha256=$MMDB_SHA256
-          downloaded_gzip_bytes=$GZ_SIZE
-          decompressed_mmdb_bytes=$MMDB_SIZE
-          gzip_integrity=passed
-          official_checksum_verification=passed
-          binary_retained=false
-          public_distribution_allowed=false
-          attribution=IP Geolocation by DB-IP — https://db-ip.com
-          EOF
-          {
-            echo "### DB-IP Country Lite 2026-12 verification"
-            echo ""
-            echo "- Official MD5/SHA1: matched against decompressed MMDB payload"
-            printf -- '- Downloaded gzip SHA256: `%s`\n' "$GZ_SHA256"
-            printf -- '- Decompressed MMDB SHA256: `%s`\n' "$MMDB_SHA256"
-            printf -- '- Downloaded gzip bytes: `%s`\n' "$GZ_SIZE"
-            printf -- '- Decompressed MMDB bytes: `%s`\n' "$MMDB_SIZE"
-            echo "- Gzip integrity: passed"
-            echo "- Raw database retained: no (temporary files removed after verification)"
-            echo "- Public distribution: remains disabled pending end-to-end attribution"
-          } >> "$GITHUB_STEP_SUMMARY"
-          echo "sha256=$GZ_SHA256" >> "$GITHUB_OUTPUT"
-          echo "size=$GZ_SIZE" >> "$GITHUB_OUTPUT"
-      - name: Remove downloaded database
-        if: always()
-        shell: bash
-        run: rm -f /tmp/dbip-country-lite-2026-12.mmdb.gz /tmp/dbip-country-lite-2026-12.mmdb
-      - name: Upload verification evidence only
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+      - name: Checkout Source repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          name: dbip-country-lite-2026-12-verification
-          path: evidence/dbip-country-lite-2026-12-verification.txt
-          if-no-files-found: error
-          retention-days: 30
+          ref: main
+          fetch-depth: 0
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Install validator dependency
+        run: python -m pip install -r requirements.txt
+      - name: Download official DB-IP Country Lite release + CC BY 4.0 legalcode
+        run: |
+          set -euo pipefail
+          curl --fail --location --silent --show-error --retry 3 \
+            "https://download.db-ip.com/free/dbip-country-lite-2027-01.csv.gz" \
+            --output /tmp/dbip-country-lite-2027-01.csv.gz
+          curl --fail --location --silent --show-error --retry 3 \
+            "https://creativecommons.org/licenses/by/4.0/legalcode.txt" \
+            --output /tmp/CC-BY-4.0-legalcode.txt
+      - name: Collect pinned release and update registration
+        run: |
+          python tools/collect_dbip_country_lite.py \
+            --csv-gz /tmp/dbip-country-lite-2027-01.csv.gz \
+            --license-file /tmp/CC-BY-4.0-legalcode.txt \
+            --repo-root .
+      - name: Validate catalog, file-level manifests and unit tests
+        run: |
+          python tools/validate_manifest.py --schema schemas/source-manifest.schema.json --catalog manifests/upstream-sources.json manifests/file-level/geoip.dbip-country-lite.2027-01.json
+          python -m unittest tests.test_collect_dbip_country_lite tests.test_dbip_manifest -v
+      - name: Commit collected snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sources/geoip/dbip/country-lite/2027-01 manifests/upstream-sources.json manifests/file-level/geoip.dbip-country-lite.2027-01.json DEVELOPMENT_LOG.md
+          if git diff --cached --quiet; then echo "No changes to commit; already collected."; exit 0; fi
+          git commit -m "data(geoip): collect pinned DB-IP Country Lite 2027-01 (CC BY 4.0)"
+          for attempt in 1 2 3 4 5; do
+            if git pull --rebase -X union origin main && git push origin HEAD:main; then break; fi
+            git rebase --abort 2>/dev/null || true
+            if [ "$attempt" = 5 ]; then echo "::error::push to main failed after 5 attempts (concurrent writeback)"; exit 1; fi
+            echo "push attempt $attempt failed; retrying after backoff"
+            sleep $((attempt * 10))
+          done
