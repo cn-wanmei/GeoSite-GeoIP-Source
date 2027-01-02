@@ -1,4 +1,0 @@
-# AS152613 (AS-CODEUPTECH-CLOUD)
-# Code Up Technology Ltd.
-#
-160.30.210.0/24

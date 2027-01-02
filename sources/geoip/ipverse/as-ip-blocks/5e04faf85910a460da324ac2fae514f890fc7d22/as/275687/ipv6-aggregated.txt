@@ -1,4 +1,0 @@
-# AS275687 (LEANDRO-MATEUS-NASCIMENTO)
-# Leandro Mateus Nascimento da Matta - ME
-#
-2804:9868::/32

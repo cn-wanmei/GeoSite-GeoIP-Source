@@ -1,4 +1,0 @@
-# AS60578 (NEMETSCHEK)
-# Nemetschek OOD
-#
-185.7.216.0/24

@@ -1,3 +1,0 @@
-# AS39885 (PAYLIFE-AS)
-# PSA Payment Services Austria GmbH
-#

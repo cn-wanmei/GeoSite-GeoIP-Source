@@ -1,3 +1,0 @@
-# AS15324 (BARRACUDA-NETWORKS-INC)
-# Barracuda Networks Inc.
-#

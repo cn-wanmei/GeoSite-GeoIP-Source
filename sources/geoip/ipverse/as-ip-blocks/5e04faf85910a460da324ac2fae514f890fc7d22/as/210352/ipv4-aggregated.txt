@@ -1,4 +1,0 @@
-# AS210352 (ZEROWOLF-NETWORK)
-# Yijia Xu
-#
-199.19.20.0/24

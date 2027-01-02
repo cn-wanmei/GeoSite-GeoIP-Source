@@ -1,4 +1,0 @@
-# AS394581 (BLUESPAN)
-# Bluespan Wireless LLC
-#
-2607:e80::/32

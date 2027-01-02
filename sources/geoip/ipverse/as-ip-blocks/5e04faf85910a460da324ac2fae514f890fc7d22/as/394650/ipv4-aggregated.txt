@@ -1,4 +1,0 @@
-# AS394650 (CPG-ASN1)
-# TransCanada Pipelines Limited
-#
-199.185.104.0/24

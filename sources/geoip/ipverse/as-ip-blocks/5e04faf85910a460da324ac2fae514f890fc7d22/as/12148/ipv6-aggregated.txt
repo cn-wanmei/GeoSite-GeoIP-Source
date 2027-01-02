@@ -1,4 +1,0 @@
-# AS12148 (CLEMSONU)
-# Clemson University
-#
-2620:103:a000::/44

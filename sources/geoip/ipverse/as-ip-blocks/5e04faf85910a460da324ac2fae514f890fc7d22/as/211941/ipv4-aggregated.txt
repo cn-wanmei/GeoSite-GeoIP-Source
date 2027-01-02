@@ -1,4 +1,0 @@
-# AS211941 (DE-UTUM)
-# UnternehmerTUM GmbH
-#
-185.197.236.0/23

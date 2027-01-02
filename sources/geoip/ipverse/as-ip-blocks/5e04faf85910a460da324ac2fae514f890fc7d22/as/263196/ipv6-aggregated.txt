@@ -1,4 +1,0 @@
-# AS263196 (INFOSPORT)
-# Infosport SA
-#
-2803:4b00::/32

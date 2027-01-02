@@ -1,3 +1,0 @@
-# AS53928 (FORTINET-53928)
-# Fortinet Inc.
-#

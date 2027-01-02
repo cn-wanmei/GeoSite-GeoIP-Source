@@ -1,4 +1,0 @@
-# AS38768 (PLATINUM-AS-ID)
-# PT. Platinum Network Indonesia
-#
-103.234.216.0/22

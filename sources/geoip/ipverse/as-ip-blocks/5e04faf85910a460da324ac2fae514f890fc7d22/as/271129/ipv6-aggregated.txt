@@ -1,4 +1,0 @@
-# AS271129 (RT-COMUNICACOES)
-# Rt Comunicações LTDA
-#
-2804:76b4::/32

@@ -1,5 +1,0 @@
-# AS32595 (LIBERALLY-BACKBONE)
-# Liberally Network LLC
-#
-23.172.200.0/23
-66.235.108.0/22

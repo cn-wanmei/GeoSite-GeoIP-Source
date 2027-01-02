@@ -1,4 +1,0 @@
-# AS56773 (MOX)
-# Mox Networks LLC
-#
-185.130.236.0/24

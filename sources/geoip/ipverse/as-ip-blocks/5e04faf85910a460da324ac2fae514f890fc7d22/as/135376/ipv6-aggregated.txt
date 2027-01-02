@@ -1,3 +1,0 @@
-# AS135376 (RAHANET-ISP-AS-AP)
-# Rahanet Internet Service Provider
-#

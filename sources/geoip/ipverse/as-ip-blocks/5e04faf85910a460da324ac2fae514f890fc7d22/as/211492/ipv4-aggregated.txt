@@ -1,4 +1,0 @@
-# AS211492 (INFRASH)
-# Alexandre PELISSIER
-#
-5.8.249.0/24

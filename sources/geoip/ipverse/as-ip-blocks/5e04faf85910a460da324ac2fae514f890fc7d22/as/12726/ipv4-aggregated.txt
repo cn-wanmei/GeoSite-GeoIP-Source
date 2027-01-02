@@ -1,4 +1,0 @@
-# AS12726 (AIRPLUS-INT)
-# AirPlus International GmbH
-#
-193.254.30.0/24

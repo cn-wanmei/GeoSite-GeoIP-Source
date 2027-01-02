@@ -1,4 +1,0 @@
-# AS271580 (RPA-TELECOM)
-# R.P.A Telecom
-#
-2804:7dc0::/32

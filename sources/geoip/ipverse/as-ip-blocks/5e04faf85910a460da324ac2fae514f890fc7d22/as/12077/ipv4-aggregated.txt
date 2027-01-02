@@ -1,4 +1,0 @@
-# AS12077 (SUBCONSCIOUS)
-# Subconscious
-#
-198.180.182.0/24

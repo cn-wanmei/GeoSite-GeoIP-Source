@@ -1,4 +1,0 @@
-# AS200772 (NEBURST)
-# Neburst Limited
-#
-2a12:1340::/29

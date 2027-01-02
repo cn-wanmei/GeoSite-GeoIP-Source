@@ -1,4 +1,0 @@
-# AS204921 (YUNZHENG-NETWORK)
-# zhenyun sun
-#
-177.177.80.0/22

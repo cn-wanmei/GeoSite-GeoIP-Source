@@ -1,4 +1,0 @@
-# AS18368 (APNIC-ANYCAST)
-# Asia Pacific Network Information Centre
-#
-2001:dd8:6::/48

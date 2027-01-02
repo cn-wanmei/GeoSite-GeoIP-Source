@@ -1,3 +1,0 @@
-# AS24038 (FAPL-AS-AP)
-# Fujitsu Asia Pte. Ltd.
-#

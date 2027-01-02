@@ -1,4 +1,0 @@
-# AS211344 (RTMNETWORKS-AS)
-# RTM Networks B.V.
-#
-2a11:1::/32

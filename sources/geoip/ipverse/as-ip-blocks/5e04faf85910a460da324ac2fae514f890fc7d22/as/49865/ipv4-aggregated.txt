@@ -1,4 +1,0 @@
-# AS49865 (JTI)
-# JT International SA
-#
-194.24.0.0/21

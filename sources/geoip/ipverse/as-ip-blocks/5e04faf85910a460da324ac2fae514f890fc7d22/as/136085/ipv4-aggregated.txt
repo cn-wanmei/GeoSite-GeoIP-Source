@@ -1,4 +1,0 @@
-# AS136085 (IDNIC-BOJONEGORO-AS-ID)
-# Pemerintah Kabupaten Bojonegoro
-#
-103.87.16.0/22

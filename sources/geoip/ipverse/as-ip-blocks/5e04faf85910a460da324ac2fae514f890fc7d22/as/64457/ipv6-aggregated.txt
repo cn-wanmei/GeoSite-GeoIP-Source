@@ -1,5 +1,0 @@
-# AS64457 (PIPEHOST-AS)
-# Pipe Networks GmbH
-#
-2a14:7c0:f100::/40
-2a14:7c0:f300::/40

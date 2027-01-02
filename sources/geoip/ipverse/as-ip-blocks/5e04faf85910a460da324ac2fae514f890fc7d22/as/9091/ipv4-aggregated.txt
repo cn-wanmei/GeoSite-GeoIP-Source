@@ -1,4 +1,0 @@
-# AS9091 (SWEDBANK-AS)
-# Swedbank AS
-#
-194.8.10.0/23

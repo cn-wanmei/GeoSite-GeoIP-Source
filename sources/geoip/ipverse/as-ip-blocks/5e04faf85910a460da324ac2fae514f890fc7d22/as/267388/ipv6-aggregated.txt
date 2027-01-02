@@ -1,4 +1,0 @@
-# AS267388 (VOAFIBRA-COMUNICACAO)
-# Voafibra Comunicacao
-#
-2804:4cbc::/32

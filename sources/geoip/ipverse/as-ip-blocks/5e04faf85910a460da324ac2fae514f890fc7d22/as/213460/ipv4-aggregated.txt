@@ -1,5 +1,0 @@
-# AS213460 (SIMPLISTICNODEUS)
-# Lonex Group Limited
-#
-82.153.220.0/24
-168.222.62.0/24

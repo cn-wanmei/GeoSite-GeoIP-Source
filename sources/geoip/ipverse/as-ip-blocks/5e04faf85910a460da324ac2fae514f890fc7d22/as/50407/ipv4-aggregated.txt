@@ -1,5 +1,0 @@
-# AS50407 (AS-DOUGLAS)
-# Douglas Group Technology GmbH & Co. KG
-#
-193.105.17.0/24
-195.191.68.0/23

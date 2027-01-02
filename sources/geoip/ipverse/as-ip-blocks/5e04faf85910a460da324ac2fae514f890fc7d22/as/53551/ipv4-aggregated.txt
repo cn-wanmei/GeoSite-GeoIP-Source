@@ -1,4 +1,0 @@
-# AS53551 (PCS-666)
-# Precision Computer Services
-#
-69.182.98.0/24

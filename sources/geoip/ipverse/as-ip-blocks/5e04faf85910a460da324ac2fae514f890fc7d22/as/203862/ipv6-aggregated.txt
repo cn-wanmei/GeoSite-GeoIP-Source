@@ -1,4 +1,0 @@
-# AS203862 (FIBERSPEED)
-# Fiberspeed Ltd
-#
-2a11:5300::/29

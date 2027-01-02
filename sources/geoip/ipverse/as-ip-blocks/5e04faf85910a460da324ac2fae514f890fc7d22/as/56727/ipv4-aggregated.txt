@@ -1,4 +1,0 @@
-# AS56727 (OZYUNI)
-# Ozyegin University
-#
-178.237.48.0/22

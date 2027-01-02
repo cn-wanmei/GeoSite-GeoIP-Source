@@ -1,4 +1,0 @@
-# AS53449 (OEC-FIBER)
-# OEC Fiber
-#
-2604:a240::/32

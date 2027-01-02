@@ -1,3 +1,0 @@
-# AS41519 (GLSA-AS)
-# ORLEN S.A.
-#

@@ -1,4 +1,0 @@
-# AS45800 (SSRU-AS-AP)
-# Suan sunandha Rajabhat University
-#
-2405:a000:17::/48

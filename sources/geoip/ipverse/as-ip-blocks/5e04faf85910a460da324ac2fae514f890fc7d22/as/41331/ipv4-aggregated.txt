@@ -1,4 +1,0 @@
-# AS41331 (CUREGROUP-AS)
-# Cure Net Sp. z o.o.
-#
-185.242.124.0/24

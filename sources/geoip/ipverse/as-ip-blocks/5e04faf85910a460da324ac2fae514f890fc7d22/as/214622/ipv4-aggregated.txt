@@ -1,4 +1,0 @@
-# AS214622 (DECIX-RESERVED)
-# DE-CIX Management GmbH
-#
-185.176.195.0/24

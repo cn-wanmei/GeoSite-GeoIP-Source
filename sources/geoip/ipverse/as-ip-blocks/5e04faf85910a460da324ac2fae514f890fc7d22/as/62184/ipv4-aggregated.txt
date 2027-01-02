@@ -1,4 +1,0 @@
-# AS62184 (MNO-AS)
-# Michal Nowak
-#
-103.12.0.0/24

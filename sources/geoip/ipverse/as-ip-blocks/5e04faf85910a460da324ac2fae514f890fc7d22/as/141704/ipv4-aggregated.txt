@@ -1,4 +1,0 @@
-# AS141704 (GALAXIANET-AS-AP)
-# Galaxia @ Net Company Limited
-#
-103.162.83.0/24

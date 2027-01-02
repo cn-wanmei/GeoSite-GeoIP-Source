@@ -1,4 +1,0 @@
-# AS394427 (ZOICSTUDIOS)
-# Zoic Studios
-#
-103.19.86.0/23

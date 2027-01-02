@@ -1,4 +1,0 @@
-# AS206498 (DIGINET-IT)
-# Diginet SRL
-#
-185.185.44.0/22

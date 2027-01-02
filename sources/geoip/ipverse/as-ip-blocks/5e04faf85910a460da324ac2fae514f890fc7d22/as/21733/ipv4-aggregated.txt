@@ -1,3 +1,0 @@
-# AS21733 (GHC-ASN-01)
-# HARPY TC
-#

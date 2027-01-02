@@ -1,3 +1,0 @@
-# AS36825 (ASN-PNP)
-# Plug and Play Tech Center
-#

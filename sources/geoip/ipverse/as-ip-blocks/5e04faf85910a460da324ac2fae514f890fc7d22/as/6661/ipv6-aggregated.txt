@@ -1,4 +1,0 @@
-# AS6661 (EPT-LU)
-# POST Luxembourg
-#
-2001:7e8::/31

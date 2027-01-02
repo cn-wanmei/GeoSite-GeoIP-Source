@@ -1,4 +1,0 @@
-# AS29373 (WEISSDRUCK-AS)
-# Weiss-Druck GmbH & Co. KG
-#
-195.137.234.0/23

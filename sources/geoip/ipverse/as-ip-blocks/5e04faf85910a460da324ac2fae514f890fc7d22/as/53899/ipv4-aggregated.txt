@@ -1,4 +1,0 @@
-# AS53899 (SERVICEHUB)
-# ServiceHub Corporation
-#
-69.5.187.0/24

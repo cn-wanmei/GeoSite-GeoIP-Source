@@ -1,3 +1,0 @@
-# AS61494 (CABASE-CAMARA-ARG)
-# CABASE Camara Arg de Base de Datos y Serv en Linea
-#

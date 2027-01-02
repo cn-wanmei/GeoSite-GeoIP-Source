@@ -1,4 +1,0 @@
-# AS206763 (XINDI-DINKY-AS)
-# XINDI Networks SRL
-#
-2001:678:2ac::/48

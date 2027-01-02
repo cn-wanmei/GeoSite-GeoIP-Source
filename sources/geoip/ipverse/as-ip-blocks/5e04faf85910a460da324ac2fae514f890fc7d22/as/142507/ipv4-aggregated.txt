@@ -1,4 +1,0 @@
-# AS142507 (NHPCIN-AS-IN)
-# NHPC Limited
-#
-103.168.252.0/23

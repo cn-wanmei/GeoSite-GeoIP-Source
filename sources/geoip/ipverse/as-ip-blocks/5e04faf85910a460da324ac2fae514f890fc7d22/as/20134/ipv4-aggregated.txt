@@ -1,5 +1,0 @@
-# AS20134 (MBCL)
-# Mediatti Broadband Communications LLC
-#
-65.99.0.0/18
-65.99.64.0/19

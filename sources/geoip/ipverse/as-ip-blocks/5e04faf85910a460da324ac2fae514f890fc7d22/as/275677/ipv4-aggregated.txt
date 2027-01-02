@@ -1,4 +1,0 @@
-# AS275677 (OPTIC-NET-TELECOMUNICACOES)
-# Optic Net Telecomunicações LTDA
-#
-191.128.29.0/24

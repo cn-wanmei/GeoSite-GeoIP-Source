@@ -1,4 +1,0 @@
-# AS201524 (ASP)
-# Albania State Police
-#
-185.71.180.0/22

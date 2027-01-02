@@ -1,4 +1,0 @@
-# AS149647 (MUIPL-AS-AP)
-# Move Up Internet Pty Ltd
-#
-103.184.32.0/23

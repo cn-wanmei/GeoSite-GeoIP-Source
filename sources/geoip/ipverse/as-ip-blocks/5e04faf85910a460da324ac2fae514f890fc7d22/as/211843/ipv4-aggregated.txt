@@ -1,4 +1,0 @@
-# AS211843 (TIANKAI-AS)
-# Nanjing Tiankai Information Technology Co.Ltd.
-#
-103.180.108.0/23

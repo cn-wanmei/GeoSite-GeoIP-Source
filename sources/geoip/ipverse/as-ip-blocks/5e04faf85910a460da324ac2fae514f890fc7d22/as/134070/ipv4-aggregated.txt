@@ -1,4 +1,0 @@
-# AS134070 (LEGALAIDNSW-AS-AP)
-# Legal Aid Commission of NSW
-#
-103.51.40.0/24

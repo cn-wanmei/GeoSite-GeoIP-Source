@@ -1,4 +1,0 @@
-# AS149026 (EMUTELPTYLTD-AS-AP)
-# EmuTel
-#
-2400:35e0::/32

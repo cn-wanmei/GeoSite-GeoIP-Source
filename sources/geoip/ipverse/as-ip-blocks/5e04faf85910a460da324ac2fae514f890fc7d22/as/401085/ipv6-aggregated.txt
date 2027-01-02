@@ -1,4 +1,0 @@
-# AS401085 (LCRA-ASN2)
-# Lower Colorado River Authority
-#
-2602:f802::/40

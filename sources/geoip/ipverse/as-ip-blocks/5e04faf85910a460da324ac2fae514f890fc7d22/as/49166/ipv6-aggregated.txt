@@ -1,3 +1,0 @@
-# AS49166 (RESERVED)
-# RIPE NCC ASN block
-#

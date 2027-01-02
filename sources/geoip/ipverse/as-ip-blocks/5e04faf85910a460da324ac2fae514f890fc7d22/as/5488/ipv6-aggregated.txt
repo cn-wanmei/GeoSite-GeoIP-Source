@@ -1,4 +1,0 @@
-# AS5488 (BELGACOM)
-# Proximus NV
-#
-2001:678:101c::/48

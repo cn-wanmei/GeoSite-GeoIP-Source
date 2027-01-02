@@ -1,4 +1,0 @@
-# AS394731 (CNRL)
-# Canadian Natural Resources Limited
-#
-2620:124:b002::/48

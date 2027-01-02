@@ -1,4 +1,0 @@
-# AS48416 (INFOLAN-AS)
-# Information Network LLC
-#
-46.32.64.0/19

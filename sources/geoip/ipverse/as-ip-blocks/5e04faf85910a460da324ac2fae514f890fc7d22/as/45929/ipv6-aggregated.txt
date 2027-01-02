@@ -1,3 +1,0 @@
-# AS45929 (NEXTHOP-AS-AP)
-# NextHop Pty Ltd
-#

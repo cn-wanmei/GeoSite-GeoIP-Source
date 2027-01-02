@@ -1,3 +1,0 @@
-# AS400121 (CFBTEL)
-# CFBTEL
-#

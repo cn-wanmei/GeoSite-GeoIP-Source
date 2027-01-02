@@ -1,4 +1,0 @@
-# AS141384 (ISAL-AS-AP)
-# Internet Society Asia Limited
-#
-2001:df6:780::/48

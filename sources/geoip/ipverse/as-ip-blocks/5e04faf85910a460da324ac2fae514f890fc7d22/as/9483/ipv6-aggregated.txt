@@ -1,3 +1,0 @@
-# AS9483 (DPL-AS-AP)
-# Flatnet Networks
-#

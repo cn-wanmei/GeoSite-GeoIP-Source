@@ -1,5 +1,0 @@
-# AS63213 (ASTUTEHOSTING-VALUE)
-# Astute Internet
-#
-2607:d500:203::/48
-2607:d500:303::/48

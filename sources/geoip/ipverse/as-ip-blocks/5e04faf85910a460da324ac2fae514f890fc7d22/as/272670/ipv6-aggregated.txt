@@ -1,4 +1,0 @@
-# AS272670 (VAGNET-PROVEDOR-INTERNET)
-# Vagnet Provedor de Internet
-#
-2804:86d8::/32

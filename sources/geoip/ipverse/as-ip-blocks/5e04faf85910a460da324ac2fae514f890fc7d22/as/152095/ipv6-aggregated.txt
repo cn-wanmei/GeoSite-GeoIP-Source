@@ -1,3 +1,0 @@
-# AS152095 (THREATDEFENCE-AS-AP)
-# ThreatDefence
-#

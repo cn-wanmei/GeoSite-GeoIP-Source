@@ -1,4 +1,0 @@
-# AS47699 (BBK-AS)
-# Stiftelsen for Internetinfrastruktur
-#
-192.36.30.0/24

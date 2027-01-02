@@ -1,5 +1,0 @@
-# AS136799 (ONPLATINUM-AS-AP)
-# onPlatinum ICT Pty Ltd
-#
-103.35.112.0/24
-103.117.104.0/23

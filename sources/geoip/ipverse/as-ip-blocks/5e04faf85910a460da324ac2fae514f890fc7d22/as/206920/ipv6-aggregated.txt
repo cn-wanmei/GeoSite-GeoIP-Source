@@ -1,4 +1,0 @@
-# AS206920 (DK-GLENTEVEJSANTENNELAUG)
-# Glentevejs Antennelaug
-#
-2a03:fb80::/32

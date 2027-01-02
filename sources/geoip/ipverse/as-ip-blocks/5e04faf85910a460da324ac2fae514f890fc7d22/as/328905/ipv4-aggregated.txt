@@ -1,4 +1,0 @@
-# AS328905 (NCC-AS)
-# Nigerian Communications Commission (NCC)
-#
-102.219.96.0/24

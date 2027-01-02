@@ -1,4 +1,0 @@
-# AS197321 (LUXMED-AS)
-# LUX MED Sp. z o.o.
-#
-91.220.39.0/24

@@ -1,4 +1,0 @@
-# AS208442 (ITCOM)
-# UK Intis Telecom LTD
-#
-2a0b:bf00:53::/48

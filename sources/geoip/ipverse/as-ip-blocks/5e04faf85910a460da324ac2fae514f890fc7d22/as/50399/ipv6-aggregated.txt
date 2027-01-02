@@ -1,7 +1,0 @@
-# AS50399 (OPENLINE-AS)
-# Open Line Managed Services B.V.
-#
-2001:678:1288::/48
-2a00:11e8::/32
-2a03:3300::/32
-2a10:dac0:100::/48

@@ -1,4 +1,0 @@
-# AS395495 (ACADEMYHEALTH-ASN)
-# Academy Health
-#
-38.95.163.0/24

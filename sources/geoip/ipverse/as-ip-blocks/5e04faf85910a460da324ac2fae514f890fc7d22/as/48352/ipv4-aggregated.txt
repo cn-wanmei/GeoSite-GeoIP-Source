@@ -1,4 +1,0 @@
-# AS48352 (AS-LISAG)
-# LIS Logistische Informationssysteme GmbH
-#
-195.16.75.0/24

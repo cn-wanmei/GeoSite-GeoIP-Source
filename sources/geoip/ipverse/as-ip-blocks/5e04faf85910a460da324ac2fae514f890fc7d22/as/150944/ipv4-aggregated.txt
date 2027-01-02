@@ -1,4 +1,0 @@
-# AS150944 (IDNIC-MCONNECT-AS-ID)
-# PT Mediatama Internusa Persada
-#
-103.107.176.0/23

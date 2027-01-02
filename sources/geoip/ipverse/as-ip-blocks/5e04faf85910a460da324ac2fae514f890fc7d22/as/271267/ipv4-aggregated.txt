@@ -1,4 +1,0 @@
-# AS271267 (VISION-CONNECT-TELECOMUNICACOES)
-# Vision Connect Telecomunicaçoes Ltda Me
-#
-168.197.180.0/22

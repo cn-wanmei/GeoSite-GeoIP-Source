@@ -1,4 +1,0 @@
-# AS40524 (FUNSOFT-AS)
-# Fundamental Software Inc.
-#
-198.186.140.0/23

@@ -1,3 +1,0 @@
-# AS23637 (BI-CDN-IX)
-# Equinix Japan Enterprise K.K.
-#

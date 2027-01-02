@@ -1,4 +1,0 @@
-# AS154796 (METANAME-AS-AP)
-# Metaname
-#
-160.236.222.0/23

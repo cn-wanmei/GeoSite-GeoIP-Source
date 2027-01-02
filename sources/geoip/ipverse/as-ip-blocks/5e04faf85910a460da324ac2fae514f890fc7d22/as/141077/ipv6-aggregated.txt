@@ -1,4 +1,0 @@
-# AS141077 (RSTNET-AS-ID)
-# RSTNET
-#
-2406:7bc0::/32

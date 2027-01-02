@@ -1,4 +1,0 @@
-# AS137816 (CLOUDNET-AS-AP)
-# Cloud Net Technologies Limited
-#
-2402:d1c0::/32

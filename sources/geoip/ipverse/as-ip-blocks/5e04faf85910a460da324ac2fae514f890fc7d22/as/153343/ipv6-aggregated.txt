@@ -1,3 +1,0 @@
-# AS153343 (NETLINKBD-AS-AP)
-# Netlink BD
-#

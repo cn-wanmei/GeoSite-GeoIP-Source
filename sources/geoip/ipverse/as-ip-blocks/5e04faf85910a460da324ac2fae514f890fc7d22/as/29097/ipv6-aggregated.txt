@@ -1,4 +1,0 @@
-# AS29097 (HOSTPOINT-AS)
-# Hostpoint AG
-#
-2a00:d70::/32

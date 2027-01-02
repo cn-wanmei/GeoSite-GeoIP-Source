@@ -1,4 +1,0 @@
-# AS49939 (EUBANK-AS)
-# JSICB Eniseisk United Bank
-#
-193.104.28.0/24

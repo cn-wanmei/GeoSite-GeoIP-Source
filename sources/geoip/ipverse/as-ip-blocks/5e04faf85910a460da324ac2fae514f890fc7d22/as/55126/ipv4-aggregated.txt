@@ -1,3 +1,0 @@
-# AS55126 (HPDF-JLAB)
-# High Performance Data Facility
-#

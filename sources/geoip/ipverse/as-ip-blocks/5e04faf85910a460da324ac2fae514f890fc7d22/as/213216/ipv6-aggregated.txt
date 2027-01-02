@@ -1,4 +1,0 @@
-# AS213216 (LUXCHAN)
-# LuxChan S.A R.L.-S
-#
-2a13:7fc0::/36

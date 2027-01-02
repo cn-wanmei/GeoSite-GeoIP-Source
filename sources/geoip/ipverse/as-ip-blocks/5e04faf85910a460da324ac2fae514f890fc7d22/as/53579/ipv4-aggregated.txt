@@ -1,4 +1,0 @@
-# AS53579 (FLP-5)
-# The Free Library of Philadelphia
-#
-131.239.6.0/24

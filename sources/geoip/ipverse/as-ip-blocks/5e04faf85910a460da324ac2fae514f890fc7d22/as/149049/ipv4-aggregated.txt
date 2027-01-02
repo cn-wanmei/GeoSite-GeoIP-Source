@@ -1,4 +1,0 @@
-# AS149049 (ATCNETWORK-AS-AP)
-# ATC Network
-#
-138.252.58.0/24

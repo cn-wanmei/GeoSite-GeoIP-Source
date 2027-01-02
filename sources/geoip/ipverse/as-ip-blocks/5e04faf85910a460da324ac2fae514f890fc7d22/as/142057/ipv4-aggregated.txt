@@ -1,4 +1,0 @@
-# AS142057 (EMUDHRALIMITED2-AS-AP)
-# eMudhra Limited
-#
-103.156.134.0/24

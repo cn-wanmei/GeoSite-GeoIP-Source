@@ -1,5 +1,0 @@
-# AS152619 (VERYFAST-AS-TW)
-# Very Fast Network LTD
-#
-2401:e3e0::/48
-2401:e3e0:53::/48

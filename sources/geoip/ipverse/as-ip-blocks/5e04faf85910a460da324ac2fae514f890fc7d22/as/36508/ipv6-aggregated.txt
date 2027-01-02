@@ -1,3 +1,0 @@
-# AS36508 (DIPV)
-# digitalIPVoice Inc
-#

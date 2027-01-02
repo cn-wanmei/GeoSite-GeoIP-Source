@@ -1,4 +1,0 @@
-# AS262151 (CUBIKA-CONSULTING)
-# Cubika Consulting SA
-#
-201.220.28.0/24

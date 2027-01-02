@@ -1,4 +1,0 @@
-# AS395049 (PROXIMUS-1)
-# Proximus Information Technology
-#
-2620:126:c00d::/48

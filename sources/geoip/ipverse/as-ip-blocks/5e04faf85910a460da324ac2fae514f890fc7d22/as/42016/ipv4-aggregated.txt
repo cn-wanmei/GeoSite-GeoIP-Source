@@ -1,4 +1,0 @@
-# AS42016 (TLL-AERO-AS)
-# AS Tallinna Lennujaam
-#
-195.8.204.0/23

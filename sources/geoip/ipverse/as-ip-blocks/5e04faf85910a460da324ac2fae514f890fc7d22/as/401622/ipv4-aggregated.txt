@@ -1,4 +1,0 @@
-# AS401622 (OMNISSA-WDC)
-# Omnissa LLC
-#
-192.30.64.0/23

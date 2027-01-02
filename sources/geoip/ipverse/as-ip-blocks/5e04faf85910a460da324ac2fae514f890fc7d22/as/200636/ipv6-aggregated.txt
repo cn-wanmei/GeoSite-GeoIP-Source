@@ -1,3 +1,0 @@
-# AS200636 (PARAVIRT)
-# Paravirt LTD
-#

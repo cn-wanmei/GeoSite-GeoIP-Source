@@ -1,4 +1,0 @@
-# AS15348 (TUCOWS)
-# Tucows.com Co.
-#
-2604:4000::/48

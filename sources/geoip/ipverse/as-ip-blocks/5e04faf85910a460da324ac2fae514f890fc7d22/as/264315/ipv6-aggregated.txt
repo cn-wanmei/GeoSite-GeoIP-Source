@@ -1,4 +1,0 @@
-# AS264315 (CICLO-TECNOLOGIA)
-# Ciclo Tecnologia
-#
-2804:25f8::/32

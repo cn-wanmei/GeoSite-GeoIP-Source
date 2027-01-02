@@ -1,4 +1,0 @@
-# AS214264 (SPECTRIOT)
-# Spectriot LLC
-#
-2a01:fe80::/29

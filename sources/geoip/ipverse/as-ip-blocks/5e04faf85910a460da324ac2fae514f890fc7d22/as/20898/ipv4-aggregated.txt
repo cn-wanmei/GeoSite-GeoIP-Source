@@ -1,4 +1,0 @@
-# AS20898 (PENET)
-# Trigon Dom Maklerski SA
-#
-193.108.202.0/24

@@ -1,4 +1,0 @@
-# AS264396 (KEPLER-SISTEMAS)
-# Kepler Sistemas Ltda ME
-#
-2801:80:d10::/48

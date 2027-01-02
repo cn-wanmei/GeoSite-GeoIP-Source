@@ -1,4 +1,0 @@
-# AS46224 (THE-EPISCOPAL-ACADEMY)
-# The Episcopal Academy
-#
-204.108.251.0/24

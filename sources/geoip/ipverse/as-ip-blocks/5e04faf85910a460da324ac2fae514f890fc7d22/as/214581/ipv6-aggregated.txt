@@ -1,4 +1,0 @@
-# AS214581 (HIGHPERFROMANCE)
-# High Performance Systems Svenska Aktiebolag
-#
-2a14:7740::/29

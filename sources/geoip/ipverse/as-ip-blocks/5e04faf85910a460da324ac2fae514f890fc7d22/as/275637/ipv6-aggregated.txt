@@ -1,4 +1,0 @@
-# AS275637 (NOVA-SOLUCAO-TELECOMUNICACOES)
-# Nova Solução Telecomunicações e informática ltda
-#
-2804:97a8::/32

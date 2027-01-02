@@ -1,4 +1,0 @@
-# AS30281 (WASHPOST)
-# Washington Post
-#
-198.72.15.0/24

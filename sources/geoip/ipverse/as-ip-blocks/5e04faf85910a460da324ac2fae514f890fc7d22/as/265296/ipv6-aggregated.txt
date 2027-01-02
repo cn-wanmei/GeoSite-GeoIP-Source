@@ -1,4 +1,0 @@
-# AS265296 (SINAL-TELECOM)
-# Sinal Telecom
-#
-2804:2dac::/35

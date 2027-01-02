@@ -1,4 +1,0 @@
-# AS44962 (BRIX-WROCLAW)
-# Bosetti & Stoklosa Business Services Prosta Spolka Akcyjna
-#
-193.194.123.0/24

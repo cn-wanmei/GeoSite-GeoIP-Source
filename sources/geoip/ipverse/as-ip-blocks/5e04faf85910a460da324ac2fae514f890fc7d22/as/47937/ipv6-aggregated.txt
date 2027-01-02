@@ -1,4 +1,0 @@
-# AS47937 (WELTERDE-AS)
-# Tassilo Schweyer
-#
-2001:678:c70::/48

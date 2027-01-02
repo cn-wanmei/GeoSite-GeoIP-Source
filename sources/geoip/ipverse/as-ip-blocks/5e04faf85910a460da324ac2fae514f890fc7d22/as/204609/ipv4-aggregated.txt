@@ -1,4 +1,0 @@
-# AS204609 (CSFI)
-# Comspot services Oy
-#
-185.231.88.0/22

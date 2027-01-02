@@ -1,4 +1,0 @@
-# AS141837 (GOODLBPL-AS)
-# Goodluck Broadband Private Limited
-#
-103.167.244.0/23

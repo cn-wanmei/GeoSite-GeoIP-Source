@@ -1,4 +1,0 @@
-# AS329138 (BBCD1-AS)
-# BCN - Banco Caboverdiano de Negócios SA
-#
-102.214.188.0/24

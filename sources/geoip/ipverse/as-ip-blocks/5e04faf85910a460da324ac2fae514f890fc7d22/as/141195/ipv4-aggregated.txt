@@ -1,4 +1,0 @@
-# AS141195 (PARLIAMENT-AS-AP)
-# Bangladesh Parlament Secretariat
-#
-103.156.52.0/23

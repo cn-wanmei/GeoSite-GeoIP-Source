@@ -1,4 +1,0 @@
-# AS139758 (SHINECOMMUNICATION-AS-AP)
-# Shine Communication
-#
-103.144.164.0/23

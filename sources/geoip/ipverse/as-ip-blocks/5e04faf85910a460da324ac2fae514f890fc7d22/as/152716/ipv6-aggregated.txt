@@ -1,3 +1,0 @@
-# AS152716 (MBDCONNECTION-AS-AP)
-# MBD Connection
-#

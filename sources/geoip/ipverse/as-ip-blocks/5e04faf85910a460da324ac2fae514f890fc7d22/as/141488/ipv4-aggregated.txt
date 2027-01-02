@@ -1,4 +1,0 @@
-# AS141488 (JAIMCS-AS-IN)
-# Jai Mahamaya Computer Solution
-#
-103.161.28.0/23

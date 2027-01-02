@@ -1,4 +1,0 @@
-# AS264191 (EAGNET-TELECOMUNICACOES-EIRELI)
-# Eagnet Telecomunicações Eireli-Me
-#
-2804:23e4::/32

@@ -1,4 +1,0 @@
-# AS262830 (PLUG-PROVEDOR-INTERNET)
-# Plug Provedor Internet LTDA
-#
-2804:2a8::/32

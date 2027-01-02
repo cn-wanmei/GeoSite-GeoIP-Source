@@ -1,4 +1,0 @@
-# AS28496 (NETWORK-INFORMATION-CENTER)
-# Network Information Center México
-#
-200.23.30.0/24

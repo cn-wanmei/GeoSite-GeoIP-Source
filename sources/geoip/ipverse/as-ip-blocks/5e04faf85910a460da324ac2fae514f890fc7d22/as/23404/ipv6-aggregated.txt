@@ -1,4 +1,0 @@
-# AS23404 (RIGHTFIBER-AS23404)
-# Rightfiber
-#
-2607:fa08::/32

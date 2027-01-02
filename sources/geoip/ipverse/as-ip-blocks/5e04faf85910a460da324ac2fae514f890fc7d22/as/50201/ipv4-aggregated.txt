@@ -1,4 +1,0 @@
-# AS50201 (IMPULSO-AS)
-# Impulso Srl
-#
-109.232.88.0/21

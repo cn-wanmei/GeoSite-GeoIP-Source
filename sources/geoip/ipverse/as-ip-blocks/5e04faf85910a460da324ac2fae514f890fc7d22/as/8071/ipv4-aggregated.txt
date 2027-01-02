@@ -1,4 +1,0 @@
-# AS8071 (MICROSOFT-CORP-MSN-AS-BLOCK)
-# Microsoft Corporation
-#
-157.58.216.0/24

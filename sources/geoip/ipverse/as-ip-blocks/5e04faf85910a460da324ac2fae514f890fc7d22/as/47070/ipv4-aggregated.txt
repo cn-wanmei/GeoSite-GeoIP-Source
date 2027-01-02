@@ -1,4 +1,0 @@
-# AS47070 (VINEYARDCOLUMBUS)
-# Vineyard Columbus
-#
-148.59.47.0/24

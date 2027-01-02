@@ -1,4 +1,0 @@
-# AS206398 (AUVERGNE-TELECOM-AS)
-# Auvergne Telecom SARL
-#
-2a0a:6680:a000::/36

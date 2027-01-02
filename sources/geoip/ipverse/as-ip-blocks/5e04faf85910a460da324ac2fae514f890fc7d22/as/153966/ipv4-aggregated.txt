@@ -1,4 +1,0 @@
-# AS153966 (JDB-AS-AP)
-# Joint Development Bank
-#
-165.99.248.0/24

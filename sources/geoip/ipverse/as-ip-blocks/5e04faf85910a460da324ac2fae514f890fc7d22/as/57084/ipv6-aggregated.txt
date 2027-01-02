@@ -1,4 +1,0 @@
-# AS57084 (BJAREKRAFT)
-# Bjare Kraft ekonomisk forening
-#
-2a00:53c0::/32

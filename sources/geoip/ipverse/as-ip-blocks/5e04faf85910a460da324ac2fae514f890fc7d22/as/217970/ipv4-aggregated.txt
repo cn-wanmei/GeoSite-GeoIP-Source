@@ -1,4 +1,0 @@
-# AS217970 (HYBRALIS)
-# Hybralis SASU
-#
-89.32.206.0/24

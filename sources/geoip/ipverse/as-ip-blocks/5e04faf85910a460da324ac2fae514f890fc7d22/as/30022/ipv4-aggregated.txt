@@ -1,4 +1,0 @@
-# AS30022 (GIA-CARLSBAD)
-# Gemological Institute of America
-#
-205.143.120.0/21

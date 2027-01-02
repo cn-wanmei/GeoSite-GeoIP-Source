@@ -1,4 +1,0 @@
-# AS153399 (TUATEALIMITED-AS-AP)
-# Tu Atea Limited
-#
-160.191.196.0/23

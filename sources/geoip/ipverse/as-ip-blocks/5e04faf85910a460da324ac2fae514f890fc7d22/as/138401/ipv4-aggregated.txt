@@ -1,4 +1,0 @@
-# AS138401 (TUPLENET2-AS-AP)
-# TupleTech Corporation
-#
-143.246.55.0/24

@@ -1,4 +1,0 @@
-# AS9488 (SNU-AS)
-# Seoul National University
-#
-147.46.0.0/15

@@ -1,4 +1,0 @@
-# AS395367 (LWBB-333)
-# Lightwave Broadband LLC
-#
-2604:aa0::/32

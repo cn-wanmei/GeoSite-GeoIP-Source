@@ -1,4 +1,0 @@
-# AS402248 (BOLD-IUP-HED)
-# Boldyn Networks Higher Ed LLC
-#
-204.137.232.0/23

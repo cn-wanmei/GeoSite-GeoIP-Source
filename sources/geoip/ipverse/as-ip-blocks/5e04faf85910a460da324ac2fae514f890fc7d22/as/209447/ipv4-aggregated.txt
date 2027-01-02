@@ -1,4 +1,0 @@
-# AS209447 (RETN-TR-AS)
-# RETN Limited
-#
-5.253.168.0/22

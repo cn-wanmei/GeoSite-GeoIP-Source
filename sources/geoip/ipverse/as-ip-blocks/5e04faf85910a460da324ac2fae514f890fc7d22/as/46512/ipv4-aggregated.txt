@@ -1,5 +1,0 @@
-# AS46512 (UT-MEDICAL-CENTER)
-# University of Tennessee Medical Center
-#
-50.144.16.0/24
-165.6.0.0/16

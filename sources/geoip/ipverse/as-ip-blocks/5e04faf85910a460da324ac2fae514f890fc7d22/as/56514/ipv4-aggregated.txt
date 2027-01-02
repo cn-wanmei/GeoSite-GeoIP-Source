@@ -1,4 +1,0 @@
-# AS56514 (SPRINT-TELECOM)
-# Sprint Telecom SRL
-#
-109.95.15.0/24

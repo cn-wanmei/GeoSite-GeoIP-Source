@@ -1,4 +1,0 @@
-# AS63910 (CLARK-AS)
-# Clark Technology Ltd.
-#
-103.130.236.0/23

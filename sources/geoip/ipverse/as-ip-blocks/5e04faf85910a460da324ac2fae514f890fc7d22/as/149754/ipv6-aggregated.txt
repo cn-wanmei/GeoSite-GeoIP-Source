@@ -1,4 +1,0 @@
-# AS149754 (GLOBALCITRA-AS-ID)
-# PT Global Citra Teknologi
-#
-2001:df1:9fc0::/48

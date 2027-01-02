@@ -1,4 +1,0 @@
-# AS42989 (AS-CIDEN)
-# ciden GmbH
-#
-2a0c:3500::/48

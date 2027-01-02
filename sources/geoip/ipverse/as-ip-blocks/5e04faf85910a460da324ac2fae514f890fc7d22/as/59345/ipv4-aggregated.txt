@@ -1,5 +1,0 @@
-# AS59345 (CGSOPL-AS)
-# CME Group Singapore Operations Pte Ldt.
-#
-198.246.141.0/24
-198.246.142.0/24

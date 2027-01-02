@@ -1,4 +1,0 @@
-# AS329303 (SPLIZR-NETWORKS-PTY-LTD)
-# Splizr Networks (Pty) Ltd
-#
-2c0f:1440::/32

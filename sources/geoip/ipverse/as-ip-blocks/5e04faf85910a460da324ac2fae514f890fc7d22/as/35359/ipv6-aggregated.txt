@@ -1,3 +1,0 @@
-# AS35359 (ADRTEL-AS)
-# ADR TEL s.p.a.
-#

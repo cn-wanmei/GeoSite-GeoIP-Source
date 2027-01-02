@@ -1,4 +1,0 @@
-# AS153491 (PBSL-AS-AP)
-# Pubali Bank Securities Limited
-#
-161.248.120.0/23

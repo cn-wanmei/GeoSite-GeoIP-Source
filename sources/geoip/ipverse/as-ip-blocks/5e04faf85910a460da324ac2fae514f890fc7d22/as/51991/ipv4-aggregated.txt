@@ -1,4 +1,0 @@
-# AS51991 (TELE-MAG-AS)
-# Tele-Mag Ltd.
-#
-91.221.174.0/23

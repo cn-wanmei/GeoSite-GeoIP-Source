@@ -1,4 +1,0 @@
-# AS199236 (EMARSYS-AS)
-# SAP Oesterreich GmbH
-#
-2a02:7040::/32

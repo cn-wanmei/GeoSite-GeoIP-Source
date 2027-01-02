@@ -1,4 +1,0 @@
-# AS208432 (POSDATA-AS)
-# Posdata SRL
-#
-62.122.72.0/22

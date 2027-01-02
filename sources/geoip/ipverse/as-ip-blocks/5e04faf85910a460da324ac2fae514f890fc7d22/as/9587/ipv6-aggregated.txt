@@ -1,6 +1,0 @@
-# AS9587 (REALFUTURE-AS-AP)
-# True Move Company Limited
-#
-2404:8d00:f600::/48
-2404:8d02::/32
-2407:ed00::/32

@@ -1,4 +1,0 @@
-# AS208763 (CONVERALIS-AS)
-# Converalis Engineering UG (haftungsbeschraenkt)
-#
-153.76.9.0/24

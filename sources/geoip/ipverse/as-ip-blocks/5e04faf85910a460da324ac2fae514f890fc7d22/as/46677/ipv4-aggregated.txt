@@ -1,4 +1,0 @@
-# AS46677 (CAROLINA-AIRLINK)
-# Carolina Airlink
-#
-167.253.126.0/24

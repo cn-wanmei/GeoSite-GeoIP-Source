@@ -1,4 +1,0 @@
-# AS264202 (SOARES-PERUZZO)
-# Soares & Peruzzo Ltda
-#
-2804:241c::/32

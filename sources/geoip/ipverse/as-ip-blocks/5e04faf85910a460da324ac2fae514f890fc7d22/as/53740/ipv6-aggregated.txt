@@ -1,4 +1,0 @@
-# AS53740 (OPTBIT)
-# optbit LLC
-#
-2602:fe26::/36

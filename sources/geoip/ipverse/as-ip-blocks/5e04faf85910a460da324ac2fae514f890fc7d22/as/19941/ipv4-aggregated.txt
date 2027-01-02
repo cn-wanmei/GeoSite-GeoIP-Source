@@ -1,4 +1,0 @@
-# AS19941 (CONCORDIA-UNIVERSITY-CHICAGO)
-# Concordia University Chicago
-#
-66.99.8.0/22

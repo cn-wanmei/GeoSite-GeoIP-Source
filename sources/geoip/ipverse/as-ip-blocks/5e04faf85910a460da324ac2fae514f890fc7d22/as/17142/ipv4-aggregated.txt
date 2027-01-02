@@ -1,4 +1,0 @@
-# AS17142 (THERASOFTONLINE)
-# Therasoft Inc
-#
-70.42.182.0/24

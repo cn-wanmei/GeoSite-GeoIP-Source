@@ -1,4 +1,0 @@
-# AS22728 (THINKSIS)
-# Converge Technology Solutions US LLC
-#
-199.127.184.0/21

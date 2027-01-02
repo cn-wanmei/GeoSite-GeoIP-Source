@@ -1,4 +1,0 @@
-# AS212526 (FREEDELITY)
-# Freedelity SA
-#
-193.25.202.0/24

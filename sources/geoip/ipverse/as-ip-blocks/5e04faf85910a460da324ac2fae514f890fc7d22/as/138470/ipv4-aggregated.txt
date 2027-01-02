@@ -1,4 +1,0 @@
-# AS138470 (TRUSTBANKLTD-AS-AP)
-# Trust Bank Ltd
-#
-103.126.76.0/22

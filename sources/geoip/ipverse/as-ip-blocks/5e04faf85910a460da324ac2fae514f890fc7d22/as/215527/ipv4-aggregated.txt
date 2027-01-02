@@ -1,4 +1,0 @@
-# AS215527 (XERONET)
-# Xero Networks LTD
-#
-217.217.204.0/24

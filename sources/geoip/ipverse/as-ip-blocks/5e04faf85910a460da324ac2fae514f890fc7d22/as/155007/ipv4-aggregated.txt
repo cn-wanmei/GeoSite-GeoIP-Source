@@ -1,4 +1,0 @@
-# AS155007 (IDNIC-HARFA-ID)
-# CV Harfa Teknologi Nusantara
-#
-45.248.184.0/24

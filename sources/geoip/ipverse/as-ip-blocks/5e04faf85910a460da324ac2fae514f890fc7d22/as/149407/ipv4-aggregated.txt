@@ -1,4 +1,0 @@
-# AS149407 (IDNIC-SUNMOTOR-AS-ID)
-# PT Sun Star Motor
-#
-103.183.6.0/23

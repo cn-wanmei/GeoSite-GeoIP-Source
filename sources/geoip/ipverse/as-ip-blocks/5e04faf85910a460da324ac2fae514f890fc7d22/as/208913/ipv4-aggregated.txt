@@ -1,4 +1,0 @@
-# AS208913 (KITSUNE-HOSTING)
-# Kitsune Bilisim Sistemleri Bilgi Teknolojileri Yazilim ve Danismanlik Ticaret Limited Sirketi
-#
-111.235.150.0/24

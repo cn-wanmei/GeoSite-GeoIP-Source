@@ -1,4 +1,0 @@
-# AS210069 (LANCOMNET-AS)
-# Konstantin Zadorozhny PE
-#
-46.172.95.0/24

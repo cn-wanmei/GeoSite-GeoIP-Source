@@ -1,4 +1,0 @@
-# AS149100 (KLSECURITIES-VN)
-# KL Securities Joint Stock Company
-#
-103.186.182.0/23

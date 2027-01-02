@@ -1,4 +1,0 @@
-# AS3836 (THAISARN-TH-AS-AP)
-# National Electronics and Computer Technology Center
-#
-2001:f00::/32

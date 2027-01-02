@@ -1,4 +1,0 @@
-# AS215982 (YULIUSNL-AS)
-# Stichting Yulius
-#
-45.132.152.0/22

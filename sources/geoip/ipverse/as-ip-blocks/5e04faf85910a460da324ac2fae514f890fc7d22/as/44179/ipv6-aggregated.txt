@@ -1,3 +1,0 @@
-# AS44179 (TELERIK-AS)
-# Progress Software EAD
-#

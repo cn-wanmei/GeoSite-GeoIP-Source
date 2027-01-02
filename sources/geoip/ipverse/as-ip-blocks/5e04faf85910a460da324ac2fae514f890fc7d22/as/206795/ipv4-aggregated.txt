@@ -1,4 +1,0 @@
-# AS206795 (KAPPALYS)
-# Kappalys Sarl
-#
-185.176.66.0/23

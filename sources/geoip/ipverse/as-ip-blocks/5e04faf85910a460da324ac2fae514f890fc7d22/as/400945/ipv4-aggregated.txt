@@ -1,4 +1,0 @@
-# AS400945 (CSB-ASN)
-# Countryside Broadband LLC
-#
-63.133.219.0/24

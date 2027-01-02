@@ -1,4 +1,0 @@
-# AS149236 (TENGTELE-AS-IN)
-# 10g Telecom Private Limited
-#
-2401:12a0::/32

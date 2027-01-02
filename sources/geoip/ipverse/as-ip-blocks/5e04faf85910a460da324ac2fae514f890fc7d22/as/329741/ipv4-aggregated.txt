@@ -1,4 +1,0 @@
-# AS329741 (OPTIMAS-NETWORKS)
-# Dot Optimas Communications Limited
-#
-102.202.148.0/22

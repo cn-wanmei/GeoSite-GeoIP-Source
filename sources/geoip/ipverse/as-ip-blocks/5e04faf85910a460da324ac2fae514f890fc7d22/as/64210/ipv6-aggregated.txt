@@ -1,3 +1,0 @@
-# AS64210 (ALTERA)
-# Altera Corporation
-#

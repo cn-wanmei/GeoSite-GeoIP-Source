@@ -1,4 +1,0 @@
-# AS208603 (GE-M2)
-# Real Estate of Georgia JSC
-#
-45.90.252.0/22

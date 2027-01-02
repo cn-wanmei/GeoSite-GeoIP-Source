@@ -1,4 +1,0 @@
-# AS22418 (COLOG)
-# Cologuard
-#
-2604:eb80:6::/48

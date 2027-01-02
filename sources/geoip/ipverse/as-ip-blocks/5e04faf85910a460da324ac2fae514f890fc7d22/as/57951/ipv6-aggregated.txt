@@ -1,4 +1,0 @@
-# AS57951 (YACAST-FRANCE-AS)
-# Yacast France SAS
-#
-2a00:c340::/32

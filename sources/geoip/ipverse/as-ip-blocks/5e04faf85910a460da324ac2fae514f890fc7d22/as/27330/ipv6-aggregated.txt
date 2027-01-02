@@ -1,4 +1,0 @@
-# AS27330 (EQUINIX-EC-AT)
-# Equinix Inc.
-#
-2607:f6f0:208::/48

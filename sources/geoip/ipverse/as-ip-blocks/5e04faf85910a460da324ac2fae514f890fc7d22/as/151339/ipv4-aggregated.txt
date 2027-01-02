@@ -1,4 +1,0 @@
-# AS151339 (BMSCYBERHUT-AS-AP)
-# Cyber Hut
-#
-103.139.52.0/24

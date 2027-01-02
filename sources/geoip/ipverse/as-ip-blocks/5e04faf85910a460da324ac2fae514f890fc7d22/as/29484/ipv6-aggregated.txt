@@ -1,4 +1,0 @@
-# AS29484 (RUB-AS)
-# Ruhr-Universitaet Bochum
-#
-2a05:3e00::/29

@@ -1,4 +1,0 @@
-# AS13411 (W3D)
-# W3D Trading Inc
-#
-2602:fb96::/36

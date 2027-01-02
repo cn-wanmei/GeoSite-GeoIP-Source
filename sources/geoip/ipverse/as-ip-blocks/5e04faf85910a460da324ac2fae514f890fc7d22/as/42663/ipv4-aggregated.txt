@@ -1,4 +1,0 @@
-# AS42663 (LATVIJASTALRUNIS)
-# heise marketing SIA
-#
-213.175.78.0/24

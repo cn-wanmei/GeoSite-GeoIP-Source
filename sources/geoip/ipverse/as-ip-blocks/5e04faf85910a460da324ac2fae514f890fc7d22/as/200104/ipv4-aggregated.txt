@@ -1,4 +1,0 @@
-# AS200104 (WHISTLE-FEDERATION)
-# Petaldata Ltd.
-#
-217.147.168.0/24

@@ -1,4 +1,0 @@
-# AS329360 (IINET-CONNECT-PTY-LTD)
-# iiNet Connect Pty Ltd
-#
-102.210.48.0/22

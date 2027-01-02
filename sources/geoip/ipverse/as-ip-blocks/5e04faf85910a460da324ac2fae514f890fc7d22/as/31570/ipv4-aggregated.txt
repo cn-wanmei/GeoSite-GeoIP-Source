@@ -1,4 +1,0 @@
-# AS31570 (BENTEC-AS)
-# Benetton Group S.R.L.
-#
-217.149.80.0/20

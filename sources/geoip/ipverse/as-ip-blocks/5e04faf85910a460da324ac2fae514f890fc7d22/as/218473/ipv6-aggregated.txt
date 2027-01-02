@@ -1,3 +1,0 @@
-# AS218473 (SENTINEL)
-# sentinel d.o.o.
-#

@@ -1,4 +1,0 @@
-# AS14598 (YCP-ASN)
-# York College of Pennsylvania
-#
-2602:f907::/36

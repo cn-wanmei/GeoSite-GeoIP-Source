@@ -1,4 +1,0 @@
-# AS219133 (SCHLEUNIGER)
-# Lukas Schleuniger trading as Schleuniger Management
-#
-157.173.69.0/24

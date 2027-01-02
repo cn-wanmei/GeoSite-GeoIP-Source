@@ -1,4 +1,0 @@
-# AS57486 (OPTEL-TELEKOM-AS)
-# Optel Telekom Tim d.o.o.
-#
-91.232.106.0/23

@@ -1,4 +1,0 @@
-# AS62184 (MNO-AS)
-# Michal Nowak
-#
-2001:df1:f40::/48

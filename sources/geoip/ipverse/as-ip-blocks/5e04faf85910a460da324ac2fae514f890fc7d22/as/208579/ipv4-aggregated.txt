@@ -1,4 +1,0 @@
-# AS208579 (MODIS)
-# Akkodis Bulgaria EOOD
-#
-77.85.206.0/24

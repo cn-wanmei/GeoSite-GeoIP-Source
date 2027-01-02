@@ -1,4 +1,0 @@
-# AS62066 (ATRACOM)
-# TOV Atracom
-#
-213.156.69.0/24

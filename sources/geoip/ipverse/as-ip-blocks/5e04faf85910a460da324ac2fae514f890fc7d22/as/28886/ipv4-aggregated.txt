@@ -1,4 +1,0 @@
-# AS28886 (RETN-LV)
-# RETN Limited
-#
-217.28.48.0/20

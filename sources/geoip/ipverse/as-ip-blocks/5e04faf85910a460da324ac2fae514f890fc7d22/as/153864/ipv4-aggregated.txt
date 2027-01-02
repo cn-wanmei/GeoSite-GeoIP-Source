@@ -1,4 +1,0 @@
-# AS153864 (NSSF-AS-AP)
-# National Social Security Fund
-#
-165.99.6.0/23

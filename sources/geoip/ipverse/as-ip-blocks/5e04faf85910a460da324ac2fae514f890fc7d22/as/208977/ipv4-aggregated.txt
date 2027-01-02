@@ -1,4 +1,0 @@
-# AS208977 (AS366RU)
-# PJSC Pharmacy Chain 36.6
-#
-45.9.216.0/24

@@ -1,3 +1,0 @@
-# AS149877 (IJE-AS-ID)
-# PT Integrasi Jaringan Ekosistem
-#

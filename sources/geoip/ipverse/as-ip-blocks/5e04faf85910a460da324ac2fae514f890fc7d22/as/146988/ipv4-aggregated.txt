@@ -1,4 +1,0 @@
-# AS146988 (ASTHANETWORKS-AS-AP)
-# Astha Networks
-#
-103.172.112.0/23

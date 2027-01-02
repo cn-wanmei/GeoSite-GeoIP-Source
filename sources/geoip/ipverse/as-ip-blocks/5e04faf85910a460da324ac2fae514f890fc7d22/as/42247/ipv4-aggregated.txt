@@ -1,4 +1,0 @@
-# AS42247 (WESCOM-AS)
-# WesCom LLC
-#
-193.33.10.0/23

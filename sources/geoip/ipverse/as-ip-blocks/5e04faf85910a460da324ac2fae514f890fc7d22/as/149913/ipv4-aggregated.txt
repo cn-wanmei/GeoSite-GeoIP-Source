@@ -1,4 +1,0 @@
-# AS149913 (IDNIC-OOFYDI-AS-ID)
-# PT Sarana Kreasi Teknologi Indonusa
-#
-103.191.54.0/23

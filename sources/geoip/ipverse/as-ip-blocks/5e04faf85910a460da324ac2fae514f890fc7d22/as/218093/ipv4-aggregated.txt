@@ -1,4 +1,0 @@
-# AS218093 (CARLHOST-AS)
-# Ulivi Nicolo' trading as CarlHost
-#
-5.83.157.0/24

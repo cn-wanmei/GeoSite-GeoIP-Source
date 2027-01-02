@@ -1,4 +1,0 @@
-# AS395274 (LAKE-TRAVIS-ISD)
-# Lake Travis ISD
-#
-192.150.244.0/24

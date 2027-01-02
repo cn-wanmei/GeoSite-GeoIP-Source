@@ -1,4 +1,0 @@
-# AS24812 (ASHOMENET)
-# RPC HomeNet Ltd.
-#
-2001:67c:2e34::/48

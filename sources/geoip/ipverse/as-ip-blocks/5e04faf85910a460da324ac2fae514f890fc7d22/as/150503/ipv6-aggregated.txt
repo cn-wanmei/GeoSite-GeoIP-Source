@@ -1,4 +1,0 @@
-# AS150503 (IDNIC-ITNET-AS-ID)
-# PT Indo Tungkal Net
-#
-2001:df1:de40::/48

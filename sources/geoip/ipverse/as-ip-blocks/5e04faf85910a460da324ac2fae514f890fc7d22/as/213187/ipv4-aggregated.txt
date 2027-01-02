@@ -1,4 +1,0 @@
-# AS213187 (LIDER-NET-AS)
-# Lider-net Ltd.
-#
-31.148.252.0/22

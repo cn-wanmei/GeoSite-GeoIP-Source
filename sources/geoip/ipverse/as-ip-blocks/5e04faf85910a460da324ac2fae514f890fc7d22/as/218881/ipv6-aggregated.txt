@@ -1,4 +1,0 @@
-# AS218881 (JAMNIK)
-# Adam Sapinski
-#
-2602:f72e:105::/48

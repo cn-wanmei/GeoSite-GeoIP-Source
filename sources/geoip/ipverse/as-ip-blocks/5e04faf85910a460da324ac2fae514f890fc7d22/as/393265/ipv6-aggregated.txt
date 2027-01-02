@@ -1,4 +1,0 @@
-# AS393265 (WAVELINK-COMMUNICATIONS)
-# WaveLink Communications
-#
-2602:f215:ff::/48

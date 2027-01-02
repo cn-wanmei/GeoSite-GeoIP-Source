@@ -1,4 +1,0 @@
-# AS204392 (KOLEJEDOLNOSLASKIE)
-# Koleje Dolnoslaskie S.A.
-#
-78.159.88.0/24

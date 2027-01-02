@@ -1,4 +1,0 @@
-# AS397082 (ASRC)
-# Arctic Slope Regional Corporation
-#
-199.249.161.0/24

@@ -1,4 +1,0 @@
-# AS28276 (MIKROCENTER-INFORMATICA)
-# Mikrocenter Informática Ltda.
-#
-2804:56a4::/32

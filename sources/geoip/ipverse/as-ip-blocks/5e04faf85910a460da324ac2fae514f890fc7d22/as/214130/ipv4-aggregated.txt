@@ -1,4 +1,0 @@
-# AS214130 (DIGITALINFRA)
-# DigitalInfra BV
-#
-94.176.214.0/24

@@ -1,4 +1,0 @@
-# AS33896 (SCHIEDEL-AS)
-# Schiedel GmbH & Co. KG
-#
-217.145.108.0/24

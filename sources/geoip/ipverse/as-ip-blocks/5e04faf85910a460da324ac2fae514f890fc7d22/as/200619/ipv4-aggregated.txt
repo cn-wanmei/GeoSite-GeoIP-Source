@@ -1,4 +1,0 @@
-# AS200619 (VKT-AS)
-# Trading house VKT Ltd.
-#
-46.243.252.0/24

@@ -1,4 +1,0 @@
-# AS39954 (GATEWAYTC)
-# Gateway Technical College
-#
-199.255.0.0/22

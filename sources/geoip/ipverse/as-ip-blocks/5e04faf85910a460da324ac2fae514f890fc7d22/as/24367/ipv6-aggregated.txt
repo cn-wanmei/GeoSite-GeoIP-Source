@@ -1,4 +1,0 @@
-# AS24367 (CNGI-HZH-IX-AS-AP)
-# CERNET2 IX at Zhejiang University
-#
-2402:4b80::/32

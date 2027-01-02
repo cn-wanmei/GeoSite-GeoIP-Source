@@ -1,4 +1,0 @@
-# AS212153 (KEYNIT)
-# KEYNIT SAS
-#
-2a12:56c0::/32

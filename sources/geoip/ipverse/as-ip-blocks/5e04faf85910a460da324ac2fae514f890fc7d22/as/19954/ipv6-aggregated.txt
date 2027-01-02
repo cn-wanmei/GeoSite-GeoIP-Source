@@ -1,3 +1,0 @@
-# AS19954 (ATDESK)
-# Automated Trading Desk
-#

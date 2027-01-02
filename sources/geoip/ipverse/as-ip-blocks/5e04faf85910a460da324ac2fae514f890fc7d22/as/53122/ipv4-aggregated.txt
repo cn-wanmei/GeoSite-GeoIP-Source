@@ -1,4 +1,0 @@
-# AS53122 (SUPER-MIDIA-SERVICOS)
-# Super Midia Serviços em Gestão Ltda
-#
-187.111.176.0/20

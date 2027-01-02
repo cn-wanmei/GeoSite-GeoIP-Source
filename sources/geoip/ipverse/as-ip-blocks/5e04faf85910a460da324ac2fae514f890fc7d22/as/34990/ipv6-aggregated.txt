@@ -1,3 +1,0 @@
-# AS34990 (SKYINET-AS)
-# Cypher Ltd
-#

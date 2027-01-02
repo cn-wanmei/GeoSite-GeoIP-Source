@@ -1,4 +1,0 @@
-# AS202874 (ZL-AS-CZ)
-# Zlinsky Kraj
-#
-2a13:a540::/29

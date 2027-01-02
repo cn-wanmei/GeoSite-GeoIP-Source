@@ -1,4 +1,0 @@
-# AS23827 (ANC-NET)
-# Azumino Network Community TV
-#
-2405:7740::/32

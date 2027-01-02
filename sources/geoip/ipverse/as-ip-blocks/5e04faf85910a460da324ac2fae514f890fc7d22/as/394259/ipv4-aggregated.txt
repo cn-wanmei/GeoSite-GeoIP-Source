@@ -1,4 +1,0 @@
-# AS394259 (CPPIB-AS)
-# Canada Pension Plan Investment Board
-#
-192.135.123.0/24

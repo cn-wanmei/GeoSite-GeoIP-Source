@@ -1,4 +1,0 @@
-# AS31510 (IKB-AS)
-# Innsbrucker Kommunalbetriebe AG
-#
-2a02:6180::/32

@@ -1,5 +1,0 @@
-# AS136969 (KKNETWROK-AS-AP)
-# KK Networks (Pvt) Ltd.
-#
-2001:df6:b980::/48
-2406:f480::/32

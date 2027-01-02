@@ -1,4 +1,0 @@
-# AS203427 (COMDESK)
-# Comdesk GmbH
-#
-2a02:faa0::/48

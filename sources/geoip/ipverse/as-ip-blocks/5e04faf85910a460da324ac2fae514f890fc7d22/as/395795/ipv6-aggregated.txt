@@ -1,4 +1,0 @@
-# AS395795 (CTC)
-# Cherokee Telephone Company
-#
-2604:ad40::/32

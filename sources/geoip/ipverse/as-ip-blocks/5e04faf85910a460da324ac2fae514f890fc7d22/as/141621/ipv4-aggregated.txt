@@ -1,4 +1,0 @@
-# AS141621 (GMS-AS-ID)
-# PT Galuh Multidata Solution
-#
-103.161.164.0/23

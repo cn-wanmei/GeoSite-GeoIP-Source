@@ -1,3 +1,0 @@
-# AS56991 (PLANETARIUM-AS)
-# JSC Planetarium
-#

@@ -1,5 +1,0 @@
-# AS11611 (ARCTICFOX)
-# Arctic Fox Networks Inc
-#
-2602:fd61::/33
-2602:fd61:8000::/36

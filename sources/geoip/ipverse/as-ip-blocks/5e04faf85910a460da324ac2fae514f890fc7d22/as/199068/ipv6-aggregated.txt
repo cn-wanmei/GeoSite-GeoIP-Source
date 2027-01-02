@@ -1,4 +1,0 @@
-# AS199068 (LETSCO)
-# Let's Co Srl
-#
-2a06:ce00::/29

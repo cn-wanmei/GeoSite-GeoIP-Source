@@ -1,4 +1,0 @@
-# AS206917 (DE-GKVI)
-# gkv informatik eGbR
-#
-185.172.8.0/22

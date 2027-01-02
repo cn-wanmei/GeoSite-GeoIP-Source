@@ -1,4 +1,0 @@
-# AS36726 (ARROW-INTERNATIONAL)
-# Arrow International Inc.
-#
-2620:d1:8000::/48

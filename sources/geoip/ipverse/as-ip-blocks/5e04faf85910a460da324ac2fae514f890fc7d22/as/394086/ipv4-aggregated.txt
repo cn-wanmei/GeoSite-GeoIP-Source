@@ -1,4 +1,0 @@
-# AS394086 (STORMGEO-US)
-# StormGeo Corp Inc.
-#
-192.156.190.0/24

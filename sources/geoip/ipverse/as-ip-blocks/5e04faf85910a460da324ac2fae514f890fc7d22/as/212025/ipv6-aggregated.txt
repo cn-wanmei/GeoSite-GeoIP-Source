@@ -1,4 +1,0 @@
-# AS212025 (CUKMAN-AS)
-# Cukman Kresimir
-#
-2a0d:2406:11ea::/48

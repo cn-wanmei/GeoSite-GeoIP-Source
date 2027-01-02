@@ -1,3 +1,0 @@
-# AS18717 (AKAMAI-AS)
-# Akamai Technologies Inc.
-#

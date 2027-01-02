@@ -1,4 +1,0 @@
-# AS262205 (BANCO-PAIS)
-# Banco del Pais
-#
-200.115.176.0/24

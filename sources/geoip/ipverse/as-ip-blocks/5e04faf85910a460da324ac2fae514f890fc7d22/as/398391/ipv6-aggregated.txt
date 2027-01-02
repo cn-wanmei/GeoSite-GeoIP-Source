@@ -1,3 +1,0 @@
-# AS398391 (CHECK-POINT-SASE)
-# Check Point Software Technologies Inc.
-#

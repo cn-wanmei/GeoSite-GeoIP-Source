@@ -1,4 +1,0 @@
-# AS141745 (MOGHBAZARDOTNET-AS-AP)
-# Moghbazar Dot Net
-#
-103.163.116.0/23

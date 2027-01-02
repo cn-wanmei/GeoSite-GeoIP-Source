@@ -1,4 +1,0 @@
-# AS28219 (NET-ROSAS-TELECOMUNICACOES)
-# Net Rosas Telecomunicações Ltda.
-#
-2804:29a0::/32

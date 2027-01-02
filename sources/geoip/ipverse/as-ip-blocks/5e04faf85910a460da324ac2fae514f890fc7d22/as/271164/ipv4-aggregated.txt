@@ -1,4 +1,0 @@
-# AS271164 (HNET-TELECOM)
-# Hnet Telecom
-#
-179.42.104.0/22

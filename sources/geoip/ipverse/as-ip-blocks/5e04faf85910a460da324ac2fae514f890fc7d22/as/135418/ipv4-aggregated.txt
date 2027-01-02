@@ -1,4 +1,0 @@
-# AS135418 (CAAREPL-AS-AP)
-# Computer Analysts And Recovery Experts Pte. Ltd.
-#
-160.30.0.0/23

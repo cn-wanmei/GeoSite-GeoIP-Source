@@ -1,4 +1,0 @@
-# AS206772 (RJK)
-# RJK Multimedia Shop S. L . U.
-#
-2a07:ad40::/29

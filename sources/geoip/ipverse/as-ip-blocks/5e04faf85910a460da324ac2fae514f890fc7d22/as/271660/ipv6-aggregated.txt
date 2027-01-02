@@ -1,4 +1,0 @@
-# AS271660 (PLANICIE-NET-TELECOM-EIRELI)
-# Planície Net Telecom Eireli
-#
-2804:7f00::/32

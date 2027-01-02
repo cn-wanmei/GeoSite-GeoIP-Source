@@ -1,3 +1,0 @@
-# AS399559 (ALPINE-PUBLIC-ASN)
-# Alpine Communications L.C.
-#

@@ -1,4 +1,0 @@
-# AS214111 (TAPHIP)
-# TapHip Limited
-#
-2a14:67c1:a170::/44

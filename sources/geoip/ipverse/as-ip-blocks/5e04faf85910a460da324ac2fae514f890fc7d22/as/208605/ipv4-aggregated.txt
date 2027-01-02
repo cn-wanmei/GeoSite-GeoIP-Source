@@ -1,4 +1,0 @@
-# AS208605 (MAGADAN-IT-AS)
-# Government of Magadan Region
-#
-93.171.227.0/24

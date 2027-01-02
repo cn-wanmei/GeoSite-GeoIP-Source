@@ -1,3 +1,0 @@
-# AS13026 (K-WLAN-AS)
-# Manuel Kahr
-#

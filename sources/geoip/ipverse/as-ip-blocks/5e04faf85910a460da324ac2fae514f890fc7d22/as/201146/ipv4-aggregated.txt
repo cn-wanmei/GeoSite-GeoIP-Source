@@ -1,4 +1,0 @@
-# AS201146 (LOPNET)
-# Internet.se Svenska AB
-#
-185.84.28.0/23

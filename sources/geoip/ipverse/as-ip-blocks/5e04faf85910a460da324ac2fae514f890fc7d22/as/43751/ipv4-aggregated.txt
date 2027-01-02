@@ -1,4 +1,0 @@
-# AS43751 (KEYTRADE)
-# Arkea Direct Bank SA
-#
-93.191.216.0/21

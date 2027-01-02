@@ -1,4 +1,0 @@
-# AS692 (DK-CUROTEC)
-# CuroTec ApS
-#
-2a10:5940::/29

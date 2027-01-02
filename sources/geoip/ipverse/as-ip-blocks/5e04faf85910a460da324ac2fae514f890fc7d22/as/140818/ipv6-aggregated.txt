@@ -1,4 +1,0 @@
-# AS140818 (VNDIC-AS-VN)
-# D.I.C Viet Nam Technology Joint Stock Company
-#
-2405:1ac0::/48

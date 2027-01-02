@@ -1,4 +1,0 @@
-# AS141536 (INTERLOK-AS-IN)
-# Interlock Communication
-#
-103.162.78.0/23

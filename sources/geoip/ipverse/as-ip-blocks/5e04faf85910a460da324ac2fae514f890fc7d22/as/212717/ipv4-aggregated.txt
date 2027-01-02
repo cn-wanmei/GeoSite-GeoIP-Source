@@ -1,4 +1,0 @@
-# AS212717 (TIETO-LATVIA)
-# Tieto Latvia SIA
-#
-85.254.28.0/24

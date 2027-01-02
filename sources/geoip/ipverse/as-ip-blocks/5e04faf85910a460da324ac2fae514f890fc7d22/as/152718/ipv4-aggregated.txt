@@ -1,4 +1,0 @@
-# AS152718 (CLOUDPOINT-AS-AP)
-# Cloud Point
-#
-103.51.128.0/23

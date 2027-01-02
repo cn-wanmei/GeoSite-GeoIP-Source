@@ -1,4 +1,0 @@
-# AS61984 (RC-AS)
-# Reseau Concept SARL
-#
-2a01:b0e0::/32

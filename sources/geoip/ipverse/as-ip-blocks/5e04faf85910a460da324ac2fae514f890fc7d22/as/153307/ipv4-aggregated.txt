@@ -1,4 +1,0 @@
-# AS153307 (BOS-AS-AP)
-# Bangladesh Online Service
-#
-160.30.179.0/24

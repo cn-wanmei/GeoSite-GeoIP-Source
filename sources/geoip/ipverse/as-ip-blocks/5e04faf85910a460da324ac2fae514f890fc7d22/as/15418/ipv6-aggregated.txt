@@ -1,4 +1,0 @@
-# AS15418 (IONOS-ANYCAST)
-# Fasthosts Internet Limited
-#
-2607:f1c0:fe::/47

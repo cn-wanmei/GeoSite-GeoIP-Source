@@ -1,4 +1,0 @@
-# AS19990 (ZETANET-TELECOM)
-# ZetaNET Telecom
-#
-2804:18d0::/32

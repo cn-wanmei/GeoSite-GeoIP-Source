@@ -1,4 +1,0 @@
-# AS218926 (KLARTNET)
-# Klartnet AS
-#
-149.170.200.0/21

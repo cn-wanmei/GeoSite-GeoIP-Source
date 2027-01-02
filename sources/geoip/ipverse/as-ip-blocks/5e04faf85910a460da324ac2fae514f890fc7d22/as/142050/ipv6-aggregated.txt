@@ -1,4 +1,0 @@
-# AS142050 (VISIONPLUSINTERNETSERVICE-AS-AP)
-# Vision Plus Internet Service
-#
-2407:4d40::/45

@@ -1,4 +1,0 @@
-# AS61287 (WLP-AS)
-# onway (Schweiz) AG
-#
-185.12.128.0/22

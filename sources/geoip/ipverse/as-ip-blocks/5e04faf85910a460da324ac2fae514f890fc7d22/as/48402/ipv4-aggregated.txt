@@ -1,4 +1,0 @@
-# AS48402 (SPARTEO)
-# Sparteo SAS
-#
-185.141.128.0/23

@@ -1,4 +1,0 @@
-# AS12286 (SOUTHTECH)
-# South Tech LLC
-#
-23.150.228.0/24

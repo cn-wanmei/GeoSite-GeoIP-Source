@@ -1,4 +1,0 @@
-# AS51762 (BDC-ADV-UK)
-# Adversor LLP
-#
-46.18.116.0/23

@@ -1,3 +1,0 @@
-# AS9242 (AFE-AS-AP)
-# N2N-AFE (Hong Kong) Limited
-#

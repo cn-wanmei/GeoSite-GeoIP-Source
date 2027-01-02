@@ -1,4 +1,0 @@
-# AS19879 (QOMRO)
-# Qomro LLC
-#
-2602:f9a6::/40

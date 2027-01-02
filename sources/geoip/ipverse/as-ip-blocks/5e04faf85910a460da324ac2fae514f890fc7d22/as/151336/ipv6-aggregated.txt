@@ -1,4 +1,0 @@
-# AS151336 (VERGE-AS-AP)
-# Verge Networks Limited
-#
-2400:ff60::/32

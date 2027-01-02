@@ -1,4 +1,0 @@
-# AS214313 (WORLDSTREAM-CLOUD)
-# WorldStream B.V.
-#
-103.107.17.0/24

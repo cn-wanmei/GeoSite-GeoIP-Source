@@ -1,3 +1,0 @@
-# AS60057 (KUBERNETES)
-# Standart AG, LLC
-#

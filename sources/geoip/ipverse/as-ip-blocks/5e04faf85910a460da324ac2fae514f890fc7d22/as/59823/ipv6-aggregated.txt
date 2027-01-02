@@ -1,4 +1,0 @@
-# AS59823 (ORANGE-NET-AS)
-# Osipenko Alexander Nikolaevich
-#
-2a09:acc6::/31

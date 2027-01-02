@@ -1,5 +1,0 @@
-# AS52583 (ASSTELECOM-TELECOMUNICACAO)
-# Asstelecom telecomunicação Ltda me
-#
-2804:d00::/34
-2804:d00:c000::/35

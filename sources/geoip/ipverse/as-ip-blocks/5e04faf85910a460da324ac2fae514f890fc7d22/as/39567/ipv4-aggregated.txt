@@ -1,3 +1,0 @@
-# AS39567 (MD6-FR)
-# OCI Cloud SAS
-#

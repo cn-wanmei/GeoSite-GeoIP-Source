@@ -1,5 +1,0 @@
-# AS140704 (NIOTT-AS-AP)
-# NIT Tiruchirappalli
-#
-103.28.247.0/24
-160.30.7.0/24

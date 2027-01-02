@@ -1,4 +1,0 @@
-# AS54461 (BRIDGE-STUDIOS)
-# Bridge Studios
-#
-205.209.10.0/23

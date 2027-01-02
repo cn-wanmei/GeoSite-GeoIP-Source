@@ -1,4 +1,0 @@
-# AS200759 (FLOW)
-# Flow Swiss AG
-#
-2a03:8620::/32

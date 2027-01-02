@@ -1,5 +1,0 @@
-# AS218490 (DR-NEFARIOS-LAB)
-# Olegs Cvetkovs
-#
-177.202.96.0/24
-201.58.150.0/24

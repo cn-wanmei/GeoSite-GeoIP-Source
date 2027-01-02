@@ -1,4 +1,0 @@
-# AS63861 (IDNIC-ATM-AS-ID)
-# PT Aktif Tengah Malam
-#
-103.48.128.0/22

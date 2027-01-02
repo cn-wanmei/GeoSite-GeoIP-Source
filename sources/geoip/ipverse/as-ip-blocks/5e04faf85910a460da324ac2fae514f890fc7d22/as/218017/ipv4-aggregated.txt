@@ -1,4 +1,0 @@
-# AS218017 (GUPTA-AS)
-# Chandra Gupta
-#
-151.247.55.0/24

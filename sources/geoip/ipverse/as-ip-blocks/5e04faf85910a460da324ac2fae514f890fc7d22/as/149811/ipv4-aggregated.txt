@@ -1,4 +1,0 @@
-# AS149811 (FSPL-AS-AP)
-# FTP Solutions Pty Ltd
-#
-103.186.242.0/23

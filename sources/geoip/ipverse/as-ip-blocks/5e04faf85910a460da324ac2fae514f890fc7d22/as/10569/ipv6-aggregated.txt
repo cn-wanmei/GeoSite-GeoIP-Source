@@ -1,4 +1,0 @@
-# AS10569 (CENIA-AS)
-# Red CENIAInternet
-#
-2001:1340::/32

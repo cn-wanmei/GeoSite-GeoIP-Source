@@ -1,4 +1,0 @@
-# AS15826 (NFRANCE)
-# NFrance Conseil
-#
-2a00:1a60::/32

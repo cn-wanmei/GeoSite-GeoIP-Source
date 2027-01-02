@@ -1,3 +1,0 @@
-# AS52026 (TRUF-AS)
-# TRUF d.o.o.
-#

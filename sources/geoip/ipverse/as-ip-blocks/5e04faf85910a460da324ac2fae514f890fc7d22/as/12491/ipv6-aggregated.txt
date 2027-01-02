@@ -1,4 +1,0 @@
-# AS12491 (GILAT-TELECOM-LTD)
-# Gilat Telecom Ltd.
-#
-2a02:ba0::/32

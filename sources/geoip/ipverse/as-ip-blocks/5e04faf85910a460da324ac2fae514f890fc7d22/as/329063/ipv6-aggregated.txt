@@ -1,4 +1,0 @@
-# AS329063 (FSIL1-AS)
-# Flex Serve IT (Pty) Ltd
-#
-2c0f:7680::/32

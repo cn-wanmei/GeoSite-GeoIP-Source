@@ -1,3 +1,0 @@
-# AS982 (PACKETFRAME)
-# Packetframe
-#

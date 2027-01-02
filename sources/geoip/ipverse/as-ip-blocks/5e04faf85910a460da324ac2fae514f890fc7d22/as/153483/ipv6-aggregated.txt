@@ -1,3 +1,0 @@
-# AS153483 (IDEAL3-AS-AP)
-# Ideal Communication Services
-#

@@ -1,5 +1,0 @@
-# AS3312 (ELEKTRA-AS)
-# Rosseti Digital JSC
-#
-192.124.184.0/22
-194.87.203.0/24

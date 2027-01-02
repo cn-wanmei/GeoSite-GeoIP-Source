@@ -1,4 +1,0 @@
-# AS131467 (EGNC-AS)
-# Unified National Networks
-#
-103.4.188.0/22

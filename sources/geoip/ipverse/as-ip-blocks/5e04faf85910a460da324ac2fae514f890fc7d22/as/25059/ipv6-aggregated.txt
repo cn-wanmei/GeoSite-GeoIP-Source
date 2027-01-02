@@ -1,3 +1,0 @@
-# AS25059 (NLB-SI-AS)
-# Nova Ljubljanska Banka d.d.
-#

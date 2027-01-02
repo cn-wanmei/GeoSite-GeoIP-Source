@@ -1,4 +1,0 @@
-# AS152294 (KISMSG-AS)
-# KIS Information Communication Inc
-#
-61.100.88.0/24

@@ -1,4 +1,0 @@
-# AS54537 (STOCKMAN-BANK-19)
-# Stockman Bank of Montana
-#
-66.118.60.0/24

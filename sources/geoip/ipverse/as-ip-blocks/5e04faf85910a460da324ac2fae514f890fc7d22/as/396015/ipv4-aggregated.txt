@@ -1,4 +1,0 @@
-# AS396015 (CRESTLINE-NETWORKS)
-# Crestline Networks
-#
-44.30.76.0/24

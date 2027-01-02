@@ -1,4 +1,0 @@
-# AS33874 (VFM-AS)
-# Epic Communications Limited
-#
-2a10:5500::/32

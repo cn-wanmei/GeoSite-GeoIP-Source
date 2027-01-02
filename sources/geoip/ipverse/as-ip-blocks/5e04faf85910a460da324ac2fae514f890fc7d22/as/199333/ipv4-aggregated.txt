@@ -1,4 +1,0 @@
-# AS199333 (YKB-AS)
-# Yapi ve Kredi Bankasi Genel Mudurluk
-#
-212.252.124.0/24

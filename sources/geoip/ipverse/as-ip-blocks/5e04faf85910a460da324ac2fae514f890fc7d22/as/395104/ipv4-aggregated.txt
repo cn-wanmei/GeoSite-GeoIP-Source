@@ -1,4 +1,0 @@
-# AS395104 (DKM5-ARIN)
-# The Reynolds and Reynolds Company
-#
-205.157.226.0/24

@@ -1,4 +1,0 @@
-# AS53185 (ZAGO-ZAGO-TELECOMUNICACOES)
-# zago & zago telecomunicacoes ltda
-#
-186.227.80.0/22

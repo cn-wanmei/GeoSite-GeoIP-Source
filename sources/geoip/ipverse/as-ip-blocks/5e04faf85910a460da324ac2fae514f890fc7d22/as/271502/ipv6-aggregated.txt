@@ -1,4 +1,0 @@
-# AS271502 (XYBERNET-TELECOM)
-# XyberNet Telecom
-#
-2804:7c88::/32

@@ -1,4 +1,0 @@
-# AS214329 (BGP-NETWORK)
-# BGP Network LLC
-#
-2a03:5840:120::/48

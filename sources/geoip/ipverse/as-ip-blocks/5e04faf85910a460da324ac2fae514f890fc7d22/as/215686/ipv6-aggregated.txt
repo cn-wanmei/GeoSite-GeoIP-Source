@@ -1,5 +1,0 @@
-# AS215686 (EDELSKJOLDHOLDING)
-# Edelskjold Holding ApS
-#
-2a0c:dd00::/29
-2a0d:a880::/29

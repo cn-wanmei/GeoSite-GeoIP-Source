@@ -1,4 +1,0 @@
-# AS270953 (IDL-TELECOMUNICACOES)
-# IDL Telecomunicações LTDA
-#
-2804:7404::/32

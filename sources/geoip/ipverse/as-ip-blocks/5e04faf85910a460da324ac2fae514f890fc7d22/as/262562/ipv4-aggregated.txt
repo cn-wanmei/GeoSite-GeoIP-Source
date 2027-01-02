@@ -1,4 +1,0 @@
-# AS262562 (MAX-WIFI-TELECOM)
-# Max WIFI Telecom Ltda.
-#
-177.73.16.0/21

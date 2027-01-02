@@ -1,4 +1,0 @@
-# AS21464 (EDF-AS)
-# EDF Trading Ltd
-#
-193.129.168.0/24

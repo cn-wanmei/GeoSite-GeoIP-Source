@@ -1,4 +1,0 @@
-# AS16349 (FON-AS-2)
-# Fon Wireless LTD
-#
-31.25.208.0/21

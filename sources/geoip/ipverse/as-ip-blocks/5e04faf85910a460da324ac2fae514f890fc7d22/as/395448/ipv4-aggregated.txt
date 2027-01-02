@@ -1,4 +1,0 @@
-# AS395448 (BOLD-FSC)
-# Boldyn Networks Higher Ed LLC
-#
-64.189.36.0/24

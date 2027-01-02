@@ -1,4 +1,0 @@
-# AS218277 (MTXNET)
-# Jannik Schroeder
-#
-109.122.40.0/24

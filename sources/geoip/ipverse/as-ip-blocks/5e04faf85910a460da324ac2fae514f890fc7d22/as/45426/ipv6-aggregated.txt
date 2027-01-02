@@ -1,3 +1,0 @@
-# AS45426 (VELHOST-AS-AU)
-# Velocity Host
-#

@@ -1,4 +1,0 @@
-# AS39512 (NKTV-AS)
-# Mykolaivske Kabelne Telebachennia TOV
-#
-2a00:c200::/32

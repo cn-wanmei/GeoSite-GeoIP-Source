@@ -1,4 +1,0 @@
-# AS203635 (EXANDAS)
-# Agiopoulos Agioploudis
-#
-217.65.66.0/24

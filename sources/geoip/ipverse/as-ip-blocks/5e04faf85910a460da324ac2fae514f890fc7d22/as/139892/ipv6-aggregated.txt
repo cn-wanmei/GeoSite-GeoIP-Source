@@ -1,4 +1,0 @@
-# AS139892 (MWA-AS-AP)
-# Metropolitan Waterworks Authority
-#
-2001:df2:6880::/48

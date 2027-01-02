@@ -1,4 +1,0 @@
-# AS141036 (CLOUDBANDPTYLTD-AS-AP)
-# Cloudband Pty Ltd
-#
-103.155.38.0/23

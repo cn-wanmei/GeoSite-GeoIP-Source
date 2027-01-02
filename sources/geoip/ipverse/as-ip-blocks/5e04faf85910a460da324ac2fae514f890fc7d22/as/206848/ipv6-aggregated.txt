@@ -1,4 +1,0 @@
-# AS206848 (UKCDN)
-# Clouvider Limited
-#
-2a04:92c5:100::/40

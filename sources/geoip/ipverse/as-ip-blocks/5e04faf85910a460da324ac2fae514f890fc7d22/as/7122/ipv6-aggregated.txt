@@ -1,4 +1,0 @@
-# AS7122 (MTS-ASN)
-# Bell Canada
-#
-2607:ca00:8000::/33

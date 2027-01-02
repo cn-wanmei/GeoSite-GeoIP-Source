@@ -1,4 +1,0 @@
-# AS398772 (FIBERASN-US)
-# Fiber Optical Network LLC
-#
-185.168.156.0/24

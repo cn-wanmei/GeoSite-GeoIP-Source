@@ -1,4 +1,0 @@
-# AS208705 (NIIT)
-# NIIT SASU
-#
-2a12:6dc0::/47

@@ -1,4 +1,0 @@
-# AS10423 (SPARTAN-NET)
-# STELLAR Broadband
-#
-2604:71c0::/32

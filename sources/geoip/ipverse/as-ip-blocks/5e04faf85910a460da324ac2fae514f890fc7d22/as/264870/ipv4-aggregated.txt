@@ -1,4 +1,0 @@
-# AS264870 (IPNET-COMUNICACOES)
-# Ipnet Comunicações LTDA
-#
-168.205.228.0/22

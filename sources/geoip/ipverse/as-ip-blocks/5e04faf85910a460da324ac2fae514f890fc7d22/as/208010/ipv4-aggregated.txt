@@ -1,4 +1,0 @@
-# AS208010 (CAMBO)
-# Danilo Campestrin trading as CAMBO di Campestrin Ottavio & C S.A.S.
-#
-193.168.132.0/22

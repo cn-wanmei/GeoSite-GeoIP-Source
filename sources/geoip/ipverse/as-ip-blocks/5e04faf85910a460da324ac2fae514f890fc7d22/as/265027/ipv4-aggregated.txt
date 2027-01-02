@@ -1,4 +1,0 @@
-# AS265027 (PLANETSATTELECOM)
-# Planetsat.telecom Ltda
-#
-170.150.96.0/22

@@ -1,4 +1,0 @@
-# AS265274 (FIXA-TELECOMUNICACOES-BRASIL)
-# Fixa Telecomunicações do Brasil Ltda
-#
-2804:2d50::/32

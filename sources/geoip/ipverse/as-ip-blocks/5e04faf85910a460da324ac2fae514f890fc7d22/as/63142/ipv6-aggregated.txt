@@ -1,3 +1,0 @@
-# AS63142 (LOGICMONITOR-NET-AS)
-# LogicMonitor Inc.
-#

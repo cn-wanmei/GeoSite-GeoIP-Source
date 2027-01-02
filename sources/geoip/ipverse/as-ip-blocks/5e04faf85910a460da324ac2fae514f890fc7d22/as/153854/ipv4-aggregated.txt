@@ -1,4 +1,0 @@
-# AS153854 (BRIGHTWAVE-AS-AP)
-# Bright Wave ICT Services
-#
-163.227.255.0/24

@@ -1,4 +1,0 @@
-# AS395581 (SIMSMM-US-INET)
-# Metal Management Inc.
-#
-50.220.8.0/22

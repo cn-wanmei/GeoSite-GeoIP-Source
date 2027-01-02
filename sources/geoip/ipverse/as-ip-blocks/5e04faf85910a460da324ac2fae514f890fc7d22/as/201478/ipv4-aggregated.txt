@@ -1,4 +1,0 @@
-# AS201478 (REDI-TECH)
-# Refinitiv Limited
-#
-185.73.140.0/23

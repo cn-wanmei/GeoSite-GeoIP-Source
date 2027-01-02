@@ -1,4 +1,0 @@
-# AS211038 (FANTASYHOST)
-# FantasyHost Servicos de Hospedagem & Provedores na Internet LTDA
-#
-45.157.16.0/24

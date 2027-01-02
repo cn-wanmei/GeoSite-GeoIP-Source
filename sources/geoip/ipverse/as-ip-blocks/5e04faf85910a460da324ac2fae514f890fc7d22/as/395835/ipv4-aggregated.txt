@@ -1,4 +1,0 @@
-# AS395835 (AJA-ASN)
-# AJ Antunes & Co
-#
-50.226.22.0/24

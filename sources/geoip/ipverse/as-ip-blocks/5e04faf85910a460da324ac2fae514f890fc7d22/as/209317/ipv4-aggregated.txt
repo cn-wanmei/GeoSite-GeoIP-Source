@@ -1,5 +1,0 @@
-# AS209317 (SUNUCUMBURADA-ASN)
-# Samet Girginer
-#
-2.27.101.0/24
-45.155.19.0/24

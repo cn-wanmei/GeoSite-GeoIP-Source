@@ -1,4 +1,0 @@
-# AS136965 (ITLIVELTD-AS-AP)
-# IT Live Ltd
-#
-2401:c040::/32

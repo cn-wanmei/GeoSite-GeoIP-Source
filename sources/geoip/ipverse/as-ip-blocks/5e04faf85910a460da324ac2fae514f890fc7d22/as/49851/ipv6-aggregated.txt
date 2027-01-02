@@ -1,3 +1,0 @@
-# AS49851 (AST-AS)
-# Aragonesa de Servicios Telematicos
-#

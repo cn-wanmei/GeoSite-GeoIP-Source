@@ -1,4 +1,0 @@
-# AS37074 (UG-AS)
-# University of Ghana
-#
-2001:43e0::/32

@@ -1,4 +1,0 @@
-# AS60779 (STROYMONTAG-AS)
-# LLC Sedrus
-#
-37.230.222.0/24

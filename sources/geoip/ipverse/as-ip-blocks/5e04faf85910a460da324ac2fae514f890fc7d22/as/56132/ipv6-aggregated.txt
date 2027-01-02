@@ -1,4 +1,0 @@
-# AS56132 (MONASHUNI-AU-AS-AP)
-# Monash University
-#
-2404:2400::/32

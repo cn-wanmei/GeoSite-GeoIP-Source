@@ -1,4 +1,0 @@
-# AS208028 (SAENGERIO-LOEH)
-# Saenger Geschaftsfuhrungs GmbH
-#
-45.80.140.0/22

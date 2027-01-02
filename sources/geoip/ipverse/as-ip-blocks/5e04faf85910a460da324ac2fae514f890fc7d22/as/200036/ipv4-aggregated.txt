@@ -1,4 +1,0 @@
-# AS200036 (CITYNET)
-# Niccolo Pietrobon
-#
-45.159.195.0/24

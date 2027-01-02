@@ -1,4 +1,0 @@
-# AS51350 (TECHNIKUM-WIEN-AS)
-# Fachhochschule Technikum Wien
-#
-2001:67c:1790::/48

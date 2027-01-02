@@ -1,4 +1,0 @@
-# AS207584 (BEANS)
-# BEANS Entertainment GmbH
-#
-2a07:f400::/48

@@ -1,4 +1,0 @@
-# AS328950 (GTL4-AS)
-# Green Telecom Limited
-#
-2c0f:700::/32

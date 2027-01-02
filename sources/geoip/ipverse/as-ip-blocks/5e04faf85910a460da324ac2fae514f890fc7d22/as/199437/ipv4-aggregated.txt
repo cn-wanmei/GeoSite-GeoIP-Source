@@ -1,5 +1,0 @@
-# AS199437 (VVO-AT)
-# Verband der Versicherungsunternehmen Oesterreichs
-#
-185.133.126.0/24
-188.21.6.0/24

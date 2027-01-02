@@ -1,4 +1,0 @@
-# AS206971 (BEDHOSTING)
-# Bedhosting Tratamento de Dados LTDA
-#
-143.14.79.0/24

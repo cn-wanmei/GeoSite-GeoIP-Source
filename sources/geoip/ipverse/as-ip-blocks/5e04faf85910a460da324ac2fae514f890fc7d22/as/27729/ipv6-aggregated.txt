@@ -1,4 +1,0 @@
-# AS27729 (GLOBALNETHN)
-# Globalnet.hn
-#
-2803:d640::/32

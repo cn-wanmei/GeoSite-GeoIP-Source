@@ -1,4 +1,0 @@
-# AS275668 (EVOLVE-INTERNET)
-# Evolve Internet LTDA
-#
-2804:9820::/32

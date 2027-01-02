@@ -1,4 +1,0 @@
-# AS264740 (ESCOBAR-ARNEZ-MARCELINO)
-# Escobar Arnez Marcelino
-#
-2803:f4c0::/32

@@ -1,4 +1,0 @@
-# AS206836 (FORTYTWO)
-# Fortytwo Security BV
-#
-185.175.24.0/22

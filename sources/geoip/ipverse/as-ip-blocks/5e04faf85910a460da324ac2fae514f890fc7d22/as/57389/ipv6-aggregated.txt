@@ -1,4 +1,0 @@
-# AS57389 (ZT-HU)
-# ZNET Telekom Zrt
-#
-2a07:1100::/29

@@ -1,4 +1,0 @@
-# AS43776 (RELSOFTCOM-NET)
-# Relsoft communications Ltd.
-#
-2a03:51e0::/32

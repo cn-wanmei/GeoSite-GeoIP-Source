@@ -1,3 +1,0 @@
-# AS7667 (KDDLAB)
-# KDDI Research Inc.
-#

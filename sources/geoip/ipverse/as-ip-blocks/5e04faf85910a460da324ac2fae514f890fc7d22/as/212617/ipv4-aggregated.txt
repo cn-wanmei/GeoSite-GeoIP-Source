@@ -1,4 +1,0 @@
-# AS212617 (ALDEN-AS)
-# Lynnyk Olexii
-#
-195.26.18.0/24

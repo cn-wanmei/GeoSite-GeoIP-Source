@@ -1,4 +1,0 @@
-# AS133742 (STOP-AS-AP)
-# State Trading Organization Plc
-#
-2001:df5:6a00::/48

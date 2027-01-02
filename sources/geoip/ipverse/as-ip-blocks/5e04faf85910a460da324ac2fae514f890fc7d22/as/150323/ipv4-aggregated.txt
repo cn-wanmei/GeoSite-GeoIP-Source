@@ -1,4 +1,0 @@
-# AS150323 (IOCDAKLAK-VN)
-# Dak Lak Province Smart City Monitoring and Operation Center
-#
-138.252.218.0/23

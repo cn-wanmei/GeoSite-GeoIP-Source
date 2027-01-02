@@ -1,4 +1,0 @@
-# AS51888 (PILOTSYSTEMS-AS)
-# Pilot Systems Consulting SARL
-#
-91.220.85.0/24

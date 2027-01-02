@@ -1,3 +1,0 @@
-# AS44938 (ITESYS-AS)
-# Itesys AG
-#

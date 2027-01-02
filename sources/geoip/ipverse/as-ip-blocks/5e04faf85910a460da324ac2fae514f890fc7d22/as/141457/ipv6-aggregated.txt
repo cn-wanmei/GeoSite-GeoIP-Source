@@ -1,4 +1,0 @@
-# AS141457 (ATHPL-AS-AP)
-# Indigo Internet
-#
-2401:4d60::/32

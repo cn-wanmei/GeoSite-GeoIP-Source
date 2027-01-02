@@ -1,4 +1,0 @@
-# AS10329 (INFOSHARE)
-# CoreLAN Communications Inc.
-#
-205.189.240.0/21

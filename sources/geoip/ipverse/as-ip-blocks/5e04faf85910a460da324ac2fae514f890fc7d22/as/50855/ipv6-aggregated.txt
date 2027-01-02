@@ -1,3 +1,0 @@
-# AS50855 (RQBANK-AS)
-# Resalat Interest-free loaning Bank PJS
-#

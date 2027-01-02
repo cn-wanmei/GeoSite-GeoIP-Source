@@ -1,4 +1,0 @@
-# AS26174 (SVSU)
-# Saginaw Valley State University
-#
-155.138.0.0/18

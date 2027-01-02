@@ -1,4 +1,0 @@
-# AS43579 (ORDENSKLINIKUM-LINZ-AS)
-# Ordensklinikum Linz GmbH
-#
-194.107.184.0/21

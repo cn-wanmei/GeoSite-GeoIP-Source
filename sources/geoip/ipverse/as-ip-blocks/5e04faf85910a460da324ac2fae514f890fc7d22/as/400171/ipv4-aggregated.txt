@@ -1,3 +1,0 @@
-# AS400171 (AINFO)
-# Alpha InfoLab Inc
-#

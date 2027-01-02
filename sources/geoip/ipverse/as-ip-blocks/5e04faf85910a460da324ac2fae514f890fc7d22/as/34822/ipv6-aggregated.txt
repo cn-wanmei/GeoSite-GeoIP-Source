@@ -1,4 +1,0 @@
-# AS34822 (NEP-NORWAY)
-# NEP Norway AS
-#
-2a05:6dc0::/29

@@ -1,3 +1,0 @@
-# AS35019 (BIX-AS)
-# Bahrain Internet Exchange
-#

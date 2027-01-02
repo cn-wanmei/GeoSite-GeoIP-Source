@@ -1,5 +1,0 @@
-# AS35803 (INTERCARD-AS)
-# InterCard AG
-#
-194.54.0.0/23
-194.54.2.0/24

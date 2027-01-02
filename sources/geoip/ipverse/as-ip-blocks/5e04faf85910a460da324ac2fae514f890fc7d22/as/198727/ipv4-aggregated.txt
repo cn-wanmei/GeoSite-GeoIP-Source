@@ -1,4 +1,0 @@
-# AS198727 (STAKINGFACILITIES)
-# Staking Facilities GmbH
-#
-217.30.22.0/23

@@ -1,3 +1,0 @@
-# AS214649 (NETCAT)
-# NetCaT GmbH
-#

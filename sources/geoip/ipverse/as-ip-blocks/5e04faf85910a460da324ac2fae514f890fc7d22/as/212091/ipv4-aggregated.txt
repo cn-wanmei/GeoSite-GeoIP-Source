@@ -1,4 +1,0 @@
-# AS212091 (DATARGO-AS)
-# Datargo GmbH
-#
-45.147.85.0/24

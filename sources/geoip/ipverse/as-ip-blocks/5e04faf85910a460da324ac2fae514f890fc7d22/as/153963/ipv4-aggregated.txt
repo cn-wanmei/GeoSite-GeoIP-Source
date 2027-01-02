@@ -1,4 +1,0 @@
-# AS153963 (IDNIC-ASCESA-AS-ID)
-# PT Lengkong Network Indonesia
-#
-165.99.154.0/24

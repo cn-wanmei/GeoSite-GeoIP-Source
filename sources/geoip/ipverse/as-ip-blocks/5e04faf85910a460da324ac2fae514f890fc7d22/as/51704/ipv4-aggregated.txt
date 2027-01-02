@@ -1,4 +1,0 @@
-# AS51704 (SWGFL)
-# RM Education Ltd
-#
-46.60.128.0/17

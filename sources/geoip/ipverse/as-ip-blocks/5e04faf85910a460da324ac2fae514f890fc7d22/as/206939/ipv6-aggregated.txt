@@ -1,4 +1,0 @@
-# AS206939 (YOSPACE)
-# Yospace Technologies Ltd
-#
-2001:678:268::/48

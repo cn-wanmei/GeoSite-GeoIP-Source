@@ -1,4 +1,0 @@
-# AS29145 (CENTAUR-GMBH-AS)
-# Centaur GmbH
-#
-217.30.48.0/20

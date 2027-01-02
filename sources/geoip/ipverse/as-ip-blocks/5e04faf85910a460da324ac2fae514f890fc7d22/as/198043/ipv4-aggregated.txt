@@ -1,4 +1,0 @@
-# AS198043 (SYGNITY-AS)
-# Sygnity S.A.
-#
-194.93.124.0/23

@@ -1,4 +1,0 @@
-# AS266179 (COIPE-SISTEMAS)
-# CoIPe Sistemas Ltda
-#
-45.5.168.0/22

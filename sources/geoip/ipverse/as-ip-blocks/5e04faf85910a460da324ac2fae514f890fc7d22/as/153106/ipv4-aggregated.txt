@@ -1,4 +1,0 @@
-# AS153106 (IDNIC-NTI-LINK-AS-ID)
-# PT Nextmedia Teknologi Indonesia
-#
-160.25.229.0/24

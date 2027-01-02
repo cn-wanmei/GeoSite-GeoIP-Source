@@ -1,4 +1,0 @@
-# AS40569 (AS-HTR)
-# Hosting Tornado LLC
-#
-2602:f981::/40

@@ -1,4 +1,0 @@
-# AS201834 (SUPPLYFRAME)
-# Supply Frame Inc.
-#
-185.62.124.0/23

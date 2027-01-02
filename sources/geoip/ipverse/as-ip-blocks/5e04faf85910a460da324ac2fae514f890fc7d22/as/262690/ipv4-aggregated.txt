@@ -1,4 +1,0 @@
-# AS262690 (NETWAVE-TELECOMUNICACOES)
-# Netwave Telecomunicações Ltda.
-#
-187.87.240.0/20

@@ -1,4 +1,0 @@
-# AS210578 (NENET)
-# Niels Groenewegen trading as NeNet
-#
-2a0f:b240:7700::/43

@@ -1,4 +1,0 @@
-# AS61778 (R2-COMERCIO-SERVICOS)
-# R2 Comércio e Serviços de Informática Ltda
-#
-200.229.208.0/22

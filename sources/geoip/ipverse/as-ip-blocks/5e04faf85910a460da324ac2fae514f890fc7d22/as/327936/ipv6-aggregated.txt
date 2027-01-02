@@ -1,4 +1,0 @@
-# AS327936 (KIBOCONNECT)
-# Kibo Connect
-#
-2c0f:ec40::/32

@@ -1,4 +1,0 @@
-# AS57874 (EUROCABEL-AS)
-# Eurocable LTD
-#
-91.236.80.0/23

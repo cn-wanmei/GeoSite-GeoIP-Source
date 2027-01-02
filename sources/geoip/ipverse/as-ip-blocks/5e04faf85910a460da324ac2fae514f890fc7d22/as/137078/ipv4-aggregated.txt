@@ -1,4 +1,0 @@
-# AS137078 (AONEONLINE-AS-AP)
-# A one online
-#
-103.175.130.0/23

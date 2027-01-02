@@ -1,5 +1,0 @@
-# AS204119 (ISPONE)
-# ispOne business GmbH
-#
-84.38.64.0/21
-84.38.78.0/23

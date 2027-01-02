@@ -1,3 +1,0 @@
-# AS11077 (XBASE-ASN1)
-# XBASE Technologies Corp.
-#

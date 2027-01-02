@@ -1,5 +1,0 @@
-# AS347 (DNIC-ASBLK-00306-00371)
-# United States Department of Defense (DoD)
-#
-55.64.0.0/16
-214.26.32.0/20

@@ -1,4 +1,0 @@
-# AS275719 (ESCALASOFT-TECNOLOGIA)
-# EscalaSoft Tecnologia Ltda Me
-#
-38.199.221.0/24

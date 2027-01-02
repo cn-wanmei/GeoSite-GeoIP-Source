@@ -1,4 +1,0 @@
-# AS33940 (WICHMANN-AS)
-# Wichmann IT-Services GmbH
-#
-84.17.96.0/19

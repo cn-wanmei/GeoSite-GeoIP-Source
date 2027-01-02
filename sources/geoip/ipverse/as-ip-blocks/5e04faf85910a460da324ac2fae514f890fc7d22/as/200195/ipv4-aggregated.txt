@@ -1,4 +1,0 @@
-# AS200195 (VERASEL)
-# Verasel Inc.
-#
-45.149.145.0/24

@@ -1,4 +1,0 @@
-# AS218722 (SLOUDHOST)
-# Dawid Slowik
-#
-191.44.18.0/24

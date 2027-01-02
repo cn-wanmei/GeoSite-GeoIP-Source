@@ -1,4 +1,0 @@
-# AS17968 (DQTNET)
-# Daqing zhongji petroleum telecommunication construction limited cpmpany
-#
-2400:fe00::/32

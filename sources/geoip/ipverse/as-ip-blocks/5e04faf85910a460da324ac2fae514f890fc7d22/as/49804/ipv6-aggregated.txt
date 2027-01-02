@@ -1,3 +1,0 @@
-# AS49804 (MIPSGROUP-AS)
-# Mips Group LLC
-#

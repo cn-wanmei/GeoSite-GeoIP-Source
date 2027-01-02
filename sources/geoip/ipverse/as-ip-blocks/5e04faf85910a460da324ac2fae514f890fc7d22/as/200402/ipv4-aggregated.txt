@@ -1,4 +1,0 @@
-# AS200402 (SIRO-DE-AS)
-# Sirona Dental Systems GmbH
-#
-185.84.56.0/22

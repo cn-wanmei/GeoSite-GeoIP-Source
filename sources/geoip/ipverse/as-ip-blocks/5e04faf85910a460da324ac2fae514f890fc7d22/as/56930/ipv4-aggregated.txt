@@ -1,4 +1,0 @@
-# AS56930 (CLARUSTELECOM-AS)
-# ClarusTelecom LLC
-#
-91.228.208.0/22

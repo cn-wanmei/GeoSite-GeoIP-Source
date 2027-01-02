@@ -1,4 +1,0 @@
-# AS200949 (EPPO)
-# European Public Prosecutor's Office
-#
-185.46.239.0/24

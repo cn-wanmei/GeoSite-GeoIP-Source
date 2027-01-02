@@ -1,4 +1,0 @@
-# AS35223 (HOI-AS)
-# Hoi Internet AG
-#
-2a03:5480::/29

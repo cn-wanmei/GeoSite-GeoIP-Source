@@ -1,4 +1,0 @@
-# AS131609 (YUANCHENG-AS-TW)
-# Yuan Cheng Co. Ltd.
-#
-43.225.36.0/24

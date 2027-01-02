@@ -1,5 +1,0 @@
-# AS273267 (RODRIGO-MENDOZA-GUTIERREZ)
-# Rodrigo Mendoza Gutierrez
-#
-2001:1224::/43
-2001:1224:1c0::/44

@@ -1,4 +1,0 @@
-# AS149833 (WRKPODINC-PH-AS-AP)
-# Wrkpod Inc.
-#
-2400:7da0::/32

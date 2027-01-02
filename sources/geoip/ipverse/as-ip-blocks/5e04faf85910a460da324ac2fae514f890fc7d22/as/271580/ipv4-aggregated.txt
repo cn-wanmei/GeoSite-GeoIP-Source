@@ -1,4 +1,0 @@
-# AS271580 (RPA-TELECOM)
-# R.P.A Telecom
-#
-179.63.60.0/22

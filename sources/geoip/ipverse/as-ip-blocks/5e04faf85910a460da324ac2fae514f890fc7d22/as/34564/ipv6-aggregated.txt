@@ -1,4 +1,0 @@
-# AS34564 (GOTHAER-AS)
-# BarmeniaGothaer AG
-#
-2001:67c:2310::/48

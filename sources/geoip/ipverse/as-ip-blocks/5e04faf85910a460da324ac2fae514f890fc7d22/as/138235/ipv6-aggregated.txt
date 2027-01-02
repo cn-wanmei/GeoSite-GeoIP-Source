@@ -1,5 +1,0 @@
-# AS138235 (AIRNETZ-AS-IN)
-# Airnetz Broadband Services Private Limited
-#
-2407:5140:1::/48
-2407:5140:2::/48

@@ -1,4 +1,0 @@
-# AS218751 (FONTAINE)
-# Fontaine LLC
-#
-2a0e:4001:f00::/40

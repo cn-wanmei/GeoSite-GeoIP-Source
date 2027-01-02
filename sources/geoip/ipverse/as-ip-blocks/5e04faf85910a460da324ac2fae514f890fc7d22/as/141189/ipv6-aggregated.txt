@@ -1,4 +1,0 @@
-# AS141189 (MLPL-AS-AP)
-# Meta Link Private Limited
-#
-2001:df4:e480::/48

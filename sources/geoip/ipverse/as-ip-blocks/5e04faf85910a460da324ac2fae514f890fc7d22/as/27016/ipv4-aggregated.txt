@@ -1,4 +1,0 @@
-# AS27016 (NRC-NET)
-# United States Nuclear Regulatory Commission
-#
-148.184.0.0/16

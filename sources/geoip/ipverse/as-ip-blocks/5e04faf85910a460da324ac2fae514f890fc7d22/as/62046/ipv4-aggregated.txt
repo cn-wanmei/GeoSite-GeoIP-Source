@@ -1,4 +1,0 @@
-# AS62046 (GTLINK-AS)
-# Naitex LLC
-#
-62.181.56.0/24

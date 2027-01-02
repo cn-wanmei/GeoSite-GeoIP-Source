@@ -1,4 +1,0 @@
-# AS210185 (TELEVSESVIT-AS)
-# Scientific-Production Enterprise Information Technologies Ltd
-#
-194.56.80.0/22

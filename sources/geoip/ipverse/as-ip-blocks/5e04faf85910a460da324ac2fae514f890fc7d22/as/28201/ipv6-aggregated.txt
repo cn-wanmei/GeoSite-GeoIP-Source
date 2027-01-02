@@ -1,4 +1,0 @@
-# AS28201 (COMPANHIA-ITABIRANA-TELECOMUNICACOES)
-# Companhia Itabirana Telecomunicações Ltda
-#
-2804:5c::/32

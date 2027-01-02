@@ -1,4 +1,0 @@
-# AS394057 (BPS-ASN)
-# Batavia Public School District 101
-#
-192.149.88.0/24

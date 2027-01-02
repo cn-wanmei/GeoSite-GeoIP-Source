@@ -1,4 +1,0 @@
-# AS19620 (PCCH-CARTER)
-# Potawatomi Bingo Casino
-#
-64.187.102.0/24

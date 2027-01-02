@@ -1,4 +1,0 @@
-# AS37473 (TELESOM)
-# Telesom
-#
-2c0f:f710::/32

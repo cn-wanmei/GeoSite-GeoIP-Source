@@ -1,4 +1,0 @@
-# AS141746 (DISASTER-AS-AP)
-# Disaster Science
-#
-2001:df3:4e40::/48

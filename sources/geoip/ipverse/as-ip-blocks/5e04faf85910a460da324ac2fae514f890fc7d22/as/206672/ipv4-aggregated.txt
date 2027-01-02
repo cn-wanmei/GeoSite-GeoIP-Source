@@ -1,4 +1,0 @@
-# AS206672 (LOGISPIN-AS)
-# Logifuture Austria GmbH
-#
-185.179.60.0/22

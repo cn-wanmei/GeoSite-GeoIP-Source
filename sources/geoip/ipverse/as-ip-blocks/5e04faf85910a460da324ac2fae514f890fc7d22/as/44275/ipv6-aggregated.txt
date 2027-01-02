@@ -1,4 +1,0 @@
-# AS44275 (OPINKERFI2024)
-# Opin Kerfi hf
-#
-2a02:1300::/29

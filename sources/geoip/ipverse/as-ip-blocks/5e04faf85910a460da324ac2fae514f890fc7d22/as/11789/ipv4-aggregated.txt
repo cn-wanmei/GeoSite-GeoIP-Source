@@ -1,4 +1,0 @@
-# AS11789 (SURFAIRWIRELESS-IN-03)
-# Surf Air Wireless LLC
-#
-147.129.162.0/23

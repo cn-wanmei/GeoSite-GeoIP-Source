@@ -1,4 +1,0 @@
-# AS18923 (TWRS-FTW)
-# Towerstream I Inc.
-#
-74.212.176.0/22

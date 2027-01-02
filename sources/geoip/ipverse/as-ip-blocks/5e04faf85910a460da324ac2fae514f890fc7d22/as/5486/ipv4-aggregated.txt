@@ -1,5 +1,0 @@
-# AS5486 (SMILE-ASN)
-# Partner Communications Ltd.
-#
-81.5.0.0/20
-81.5.16.0/21

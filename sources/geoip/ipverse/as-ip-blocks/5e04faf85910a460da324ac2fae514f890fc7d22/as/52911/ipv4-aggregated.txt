@@ -1,5 +1,0 @@
-# AS52911 (NETSTORE-TECNOLOGIA)
-# netstore tecnologia ltda
-#
-45.178.162.0/23
-177.23.152.0/21

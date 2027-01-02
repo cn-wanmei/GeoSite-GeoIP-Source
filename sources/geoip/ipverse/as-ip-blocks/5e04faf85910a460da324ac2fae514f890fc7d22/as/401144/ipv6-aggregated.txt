@@ -1,4 +1,0 @@
-# AS401144 (CORVAGLIA-NETWORKS)
-# Corvaglia Networks LLC
-#
-2602:81e:e000::/47

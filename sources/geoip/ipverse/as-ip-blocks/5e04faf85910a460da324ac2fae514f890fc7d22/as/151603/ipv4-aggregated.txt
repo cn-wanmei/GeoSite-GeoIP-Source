@@ -1,4 +1,0 @@
-# AS151603 (DLINK-AS-AP)
-# D-Link Australia Pty Ltd
-#
-103.237.50.0/23

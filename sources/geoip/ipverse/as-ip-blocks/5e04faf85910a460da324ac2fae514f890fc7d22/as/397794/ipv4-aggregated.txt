@@ -1,4 +1,0 @@
-# AS397794 (APPLAUSE-BO1)
-# Applause
-#
-161.199.188.0/24

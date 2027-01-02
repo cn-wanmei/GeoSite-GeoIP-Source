@@ -1,5 +1,0 @@
-# AS12659 (BBNWKSCORE)
-# Euroopan Runkoverkot Oy
-#
-2a00:1c30::/32
-2a13:5300::/29

@@ -1,4 +1,0 @@
-# AS22076 (NEWSBANK)
-# NewsBank Inc.
-#
-204.126.80.0/24

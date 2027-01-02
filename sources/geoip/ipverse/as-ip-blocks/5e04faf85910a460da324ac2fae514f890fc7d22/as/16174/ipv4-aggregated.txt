@@ -1,4 +1,0 @@
-# AS16174 (INTUITIV-AS)
-# Intuitiv Ltd.
-#
-212.70.64.0/20

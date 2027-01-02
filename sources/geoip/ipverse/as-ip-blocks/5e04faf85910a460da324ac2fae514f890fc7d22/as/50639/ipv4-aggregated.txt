@@ -1,4 +1,0 @@
-# AS50639 (ARS-AS)
-# Arctic Region Svyaz JSC
-#
-109.197.144.0/21

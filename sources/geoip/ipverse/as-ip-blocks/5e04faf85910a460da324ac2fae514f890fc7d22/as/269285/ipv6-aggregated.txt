@@ -1,4 +1,0 @@
-# AS269285 (PRONETECH-FIBRA)
-# Pronetech Fibra
-#
-2804:623c::/32

@@ -1,4 +1,0 @@
-# AS137149 (NJINDIA-AS)
-# Nj Indiainvest Pvt. Ltd
-#
-103.108.143.0/24

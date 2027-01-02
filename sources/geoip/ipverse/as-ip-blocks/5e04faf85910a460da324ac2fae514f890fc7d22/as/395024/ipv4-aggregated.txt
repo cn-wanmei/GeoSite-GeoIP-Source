@@ -1,4 +1,0 @@
-# AS395024 (AS-PIKEMEDCENTER)
-# Pikeville Medical Center
-#
-69.176.41.0/24

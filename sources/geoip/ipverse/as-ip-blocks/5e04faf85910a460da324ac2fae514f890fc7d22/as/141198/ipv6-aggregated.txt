@@ -1,3 +1,0 @@
-# AS141198 (TLINKCOMMUNICATION-AS-AP)
-# TLink Communication
-#

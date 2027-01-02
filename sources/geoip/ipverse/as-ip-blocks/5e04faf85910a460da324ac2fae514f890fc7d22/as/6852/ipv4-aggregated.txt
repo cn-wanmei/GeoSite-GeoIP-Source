@@ -1,4 +1,0 @@
-# AS6852 (UNITEDBANKERS-AS)
-# UB Omaisuudenhoito Oy
-#
-193.169.100.0/23

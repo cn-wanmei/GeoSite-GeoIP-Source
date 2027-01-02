@@ -1,4 +1,0 @@
-# AS395338 (RBCCC-01)
-# RBC Convention Centre Winnipeg
-#
-204.8.233.0/24

@@ -1,4 +1,0 @@
-# AS45317 (JATARA-AS-ID)
-# Jaringan Lintas Utara PT
-#
-203.190.40.0/21

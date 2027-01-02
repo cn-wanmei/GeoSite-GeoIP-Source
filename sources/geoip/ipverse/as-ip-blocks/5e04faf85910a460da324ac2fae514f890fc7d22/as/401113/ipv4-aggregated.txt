@@ -1,3 +1,0 @@
-# AS401113 (RG-TEST-AS)
-# RackGenius
-#

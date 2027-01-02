@@ -1,4 +1,0 @@
-# AS199482 (SANGANET-AS)
-# Free Technologies Excom S.L.
-#
-194.156.72.0/22

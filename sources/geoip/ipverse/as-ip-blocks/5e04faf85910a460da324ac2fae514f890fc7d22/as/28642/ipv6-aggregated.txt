@@ -1,5 +1,0 @@
-# AS28642 (CONTATO-INTERNET)
-# Contato Internet Ltda
-#
-2804:c34::/36
-2804:ef4::/32

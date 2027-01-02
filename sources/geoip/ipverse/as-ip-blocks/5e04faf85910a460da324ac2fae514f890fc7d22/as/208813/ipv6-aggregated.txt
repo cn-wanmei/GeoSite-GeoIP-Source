@@ -1,4 +1,0 @@
-# AS208813 (GALEXIS)
-# Galexis AG
-#
-2001:918:fff2::/48

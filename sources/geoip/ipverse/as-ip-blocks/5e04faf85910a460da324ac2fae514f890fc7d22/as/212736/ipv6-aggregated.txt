@@ -1,4 +1,0 @@
-# AS212736 (ASITCH)
-# IT Confidence A/S
-#
-2a10:4c40::/29

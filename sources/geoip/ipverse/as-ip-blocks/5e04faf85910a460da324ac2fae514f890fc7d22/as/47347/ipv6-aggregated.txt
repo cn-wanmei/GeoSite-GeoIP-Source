@@ -1,4 +1,0 @@
-# AS47347 (VC-AS)
-# Vision Consulting Deutschland GmbH
-#
-2a01:7b40::/32

@@ -1,4 +1,0 @@
-# AS16074 (CAPGEMINI-OUTSOURCING-NL)
-# Capgemini Nederland B.V.
-#
-2a01:67c0::/40

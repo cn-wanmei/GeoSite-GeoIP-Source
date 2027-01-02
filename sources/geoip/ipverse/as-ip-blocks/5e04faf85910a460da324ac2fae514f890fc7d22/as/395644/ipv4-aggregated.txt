@@ -1,4 +1,0 @@
-# AS395644 (RGI)
-# The Root Group Inc.
-#
-199.88.250.0/24

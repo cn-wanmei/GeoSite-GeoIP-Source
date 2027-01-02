@@ -1,3 +1,0 @@
-# AS34452 (SCHECK-AS)
-# Robert Scheck
-#

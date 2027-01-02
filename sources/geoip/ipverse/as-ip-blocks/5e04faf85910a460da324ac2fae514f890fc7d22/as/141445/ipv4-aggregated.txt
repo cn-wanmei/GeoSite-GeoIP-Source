@@ -1,3 +1,0 @@
-# AS141445 (PXNET-AS-AP)
-# Phoenix Network
-#

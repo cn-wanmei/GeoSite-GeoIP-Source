@@ -1,4 +1,0 @@
-# AS209830 (PROVINZIAL)
-# Provinzial Versicherung Aktiengesellschaft
-#
-2a09:fb00::/29

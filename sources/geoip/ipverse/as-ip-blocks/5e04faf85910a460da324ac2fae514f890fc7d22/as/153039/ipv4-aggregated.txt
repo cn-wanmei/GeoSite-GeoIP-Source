@@ -1,4 +1,0 @@
-# AS153039 (PRONET-AS-AP)
-# Protected Networks
-#
-202.12.127.0/24

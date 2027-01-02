@@ -1,4 +1,0 @@
-# AS138700 (SKILLEDIT-AS-AP)
-# Skilled IT
-#
-103.136.191.0/24

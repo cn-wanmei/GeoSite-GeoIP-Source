@@ -1,3 +1,0 @@
-# AS139782 (IXPMOE-AS-AP)
-# IXPMOE Internet Exchange
-#

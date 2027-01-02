@@ -1,4 +1,0 @@
-# AS203486 (PALVELINPUISTO)
-# Palvelinpuisto Oy
-#
-188.95.66.0/24

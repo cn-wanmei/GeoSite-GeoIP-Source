@@ -1,4 +1,0 @@
-# AS43950 (SPILSBY-AS)
-# Terence Froy trading as Spilsby Internet Solutions
-#
-193.239.8.0/22

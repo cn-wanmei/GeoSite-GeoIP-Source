@@ -1,4 +1,0 @@
-# AS208559 (IPBCDN)
-# Connaxion Germany GmbH
-#
-2.57.160.0/23

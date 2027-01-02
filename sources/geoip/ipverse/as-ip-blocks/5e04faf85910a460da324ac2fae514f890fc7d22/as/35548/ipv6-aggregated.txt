@@ -1,4 +1,0 @@
-# AS35548 (SMARTTERRA-AS)
-# smartTERRA GmbH
-#
-2a00:14a8::/32

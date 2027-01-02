@@ -1,3 +1,0 @@
-# AS11688 (LTSTREAM)
-# Lightstream Communications Inc.
-#

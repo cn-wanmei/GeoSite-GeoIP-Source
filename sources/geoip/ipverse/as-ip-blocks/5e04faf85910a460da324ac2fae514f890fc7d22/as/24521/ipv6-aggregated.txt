@@ -1,4 +1,0 @@
-# AS24521 (DATAUTAMA-NAP-ID)
-# PT. DATA Utama Dinamika
-#
-2403:ba00::/32

@@ -1,4 +1,0 @@
-# AS12460 (MANDALA-AS)
-# mandala IT GmbH
-#
-2a00:4100::/32

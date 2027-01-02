@@ -1,5 +1,0 @@
-# AS50295 (HYPERSOLID)
-# Hypersolid Alkmaar B.V.
-#
-2a00:1f00::/32
-2a01:8ee0::/32

@@ -1,4 +1,0 @@
-# AS57423 (NEXTNETWORKS-AS)
-# Sigterm AS
-#
-2001:67c:24fc::/48

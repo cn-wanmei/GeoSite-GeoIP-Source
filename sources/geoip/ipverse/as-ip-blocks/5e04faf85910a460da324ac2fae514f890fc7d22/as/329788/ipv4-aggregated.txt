@@ -1,4 +1,0 @@
-# AS329788 (C-SQUARED-GHANA-LIMITED)
-# C Squared Ghana Limited
-#
-102.201.176.0/24

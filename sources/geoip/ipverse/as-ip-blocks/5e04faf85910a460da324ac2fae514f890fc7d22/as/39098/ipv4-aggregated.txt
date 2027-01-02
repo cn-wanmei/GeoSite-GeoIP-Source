@@ -1,4 +1,0 @@
-# AS39098 (BOF-AS)
-# Bank Of Finland
-#
-156.10.0.0/16

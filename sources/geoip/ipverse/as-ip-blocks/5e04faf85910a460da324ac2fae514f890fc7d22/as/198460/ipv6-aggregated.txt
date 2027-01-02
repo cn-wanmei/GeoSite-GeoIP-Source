@@ -1,3 +1,0 @@
-# AS198460 (MEGASTOREPL-AS)
-# Megastore.pl SA
-#

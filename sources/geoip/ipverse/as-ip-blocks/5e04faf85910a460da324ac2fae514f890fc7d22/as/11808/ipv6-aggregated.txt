@@ -1,4 +1,0 @@
-# AS11808 (UIDAHO)
-# University of Idaho
-#
-2602:f70b::/40

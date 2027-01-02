@@ -1,4 +1,0 @@
-# AS136430 (SLPL-AS-AP)
-# Shine Lawyers Pty Ltd
-#
-103.87.203.0/24

@@ -1,4 +1,0 @@
-# AS141560 (QVISION-AS)
-# Quick Vision Entertainment Private Limited
-#
-2407:2dc0::/32

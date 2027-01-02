@@ -1,4 +1,0 @@
-# AS271206 (CH-INFORMATICA)
-# Ch Informatica Ltda
-#
-2804:77e4::/32

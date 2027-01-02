@@ -1,4 +1,0 @@
-# AS33191 (NOTION-WEB)
-# Notion Labs Inc.
-#
-208.103.161.0/24

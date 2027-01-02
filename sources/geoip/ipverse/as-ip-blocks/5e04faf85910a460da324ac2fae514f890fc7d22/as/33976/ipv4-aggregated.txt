@@ -1,4 +1,0 @@
-# AS33976 (SCH-SE)
-# Schibsted Media AS
-#
-144.63.0.0/16

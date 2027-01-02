@@ -1,3 +1,0 @@
-# AS214317 (KEYPOINT-VLD)
-# Truenetwork LLC
-#

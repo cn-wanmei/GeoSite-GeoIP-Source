@@ -1,4 +1,0 @@
-# AS47634 (UDOKANCOPPER-AS)
-# Udokan Copper LLC
-#
-195.3.217.0/24

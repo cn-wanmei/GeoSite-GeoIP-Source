@@ -1,4 +1,0 @@
-# AS13409 (PDX)
-# Graydog Internet LLC
-#
-2604:c300::/32

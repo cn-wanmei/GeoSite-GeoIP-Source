@@ -1,3 +1,0 @@
-# AS2763 (PAN-22-2763-OCI)
-# Palo Alto Networks Inc
-#

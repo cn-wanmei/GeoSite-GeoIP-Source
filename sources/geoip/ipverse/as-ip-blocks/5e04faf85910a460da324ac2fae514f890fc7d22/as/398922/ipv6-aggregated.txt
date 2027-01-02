@@ -1,4 +1,0 @@
-# AS398922 (JDSL-ASN)
-# Jubilee Data Systems LLC
-#
-2001:470:158::/48

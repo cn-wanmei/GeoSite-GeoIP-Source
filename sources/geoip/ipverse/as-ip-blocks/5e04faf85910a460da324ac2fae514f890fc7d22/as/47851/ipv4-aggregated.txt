@@ -1,4 +1,0 @@
-# AS47851 (METALLOINVEST-SERVICE-AS)
-# Industrial Financial company Ltd.
-#
-91.206.240.0/24

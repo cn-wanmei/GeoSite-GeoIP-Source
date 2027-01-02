@@ -1,4 +1,0 @@
-# AS45073 (CHINA-INTERNET-NETWORK)
-# China Internet Network Information Center
-#
-103.108.247.0/24

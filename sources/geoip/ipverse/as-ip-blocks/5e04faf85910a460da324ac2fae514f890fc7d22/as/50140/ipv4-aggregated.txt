@@ -1,4 +1,0 @@
-# AS50140 (TIKO-AS)
-# Nikita Sergienko
-#
-193.104.145.0/24

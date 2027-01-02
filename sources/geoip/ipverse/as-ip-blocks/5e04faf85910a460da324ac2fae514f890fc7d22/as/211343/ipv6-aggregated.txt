@@ -1,3 +1,0 @@
-# AS211343 (NSK-LLCFLEX-AS)
-# LLC Flex
-#

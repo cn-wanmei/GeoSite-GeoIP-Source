@@ -1,3 +1,0 @@
-# AS37467 (ETHERNET)
-# Ethiopian Educational Research Network (EthERNet)
-#

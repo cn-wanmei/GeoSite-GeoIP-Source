@@ -1,4 +1,0 @@
-# AS153068 (NGX-AS-NET)
-# Nusantara Global Exchange
-#
-103.136.76.0/23

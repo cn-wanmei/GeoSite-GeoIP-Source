@@ -1,3 +1,0 @@
-# AS53465 (ANSYS)
-# Synopsys Inc.
-#

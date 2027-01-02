@@ -1,3 +1,0 @@
-# AS408 (AFCONC-BLOCK1-AS)
-# Air Force Systems Networking
-#

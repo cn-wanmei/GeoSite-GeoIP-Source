@@ -1,4 +1,0 @@
-# AS212387 (ALSTRASOLUTIONS-AS)
-# Alstra Solutions Ltd.
-#
-116.193.158.0/24

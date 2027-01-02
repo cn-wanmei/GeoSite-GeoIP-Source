@@ -1,4 +1,0 @@
-# AS56353 (FIRSTLINE-AS)
-# First Line Software s.r.o.
-#
-91.225.128.0/22

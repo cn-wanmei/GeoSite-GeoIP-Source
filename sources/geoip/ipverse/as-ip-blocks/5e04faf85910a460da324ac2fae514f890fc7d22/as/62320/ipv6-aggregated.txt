@@ -1,4 +1,0 @@
-# AS62320 (SSC-AS)
-# Safe Swiss Cloud AG
-#
-2a01:4aa0::/32

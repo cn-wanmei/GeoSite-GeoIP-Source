@@ -1,4 +1,0 @@
-# AS209969 (CSCGR)
-# CSC Europe Limited
-#
-185.164.78.0/24

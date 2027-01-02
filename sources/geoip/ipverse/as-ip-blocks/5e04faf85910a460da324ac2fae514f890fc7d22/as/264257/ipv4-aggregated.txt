@@ -1,4 +1,0 @@
-# AS264257 (LIVRE-WIFI-TELECOM)
-# Livre WiFi Telecom
-#
-138.118.108.0/22

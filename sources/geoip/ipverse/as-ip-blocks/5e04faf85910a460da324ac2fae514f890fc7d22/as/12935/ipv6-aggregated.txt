@@ -1,4 +1,0 @@
-# AS12935 (QDSVERIGEAB)
-# QD Sverige AB
-#
-2a02:6980::/32

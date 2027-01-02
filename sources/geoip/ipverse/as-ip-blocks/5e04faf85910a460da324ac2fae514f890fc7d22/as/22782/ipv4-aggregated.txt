@@ -1,4 +1,0 @@
-# AS22782 (AS1)
-# Texas A&M University
-#
-192.58.110.0/24

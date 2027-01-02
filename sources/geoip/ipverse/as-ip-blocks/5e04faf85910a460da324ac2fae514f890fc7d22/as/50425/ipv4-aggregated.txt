@@ -1,4 +1,0 @@
-# AS50425 (TVS-AS)
-# LLC UTV Holding
-#
-193.105.27.0/24

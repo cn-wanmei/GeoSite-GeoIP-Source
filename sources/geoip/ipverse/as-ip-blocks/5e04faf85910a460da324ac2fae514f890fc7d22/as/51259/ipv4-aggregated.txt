@@ -1,4 +1,0 @@
-# AS51259 (ARCUS)
-# Arcus Novus UAB
-#
-77.94.32.0/19

@@ -1,4 +1,0 @@
-# AS61421 (KRIEGER)
-# Rogier Krieger
-#
-149.245.254.0/23

@@ -1,5 +1,0 @@
-# AS269283 (ISMAEL-LEONARDO-SILVA)
-# Ismael Leonardo da Silva
-#
-2804:6238::/34
-2804:7d80:8000::/34

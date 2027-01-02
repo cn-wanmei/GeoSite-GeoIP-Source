@@ -1,4 +1,0 @@
-# AS18573 (WCOM-TSENGR-AS)
-# Verizon Business
-#
-63.79.176.0/22

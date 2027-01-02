@@ -1,4 +1,0 @@
-# AS196943 (ASVISSADO)
-# Vissado s.r.o.
-#
-109.205.245.0/24

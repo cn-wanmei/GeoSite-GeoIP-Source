@@ -1,4 +1,0 @@
-# AS200901 (WNT)
-# Perolini Sebastiano
-#
-193.46.28.0/22

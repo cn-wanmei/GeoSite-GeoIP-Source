@@ -1,3 +1,0 @@
-# AS400480 (G12-CORE-ASN)
-# Momentum Telecom Inc.
-#

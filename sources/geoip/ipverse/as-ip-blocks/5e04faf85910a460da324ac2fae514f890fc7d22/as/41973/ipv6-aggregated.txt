@@ -1,3 +1,0 @@
-# AS41973 (VHI-AS)
-# Vhi Healthcare DAC
-#

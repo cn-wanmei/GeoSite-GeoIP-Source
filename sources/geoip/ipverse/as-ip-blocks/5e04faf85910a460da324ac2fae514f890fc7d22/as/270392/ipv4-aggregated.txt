@@ -1,4 +1,0 @@
-# AS270392 (APX-NET-PROVEDOR-INTERNET)
-# Apx Net Provedor de Internet Ltda
-#
-190.89.208.0/22

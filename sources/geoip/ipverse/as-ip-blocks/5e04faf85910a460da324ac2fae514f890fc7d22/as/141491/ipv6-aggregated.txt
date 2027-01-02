@@ -1,4 +1,0 @@
-# AS141491 (BWBS-AS-IN)
-# Blueweb Broadband Services Pvt.ltd
-#
-2001:df5:c840::/48

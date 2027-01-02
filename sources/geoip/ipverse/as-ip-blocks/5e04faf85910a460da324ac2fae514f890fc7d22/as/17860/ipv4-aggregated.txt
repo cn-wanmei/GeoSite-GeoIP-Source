@@ -1,4 +1,0 @@
-# AS17860 (WEBZEN-AS)
-# Webzen Inc.
-#
-139.5.226.0/23

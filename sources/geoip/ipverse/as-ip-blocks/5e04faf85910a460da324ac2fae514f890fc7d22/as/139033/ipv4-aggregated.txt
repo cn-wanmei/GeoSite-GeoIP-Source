@@ -1,4 +1,0 @@
-# AS139033 (VIS-AS-AP)
-# Voglu Internet Service
-#
-103.138.182.0/23

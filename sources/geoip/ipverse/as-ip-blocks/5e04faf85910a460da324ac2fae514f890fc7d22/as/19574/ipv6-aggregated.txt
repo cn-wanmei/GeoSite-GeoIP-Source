@@ -1,4 +1,0 @@
-# AS19574 (CSC)
-# Corporation Service Company
-#
-2620:8a::/48

@@ -1,4 +1,0 @@
-# AS30971 (NICAT-CORE-AS)
-# nic.at GmbH
-#
-2a02:850::/43

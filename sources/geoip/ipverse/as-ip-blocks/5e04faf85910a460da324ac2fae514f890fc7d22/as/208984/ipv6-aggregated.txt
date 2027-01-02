@@ -1,4 +1,0 @@
-# AS208984 (GLOBALLOGIC-PL-WRO-AS)
-# GlobalLogic Poland Sp. z o.o.
-#
-2a13:3780::/48

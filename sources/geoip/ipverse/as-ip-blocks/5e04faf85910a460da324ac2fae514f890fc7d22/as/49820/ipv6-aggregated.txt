@@ -1,5 +1,0 @@
-# AS49820 (PICTURA-NET)
-# Vitec Memorix B.V.
-#
-2001:67c:1e8::/48
-2a10:87c0::/29

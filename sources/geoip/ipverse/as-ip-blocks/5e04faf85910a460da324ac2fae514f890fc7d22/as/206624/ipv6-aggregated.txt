@@ -1,4 +1,0 @@
-# AS206624 (KAMSTRUP)
-# Kamstrup A/S
-#
-2a0a:bd80::/32

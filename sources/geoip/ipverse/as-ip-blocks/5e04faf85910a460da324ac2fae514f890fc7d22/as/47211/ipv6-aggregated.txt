@@ -1,4 +1,0 @@
-# AS47211 (KOLPINONET-AS)
-# OOO Kolpinskie Internet-Seti
-#
-2a02:2808:1006::/48

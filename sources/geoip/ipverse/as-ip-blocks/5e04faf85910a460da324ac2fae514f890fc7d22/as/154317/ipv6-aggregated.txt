@@ -1,4 +1,0 @@
-# AS154317 (VYOMCLOUD-AS)
-# VyomCloud
-#
-2602:f2dc:d8::/48

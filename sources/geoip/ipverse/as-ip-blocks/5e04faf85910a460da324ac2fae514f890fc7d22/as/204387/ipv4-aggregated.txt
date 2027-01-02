@@ -1,4 +1,0 @@
-# AS204387 (EG-AS)
-# Evolution Gaming LTD
-#
-185.103.31.0/24

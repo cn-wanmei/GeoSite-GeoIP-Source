@@ -1,4 +1,0 @@
-# AS215859 (HETZNER-CLOUD4-AS)
-# Hetzner Online GmbH
-#
-2a01:4ff:200::/40

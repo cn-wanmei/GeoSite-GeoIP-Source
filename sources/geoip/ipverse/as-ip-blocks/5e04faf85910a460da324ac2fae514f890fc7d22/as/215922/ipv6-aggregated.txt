@@ -1,3 +1,0 @@
-# AS215922 (BMC-AMS)
-# BMC Software Distribution BV
-#

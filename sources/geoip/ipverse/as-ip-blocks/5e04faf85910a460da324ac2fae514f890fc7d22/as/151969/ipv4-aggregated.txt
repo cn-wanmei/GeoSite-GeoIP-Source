@@ -1,4 +1,0 @@
-# AS151969 (MEDIACOM-AS-AP)
-# MediaCom
-#
-103.67.64.0/23

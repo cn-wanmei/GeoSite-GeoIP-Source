@@ -1,4 +1,0 @@
-# AS211303 (EA-UK-SOU)
-# Electronic Arts Limited
-#
-159.153.98.0/24

@@ -1,5 +1,0 @@
-# AS992 (MODEST-LABS)
-# Modest Labs LLC
-#
-38.69.227.0/24
-198.169.173.0/24

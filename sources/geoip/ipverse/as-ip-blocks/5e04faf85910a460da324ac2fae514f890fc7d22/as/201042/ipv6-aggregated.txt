@@ -1,4 +1,0 @@
-# AS201042 (SD1-TELECOM)
-# SD1-Telecom SRL
-#
-2a13:4840::/29

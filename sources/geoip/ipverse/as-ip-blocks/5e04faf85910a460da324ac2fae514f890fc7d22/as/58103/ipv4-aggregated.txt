@@ -1,4 +1,0 @@
-# AS58103 (PANORAMAHD-AS)
-# National sports channel LLC
-#
-91.238.184.0/23

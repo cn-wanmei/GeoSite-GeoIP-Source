@@ -1,3 +1,0 @@
-# AS28889 (LINZNET-AS)
-# LinzNet Internet Service Provider GmbH
-#

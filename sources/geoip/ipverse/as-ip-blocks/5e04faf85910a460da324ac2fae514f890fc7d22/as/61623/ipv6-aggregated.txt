@@ -1,4 +1,0 @@
-# AS61623 (VELLON-SERVICOS-COMUNICACAO)
-# Vellon Servicos de Comunicacao Mult e Digitais
-#
-2804:9390::/32

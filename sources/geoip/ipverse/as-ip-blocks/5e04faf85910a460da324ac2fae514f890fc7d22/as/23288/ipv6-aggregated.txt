@@ -1,3 +1,0 @@
-# AS23288 (THALES-SERVICE)
-# THALES Service
-#

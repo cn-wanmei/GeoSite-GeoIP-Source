@@ -1,4 +1,0 @@
-# AS54137 (TGAG-ASN)
-# Tony Graham Toyota
-#
-68.67.37.0/24

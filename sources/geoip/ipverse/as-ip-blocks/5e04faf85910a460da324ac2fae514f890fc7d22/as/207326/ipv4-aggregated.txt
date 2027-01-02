@@ -1,6 +1,0 @@
-# AS207326 (HOSTLAB)
-# HostLAB Bilisim Teknolojileri A.S.
-#
-45.158.14.0/24
-78.135.82.0/23
-93.177.103.0/24

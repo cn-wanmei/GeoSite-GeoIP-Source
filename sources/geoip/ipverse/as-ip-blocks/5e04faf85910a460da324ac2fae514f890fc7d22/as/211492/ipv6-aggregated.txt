@@ -1,4 +1,0 @@
-# AS211492 (INFRASH)
-# Alexandre PELISSIER
-#
-2a06:f40::/29

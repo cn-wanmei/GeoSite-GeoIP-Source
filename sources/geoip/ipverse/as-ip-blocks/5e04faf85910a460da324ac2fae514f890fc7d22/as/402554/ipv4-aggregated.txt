@@ -1,4 +1,0 @@
-# AS402554 (FFXF-NET)
-# FFxF Canada
-#
-23.159.52.0/24

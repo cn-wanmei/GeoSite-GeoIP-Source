@@ -1,4 +1,0 @@
-# AS56674 (MARYA-AS)
-# Mebelnaya fabrika Mariya Ltd.
-#
-91.226.148.0/22

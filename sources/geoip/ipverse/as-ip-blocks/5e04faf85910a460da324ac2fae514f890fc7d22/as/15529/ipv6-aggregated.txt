@@ -1,3 +1,0 @@
-# AS15529 (SGS-BP-AS)
-# Banco BPM S.P.A
-#

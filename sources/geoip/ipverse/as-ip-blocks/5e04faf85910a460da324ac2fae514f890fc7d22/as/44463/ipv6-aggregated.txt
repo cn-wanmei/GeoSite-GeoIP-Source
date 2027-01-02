@@ -1,3 +1,0 @@
-# AS44463 (DINIT-AS)
-# Dinit d.o.o.
-#

@@ -1,4 +1,0 @@
-# AS154854 (PRENHOST-AS-AP)
-# Pren Host
-#
-163.52.42.0/23

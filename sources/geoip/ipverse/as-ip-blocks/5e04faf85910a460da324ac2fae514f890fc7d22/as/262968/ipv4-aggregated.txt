@@ -1,4 +1,0 @@
-# AS262968 (4B-DIGITAL)
-# 4B Digital Ltda
-#
-186.237.56.0/22

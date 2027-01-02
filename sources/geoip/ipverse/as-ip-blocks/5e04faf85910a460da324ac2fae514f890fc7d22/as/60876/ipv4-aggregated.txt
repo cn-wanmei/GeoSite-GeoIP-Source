@@ -1,4 +1,0 @@
-# AS60876 (CAPEXCONNECT-DK)
-# Capexconnect ApS
-#
-85.204.136.0/24

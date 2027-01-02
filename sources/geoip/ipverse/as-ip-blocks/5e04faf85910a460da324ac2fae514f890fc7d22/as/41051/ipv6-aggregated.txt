@@ -1,4 +1,0 @@
-# AS41051 (FREETRANSIT)
-# Default Gateway GmbH
-#
-2a01:20e::/32

@@ -1,5 +1,0 @@
-# AS56595 (FLUENCY)
-# Commsworld Ltd
-#
-2001:67c:74c::/48
-2a00:a600::/32

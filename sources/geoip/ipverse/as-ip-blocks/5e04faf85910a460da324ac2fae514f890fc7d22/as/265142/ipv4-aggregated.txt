@@ -1,4 +1,0 @@
-# AS265142 (PAULO-SERGIO-ALVES)
-# Paulo Sérgio Alves da Silva de Malhada de Pedras
-#
-143.255.68.0/22

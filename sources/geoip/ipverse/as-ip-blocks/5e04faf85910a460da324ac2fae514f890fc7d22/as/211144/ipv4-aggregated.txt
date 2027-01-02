@@ -1,4 +1,0 @@
-# AS211144 (WACKER-CEQ)
-# Wacker Chemie AG
-#
-193.18.239.0/24

@@ -1,4 +1,0 @@
-# AS215783 (SCANDINAVIAN-AS)
-# Scandinavian Hosting AB
-#
-185.141.152.0/22

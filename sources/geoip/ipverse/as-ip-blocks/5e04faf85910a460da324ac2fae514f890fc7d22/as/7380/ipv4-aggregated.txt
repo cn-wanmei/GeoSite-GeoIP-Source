@@ -1,4 +1,0 @@
-# AS7380 (AVANTCREDIT)
-# Avant Inc.
-#
-192.82.152.0/24

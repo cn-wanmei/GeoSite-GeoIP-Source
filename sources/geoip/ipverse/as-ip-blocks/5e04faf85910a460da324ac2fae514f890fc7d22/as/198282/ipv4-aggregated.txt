@@ -1,4 +1,0 @@
-# AS198282 (CABLENET)
-# CAH Building s.r.o.
-#
-176.222.224.0/21

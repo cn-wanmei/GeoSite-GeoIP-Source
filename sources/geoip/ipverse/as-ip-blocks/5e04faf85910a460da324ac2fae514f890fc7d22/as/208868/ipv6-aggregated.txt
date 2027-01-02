@@ -1,4 +1,0 @@
-# AS208868 (CLAAS-AS)
-# Claas KGaA mbH
-#
-2001:67c:1274::/48

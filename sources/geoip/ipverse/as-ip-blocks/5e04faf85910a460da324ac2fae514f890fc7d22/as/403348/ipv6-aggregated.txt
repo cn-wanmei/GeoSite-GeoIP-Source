@@ -1,4 +1,0 @@
-# AS403348 (SUMRACK-NETWORK)
-# SumRack LLC
-#
-2602:f219::/40

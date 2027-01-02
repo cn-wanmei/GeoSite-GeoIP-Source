@@ -1,4 +1,0 @@
-# AS395441 (EDGECONNEX-ASN)
-# EdgeConneX INC
-#
-64.13.128.0/23

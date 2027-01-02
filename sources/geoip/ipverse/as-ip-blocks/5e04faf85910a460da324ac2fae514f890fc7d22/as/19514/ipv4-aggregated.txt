@@ -1,4 +1,0 @@
-# AS19514 (MAGTEK-HQ)
-# MagTek Inc.
-#
-64.245.76.0/23

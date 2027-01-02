@@ -1,4 +1,0 @@
-# AS399830 (APOG-SOUTHGATE)
-# Boldyn Networks Higher Ed LLC
-#
-69.80.131.0/24

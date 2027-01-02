@@ -1,4 +1,0 @@
-# AS138321 (LUNASLA)
-# Lunasla Inc.
-#
-2402:54a0::/32

@@ -1,4 +1,0 @@
-# AS217825 (GERO-GERKE)
-# Gero Gerke
-#
-2a0c:6500:10::/48

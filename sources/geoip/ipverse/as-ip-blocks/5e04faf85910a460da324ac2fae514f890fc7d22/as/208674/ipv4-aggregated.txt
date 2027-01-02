@@ -1,4 +1,0 @@
-# AS208674 (TEKITUP)
-# Association TekitUp
-#
-191.96.88.0/24

@@ -1,4 +1,0 @@
-# AS61413 (SSM-NET)
-# Stralsakerhetsmyndigheten
-#
-2001:67c:14d8::/48

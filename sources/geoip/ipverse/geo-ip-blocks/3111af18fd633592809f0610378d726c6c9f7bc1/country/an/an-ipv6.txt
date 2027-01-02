@@ -1,4 +1,0 @@
-# Country: Netherlands Antilles (AN)
-# Address family: IPv6
-# Export mode: Aggregated
-#

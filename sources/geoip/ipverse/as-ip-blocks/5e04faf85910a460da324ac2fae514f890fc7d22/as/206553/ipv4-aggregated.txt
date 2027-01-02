@@ -1,4 +1,0 @@
-# AS206553 (HIKMA)
-# Al-Hikma Pharmaceuticals LLC
-#
-185.182.136.0/22

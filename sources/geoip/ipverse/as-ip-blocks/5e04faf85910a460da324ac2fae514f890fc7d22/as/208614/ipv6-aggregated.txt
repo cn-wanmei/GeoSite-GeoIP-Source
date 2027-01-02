@@ -1,4 +1,0 @@
-# AS208614 (AS-NEMSIS)
-# Nemsis Technologies GmbH & Co.KG
-#
-2001:678:aa0::/48

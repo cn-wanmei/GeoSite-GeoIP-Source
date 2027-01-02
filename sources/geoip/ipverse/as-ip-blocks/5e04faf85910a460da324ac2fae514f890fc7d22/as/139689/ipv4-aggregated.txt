@@ -1,4 +1,0 @@
-# AS139689 (RAHULENTERPRISE-AS-AP)
-# Rahul Enterprise
-#
-103.143.182.0/23

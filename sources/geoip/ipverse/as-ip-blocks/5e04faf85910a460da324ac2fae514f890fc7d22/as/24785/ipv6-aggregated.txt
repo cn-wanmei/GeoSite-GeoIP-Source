@@ -1,4 +1,0 @@
-# AS24785 (JOINTTRANSIT-AS)
-# Broadband Hosting B.V.
-#
-2a02:10::/29

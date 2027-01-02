@@ -1,3 +1,0 @@
-# AS26121 (JEPPESEN)
-# Jeppesen ForeFlight Inc.
-#

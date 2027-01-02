@@ -1,4 +1,0 @@
-# AS47635 (INFOSET-COM-AS)
-# Linenet Ltd.
-#
-91.204.252.0/23

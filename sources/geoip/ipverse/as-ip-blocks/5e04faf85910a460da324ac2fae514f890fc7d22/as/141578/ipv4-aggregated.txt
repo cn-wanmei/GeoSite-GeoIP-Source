@@ -1,4 +1,0 @@
-# AS141578 (IDNIC-UNIVPANCASILA-AS-ID)
-# Universitas Pancasila
-#
-103.160.21.0/24

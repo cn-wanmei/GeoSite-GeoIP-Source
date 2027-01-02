@@ -1,4 +1,0 @@
-# AS208921 (LOEWENFELS)
-# Loewenfels Partner AG
-#
-2a0e:3080::/29

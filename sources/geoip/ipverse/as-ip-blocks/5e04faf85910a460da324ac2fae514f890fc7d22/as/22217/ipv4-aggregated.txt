@@ -1,4 +1,0 @@
-# AS22217 (CALVIN-UNIVERSITY)
-# Calvin College
-#
-153.106.0.0/16

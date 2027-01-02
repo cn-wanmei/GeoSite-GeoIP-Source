@@ -1,4 +1,0 @@
-# AS32031 (BVUSD229)
-# Blue Valley School District
-#
-2620:34:c000::/48

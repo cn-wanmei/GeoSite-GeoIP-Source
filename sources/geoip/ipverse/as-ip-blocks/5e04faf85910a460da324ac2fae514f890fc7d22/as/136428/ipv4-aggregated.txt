@@ -1,4 +1,0 @@
-# AS136428 (WEB1-AS-AP)
-# Web Solution
-#
-103.172.14.0/23

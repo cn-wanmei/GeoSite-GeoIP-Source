@@ -1,4 +1,0 @@
-# AS24341 (AID-NET-AS-AP)
-# All Interactive Distribution
-#
-180.178.120.0/22

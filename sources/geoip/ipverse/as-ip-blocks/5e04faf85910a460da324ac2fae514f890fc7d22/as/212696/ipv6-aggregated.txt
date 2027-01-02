@@ -1,3 +1,0 @@
-# AS212696 (ASN-WICOMM)
-# Wicomm SRLS
-#

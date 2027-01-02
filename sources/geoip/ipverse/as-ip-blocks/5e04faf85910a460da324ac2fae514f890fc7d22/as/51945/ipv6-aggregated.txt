@@ -1,4 +1,0 @@
-# AS51945 (ENLINK)
-# ENLINK LTD
-#
-2a00:7a40::/32

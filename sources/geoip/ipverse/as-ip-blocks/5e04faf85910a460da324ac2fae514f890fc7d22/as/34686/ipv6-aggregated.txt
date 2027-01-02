@@ -1,4 +1,0 @@
-# AS34686 (AFFV-AS)
-# Affarsverken Karlskrona AB
-#
-2a00:a140::/32

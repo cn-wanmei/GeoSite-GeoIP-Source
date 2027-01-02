@@ -1,4 +1,0 @@
-# AS11926 (HARTSOFTWARE)
-# Hart Software Inc.
-#
-198.49.9.0/24

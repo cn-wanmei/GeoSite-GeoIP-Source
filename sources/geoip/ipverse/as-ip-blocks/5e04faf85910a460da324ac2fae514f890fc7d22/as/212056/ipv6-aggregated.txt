@@ -1,4 +1,0 @@
-# AS212056 (RASTACLOUD)
-# Toseeh Shabake Rasta LLC
-#
-2a10:fa80:1a::/48

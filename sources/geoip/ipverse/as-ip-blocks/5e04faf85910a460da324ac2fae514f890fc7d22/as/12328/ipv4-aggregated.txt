@@ -1,4 +1,0 @@
-# AS12328 (ALAN-SYSTEMS-RYBNIK-AS)
-# Alan Systems Sp. z o. o.
-#
-91.229.26.0/23

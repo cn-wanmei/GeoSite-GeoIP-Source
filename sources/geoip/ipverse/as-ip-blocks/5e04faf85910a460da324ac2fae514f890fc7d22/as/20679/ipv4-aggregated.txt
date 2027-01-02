@@ -1,4 +1,0 @@
-# AS20679 (HSO)
-# Syntura Group Limited
-#
-185.75.31.0/24

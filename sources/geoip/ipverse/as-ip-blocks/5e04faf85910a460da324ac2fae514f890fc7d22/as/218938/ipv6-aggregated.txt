@@ -1,4 +1,0 @@
-# AS218938 (POTUZHNO-AS)
-# Vasili Rytvinski
-#
-2a06:9801:f7e::/48

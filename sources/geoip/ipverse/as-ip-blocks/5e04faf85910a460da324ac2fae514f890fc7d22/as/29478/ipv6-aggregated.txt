@@ -1,4 +1,0 @@
-# AS29478 (JUNESTA)
-# Karl Dyson
-#
-2001:67c:14c8::/47

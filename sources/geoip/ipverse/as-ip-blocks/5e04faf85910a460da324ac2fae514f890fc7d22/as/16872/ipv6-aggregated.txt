@@ -1,3 +1,0 @@
-# AS16872 (PIKE-EXTERNAL-BGP-RAL)
-# Pike Enterprises LLC
-#

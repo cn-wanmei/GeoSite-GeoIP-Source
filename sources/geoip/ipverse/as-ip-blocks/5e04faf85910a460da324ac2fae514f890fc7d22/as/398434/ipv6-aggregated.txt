@@ -1,3 +1,0 @@
-# AS398434 (INTERNET-314)
-# Internet 3.14
-#

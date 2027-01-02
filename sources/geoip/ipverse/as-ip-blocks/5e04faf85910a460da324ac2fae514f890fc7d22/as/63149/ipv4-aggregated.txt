@@ -1,4 +1,0 @@
-# AS63149 (AS-SILO)
-# ScienceLogic Inc
-#
-104.192.252.0/22

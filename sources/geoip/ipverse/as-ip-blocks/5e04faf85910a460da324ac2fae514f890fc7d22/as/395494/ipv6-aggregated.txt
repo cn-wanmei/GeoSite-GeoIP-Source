@@ -1,4 +1,0 @@
-# AS395494 (HIGH-RAPID-NETWORKS)
-# High Rapid Networks LLC.
-#
-2605:2cc0::/32

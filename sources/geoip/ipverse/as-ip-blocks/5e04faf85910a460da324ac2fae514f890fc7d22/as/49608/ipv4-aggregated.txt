@@ -1,4 +1,0 @@
-# AS49608 (COCHENTEK-AS-UK)
-# CoChen Technology LTD.
-#
-31.77.245.0/24

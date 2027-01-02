@@ -1,4 +1,0 @@
-# AS328384 (COMX-NETWORKS-AS)
-# ComX Networks (PTY) LTD
-#
-2c0f:ec08::/32

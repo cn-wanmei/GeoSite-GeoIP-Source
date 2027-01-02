@@ -1,4 +1,0 @@
-# AS49336 (ZLATOTELECOM-AS)
-# Zlato Telecom-Smolensk Ltd
-#
-193.26.16.0/24

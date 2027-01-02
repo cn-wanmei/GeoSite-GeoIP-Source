@@ -1,4 +1,0 @@
-# AS61277 (SCIENCESOFT-AS)
-# ScienceSoft SIA
-#
-93.171.207.0/24

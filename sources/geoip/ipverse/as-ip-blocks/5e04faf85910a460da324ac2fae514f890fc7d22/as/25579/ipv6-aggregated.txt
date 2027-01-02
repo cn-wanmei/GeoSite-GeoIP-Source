@@ -1,4 +1,0 @@
-# AS25579 (SKYTRON)
-# SKYTRON Communications GmbH & Co KG
-#
-2a06:2800::/29

@@ -1,4 +1,0 @@
-# AS23448 (EDMONTON-POWER)
-# Edmonton Power
-#
-146.131.0.0/16

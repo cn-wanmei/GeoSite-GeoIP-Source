@@ -1,4 +1,0 @@
-# AS209072 (GBLICT)
-# NiceCloud B.V.
-#
-5.183.140.0/22

@@ -1,4 +1,0 @@
-# AS211452 (KANTONAR)
-# Kanton Appenzell Ausserrhoden
-#
-193.5.176.0/23

@@ -1,4 +1,0 @@
-# AS19915 (END-TO-END-NETWORKS)
-# End to End Networks
-#
-74.114.136.0/22

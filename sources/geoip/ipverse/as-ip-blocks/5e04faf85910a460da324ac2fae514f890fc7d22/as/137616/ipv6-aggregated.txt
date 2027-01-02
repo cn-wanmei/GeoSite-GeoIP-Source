@@ -1,4 +1,0 @@
-# AS137616 (FIBERNTI-AS-IN)
-# Fibernetisp Pvt Ltd
-#
-2001:df1:7440::/48

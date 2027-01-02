@@ -1,4 +1,0 @@
-# AS328670 (NOWTECH-PTY)
-# Nowtech PTY Ltd
-#
-2c0f:1600::/32

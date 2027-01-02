@@ -1,4 +1,0 @@
-# AS197545 (ERA4-ASN)
-# Era4 Limited
-#
-2a0c:bbc0::/32

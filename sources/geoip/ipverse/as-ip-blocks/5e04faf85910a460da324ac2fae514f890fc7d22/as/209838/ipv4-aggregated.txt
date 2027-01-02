@@ -1,3 +1,0 @@
-# AS209838 (HELLOWORLD)
-# Hello World Ltd
-#

@@ -1,8 +1,0 @@
-# AS3480 (PEACHNET-AS3480)
-# Board of Regents of the University System of Georgia
-#
-168.8.0.0/14
-168.12.0.0/16
-185.162.148.0/23
-193.43.244.0/22
-198.72.64.0/22

@@ -1,4 +1,0 @@
-# AS200425 (BG-TAL)
-# Genius Sports UK Limited
-#
-185.107.197.0/24

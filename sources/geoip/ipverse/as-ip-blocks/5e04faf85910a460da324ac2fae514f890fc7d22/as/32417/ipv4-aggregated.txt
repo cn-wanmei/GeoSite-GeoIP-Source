@@ -1,4 +1,0 @@
-# AS32417 (ELONU-AS)
-# Elon University
-#
-152.33.0.0/16

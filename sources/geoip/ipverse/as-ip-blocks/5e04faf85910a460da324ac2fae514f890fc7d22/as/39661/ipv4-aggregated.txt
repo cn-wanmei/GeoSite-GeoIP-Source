@@ -1,4 +1,0 @@
-# AS39661 (DNB-AS)
-# DNB Bank Polska S.A.
-#
-194.50.110.0/24

@@ -1,4 +1,0 @@
-# AS218160 (COM-DCRUBRO)
-# Jonas Korene Novak
-#
-2a0f:9400:9100::/48

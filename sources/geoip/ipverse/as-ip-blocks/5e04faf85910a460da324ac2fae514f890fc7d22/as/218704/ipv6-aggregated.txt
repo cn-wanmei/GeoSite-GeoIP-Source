@@ -1,4 +1,0 @@
-# AS218704 (VSTELECOM)
-# VS.Telecom ltd
-#
-2a02:ddc3:2::/48

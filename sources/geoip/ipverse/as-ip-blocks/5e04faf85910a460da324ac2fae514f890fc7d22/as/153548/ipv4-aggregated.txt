@@ -1,4 +1,0 @@
-# AS153548 (IPL-AS-AP)
-# Incepta Pharmaceuticals Limited
-#
-161.248.232.0/24

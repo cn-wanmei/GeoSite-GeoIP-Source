@@ -1,5 +1,0 @@
-# AS133956 (TOPTRADER-AS-AP)
-# Toptrader Co. Ltd
-#
-83.118.46.0/24
-110.170.153.0/24

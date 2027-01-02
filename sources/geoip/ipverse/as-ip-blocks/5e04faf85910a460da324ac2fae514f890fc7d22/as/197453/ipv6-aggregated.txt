@@ -1,4 +1,0 @@
-# AS197453 (BIZTEL-AS)
-# Biz Telecom LLC
-#
-2a01:bc40::/32

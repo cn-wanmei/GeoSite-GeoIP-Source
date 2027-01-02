@@ -1,4 +1,0 @@
-# AS153386 (SUPEROPTIPTYLTD-AS-AP)
-# Superopti
-#
-2001:df4:8840::/48

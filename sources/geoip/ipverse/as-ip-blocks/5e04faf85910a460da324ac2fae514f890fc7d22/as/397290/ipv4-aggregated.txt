@@ -1,4 +1,0 @@
-# AS397290 (HFCU)
-# Honda Federal Credit Union
-#
-38.71.19.0/24

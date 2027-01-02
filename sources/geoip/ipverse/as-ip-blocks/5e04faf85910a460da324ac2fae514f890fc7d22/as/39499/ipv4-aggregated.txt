@@ -1,4 +1,0 @@
-# AS39499 (HAWIX)
-# Hawe Telekom S.A.
-#
-185.46.92.0/24

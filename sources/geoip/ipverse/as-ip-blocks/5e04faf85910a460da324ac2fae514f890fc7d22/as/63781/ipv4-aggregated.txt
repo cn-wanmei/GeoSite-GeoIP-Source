@@ -1,4 +1,0 @@
-# AS63781 (KFNET-AS)
-# Kobayashi Family Net LLP
-#
-103.143.136.0/23

@@ -1,3 +1,0 @@
-# AS217870 (BGPNEST)
-# Catalin Rusu
-#

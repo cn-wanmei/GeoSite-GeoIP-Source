@@ -1,3 +1,0 @@
-# AS12185 (ASN1)
-# Thompson Siegel & Walmsley LLC
-#

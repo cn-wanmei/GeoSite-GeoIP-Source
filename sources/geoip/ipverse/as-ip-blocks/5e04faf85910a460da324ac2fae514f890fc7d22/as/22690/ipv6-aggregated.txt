@@ -1,4 +1,0 @@
-# AS22690 (AXIOMNET-AS)
-# Axiom Networks Ltd
-#
-2c0f:6100::/32

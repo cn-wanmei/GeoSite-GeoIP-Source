@@ -1,4 +1,0 @@
-# AS22882 (CEMEX-CENTRAL)
-# CEMEX Central S.A. de C.V.
-#
-200.23.29.0/24

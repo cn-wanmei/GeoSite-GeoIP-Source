@@ -1,4 +1,0 @@
-# AS208891 (NIFZRT)
-# Kozlekedesi es Beruhazasi Miniszterium
-#
-45.80.236.0/22

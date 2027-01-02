@@ -1,4 +1,0 @@
-# AS52984 (CS-NET-INFORMATICA)
-# CS-NET Informática e Tecnologia Ltda.
-#
-187.87.176.0/20

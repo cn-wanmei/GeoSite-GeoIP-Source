@@ -1,5 +1,0 @@
-# AS43180 (TRUNKNETWORKS-AS)
-# Trunk Networks LTD
-#
-2a09:2dc3::/32
-2a11:6102::/32

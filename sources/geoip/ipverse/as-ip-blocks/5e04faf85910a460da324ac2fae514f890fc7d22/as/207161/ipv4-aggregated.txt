@@ -1,4 +1,0 @@
-# AS207161 (US-PHX)
-# Nagravision Sarl
-#
-157.97.100.0/22

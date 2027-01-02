@@ -1,4 +1,0 @@
-# AS218604 (FBT-AS)
-# CJSC Freedom Bank Tajikistan
-#
-168.113.229.0/24

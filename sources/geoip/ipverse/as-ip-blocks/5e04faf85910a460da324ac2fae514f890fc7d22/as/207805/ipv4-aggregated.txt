@@ -1,4 +1,0 @@
-# AS207805 (ERCAN-ALCAM)
-# Ercan Alacam
-#
-87.76.131.0/24

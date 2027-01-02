@@ -1,5 +1,0 @@
-# AS328972 (GEIDEA-TECHNOLOGY-AS)
-# Geidea Technology
-#
-102.218.20.0/23
-102.218.22.0/24

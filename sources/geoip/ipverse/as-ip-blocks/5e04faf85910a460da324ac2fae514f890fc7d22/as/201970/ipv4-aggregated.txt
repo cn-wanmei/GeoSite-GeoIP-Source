@@ -1,4 +1,0 @@
-# AS201970 (ASKOMANDOR)
-# LLC Komandor-Holding
-#
-87.250.221.0/24

@@ -1,3 +1,0 @@
-# AS133130 (TELLO-AS-AP)
-# Tello Services Pty Ltd
-#

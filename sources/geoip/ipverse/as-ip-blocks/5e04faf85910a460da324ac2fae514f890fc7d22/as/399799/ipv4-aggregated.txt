@@ -1,4 +1,0 @@
-# AS399799 (BOLD-FURMAN)
-# Boldyn Networks Higher Ed LLC
-#
-204.137.242.0/24

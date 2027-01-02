@@ -1,4 +1,0 @@
-# AS53239 (COMPANHIA-SALVADOR-CIDADE)
-# Companhia Salvador Cidade Inteligente
-#
-177.20.0.0/17

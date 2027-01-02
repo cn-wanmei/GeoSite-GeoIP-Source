@@ -1,4 +1,0 @@
-# AS201797 (SB-SERVICE-AS)
-# SB:Service Ltd
-#
-178.170.230.0/24

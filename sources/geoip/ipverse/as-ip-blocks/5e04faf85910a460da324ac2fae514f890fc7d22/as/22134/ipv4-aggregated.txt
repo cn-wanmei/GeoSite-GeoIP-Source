@@ -1,4 +1,0 @@
-# AS22134 (PETSMART)
-# PetSmart LLC
-#
-208.82.124.0/22

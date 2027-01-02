@@ -1,4 +1,0 @@
-# AS201674 (WENZHANGYU)
-# Wen ZhangYu
-#
-95.82.8.0/23

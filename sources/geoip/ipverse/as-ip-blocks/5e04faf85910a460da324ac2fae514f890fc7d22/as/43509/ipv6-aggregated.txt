@@ -1,4 +1,0 @@
-# AS43509 (BANK-VERLAG-GMBH)
-# Netcetera Software Services GmbH
-#
-2a02:29d8::/32

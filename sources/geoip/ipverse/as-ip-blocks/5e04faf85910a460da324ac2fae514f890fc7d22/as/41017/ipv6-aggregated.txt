@@ -1,4 +1,0 @@
-# AS41017 (GOBULNET)
-# Business Network Ltd.
-#
-2a0b:b185:1441::/48

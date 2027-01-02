@@ -1,4 +1,0 @@
-# AS56896 (MAPLE-AS)
-# Maple Bank GmbH
-#
-91.228.235.0/24

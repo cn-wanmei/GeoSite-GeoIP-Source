@@ -1,4 +1,0 @@
-# AS395386 (THECITYOFMONCTON)
-# The City of Moncton
-#
-192.160.167.0/24

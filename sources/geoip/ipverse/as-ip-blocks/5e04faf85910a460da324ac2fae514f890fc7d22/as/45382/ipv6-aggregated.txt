@@ -1,4 +1,0 @@
-# AS45382 (EHOSTIDC-AS)
-# Hostcenter
-#
-2407:b00::/32

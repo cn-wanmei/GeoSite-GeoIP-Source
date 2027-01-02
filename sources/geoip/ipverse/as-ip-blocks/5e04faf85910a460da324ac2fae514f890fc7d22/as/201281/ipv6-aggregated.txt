@@ -1,4 +1,0 @@
-# AS201281 (MAZOYER-EU)
-# Guillaume Mazoyer
-#
-2a0f:b100:200::/40

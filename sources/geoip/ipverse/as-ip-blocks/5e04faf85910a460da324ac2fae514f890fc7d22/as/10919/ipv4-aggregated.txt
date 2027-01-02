@@ -1,4 +1,0 @@
-# AS10919 (TROYFP)
-# Troy Corporation
-#
-74.122.48.0/24

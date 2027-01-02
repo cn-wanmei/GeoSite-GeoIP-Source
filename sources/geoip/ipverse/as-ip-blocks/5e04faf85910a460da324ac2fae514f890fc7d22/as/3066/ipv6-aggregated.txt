@@ -1,3 +1,0 @@
-# AS3066 (RS-AS)
-# Robert E. Seastrom
-#

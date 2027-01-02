@@ -1,4 +1,0 @@
-# AS54705 (FRANKCRUM)
-# FrankCrum
-#
-65.196.139.0/24

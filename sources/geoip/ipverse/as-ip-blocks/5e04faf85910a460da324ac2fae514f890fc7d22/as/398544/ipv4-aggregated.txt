@@ -1,4 +1,0 @@
-# AS398544 (SIMPLICITYTECH-NET01)
-# Simplicity Tech
-#
-170.39.101.0/24

@@ -1,4 +1,0 @@
-# AS271187 (GARBIN-CENTER-INFORMATICA)
-# Garbin Center Informatica Ltda Me
-#
-179.49.128.0/22

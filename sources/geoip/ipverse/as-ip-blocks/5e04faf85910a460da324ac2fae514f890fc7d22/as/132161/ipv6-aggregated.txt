@@ -1,3 +1,0 @@
-# AS132161 (VGRID-AS-AP)
-# vGRID Limited
-#

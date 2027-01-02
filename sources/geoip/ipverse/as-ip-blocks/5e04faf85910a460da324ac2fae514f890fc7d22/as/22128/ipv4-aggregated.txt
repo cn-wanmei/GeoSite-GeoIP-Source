@@ -1,5 +1,0 @@
-# AS22128 (DEFFERRARI-SOLUCOES-EM)
-# Defferrari Solucoes em Internet Ltda
-#
-186.251.214.0/23
-200.160.144.0/20

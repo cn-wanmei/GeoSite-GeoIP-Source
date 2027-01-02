@@ -1,4 +1,0 @@
-# AS154726 (SIVPL-AS-AP)
-# Sonic Internet & Voice Pty Ltd
-#
-2402:6ea0::/32

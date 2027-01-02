@@ -1,4 +1,0 @@
-# AS6081 (VISION-NET-INC)
-# Vision Net Inc.
-#
-216.220.22.0/24

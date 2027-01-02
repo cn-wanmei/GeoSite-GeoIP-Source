@@ -1,4 +1,0 @@
-# AS141122 (IDNIC-ASNNETWORK-AS-ID)
-# PT Aneka Siak Nusantara
-#
-103.157.192.0/23

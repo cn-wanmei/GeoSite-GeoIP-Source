@@ -1,4 +1,0 @@
-# AS54730 (BSA-ASN1)
-# BS&A Software LLC
-#
-199.21.129.0/24

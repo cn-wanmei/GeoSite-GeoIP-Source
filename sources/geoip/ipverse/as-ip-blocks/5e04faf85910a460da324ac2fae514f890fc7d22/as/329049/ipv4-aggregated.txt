@@ -1,4 +1,0 @@
-# AS329049 (RINGO-AS)
-# Ring a Nerd cc
-#
-102.215.240.0/22

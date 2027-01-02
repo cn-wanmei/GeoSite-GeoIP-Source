@@ -1,4 +1,0 @@
-# AS398039 (CENTRIS-ASN-01)
-# Centris Federal Credit Union
-#
-199.201.124.0/24

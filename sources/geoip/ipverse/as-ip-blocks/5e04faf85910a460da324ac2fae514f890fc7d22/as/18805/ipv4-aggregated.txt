@@ -1,4 +1,0 @@
-# AS18805 (WEATHERFORD-CANADA-PARTNERSHIP)
-# Weatherford Canada Partnership
-#
-72.29.250.0/24

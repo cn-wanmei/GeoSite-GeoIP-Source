@@ -1,4 +1,0 @@
-# AS154872 (FLYNETBDDOTCOM-AS-AP)
-# Flynet BD Dot Com
-#
-163.52.96.0/23

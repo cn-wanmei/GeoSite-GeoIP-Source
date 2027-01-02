@@ -1,4 +1,0 @@
-# AS141123 (IDNIC-PUSKOMEDIANET-AS-ID)
-# PT Puskomedia Indonesia Kreatif
-#
-2402:7a20::/32

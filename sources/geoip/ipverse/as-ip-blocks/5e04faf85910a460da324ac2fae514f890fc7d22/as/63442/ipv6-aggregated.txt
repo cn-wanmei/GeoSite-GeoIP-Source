@@ -1,4 +1,0 @@
-# AS63442 (SERVERFARM)
-# ServerFarm Realty
-#
-2605:7900:24::/48

@@ -1,4 +1,0 @@
-# AS16622 (NOVARAD)
-# Novarad Corporation
-#
-2602:fd54::/48

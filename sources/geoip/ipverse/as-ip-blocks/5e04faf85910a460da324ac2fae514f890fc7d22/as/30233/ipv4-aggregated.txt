@@ -1,4 +1,0 @@
-# AS30233 (PAYCHEX-O)
-# Paychex Inc.
-#
-141.123.252.0/22

@@ -1,4 +1,0 @@
-# AS24020 (UITM-AS-AP)
-# Universiti Teknologi MARA
-#
-202.58.80.0/20

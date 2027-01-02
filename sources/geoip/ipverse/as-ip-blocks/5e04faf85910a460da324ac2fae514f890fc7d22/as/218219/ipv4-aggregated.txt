@@ -1,4 +1,0 @@
-# AS218219 (DENEV)
-# Ivan Danailov Denev
-#
-150.40.98.0/24

@@ -1,4 +1,0 @@
-# AS53529 (JCC-ASN)
-# Jefferson County Colorado
-#
-199.184.241.0/24

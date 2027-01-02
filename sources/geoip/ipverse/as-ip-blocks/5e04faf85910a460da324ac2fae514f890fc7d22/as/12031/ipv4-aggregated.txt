@@ -1,4 +1,0 @@
-# AS12031 (LORD-CORP-CARY)
-# Lord Corporation
-#
-152.50.64.0/24

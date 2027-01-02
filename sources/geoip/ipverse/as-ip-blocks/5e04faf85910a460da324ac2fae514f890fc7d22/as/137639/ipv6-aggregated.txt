@@ -1,4 +1,0 @@
-# AS137639 (JASNET-AS)
-# Jasnet Networks Private Limited
-#
-2403:5340::/32

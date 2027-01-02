@@ -1,4 +1,0 @@
-# AS16554 (CLOUDSOURCE-01)
-# Cloud Source Inc.
-#
-2607:8740::/48

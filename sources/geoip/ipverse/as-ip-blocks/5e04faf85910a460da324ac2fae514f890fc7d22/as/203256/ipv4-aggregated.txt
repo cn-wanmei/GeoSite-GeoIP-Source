@@ -1,4 +1,0 @@
-# AS203256 (ASBUDGETPHONE)
-# Budget Phone Company BV
-#
-185.130.228.0/24

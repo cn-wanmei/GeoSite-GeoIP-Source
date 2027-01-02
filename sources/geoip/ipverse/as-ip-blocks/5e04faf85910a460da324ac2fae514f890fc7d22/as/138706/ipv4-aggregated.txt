@@ -1,4 +1,0 @@
-# AS138706 (FASTX-AS-IN)
-# Fastx Broadband Private Limited
-#
-103.136.88.0/22

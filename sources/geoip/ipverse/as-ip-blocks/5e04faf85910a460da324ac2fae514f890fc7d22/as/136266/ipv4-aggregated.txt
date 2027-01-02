@@ -1,4 +1,0 @@
-# AS136266 (AUTOMATIONSYSTEM-AS-AP)
-# Automation System
-#
-103.85.192.0/22

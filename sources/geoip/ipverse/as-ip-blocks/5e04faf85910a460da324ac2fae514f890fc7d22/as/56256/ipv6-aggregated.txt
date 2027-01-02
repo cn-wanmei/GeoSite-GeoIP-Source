@@ -1,4 +1,0 @@
-# AS56256 (PERPUSNAS-AS-ID)
-# Perpustakaan Nasional RI
-#
-2001:df5:3a00::/48

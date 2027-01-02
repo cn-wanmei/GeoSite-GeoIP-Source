@@ -1,5 +1,0 @@
-# AS153706 (STACKNETWORK-AS-AP)
-# Stack Network Sdn. Bhd.
-#
-2402:7fa0:1000::/36
-2402:7fa0:2000::/36

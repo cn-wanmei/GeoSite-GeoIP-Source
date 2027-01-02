@@ -1,4 +1,0 @@
-# AS272465 (FIBRUZ-TELECOM)
-# Fibruz Telecom Ltda
-#
-2804:819c::/32

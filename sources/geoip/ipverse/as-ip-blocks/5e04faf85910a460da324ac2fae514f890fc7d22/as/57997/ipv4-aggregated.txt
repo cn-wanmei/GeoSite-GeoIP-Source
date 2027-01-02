@@ -1,3 +1,0 @@
-# AS57997 (NEXTHOP)
-# Nexthop AS
-#

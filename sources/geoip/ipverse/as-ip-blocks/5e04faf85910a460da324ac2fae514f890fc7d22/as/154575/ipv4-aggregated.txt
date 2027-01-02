@@ -1,4 +1,0 @@
-# AS154575 (TPPCL-AS-AP)
-# Terabyte Plus Public Company Limited
-#
-203.34.220.0/23

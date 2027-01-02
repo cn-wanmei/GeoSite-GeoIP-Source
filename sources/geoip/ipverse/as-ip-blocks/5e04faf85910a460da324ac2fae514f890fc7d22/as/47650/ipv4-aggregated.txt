@@ -1,4 +1,0 @@
-# AS47650 (ISITON-AS)
-# techbold secure IT GmbH
-#
-195.34.220.0/22

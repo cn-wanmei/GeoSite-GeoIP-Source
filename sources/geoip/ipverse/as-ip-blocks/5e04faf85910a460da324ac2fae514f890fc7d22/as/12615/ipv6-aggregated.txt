@@ -1,4 +1,0 @@
-# AS12615 (GCN-AS)
-# Global Communication Net Plc
-#
-2a02:2248::/32

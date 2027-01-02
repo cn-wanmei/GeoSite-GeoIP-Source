@@ -1,4 +1,0 @@
-# AS398644 (PAYA)
-# Paya Holdings Inc.
-#
-38.81.72.0/24

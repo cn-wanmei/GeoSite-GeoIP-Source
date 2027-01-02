@@ -1,5 +1,0 @@
-# AS400045 (DUMONT-TELEPHONE-COMPANY)
-# Dumont Telephone Company
-#
-23.159.180.0/24
-167.142.243.0/24

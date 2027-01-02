@@ -1,4 +1,0 @@
-# AS31115 (INTRED-AS)
-# INTRED S.p.A.
-#
-2a01:9840::/32

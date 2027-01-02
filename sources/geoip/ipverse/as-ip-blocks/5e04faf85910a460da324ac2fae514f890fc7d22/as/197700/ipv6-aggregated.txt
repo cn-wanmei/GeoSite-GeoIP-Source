@@ -1,4 +1,0 @@
-# AS197700 (TK)
-# Techniker Krankenkasse
-#
-2a04:ea00::/32

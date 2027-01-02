@@ -1,4 +1,0 @@
-# AS29632 (NASSIST-AS)
-# Netassist International EOOD
-#
-193.41.218.0/23

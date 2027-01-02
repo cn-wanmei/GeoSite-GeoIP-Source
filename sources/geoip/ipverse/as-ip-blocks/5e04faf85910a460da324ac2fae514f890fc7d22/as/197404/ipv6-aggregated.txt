@@ -1,4 +1,0 @@
-# AS197404 (INFOSYSCO)
-# Informational systems LLC
-#
-2001:67c:cd4::/48

@@ -1,4 +1,0 @@
-# AS212659 (ARTEMISMEDIASRL)
-# Infinita SRL
-#
-2a07:2f40::/29

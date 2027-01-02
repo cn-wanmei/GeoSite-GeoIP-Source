@@ -1,4 +1,0 @@
-# AS395526 (REGALBELOIT-WAUSAU)
-# Regal Rexnord Corporation
-#
-144.86.232.0/22

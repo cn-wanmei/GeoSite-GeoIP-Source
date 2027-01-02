@@ -1,4 +1,0 @@
-# AS204932 (FRIKTORIANET)
-# Monosandalos Group P.C.
-#
-185.246.164.0/24

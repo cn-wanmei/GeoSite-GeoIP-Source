@@ -1,5 +1,0 @@
-# AS12670 (AS-COMPLETEL)
-# Completel SAS
-#
-80.231.9.0/24
-193.160.131.0/24

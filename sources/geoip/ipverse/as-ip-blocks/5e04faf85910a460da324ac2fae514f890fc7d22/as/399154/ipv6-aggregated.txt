@@ -1,4 +1,0 @@
-# AS399154 (VERCARA)
-# Vercara LLC
-#
-2610:a1:3200::/40

@@ -1,4 +1,0 @@
-# AS211154 (MFBANKA-AS)
-# MF banka akcionarsko drustvo Banja Luka
-#
-45.148.123.0/24

@@ -1,4 +1,0 @@
-# AS209978 (ALTAI)
-# Nathan Lefevre Sinel
-#
-89.106.65.0/24

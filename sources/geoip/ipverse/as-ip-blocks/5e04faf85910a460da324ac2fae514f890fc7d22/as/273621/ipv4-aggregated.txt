@@ -1,4 +1,0 @@
-# AS273621 (FONSECA-REIS-PROVEDOR)
-# Fonseca Reis Provedor de Internet LTDA
-#
-45.227.206.0/24

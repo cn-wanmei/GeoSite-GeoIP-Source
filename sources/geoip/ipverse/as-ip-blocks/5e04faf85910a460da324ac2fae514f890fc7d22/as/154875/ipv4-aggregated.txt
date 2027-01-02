@@ -1,4 +1,0 @@
-# AS154875 (LPBS-VN)
-# LPBank Securities Joint Stock Company
-#
-163.52.58.0/24

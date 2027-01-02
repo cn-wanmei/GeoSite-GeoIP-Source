@@ -1,4 +1,0 @@
-# AS153740 (BDB-AS-AP)
-# Bhutan Development Bank Limited
-#
-163.223.203.0/24

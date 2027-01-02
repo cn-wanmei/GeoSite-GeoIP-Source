@@ -1,4 +1,0 @@
-# AS212079 (SWEROAM-SE)
-# Sweroam AB
-#
-2a01:280:380::/48

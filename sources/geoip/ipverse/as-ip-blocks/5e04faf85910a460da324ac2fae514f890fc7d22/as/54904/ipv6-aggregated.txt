@@ -1,4 +1,0 @@
-# AS54904 (CITYWEST-CORP)
-# City West Cable & Telephone Corp.
-#
-2605:3b40::/32

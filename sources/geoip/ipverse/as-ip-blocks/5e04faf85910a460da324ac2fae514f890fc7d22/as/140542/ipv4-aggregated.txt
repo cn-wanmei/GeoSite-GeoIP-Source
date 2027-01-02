@@ -1,4 +1,0 @@
-# AS140542 (JHIN)
-# Jh Infotech And Networks Pvt. Ltd.
-#
-103.145.170.0/23

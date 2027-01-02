@@ -1,4 +1,0 @@
-# AS395752 (CORERO-NETWORK-SECURITY)
-# Corero Network Security Inc.
-#
-209.94.106.0/24

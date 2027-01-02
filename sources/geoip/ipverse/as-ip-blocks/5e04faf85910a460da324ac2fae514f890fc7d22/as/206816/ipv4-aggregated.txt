@@ -1,4 +1,0 @@
-# AS206816 (MAJORLYNX)
-# meranur limited
-#
-91.207.236.0/24

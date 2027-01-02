@@ -1,5 +1,0 @@
-# AS203248 (BURTINET)
-# BNET BULUT Bilisim Hizmetleri Tic. Ltd. Sti.
-#
-2a0a:7580::/44
-2a0a:7580:10::/48

@@ -1,4 +1,0 @@
-# AS137980 (UNIBIT-AS-AP)
-# Unibit Pty Ltd
-#
-103.119.32.0/24

@@ -1,4 +1,0 @@
-# AS327963 (GEONET)
-# Geonet Communications Ltd
-#
-169.239.160.0/23

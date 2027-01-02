@@ -1,4 +1,0 @@
-# AS52397 (CABLE-VIDEO-COLOR)
-# Cable Video Color SRL
-#
-200.7.144.0/22

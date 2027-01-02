@@ -1,4 +1,0 @@
-# AS207154 (LUSEYA-PLYUS-AS)
-# PE Luseya Plyus
-#
-2a02:128:2000::/44

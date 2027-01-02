@@ -1,3 +1,0 @@
-# AS214100 (RUBYNET-AS)
-# RubyNet Oy
-#

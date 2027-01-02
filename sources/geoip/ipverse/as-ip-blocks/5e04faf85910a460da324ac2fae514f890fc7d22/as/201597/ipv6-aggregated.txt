@@ -1,4 +1,0 @@
-# AS201597 (ANYIT-CONNECTIONS-AS)
-# Previder B.V.
-#
-2a05:680::/29

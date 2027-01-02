@@ -1,4 +1,0 @@
-# AS141745 (MOGHBAZARDOTNET-AS-AP)
-# Moghbazar Dot Net
-#
-2001:df6:1580::/48

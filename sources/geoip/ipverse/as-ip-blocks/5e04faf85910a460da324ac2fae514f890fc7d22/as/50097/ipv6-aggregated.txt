@@ -1,3 +1,0 @@
-# AS50097 (IPVOIP-AS)
-# IPVOIP s.r.o.
-#

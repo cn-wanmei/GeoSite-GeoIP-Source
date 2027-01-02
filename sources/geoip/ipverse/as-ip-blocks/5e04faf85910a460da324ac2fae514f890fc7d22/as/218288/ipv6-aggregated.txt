@@ -1,4 +1,0 @@
-# AS218288 (NPU-EE)
-# Nikolai Pulman
-#
-2a07:e000:43::/48

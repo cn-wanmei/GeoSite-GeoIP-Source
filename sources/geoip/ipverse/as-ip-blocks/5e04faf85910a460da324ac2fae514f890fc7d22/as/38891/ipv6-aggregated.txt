@@ -1,4 +1,0 @@
-# AS38891 (MEASAT-AS-MY)
-# Measat Satellite Systems Sdn Bhd
-#
-2407:9400::/32

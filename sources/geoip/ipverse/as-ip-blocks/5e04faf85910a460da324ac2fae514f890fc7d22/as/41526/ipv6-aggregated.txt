@@ -1,3 +1,0 @@
-# AS41526 (XNAME-AS)
-# Association XNAME
-#

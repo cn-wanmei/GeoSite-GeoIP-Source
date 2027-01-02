@@ -1,4 +1,0 @@
-# AS211075 (ILS)
-# Zweckverband fuer Rettungsdienst und Feuerwehralarmierung Saar
-#
-2a11:9c0::/32

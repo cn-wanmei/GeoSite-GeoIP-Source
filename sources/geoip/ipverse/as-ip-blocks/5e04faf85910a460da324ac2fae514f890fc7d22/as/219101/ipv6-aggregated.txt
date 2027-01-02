@@ -1,4 +1,0 @@
-# AS219101 (JWDB-AS)
-# Willem Jan Cornelis de Bruyn
-#
-2a10:fa81:1f00::/48

@@ -1,3 +1,0 @@
-# AS10145 (SECUREIPITS-AS-AP)
-# SecureIP ITS
-#

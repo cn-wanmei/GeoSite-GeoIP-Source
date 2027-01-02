@@ -1,4 +1,0 @@
-# AS394138 (IQVIA-DURHAM-6A)
-# IQVIA Holdings Inc
-#
-162.44.36.0/22

@@ -1,4 +1,0 @@
-# AS397964 (HYVE-MANAGED-HOSTING)
-# Hyve Managed Hosting Corp Inc
-#
-80.208.252.0/23

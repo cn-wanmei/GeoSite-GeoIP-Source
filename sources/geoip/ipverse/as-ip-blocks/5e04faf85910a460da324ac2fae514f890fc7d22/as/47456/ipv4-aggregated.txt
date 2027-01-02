@@ -1,4 +1,0 @@
-# AS47456 (PERVAJABAZA-AS)
-# Pervaja Baza Ltd.
-#
-91.206.62.0/23

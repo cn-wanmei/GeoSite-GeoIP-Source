@@ -1,4 +1,0 @@
-# AS198309 (PHONERO)
-# Telia Norge AS
-#
-158.58.152.0/21

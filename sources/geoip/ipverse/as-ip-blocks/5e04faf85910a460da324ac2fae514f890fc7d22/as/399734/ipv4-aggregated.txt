@@ -1,4 +1,0 @@
-# AS399734 (CLARIVATE-01)
-# Clarivate Analytics (US) LLC
-#
-113.29.58.0/24

@@ -1,4 +1,0 @@
-# AS151835 (AIRNET-BSL-AS-AP)
-# Airnet Communication
-#
-103.240.2.0/23

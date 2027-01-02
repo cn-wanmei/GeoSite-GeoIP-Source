@@ -1,4 +1,0 @@
-# AS213329 (GLIPTIKA-AS)
-# Gliptika LLC
-#
-185.220.221.0/24

@@ -1,4 +1,0 @@
-# AS62454 (LILLYCDN)
-# intercolo GmbH
-#
-43.251.163.0/24

@@ -1,3 +1,0 @@
-# AS35051 (NEXI-AS)
-# Nexi Payments S.P.A.
-#

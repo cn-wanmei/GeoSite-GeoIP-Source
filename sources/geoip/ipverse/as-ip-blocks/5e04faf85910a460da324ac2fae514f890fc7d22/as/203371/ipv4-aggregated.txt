@@ -1,4 +1,0 @@
-# AS203371 (TRANSINFORM-AS)
-# Trans inform LLC
-#
-141.101.224.0/24

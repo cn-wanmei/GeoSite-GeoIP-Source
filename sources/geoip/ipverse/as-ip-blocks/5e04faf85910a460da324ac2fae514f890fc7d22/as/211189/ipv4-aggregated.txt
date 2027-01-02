@@ -1,4 +1,0 @@
-# AS211189 (THERMOFISHER-EU)
-# Thermo Electron Ltd
-#
-46.226.220.0/23

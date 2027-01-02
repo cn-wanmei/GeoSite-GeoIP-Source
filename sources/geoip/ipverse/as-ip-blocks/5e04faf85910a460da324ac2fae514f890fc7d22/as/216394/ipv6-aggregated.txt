@@ -1,5 +1,0 @@
-# AS216394 (WIRESHIELD)
-# WireShield LTD
-#
-2a01:f900:900::/48
-2a01:f907::/32

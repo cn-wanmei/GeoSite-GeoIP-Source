@@ -1,4 +1,0 @@
-# AS199725 (ASMEDIAMOBIL)
-# MediaMobil Communication GmbH
-#
-2a04:b580::/29

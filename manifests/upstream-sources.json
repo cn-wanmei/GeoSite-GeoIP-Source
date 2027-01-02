@@ -1,8 +1,8 @@
 {
   "catalog_version": "1.1.0",
-  "generated_at": "2027-01-02T01:48:42Z",
+  "generated_at": "2027-01-02T03:52:00Z",
   "status": "provisional-audit-snapshot",
-  "notice": "Source-level registry only. It is not a file-level provenance manifest and does not grant redistribution rights. Every upstream file must receive its own immutable commit/path/blob SHA/SHA256/license decision before collection or publication. dependency_source_ids records explicit source-to-input dependency edges; dynamic inputs remain metadata-only until immutable snapshots and license decisions are complete. Catalog 1.1.0 (2027-01-02) adds a storage registration (kind/locator/visibility/retention) to every source per docs/STORAGE_POLICY.md; stock bytes already in this public Git tree are registered truthfully as kind=git with legacy=true, all other sources as metadata-only/private. Registration does not move bytes, does not grant redistribution rights, and public export remains closed.",
+  "notice": "Source-level registry only. It is not a file-level provenance manifest and does not grant redistribution rights. Every upstream file must receive its own immutable commit/path/blob SHA/SHA256/license decision before collection or publication. dependency_source_ids records explicit source-to-input dependency edges; dynamic inputs remain metadata-only until immutable snapshots and license decisions are complete. Catalog 1.1.0 (2027-01-02) adds a storage registration (kind/locator/visibility/retention) to every source per docs/STORAGE_POLICY.md; stock bytes already in this public Git tree are registered truthfully as kind=git with legacy=true, all other sources as metadata-only/private. Registration does not move bytes, does not grant redistribution rights, and public export remains closed. Slimming (2027-01-02, user-approved): the superseded ipverse legacy-pin Git-tree copies (294,822 files incl. legacy manifest JSONL) were removed from the current tree without rewriting history or deleting Releases; current ipverse pins live only in immutable Release r2 assets, Git keeps summary JSON plus manifests/ipverse-recovery-manifest.json. sing legacy SRS stock is untouched.",
   "sources": [
     {
       "source_id": "geoip.aws-prefixes",
@@ -386,7 +386,7 @@
         "https://github.com/ipverse/as-ip-blocks/blob/40ffa5748c259b53601693136b2c0c2edeab875e/README.md",
         "https://github.com/ipverse/as-ip-blocks/blob/40ffa5748c259b53601693136b2c0c2edeab875e/LICENSE"
       ],
-      "tree_sha": "2203da170367cd3ed7aace2b1dab2baea54db006",
+      "tree_sha": "f83a937d7fedb6af8c7c4430e32a1e18b9b4d1c3",
       "readme_blob_sha": "1e81501f1d7b8f43030d4eb17e3685ada0ba0cbe",
       "license_blob_sha": "0e259d42c996742e9e3cba14c677129b2c1b6311",
       "storage": {
@@ -412,7 +412,7 @@
         "https://github.com/ipverse/as-metadata/blob/9559136c58f952ffdb49409b60df0b61d646746a/README.md",
         "https://github.com/ipverse/as-metadata/blob/9559136c58f952ffdb49409b60df0b61d646746a/LICENSE"
       ],
-      "tree_sha": "8bdb49255c9e9f46d4589014c0efe99f4c07dd67",
+      "tree_sha": "8628c4c321a9ab1401d01ab261ee4e12e76e9a8c",
       "readme_blob_sha": "9c9c866c75f0e51fb440e5d8274b3c000b6f5783",
       "license_blob_sha": "0e259d42c996742e9e3cba14c677129b2c1b6311",
       "storage": {
@@ -438,7 +438,7 @@
         "https://github.com/ipverse/country-ip-blocks/blob/fb7e0ec0b31775074eb1c5c6e663561a657ce99c/README.md",
         "https://github.com/ipverse/country-ip-blocks/blob/fb7e0ec0b31775074eb1c5c6e663561a657ce99c/LICENSE"
       ],
-      "tree_sha": "fb2e43c4e761297c9f437128281e774060c5e55f",
+      "tree_sha": "8e5241d13bab2e04c8963f158d19124df942be81",
       "readme_blob_sha": "2380abded22eeb69b46147ffc4cff1d25538b411",
       "license_blob_sha": "0e259d42c996742e9e3cba14c677129b2c1b6311",
       "storage": {
@@ -464,7 +464,7 @@
         "https://github.com/ipverse/geo-ip-blocks/blob/30183ebfa7696511c2cb0f0516def6d171176695/README.md",
         "https://github.com/ipverse/geo-ip-blocks/blob/30183ebfa7696511c2cb0f0516def6d171176695/LICENSE"
       ],
-      "tree_sha": "df45ca9d82425fd28d10986e5eba9921086e220e",
+      "tree_sha": "9496d6a30a1a37d1261aeb4e5081c4746bc8e2c1",
       "readme_blob_sha": "c4e96e0ffbd2dcda3bab78b7b1b023294922995d",
       "license_blob_sha": "0e259d42c996742e9e3cba14c677129b2c1b6311",
       "storage": {

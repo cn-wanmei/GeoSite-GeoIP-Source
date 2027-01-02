@@ -1,3 +1,0 @@
-# AS31688 (SPLIO-AS)
-# SPLIO SAS
-#

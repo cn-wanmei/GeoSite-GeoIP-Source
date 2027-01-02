@@ -1,3 +1,0 @@
-# AS44461 (GIOC-KMDA-NET-AS)
-# Municipal Enterprise Main Information and Computing Centre
-#

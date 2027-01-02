@@ -1,4 +1,0 @@
-# AS398455 (MERIDIANCC)
-# Meridian Community College
-#
-207.181.40.0/24

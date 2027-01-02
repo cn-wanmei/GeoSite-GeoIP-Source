@@ -1,4 +1,0 @@
-# AS208071 (INJAZAT-AS)
-# Injazat Technologies LTD
-#
-45.159.160.0/22

@@ -1,4 +1,0 @@
-# AS219040 (BREEZENODES)
-# Breezenodes Ltd
-#
-89.28.205.0/24

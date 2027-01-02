@@ -1,3 +1,0 @@
-# AS398389 (PIONEERFCU-01)
-# Pioneer FCU
-#

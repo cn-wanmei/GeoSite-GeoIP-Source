@@ -1,4 +1,0 @@
-# AS17870 (KHU-AS)
-# Kyung Hee University
-#
-163.180.0.0/16

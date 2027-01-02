@@ -1,4 +1,0 @@
-# AS24837 (MEGALINK-AS)
-# MegaLink LLC
-#
-185.108.196.0/22

@@ -1,4 +1,0 @@
-# AS134232 (SACOFA-AS-AP)
-# SACOFA Sdn. Bhd.
-#
-2402:c780::/32

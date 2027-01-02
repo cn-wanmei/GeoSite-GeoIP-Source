@@ -1,3 +1,0 @@
-# AS35291 (ICOMM-AS)
-# Internet Communication Systems SRL
-#

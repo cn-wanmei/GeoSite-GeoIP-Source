@@ -1,4 +1,0 @@
-# AS30992 (MTN-NS-CAMEROON)
-# MTN Network Solutions (Cameroon)
-#
-2c0f:f660::/32

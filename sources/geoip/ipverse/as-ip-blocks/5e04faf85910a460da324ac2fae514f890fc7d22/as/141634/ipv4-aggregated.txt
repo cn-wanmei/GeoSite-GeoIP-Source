@@ -1,4 +1,0 @@
-# AS141634 (IDNIC-SINTEGRASI-AS-ID)
-# PT Satu Sistem Integrasi
-#
-103.162.0.0/23

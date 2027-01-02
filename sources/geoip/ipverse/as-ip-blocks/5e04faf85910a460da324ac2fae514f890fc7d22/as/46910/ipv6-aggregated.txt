@@ -1,4 +1,0 @@
-# AS46910 (NOCTYS)
-# Noctys Technologies Inc.
-#
-2602:f9fc::/48

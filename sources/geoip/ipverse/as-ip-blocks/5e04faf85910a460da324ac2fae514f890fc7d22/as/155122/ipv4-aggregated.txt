@@ -1,4 +1,0 @@
-# AS155122 (IDNIC-SERA-ID)
-# PT Sera Koneksi Nusantara
-#
-203.25.74.0/24

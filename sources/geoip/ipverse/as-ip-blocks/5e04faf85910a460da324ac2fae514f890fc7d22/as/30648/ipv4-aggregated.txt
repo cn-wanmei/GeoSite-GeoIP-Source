@@ -1,4 +1,0 @@
-# AS30648 (ERACA-AS)
-# Electronic Recycling Association
-#
-198.17.96.0/24

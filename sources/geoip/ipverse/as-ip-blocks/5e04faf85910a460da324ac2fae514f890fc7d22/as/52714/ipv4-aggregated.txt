@@ -1,5 +1,0 @@
-# AS52714 (FIREMICRO-INFORMATICA)
-# Firemicro Informática
-#
-170.247.12.0/22
-177.126.144.0/21

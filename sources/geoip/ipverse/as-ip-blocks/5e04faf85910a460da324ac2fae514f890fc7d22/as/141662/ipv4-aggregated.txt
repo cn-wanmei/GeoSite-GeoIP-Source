@@ -1,4 +1,0 @@
-# AS141662 (IDNIC-NFT-AS-ID)
-# PT Neo Fiber Teknologi
-#
-157.66.138.0/24

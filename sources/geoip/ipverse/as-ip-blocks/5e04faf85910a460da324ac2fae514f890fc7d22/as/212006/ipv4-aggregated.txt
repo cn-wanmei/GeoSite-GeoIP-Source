@@ -1,4 +1,0 @@
-# AS212006 (KARIZON-AS)
-# Karizon Ltd.
-#
-95.47.233.0/24

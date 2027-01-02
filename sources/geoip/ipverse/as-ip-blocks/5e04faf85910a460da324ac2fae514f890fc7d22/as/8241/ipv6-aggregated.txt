@@ -1,3 +1,0 @@
-# AS8241 (RELLINE-AS)
-# Nets and Services JCS
-#

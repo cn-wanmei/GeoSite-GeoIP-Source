@@ -1,4 +1,0 @@
-# AS153493 (UTTARAUNIVERSITY-AS-AP)
-# Uttara University
-#
-161.248.122.0/23

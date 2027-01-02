@@ -1,4 +1,0 @@
-# AS212629 (SGSW)
-# Sankt Galler Stadtwerke
-#
-185.145.108.0/22

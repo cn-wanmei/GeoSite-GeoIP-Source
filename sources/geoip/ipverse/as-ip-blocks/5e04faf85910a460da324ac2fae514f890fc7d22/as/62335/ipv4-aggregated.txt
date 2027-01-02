@@ -1,4 +1,0 @@
-# AS62335 (GLOBAL-REMOTE-SERVICES-AS)
-# Global Remote Services S.R.L.
-#
-176.126.195.0/24

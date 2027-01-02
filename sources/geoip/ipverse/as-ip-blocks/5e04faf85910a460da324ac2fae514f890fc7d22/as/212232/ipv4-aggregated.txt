@@ -1,3 +1,0 @@
-# AS212232 (BGPTOOLS)
-# Port 179 LTD
-#

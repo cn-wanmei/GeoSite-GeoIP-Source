@@ -1,4 +1,0 @@
-# AS37642 (COMNET-LESOTHO-AS)
-# Comnet Pty Ltd
-#
-154.66.108.0/22

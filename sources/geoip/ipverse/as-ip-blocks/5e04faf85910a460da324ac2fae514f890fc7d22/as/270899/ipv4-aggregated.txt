@@ -1,4 +1,0 @@
-# AS270899 (WORKSUL-TELECOM)
-# Worksul Telecom
-#
-177.91.228.0/22

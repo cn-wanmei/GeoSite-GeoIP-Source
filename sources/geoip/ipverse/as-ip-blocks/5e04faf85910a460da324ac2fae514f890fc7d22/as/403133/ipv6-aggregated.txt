@@ -1,4 +1,0 @@
-# AS403133 (CANIX-REGINA-SERVICES)
-# CANIX Solutions & Services
-#
-2602:f777:700::/40

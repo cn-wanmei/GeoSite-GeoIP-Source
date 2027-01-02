@@ -1,3 +1,0 @@
-# AS24043 (DATAPIPE-HK-AP)
-# DataPipe
-#

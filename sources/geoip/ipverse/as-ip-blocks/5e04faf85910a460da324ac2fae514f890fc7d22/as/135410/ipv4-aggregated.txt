@@ -1,4 +1,0 @@
-# AS135410 (VSAS-AS-AP)
-# Voltz System and Solutions
-#
-138.252.172.0/23

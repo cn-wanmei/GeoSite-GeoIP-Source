@@ -1,4 +1,0 @@
-# AS137280 (KSYUNGLOBAL-AS-AP)
-# Kingsoft cloud corporation limited
-#
-2402:47c0::/32

@@ -1,4 +1,0 @@
-# AS18583 (HATTERASCPC)
-# Hatteras CPC
-#
-198.46.102.0/24

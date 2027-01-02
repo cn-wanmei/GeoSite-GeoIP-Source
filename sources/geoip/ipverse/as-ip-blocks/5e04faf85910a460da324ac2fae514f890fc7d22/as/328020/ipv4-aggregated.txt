@@ -1,5 +1,0 @@
-# AS328020 (GARDALE-SOLUTIONS)
-# Gardale Solutions
-#
-156.155.248.0/23
-164.160.24.0/22

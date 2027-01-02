@@ -1,4 +1,0 @@
-# AS198118 (SGN-GROUP)
-# SGN Group Oy
-#
-92.42.7.0/24

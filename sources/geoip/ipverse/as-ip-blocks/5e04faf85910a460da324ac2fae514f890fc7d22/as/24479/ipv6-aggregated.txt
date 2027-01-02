@@ -1,4 +1,0 @@
-# AS24479 (EET-NEXIUM-AS-AP)
-# Ergon Energy Telecommunications Pty Ltd
-#
-2402:4d40::/32

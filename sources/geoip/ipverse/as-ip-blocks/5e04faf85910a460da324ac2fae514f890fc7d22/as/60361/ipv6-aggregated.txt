@@ -1,3 +1,0 @@
-# AS60361 (BCS-QUIK-AS)
-# BrokerCreditService Ltd.
-#

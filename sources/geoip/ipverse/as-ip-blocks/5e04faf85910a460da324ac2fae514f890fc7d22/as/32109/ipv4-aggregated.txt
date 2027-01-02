@@ -1,4 +1,0 @@
-# AS32109 (REDDOTNET-USA)
-# Reddot Networks Inc.
-#
-23.137.128.0/23

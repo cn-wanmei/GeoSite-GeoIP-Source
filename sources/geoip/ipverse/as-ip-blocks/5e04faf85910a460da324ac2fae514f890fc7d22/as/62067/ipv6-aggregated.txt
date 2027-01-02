@@ -1,3 +1,0 @@
-# AS62067 (TELECOM-SERVICE-AS)
-# Telecom Service LLC
-#

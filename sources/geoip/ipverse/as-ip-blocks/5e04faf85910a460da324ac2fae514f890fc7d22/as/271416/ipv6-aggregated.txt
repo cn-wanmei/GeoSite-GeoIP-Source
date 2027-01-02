@@ -1,4 +1,0 @@
-# AS271416 (CUIABA-TELECOM)
-# Cuiabá Telecom
-#
-2804:7b30::/32

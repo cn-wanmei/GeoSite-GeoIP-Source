@@ -1,3 +1,0 @@
-# AS9496 (HAFARI-AS)
-# QLD VoIP Services
-#

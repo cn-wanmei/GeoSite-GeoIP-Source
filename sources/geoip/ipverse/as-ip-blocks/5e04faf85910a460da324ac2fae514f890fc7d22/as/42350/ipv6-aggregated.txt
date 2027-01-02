@@ -1,4 +1,0 @@
-# AS42350 (LINKNET-VN-UA-AS)
-# LinkNet-Vinnytsia LLC
-#
-2a02:2000:3c8::/48

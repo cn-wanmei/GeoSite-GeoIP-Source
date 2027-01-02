@@ -1,4 +1,0 @@
-# AS26558 (FREEWHEEL)
-# Freewheel Media Inc.
-#
-75.98.70.0/24

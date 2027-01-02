@@ -1,4 +1,0 @@
-# AS141387 (BERKATLTD-AS-AP)
-# Berkat Ltd
-#
-123.253.118.0/24

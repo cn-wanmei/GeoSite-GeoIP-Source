@@ -1,4 +1,0 @@
-# AS327733 (SAICOM)
-# Saicom Voice Services Pty Ltd
-#
-2c0f:ea00::/32

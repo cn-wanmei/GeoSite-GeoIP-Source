@@ -1,4 +1,0 @@
-# AS35724 (EUROLOG-AS)
-# Euro-Log AG
-#
-194.50.162.0/24

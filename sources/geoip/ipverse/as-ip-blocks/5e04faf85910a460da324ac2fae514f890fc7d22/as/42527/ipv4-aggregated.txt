@@ -1,4 +1,0 @@
-# AS42527 (EXPERT-SYSTEMA-AS)
-# Expert System Ltd
-#
-89.113.128.0/21

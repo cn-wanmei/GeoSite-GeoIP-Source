@@ -1,3 +1,0 @@
-# AS137610 (WINUXC-AS)
-# Winux Communications Pvt. Ltd.
-#

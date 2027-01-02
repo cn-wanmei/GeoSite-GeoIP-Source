@@ -1,4 +1,0 @@
-# AS138310 (JUBILANT-AS)
-# Jubilant Foodworks Limited
-#
-103.133.113.0/24

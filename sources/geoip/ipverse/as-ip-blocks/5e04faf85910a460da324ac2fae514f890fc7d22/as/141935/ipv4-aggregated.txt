@@ -1,4 +1,0 @@
-# AS141935 (IDNIC-CIPTANET-AS-ID)
-# PT Cipta Data Global
-#
-103.166.44.0/23

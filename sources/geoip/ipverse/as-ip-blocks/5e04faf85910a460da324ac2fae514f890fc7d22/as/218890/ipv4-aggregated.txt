@@ -1,4 +1,0 @@
-# AS218890 (YURISYSTEMSLLC)
-# Yuri Systems LLC
-#
-23.169.68.0/24

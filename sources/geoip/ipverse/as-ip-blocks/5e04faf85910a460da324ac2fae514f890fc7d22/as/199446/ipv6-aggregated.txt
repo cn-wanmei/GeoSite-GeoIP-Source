@@ -1,6 +1,0 @@
-# AS199446 (EF1-HOLDING)
-# Daniel-Pascal Engelschalk trading as GitCom IT-Services OHG
-#
-2a07:8ec0::/32
-2a07:8ec1::/44
-2a07:8ec2::/44

@@ -1,3 +1,0 @@
-# AS57765 (OPTIX-JSC-AS)
-# Optix JSC
-#

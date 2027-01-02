@@ -1,4 +1,0 @@
-# AS201251 (HOSTZERO)
-# Hostzero GmbH
-#
-209.131.118.0/24

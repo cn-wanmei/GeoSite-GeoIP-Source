@@ -1,4 +1,0 @@
-# AS134988 (GTL-AS-AP)
-# Gateway Teleport Ltd.
-#
-103.204.226.0/23

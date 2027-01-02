@@ -1,5 +1,0 @@
-# AS399976 (NOVANETWORKS)
-# Nova Networks
-#
-23.131.200.0/23
-167.253.68.0/22

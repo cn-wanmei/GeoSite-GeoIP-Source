@@ -1,4 +1,0 @@
-# AS33993 (UFO-AS)
-# UFO Hosting LLC
-#
-2a14:e080::/31

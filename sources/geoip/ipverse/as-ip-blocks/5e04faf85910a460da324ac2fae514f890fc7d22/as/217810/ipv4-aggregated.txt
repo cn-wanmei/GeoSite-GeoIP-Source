@@ -1,4 +1,0 @@
-# AS217810 (INDAMEDIA)
-# Indamedia Support Zrt.
-#
-84.21.10.0/23

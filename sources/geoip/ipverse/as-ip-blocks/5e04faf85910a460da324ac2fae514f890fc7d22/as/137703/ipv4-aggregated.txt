@@ -1,4 +1,0 @@
-# AS137703 (NBN-AS-AP)
-# Noakhali Broadband Network
-#
-103.113.192.0/22

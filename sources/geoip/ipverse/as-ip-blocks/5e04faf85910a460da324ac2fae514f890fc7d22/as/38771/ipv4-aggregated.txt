@@ -1,5 +1,0 @@
-# AS38771 (CYBERPLUS-AS-ID)
-# PT Cyberplus Media Pratama
-#
-103.171.234.0/23
-114.141.48.0/21

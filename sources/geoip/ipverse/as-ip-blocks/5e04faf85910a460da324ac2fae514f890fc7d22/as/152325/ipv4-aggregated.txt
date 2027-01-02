@@ -1,4 +1,0 @@
-# AS152325 (LANKAPAY-AS-AP)
-# LankaPay Pvt Ltd
-#
-157.10.164.0/24

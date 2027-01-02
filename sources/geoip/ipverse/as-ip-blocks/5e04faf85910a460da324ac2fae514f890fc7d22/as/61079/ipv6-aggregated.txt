@@ -1,4 +1,0 @@
-# AS61079 (DIGI-IT)
-# Digi Italy S.R.L.
-#
-2a04:1240::/29

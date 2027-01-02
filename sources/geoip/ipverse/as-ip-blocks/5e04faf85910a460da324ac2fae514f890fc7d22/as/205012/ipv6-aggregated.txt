@@ -1,4 +1,0 @@
-# AS205012 (GIANT)
-# Giant Communications Ltd
-#
-2a05:7e00::/29

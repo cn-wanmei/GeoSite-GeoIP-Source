@@ -1,6 +1,0 @@
-# AS57789 (HOMENET)
-# HomeNet Technologies Sp. z o.o.
-#
-31.135.192.0/20
-185.23.7.0/24
-185.127.120.0/23

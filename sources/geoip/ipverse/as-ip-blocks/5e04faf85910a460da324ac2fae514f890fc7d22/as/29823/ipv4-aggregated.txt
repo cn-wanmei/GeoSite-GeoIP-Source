@@ -1,4 +1,0 @@
-# AS29823 (PBC-WA)
-# Premera Blue Cross
-#
-199.187.90.0/23

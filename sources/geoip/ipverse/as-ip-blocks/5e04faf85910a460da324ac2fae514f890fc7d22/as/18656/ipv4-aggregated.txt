@@ -1,4 +1,0 @@
-# AS18656 (TELESIGN01)
-# Telesign Corp.
-#
-104.193.14.0/24

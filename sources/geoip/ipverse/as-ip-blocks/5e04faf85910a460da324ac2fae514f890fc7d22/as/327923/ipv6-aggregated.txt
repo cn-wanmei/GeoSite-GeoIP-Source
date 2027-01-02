@@ -1,4 +1,0 @@
-# AS327923 (PAYINC-SA)
-# South African Bankers Services Company Limited
-#
-2001:43f8:11b0::/48

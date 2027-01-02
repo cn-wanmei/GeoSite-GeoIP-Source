@@ -1,4 +1,0 @@
-# AS271723 (C-C-B-FERREIRA)
-# c c b ferreira-me
-#
-45.229.252.0/22

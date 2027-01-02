@@ -1,4 +1,0 @@
-# AS137143 (MINNALNW-AS)
-# Minnal Digital Network Private Limited
-#
-2406:a840::/32

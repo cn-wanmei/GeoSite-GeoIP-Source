@@ -1,4 +1,0 @@
-# AS9086 (ASN-DOCKLANDS-DATA-CENTRE-LTD)
-# Docklands Data Centre Ltd
-#
-81.24.192.0/20

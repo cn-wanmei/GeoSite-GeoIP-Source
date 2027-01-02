@@ -1,4 +1,0 @@
-# AS30505 (TJU-EF)
-# Thomas Jefferson University
-#
-208.103.188.0/24

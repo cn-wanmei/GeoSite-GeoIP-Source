@@ -1,4 +1,0 @@
-# AS207733 (ISPVOIP)
-# Iway AG
-#
-2a0c:bd40::/29

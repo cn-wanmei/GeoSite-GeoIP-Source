@@ -1,4 +1,0 @@
-# AS154481 (TACHILEIK1-AS-AP)
-# Tachileik Jade Dragon Company Limited
-#
-2402:4ca0::/32

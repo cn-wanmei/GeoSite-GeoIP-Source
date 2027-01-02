@@ -1,4 +1,0 @@
-# AS214752 (MILLISTREAM-ASN)
-# Millistream Market Data AB
-#
-192.36.187.0/24

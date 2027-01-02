@@ -1,4 +1,0 @@
-# AS399327 (CONNECT-MOBILITY)
-# Connect
-#
-172.99.152.0/22

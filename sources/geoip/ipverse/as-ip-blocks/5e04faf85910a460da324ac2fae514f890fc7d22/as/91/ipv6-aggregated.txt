@@ -1,4 +1,0 @@
-# AS91 (RPI-AS)
-# Rensselaer Polytechnic Institute
-#
-2620:0:2820::/48

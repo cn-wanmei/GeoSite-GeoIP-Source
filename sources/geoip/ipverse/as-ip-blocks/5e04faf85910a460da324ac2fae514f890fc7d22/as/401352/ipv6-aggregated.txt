@@ -1,4 +1,0 @@
-# AS401352 (TENACITY-UNITE-ASN-00)
-# Tenacity Unite PEC Inc.
-#
-2602:f7f6::/40

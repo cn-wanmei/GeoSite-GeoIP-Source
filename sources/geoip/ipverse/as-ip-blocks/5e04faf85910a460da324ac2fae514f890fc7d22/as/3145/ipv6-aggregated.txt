@@ -1,3 +1,0 @@
-# AS3145 (RFT-AS)
-# Refinitiv US LLC
-#

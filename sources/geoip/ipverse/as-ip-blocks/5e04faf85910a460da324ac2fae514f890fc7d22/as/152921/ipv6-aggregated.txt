@@ -1,4 +1,0 @@
-# AS152921 (YUDONG-AS-AP)
-# Yu Dong
-#
-2406:840:fe94::/48

@@ -1,4 +1,0 @@
-# AS137159 (KIPLMANI-AS-IN)
-# Krishna Infonet Private Limited
-#
-165.99.236.0/23

@@ -1,4 +1,0 @@
-# AS47927 (WIFIWEB)
-# WIFIWEB s.r.l.
-#
-2a02:b88::/32

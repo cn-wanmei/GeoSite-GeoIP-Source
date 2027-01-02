@@ -1,3 +1,0 @@
-# AS44744 (FLINT-AS)
-# FLINT-SI d.o.o.
-#

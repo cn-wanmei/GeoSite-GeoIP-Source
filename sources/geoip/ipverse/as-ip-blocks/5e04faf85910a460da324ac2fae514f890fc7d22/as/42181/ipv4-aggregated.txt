@@ -1,4 +1,0 @@
-# AS42181 (ASSECO-LIETUVA-AS)
-# UAB Asseco Lietuva
-#
-194.0.160.0/24

@@ -1,4 +1,0 @@
-# AS45317 (JATARA-AS-ID)
-# Jaringan Lintas Utara PT
-#
-2406:1b00::/47

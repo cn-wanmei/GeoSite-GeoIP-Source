@@ -1,4 +1,0 @@
-# AS45660 (FINO-IN)
-# Financial Information Network & Operations Ltd.
-#
-2001:df6:bfc0::/48

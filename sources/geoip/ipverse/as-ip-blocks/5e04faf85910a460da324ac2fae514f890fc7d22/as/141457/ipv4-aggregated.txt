@@ -1,4 +1,0 @@
-# AS141457 (ATHPL-AS-AP)
-# Indigo Internet
-#
-103.159.236.0/23

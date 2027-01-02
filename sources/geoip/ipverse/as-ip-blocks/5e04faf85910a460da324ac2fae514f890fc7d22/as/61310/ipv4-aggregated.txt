@@ -1,4 +1,0 @@
-# AS61310 (PREGO)
-# prego services GmbH
-#
-5.63.176.0/21

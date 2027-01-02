@@ -1,4 +1,0 @@
-# AS395971 (QUESTSOFTWARE)
-# Quest Software Inc
-#
-170.76.182.0/23

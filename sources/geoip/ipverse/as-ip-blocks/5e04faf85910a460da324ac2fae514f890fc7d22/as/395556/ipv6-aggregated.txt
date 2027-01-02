@@ -1,6 +1,0 @@
-# AS395556 (TRI-CORP)
-# Trident Seafoods Corporation
-#
-2602:816::/47
-2602:816:4::/48
-2602:816:7::/48

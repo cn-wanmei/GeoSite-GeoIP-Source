@@ -1,4 +1,0 @@
-# AS152626 (CLOUDBASE)
-# Cloudbase Network CORP.
-#
-165.101.28.0/23

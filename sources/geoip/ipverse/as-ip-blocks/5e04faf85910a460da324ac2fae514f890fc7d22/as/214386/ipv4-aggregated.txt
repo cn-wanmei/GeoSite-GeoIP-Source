@@ -1,5 +1,0 @@
-# AS214386 (EXTRAVARCLOUD)
-# Yielder IT Infra B.V.
-#
-149.126.10.0/23
-178.22.232.0/21

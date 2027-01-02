@@ -1,5 +1,0 @@
-# AS136977 (LNL-AS-AP)
-# Liberally Network LLC
-#
-2602:f96c:c2::/48
-2a14:7dc0:560::/47

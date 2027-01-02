@@ -1,4 +1,0 @@
-# AS60999 (LIBATECH-AS)
-# Libatech SAL
-#
-185.90.168.0/22

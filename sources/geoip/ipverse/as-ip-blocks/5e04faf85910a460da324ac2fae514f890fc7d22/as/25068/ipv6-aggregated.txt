@@ -1,4 +1,0 @@
-# AS25068 (KONICA-MINOLTA-EMEA-HEADQUARTER-AS)
-# Konica Minolta Business Solutions Europe GmbH
-#
-2001:67c:2718::/48

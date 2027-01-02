@@ -1,4 +1,0 @@
-# AS212766 (NETSYSCOM)
-# NetSysCom shpk
-#
-193.163.116.0/24

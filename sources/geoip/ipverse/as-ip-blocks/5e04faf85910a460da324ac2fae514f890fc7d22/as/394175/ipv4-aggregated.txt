@@ -1,4 +1,0 @@
-# AS394175 (3NG-NET1-MIA)
-# RingLogix LLC
-#
-192.92.8.0/24

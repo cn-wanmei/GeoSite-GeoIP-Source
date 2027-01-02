@@ -1,4 +1,0 @@
-# AS29534 (ITUA-AS)
-# IntornTechnic Ltd.
-#
-195.140.244.0/22

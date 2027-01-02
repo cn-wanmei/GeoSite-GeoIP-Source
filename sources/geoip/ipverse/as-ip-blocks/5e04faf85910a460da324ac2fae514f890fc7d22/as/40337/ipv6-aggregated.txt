@@ -1,4 +1,0 @@
-# AS40337 (COVER-ALL)
-# Cover-All Managed Services Corp
-#
-2620:136:c000::/48

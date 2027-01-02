@@ -1,4 +1,0 @@
-# AS38826 (INFINITENETWORKS-AS-AP)
-# Infinite Networks PTY LTD
-#
-2400:5000::/32

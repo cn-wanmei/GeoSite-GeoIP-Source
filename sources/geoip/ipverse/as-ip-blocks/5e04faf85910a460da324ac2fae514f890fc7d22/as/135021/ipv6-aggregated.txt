@@ -1,4 +1,0 @@
-# AS135021 (TMGCLOUDLAND-AS-AP)
-# TMG Cloudland Limited
-#
-2407:6340::/32

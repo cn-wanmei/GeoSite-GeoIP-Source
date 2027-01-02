@@ -1,4 +1,0 @@
-# AS49614 (ISVEAY)
-# Cenuta Telekomunikasyon Anonim Sirketi
-#
-204.137.175.0/24

@@ -1,4 +1,0 @@
-# AS55722 (CENPAC-AS-AP)
-# CenPac Net Inc.
-#
-203.98.224.0/19

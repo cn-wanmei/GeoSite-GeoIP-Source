@@ -1,4 +1,0 @@
-# AS204830 (IPOAC-AS)
-# Jelle Kaufmann
-#
-2a0e:fd45:5000::/47

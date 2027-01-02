@@ -1,5 +1,0 @@
-# AS51906 (RECAST-AS)
-# recast IT GmbH & Co. KG
-#
-2001:7f0:101::/48
-2a00:7380::/32

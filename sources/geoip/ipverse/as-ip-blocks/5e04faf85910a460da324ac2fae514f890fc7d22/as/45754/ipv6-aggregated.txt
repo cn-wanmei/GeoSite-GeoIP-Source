@@ -1,4 +1,0 @@
-# AS45754 (CLEARPATH-AS-AP)
-# Clear Path Networks Inc
-#
-2402:fe00::/32

@@ -1,4 +1,0 @@
-# AS329748 (MOLOTEL-PTY-LTD)
-# Molotel (Pty) Ltd
-#
-102.202.130.0/23

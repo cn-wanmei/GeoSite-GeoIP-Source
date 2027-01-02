@@ -1,3 +1,0 @@
-# AS208964 (AKDB)
-# Anstalt fuer Kommunale Datenverarbeitung in Bayern (AKDB)
-#

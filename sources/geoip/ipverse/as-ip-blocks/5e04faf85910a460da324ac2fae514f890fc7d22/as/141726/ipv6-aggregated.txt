@@ -1,4 +1,0 @@
-# AS141726 (STAR5-AS-AP)
-# Star Online
-#
-2001:df5:fc80::/48

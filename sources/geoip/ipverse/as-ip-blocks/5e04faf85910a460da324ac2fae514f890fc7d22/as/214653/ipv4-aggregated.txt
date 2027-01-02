@@ -1,4 +1,0 @@
-# AS214653 (SOLARSPACE)
-# Artem Izbaenkov
-#
-93.185.164.0/24

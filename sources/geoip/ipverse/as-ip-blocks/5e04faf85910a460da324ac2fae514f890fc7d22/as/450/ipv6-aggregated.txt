@@ -1,3 +1,0 @@
-# AS450 (AFCONC-BLOCK1)
-# Air Force Systems Networking
-#

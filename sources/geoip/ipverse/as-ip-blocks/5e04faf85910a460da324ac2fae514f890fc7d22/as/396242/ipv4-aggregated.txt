@@ -1,4 +1,0 @@
-# AS396242 (ECOM)
-# Tiffany and Company
-#
-65.51.144.0/24

@@ -1,3 +1,0 @@
-# AS400265 (DWS-AUL-INT)
-# Disney Worldwide Services Inc.
-#

@@ -1,3 +1,0 @@
-# AS7677 (DNP)
-# Dai Nippon Printing Co. Ltd
-#

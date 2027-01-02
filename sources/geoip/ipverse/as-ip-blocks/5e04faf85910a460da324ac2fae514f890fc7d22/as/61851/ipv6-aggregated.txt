@@ -1,4 +1,0 @@
-# AS61851 (GARRA-FIBRA)
-# Garra Fibra
-#
-2804:1a4c::/32

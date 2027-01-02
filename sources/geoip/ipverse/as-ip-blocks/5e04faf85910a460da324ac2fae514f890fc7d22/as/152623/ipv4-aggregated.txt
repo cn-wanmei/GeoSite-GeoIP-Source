@@ -1,4 +1,0 @@
-# AS152623 (AS-WOQUAN-TRANSIT)
-# Woquan Technology Co. Ltd.
-#
-163.61.184.0/23

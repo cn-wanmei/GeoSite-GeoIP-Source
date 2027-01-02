@@ -1,4 +1,0 @@
-# AS42789 (GVDNET)
-# GVD Antenneforening
-#
-193.33.190.0/23

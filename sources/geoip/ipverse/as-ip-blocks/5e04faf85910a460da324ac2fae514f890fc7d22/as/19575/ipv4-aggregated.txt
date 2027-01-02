@@ -1,4 +1,0 @@
-# AS19575 (ISPNET)
-# ISPNET Communications LLC
-#
-23.161.192.0/24

@@ -1,4 +1,0 @@
-# AS273235 (HARDNET)
-# Hardnet SRL
-#
-38.147.157.0/24

@@ -1,4 +1,0 @@
-# AS61370 (IEC-AS)
-# 'Inter Expo Center EOOD'
-#
-85.187.191.0/24

@@ -1,4 +1,0 @@
-# AS44912 (ERANIUM)
-# Eranium B.V.
-#
-2a07:5504::/32

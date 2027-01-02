@@ -1,4 +1,0 @@
-# AS401441 (GOOSEWORKS)
-# Gooseworks LLC
-#
-142.249.28.0/23

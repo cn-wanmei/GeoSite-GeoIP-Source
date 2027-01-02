@@ -1,4 +1,0 @@
-# AS30740 (EXA-NETWORKS)
-# Exa Networks Limited
-#
-2a02:b80::/29

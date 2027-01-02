@@ -1,5 +1,0 @@
-# AS47491 (TES-AS)
-# Techem Energy Services GmbH
-#
-91.216.235.0/24
-195.242.190.0/24

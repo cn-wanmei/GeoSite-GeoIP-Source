@@ -1,4 +1,0 @@
-# AS263396 (BKT-SOLUCOES-TECNOLOGIA)
-# BKT Soluções e Tecnologia LTDA
-#
-2804:1594::/32

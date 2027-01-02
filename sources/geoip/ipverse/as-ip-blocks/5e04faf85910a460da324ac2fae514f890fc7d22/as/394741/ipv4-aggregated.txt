@@ -1,4 +1,0 @@
-# AS394741 (ICCU)
-# Idaho Central Credit Union
-#
-204.62.132.0/23

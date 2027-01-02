@@ -1,4 +1,0 @@
-# AS205170 (TELINNOVA)
-# Four Mirror Advisors S.L.
-#
-2001:4030:8000::/34

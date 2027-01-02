@@ -1,4 +1,0 @@
-# AS137204 (THEBEND-AS-AP)
-# The Bend Motorsport Park Pty Ltd
-#
-2001:df3:5d00::/48

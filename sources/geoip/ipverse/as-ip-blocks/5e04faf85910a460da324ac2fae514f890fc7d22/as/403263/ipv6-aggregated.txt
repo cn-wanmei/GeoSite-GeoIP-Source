@@ -1,4 +1,0 @@
-# AS403263 (MINADUKI)
-# Minaduki Technologies LLC
-#
-2602:802:c000::/44

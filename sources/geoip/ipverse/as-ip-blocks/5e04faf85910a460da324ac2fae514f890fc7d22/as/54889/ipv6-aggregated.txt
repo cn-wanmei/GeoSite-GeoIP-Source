@@ -1,3 +1,0 @@
-# AS54889 (MYMSP-INC)
-# MyMSP Inc
-#

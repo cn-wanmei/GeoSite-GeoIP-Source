@@ -1,3 +1,0 @@
-# AS274669 (CLOUDINET-PROVEDOR-INTERNET)
-# CloudiNet Provedor de Internet
-#

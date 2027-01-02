@@ -1,4 +1,0 @@
-# AS151215 (BDCALLINGITLTD-AS-AP)
-# bdCalling IT Ltd
-#
-103.161.8.0/23

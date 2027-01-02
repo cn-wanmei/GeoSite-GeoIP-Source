@@ -1,5 +1,0 @@
-# AS212185 (DELOSCLOUDCONNECT)
-# Delos Cloud GmbH
-#
-2a07:3044:1::/48
-2a07:3044:2::/48

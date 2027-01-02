@@ -1,4 +1,0 @@
-# AS26692 (GLACIER)
-# Glacier Holdings Ltd.
-#
-2602:fa8e::/37

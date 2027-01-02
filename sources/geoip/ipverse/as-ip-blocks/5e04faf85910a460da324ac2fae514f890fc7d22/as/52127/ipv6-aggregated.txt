@@ -1,4 +1,0 @@
-# AS52127 (AXWAY-SOFTWARE-AS)
-# 74Software SA
-#
-2a14:2ac0:80::/48

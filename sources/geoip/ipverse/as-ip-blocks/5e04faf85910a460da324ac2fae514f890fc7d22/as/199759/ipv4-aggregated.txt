@@ -1,4 +1,0 @@
-# AS199759 (AVIASO-AS)
-# Honeywell EOOD
-#
-87.120.143.0/24

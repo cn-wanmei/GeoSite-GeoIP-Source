@@ -1,3 +1,0 @@
-# AS210754 (NPP-KOZLODUY)
-# Kozloduy NPP Plc
-#

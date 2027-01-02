@@ -1,4 +1,0 @@
-# AS219359 (EDGE-AS)
-# Edge Core FZE
-#
-2a05:1640:1::/48

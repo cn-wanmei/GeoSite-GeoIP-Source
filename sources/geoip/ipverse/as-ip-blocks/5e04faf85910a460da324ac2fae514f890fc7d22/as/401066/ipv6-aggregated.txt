@@ -1,4 +1,0 @@
-# AS401066 (LOWPING-US)
-# LowPing LLC
-#
-2602:f2e0::/47

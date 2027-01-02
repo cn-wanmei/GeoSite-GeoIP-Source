@@ -1,3 +1,0 @@
-# AS400735 (SMARTGRID-AS400735)
-# Smart Grid LLC
-#

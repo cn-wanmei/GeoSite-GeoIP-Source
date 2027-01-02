@@ -1,4 +1,0 @@
-# AS218610 (AASU-KWT)
-# Abdullah Al Salem University
-#
-45.158.96.0/22

@@ -1,3 +1,0 @@
-# AS403112 (ZEROCOPY)
-# ZeroCopy Inc.
-#

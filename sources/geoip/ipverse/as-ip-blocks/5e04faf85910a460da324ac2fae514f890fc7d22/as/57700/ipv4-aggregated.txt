@@ -1,4 +1,0 @@
-# AS57700 (DEEPWEB-AS)
-# DeepCo Ltd
-#
-171.25.232.0/22

@@ -1,4 +1,0 @@
-# AS398834 (TECKCOAL-ASN)
-# Teck Coal Limited
-#
-199.175.164.0/23

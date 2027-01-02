@@ -1,4 +1,0 @@
-# AS264930 (CONECTA-UP)
-# Conecta UP
-#
-168.228.212.0/22

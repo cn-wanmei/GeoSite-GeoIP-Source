@@ -1,4 +1,0 @@
-# AS44584 (PTLINE-AS)
-# Caldera LLC
-#
-91.202.76.0/22

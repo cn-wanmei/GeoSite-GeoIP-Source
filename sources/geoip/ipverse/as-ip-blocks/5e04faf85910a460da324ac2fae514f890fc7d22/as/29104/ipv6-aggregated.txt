@@ -1,4 +1,0 @@
-# AS29104 (THALESGROUP-AS)
-# Thales Services Numeriques SAS
-#
-2a00:4f40::/32

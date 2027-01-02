@@ -1,4 +1,0 @@
-# AS16363 (AXIALYS)
-# Axialys SAS
-#
-217.146.224.0/20

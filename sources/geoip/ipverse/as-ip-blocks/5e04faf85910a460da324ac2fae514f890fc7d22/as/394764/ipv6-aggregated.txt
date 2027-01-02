@@ -1,3 +1,0 @@
-# AS394764 (CONFLUENCE-HEALTH)
-# Confluence Health
-#

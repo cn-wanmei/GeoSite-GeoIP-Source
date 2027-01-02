@@ -1,4 +1,0 @@
-# AS215786 (BLUEGRASS-NETWORK)
-# Peng Wang
-#
-44.32.143.0/24

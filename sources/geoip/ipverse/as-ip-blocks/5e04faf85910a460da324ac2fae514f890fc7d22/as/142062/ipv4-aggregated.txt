@@ -1,3 +1,0 @@
-# AS142062 (HQTC-AS-AP)
-# qlhost
-#

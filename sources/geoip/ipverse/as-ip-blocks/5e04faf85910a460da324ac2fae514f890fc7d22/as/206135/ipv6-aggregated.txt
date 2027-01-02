@@ -1,4 +1,0 @@
-# AS206135 (NETHIVE)
-# Nethive S.P.A.
-#
-2a14:8e80::/32

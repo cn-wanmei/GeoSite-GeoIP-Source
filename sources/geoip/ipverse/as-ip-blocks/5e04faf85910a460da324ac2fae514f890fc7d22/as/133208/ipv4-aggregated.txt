@@ -1,4 +1,0 @@
-# AS133208 (NAWATECHPTYLTD-AS-AP)
-# Nawatech Pty Ltd
-#
-103.126.168.0/24

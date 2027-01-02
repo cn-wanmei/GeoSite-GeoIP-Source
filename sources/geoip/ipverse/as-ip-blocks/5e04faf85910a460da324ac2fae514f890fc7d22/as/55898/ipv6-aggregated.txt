@@ -1,4 +1,0 @@
-# AS55898 (YAHOO-CORP)
-# LY Corporation
-#
-2405:8500::/32

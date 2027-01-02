@@ -1,3 +1,0 @@
-# AS8558 (HTTPOOL-NET-AS)
-# HTTPool d.o.o.
-#

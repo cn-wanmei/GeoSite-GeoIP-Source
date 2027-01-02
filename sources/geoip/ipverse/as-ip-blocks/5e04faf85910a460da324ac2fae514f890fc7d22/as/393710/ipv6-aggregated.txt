@@ -1,4 +1,0 @@
-# AS393710 (WEBAIR-INTERNET-SINGAPORE)
-# Webair Internet Development Company Inc.
-#
-2604:9e03::/32

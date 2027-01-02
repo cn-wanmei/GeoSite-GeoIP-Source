@@ -1,4 +1,0 @@
-# AS36585 (CITY-OF-GREELEY)
-# City of Greeley
-#
-74.80.216.0/24

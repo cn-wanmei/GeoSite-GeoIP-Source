@@ -1,4 +1,0 @@
-# AS262973 (MAX-TELECOMUNICACOES)
-# Max Telecomunicações Ltda
-#
-2804:ec4::/32

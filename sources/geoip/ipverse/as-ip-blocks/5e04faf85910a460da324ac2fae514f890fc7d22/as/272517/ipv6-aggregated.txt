@@ -1,4 +1,0 @@
-# AS272517 (DANILO-EUSTAQUIO-BERNARDES)
-# Danilo Eustáquio Bernardes ME
-#
-2804:8264::/32

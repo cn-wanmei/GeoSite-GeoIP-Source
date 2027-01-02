@@ -1,4 +1,0 @@
-# AS218596 (PENGUCLOUD-NET)
-# Yousef Ghovanloo Ghajar
-#
-2a14:6e40:3::/48

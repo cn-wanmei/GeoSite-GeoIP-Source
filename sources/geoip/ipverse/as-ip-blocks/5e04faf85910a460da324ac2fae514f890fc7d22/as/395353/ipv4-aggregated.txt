@@ -1,4 +1,0 @@
-# AS395353 (RRCC)
-# Red River Computer Co. Inc.
-#
-168.151.18.0/24

@@ -1,4 +1,0 @@
-# AS206398 (AUVERGNE-TELECOM-AS)
-# Auvergne Telecom SARL
-#
-185.178.187.0/24

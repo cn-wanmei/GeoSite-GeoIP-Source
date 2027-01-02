@@ -1,4 +1,0 @@
-# AS151200 (MIRPURTECH-AS-AP)
-# Mirpur Tech
-#
-103.69.76.0/24

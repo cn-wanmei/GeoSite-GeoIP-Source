@@ -1,3 +1,0 @@
-# AS199955 (ADDER-COMPUTER-SL)
-# Adder Computer SL
-#

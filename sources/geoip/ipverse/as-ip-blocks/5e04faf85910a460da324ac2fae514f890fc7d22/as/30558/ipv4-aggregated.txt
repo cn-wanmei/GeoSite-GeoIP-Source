@@ -1,4 +1,0 @@
-# AS30558 (LINCOLNELECTRIC)
-# The Lincoln Electric Company
-#
-207.89.49.0/24

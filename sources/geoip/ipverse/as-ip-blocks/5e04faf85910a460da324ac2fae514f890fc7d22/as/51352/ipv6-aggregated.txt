@@ -1,4 +1,0 @@
-# AS51352 (VLSU-AS)
-# State Educational Institution of higher professional Education 'Vladimir State University'
-#
-2001:b08:100::/44

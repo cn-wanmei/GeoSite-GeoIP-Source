@@ -1,4 +1,0 @@
-# AS142317 (IDNIC-COVERNET-AS-ID)
-# PT Cover Network Indonesia
-#
-103.168.158.0/23

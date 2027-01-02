@@ -1,4 +1,0 @@
-# AS266311 (NOSSA-PROVEDOR-INTERNET)
-# Nossa Provedor de Internet Ltda
-#
-170.79.228.0/22

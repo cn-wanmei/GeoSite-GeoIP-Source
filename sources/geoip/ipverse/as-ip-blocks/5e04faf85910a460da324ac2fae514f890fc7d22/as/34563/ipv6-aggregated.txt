@@ -1,3 +1,0 @@
-# AS34563 (MICROSEC-AS)
-# Microsec zrt.
-#

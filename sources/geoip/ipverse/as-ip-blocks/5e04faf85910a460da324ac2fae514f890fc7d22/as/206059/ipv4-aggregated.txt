@@ -1,4 +1,0 @@
-# AS206059 (VIVIERS-FIBRE)
-# Association Viviers Fibre
-#
-89.234.188.0/24

@@ -1,4 +1,0 @@
-# AS28627 (EMBRAER-EMPRESA-BRASILEIRA)
-# EMBRAER - Empresa Brasileira de Aeronáutica SA
-#
-201.7.144.0/20

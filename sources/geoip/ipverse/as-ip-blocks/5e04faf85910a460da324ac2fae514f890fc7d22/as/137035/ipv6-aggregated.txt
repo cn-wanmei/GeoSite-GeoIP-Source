@@ -1,4 +1,0 @@
-# AS137035 (PWCS-AS-AP)
-# Parallel Web Cloud Services
-#
-2001:df2:e900::/48

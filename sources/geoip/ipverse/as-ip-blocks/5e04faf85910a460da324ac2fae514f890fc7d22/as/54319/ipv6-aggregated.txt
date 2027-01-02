@@ -1,4 +1,0 @@
-# AS54319 (ARXSYSTEMS-ASN01)
-# Arxsystems.Io LLC
-#
-2602:f6e3::/36

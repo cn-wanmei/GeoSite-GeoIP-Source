@@ -1,4 +1,0 @@
-# AS56424 (TYROLIT-AT-AS)
-# Tyrolit - Schleifmittelwerke Swarovski GmbH & Co K.G.
-#
-195.20.139.0/24

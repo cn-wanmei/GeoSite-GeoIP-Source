@@ -1,4 +1,0 @@
-# AS399896 (VWNA-AS3)
-# Volkswagen Group of America Inc.
-#
-199.5.32.0/19

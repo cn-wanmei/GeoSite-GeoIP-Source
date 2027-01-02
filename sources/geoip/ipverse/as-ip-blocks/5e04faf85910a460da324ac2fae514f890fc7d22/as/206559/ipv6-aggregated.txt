@@ -1,4 +1,0 @@
-# AS206559 (PPHU-POKAL)
-# Jozwiak Wioletta trading as PPHU POKAL
-#
-2a0d:4980::/32

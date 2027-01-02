@@ -1,3 +1,0 @@
-# AS146996 (DEX-AS-AP)
-# DEXSERVER
-#

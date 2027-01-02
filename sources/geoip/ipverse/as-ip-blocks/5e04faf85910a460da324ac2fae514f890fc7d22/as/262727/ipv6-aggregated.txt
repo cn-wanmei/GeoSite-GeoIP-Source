@@ -1,5 +1,0 @@
-# AS262727 (ATUALNET-PROVEDOR-INTERNET)
-# AtualNet Provedor de Internet Ltda
-#
-2804:a1c::/32
-2804:7fd4:8000::/33

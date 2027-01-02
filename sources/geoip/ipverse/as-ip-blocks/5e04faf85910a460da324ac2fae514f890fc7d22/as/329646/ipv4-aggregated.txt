@@ -1,4 +1,0 @@
-# AS329646 (COMORES-CABLES)
-# Comores Cables
-#
-102.204.47.0/24

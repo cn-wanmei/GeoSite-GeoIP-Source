@@ -1,4 +1,0 @@
-# AS206312 (REWICOM)
-# Netmore Group AB
-#
-2a06:80::/29

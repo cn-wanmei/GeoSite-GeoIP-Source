@@ -1,4 +1,0 @@
-# AS215168 (FURITSYSTEMS)
-# Akos Miklos
-#
-109.122.28.0/24

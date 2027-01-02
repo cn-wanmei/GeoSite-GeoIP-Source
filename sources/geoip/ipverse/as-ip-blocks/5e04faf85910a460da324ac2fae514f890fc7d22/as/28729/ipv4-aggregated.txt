@@ -1,4 +1,0 @@
-# AS28729 (FORD-AS)
-# Ford Motor Company Limited
-#
-19.12.16.0/21

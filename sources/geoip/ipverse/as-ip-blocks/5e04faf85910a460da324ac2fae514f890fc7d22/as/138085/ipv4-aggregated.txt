@@ -1,4 +1,0 @@
-# AS138085 (IDNIC-SEPULSA-AS-ID)
-# PT Sepulsa Teknologi Indonesia
-#
-103.117.207.0/24

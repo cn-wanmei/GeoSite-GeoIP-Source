@@ -1,4 +1,0 @@
-# AS208201 (AS-ALLEIMA)
-# Alleima EMEA AB
-#
-2a0f:af00::/32

@@ -1,5 +1,0 @@
-# AS198926 (FAZEL)
-# Fazel Rezaei Kalantari
-#
-62.60.138.0/24
-92.42.202.0/24

@@ -1,4 +1,0 @@
-# AS47375 (KAMCHATPROFITBANK-AS)
-# Munitsipalniy Kamchatprofitbank JSC
-#
-91.206.13.0/24

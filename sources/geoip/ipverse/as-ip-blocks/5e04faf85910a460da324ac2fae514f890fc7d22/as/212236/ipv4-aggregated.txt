@@ -1,4 +1,0 @@
-# AS212236 (KINESCOPE-AS)
-# Kinescope LLC
-#
-193.238.46.0/23

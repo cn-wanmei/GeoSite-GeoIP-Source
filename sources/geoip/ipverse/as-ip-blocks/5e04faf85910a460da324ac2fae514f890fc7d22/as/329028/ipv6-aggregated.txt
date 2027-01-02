@@ -1,4 +1,0 @@
-# AS329028 (RNL1-AS)
-# Rapid Networks (Pty) Ltd
-#
-2c0f:4480::/32

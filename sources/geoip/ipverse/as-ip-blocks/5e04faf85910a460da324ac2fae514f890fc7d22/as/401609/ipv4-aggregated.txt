@@ -1,4 +1,0 @@
-# AS401609 (BAINBRIDGE)
-# Bainbridge Internet Services
-#
-207.241.194.0/24

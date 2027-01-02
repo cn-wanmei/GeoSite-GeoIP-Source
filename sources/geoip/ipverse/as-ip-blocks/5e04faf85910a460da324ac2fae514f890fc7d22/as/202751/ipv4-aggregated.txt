@@ -1,3 +1,0 @@
-# AS202751 (BGP-AS)
-# Christopher Edwards
-#

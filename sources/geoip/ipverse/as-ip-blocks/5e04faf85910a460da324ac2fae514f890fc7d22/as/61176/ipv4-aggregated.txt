@@ -1,4 +1,0 @@
-# AS61176 (CDI-AS)
-# City Development and Innovation PJSC
-#
-5.160.15.0/24

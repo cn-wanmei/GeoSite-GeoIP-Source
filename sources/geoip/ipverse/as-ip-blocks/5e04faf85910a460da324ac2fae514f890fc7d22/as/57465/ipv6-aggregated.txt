@@ -1,4 +1,0 @@
-# AS57465 (HIHO-WIN)
-# exaSys AG
-#
-2a03:d380::/32

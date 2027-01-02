@@ -1,4 +1,0 @@
-# AS204244 (HGTN-AS)
-# Xuanchen Xiang
-#
-102.216.81.0/24

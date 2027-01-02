@@ -1,4 +1,0 @@
-# AS393373 (MORANTELECOLLC)
-# MoranTeleco LLC
-#
-2602:f69c::/40

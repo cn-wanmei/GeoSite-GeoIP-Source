@@ -1,4 +1,0 @@
-# AS133133 (ROYHILL-AS-AP)
-# Roy Hill Holdings Pty Ltd
-#
-103.253.126.0/24

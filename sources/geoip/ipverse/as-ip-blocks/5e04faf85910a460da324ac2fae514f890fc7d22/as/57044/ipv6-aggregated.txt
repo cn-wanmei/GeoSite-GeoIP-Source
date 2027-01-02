@@ -1,4 +1,0 @@
-# AS57044 (BRYANSK-AS)
-# JSC ER-Telecom Holding
-#
-2a02:2698:800::/38

@@ -1,4 +1,0 @@
-# AS139283 (TOUCHONLINE-AS-AP)
-# Touch Online
-#
-2407:f4c0::/32

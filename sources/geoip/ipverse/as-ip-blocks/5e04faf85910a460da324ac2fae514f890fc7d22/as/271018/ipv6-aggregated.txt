@@ -1,5 +1,0 @@
-# AS271018 (UNIVERSAL-NET-SERVICOS)
-# Universal Net - Serviços de Comunicação Mult LTDA
-#
-2804:7504::/33
-2804:7504:8000::/34

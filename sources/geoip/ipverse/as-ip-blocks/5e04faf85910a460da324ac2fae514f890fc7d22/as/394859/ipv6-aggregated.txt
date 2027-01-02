@@ -1,4 +1,0 @@
-# AS394859 (VBCS)
-# Valparaiso Broadband Communication Systems
-#
-2604:b5c0::/32

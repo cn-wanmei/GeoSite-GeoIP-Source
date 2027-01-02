@@ -1,4 +1,0 @@
-# AS399201 (CMPS-AS)
-# Compass Christian Church
-#
-169.197.133.0/24

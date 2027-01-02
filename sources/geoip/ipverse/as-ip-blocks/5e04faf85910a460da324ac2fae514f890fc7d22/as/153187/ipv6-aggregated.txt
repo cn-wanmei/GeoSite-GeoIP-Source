@@ -1,5 +1,0 @@
-# AS153187 (WUCHUNYU-AS-AP)
-# Wu Chunyu
-#
-2406:840:fc50::/46
-2406:840:fef6::/48

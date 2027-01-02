@@ -1,4 +1,0 @@
-# AS63555 (CNBIDCC)
-# Beijing Beilong Yunhai Network Data Technology Corporation
-#
-2400:9580:300::/48

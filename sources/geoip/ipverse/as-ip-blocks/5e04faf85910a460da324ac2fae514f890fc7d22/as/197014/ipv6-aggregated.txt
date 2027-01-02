@@ -1,4 +1,0 @@
-# AS197014 (WINAMAX)
-# Winamax SAS
-#
-2001:67c:2024::/48

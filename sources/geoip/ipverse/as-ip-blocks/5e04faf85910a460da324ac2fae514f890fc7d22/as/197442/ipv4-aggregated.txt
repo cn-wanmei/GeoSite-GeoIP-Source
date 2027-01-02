@@ -1,4 +1,0 @@
-# AS197442 (NETWORKLAYER-MB)
-# NetworkLayer MB
-#
-206.109.198.0/24

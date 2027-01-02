@@ -1,4 +1,0 @@
-# AS212064 (TOLL-NO)
-# Tolletaten ORGL
-#
-2a05:6140::/32

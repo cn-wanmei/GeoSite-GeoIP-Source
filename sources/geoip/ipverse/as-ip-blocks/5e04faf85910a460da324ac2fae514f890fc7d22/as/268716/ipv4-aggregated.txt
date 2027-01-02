@@ -1,4 +1,0 @@
-# AS268716 (ASSOCIACAO-GIGACANDANGA)
-# Associação GigaCandanga
-#
-45.171.100.0/22

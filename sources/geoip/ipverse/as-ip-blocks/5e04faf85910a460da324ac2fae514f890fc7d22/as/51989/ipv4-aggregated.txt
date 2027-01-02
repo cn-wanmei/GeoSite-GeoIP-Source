@@ -1,4 +1,0 @@
-# AS51989 (GRADRI-AS)
-# Grad Rijeka-Gradsko Vijece
-#
-46.31.136.0/21

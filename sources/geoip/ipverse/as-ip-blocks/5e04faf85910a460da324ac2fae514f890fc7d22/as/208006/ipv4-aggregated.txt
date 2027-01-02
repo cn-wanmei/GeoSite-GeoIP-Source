@@ -1,5 +1,0 @@
-# AS208006 (ARVANCLOUD-CDN)
-# NetConnect Innovations LLC
-#
-37.32.3.0/24
-185.215.232.0/22

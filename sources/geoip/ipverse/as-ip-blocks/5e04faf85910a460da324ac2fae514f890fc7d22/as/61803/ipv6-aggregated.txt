@@ -1,4 +1,0 @@
-# AS61803 (PROVEDOR-CORPORATIVO-INTERNET)
-# Provedor Corporativo Internet Ltda
-#
-2804:1990::/32

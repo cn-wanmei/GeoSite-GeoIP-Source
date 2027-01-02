@@ -1,6 +1,0 @@
-# AS219082 (BOUGH)
-# Bough Limited
-#
-2a0f:b240:a4::/48
-2a0f:b240:c0::/46
-2a0f:b240:c4::/47

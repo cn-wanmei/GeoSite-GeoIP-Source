@@ -1,3 +1,0 @@
-# AS64284 (CIC-AS-PRIMARY)
-# CoolSys Commercial & Industrial Solutions Inc.
-#

@@ -1,4 +1,0 @@
-# AS37915 (KE-NET)
-# Wakayama Prefectural Government
-#
-202.13.224.0/21

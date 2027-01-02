@@ -1,4 +1,0 @@
-# AS47482 (SPECTRE)
-# Spectre Operations B.V.
-#
-45.66.32.0/23

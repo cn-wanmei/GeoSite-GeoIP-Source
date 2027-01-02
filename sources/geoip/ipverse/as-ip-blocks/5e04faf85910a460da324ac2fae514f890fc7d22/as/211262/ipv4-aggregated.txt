@@ -1,4 +1,0 @@
-# AS211262 (ANDAMUR)
-# GP Limite Andamur SL
-#
-37.252.220.0/24

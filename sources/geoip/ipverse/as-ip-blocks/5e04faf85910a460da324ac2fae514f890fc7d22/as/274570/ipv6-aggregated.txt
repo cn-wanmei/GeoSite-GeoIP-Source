@@ -1,4 +1,0 @@
-# AS274570 (BOA-NET)
-# Boa Net LTDA
-#
-2804:961c::/32

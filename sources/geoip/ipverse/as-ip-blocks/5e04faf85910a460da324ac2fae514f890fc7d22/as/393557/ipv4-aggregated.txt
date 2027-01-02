@@ -1,4 +1,0 @@
-# AS393557 (PCMC)
-# Park City Municipal Corporation
-#
-192.55.120.0/24

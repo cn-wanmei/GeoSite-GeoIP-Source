@@ -1,4 +1,0 @@
-# AS210131 (INTERNET)
-# Novalink LLC
-#
-185.247.2.0/23

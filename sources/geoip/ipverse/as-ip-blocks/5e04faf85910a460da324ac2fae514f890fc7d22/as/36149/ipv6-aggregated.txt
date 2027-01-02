@@ -1,4 +1,0 @@
-# AS36149 (HAWAIIAN-TELCOM)
-# Hawaiian Telcom Services Company Inc.
-#
-2607:f9a0::/32

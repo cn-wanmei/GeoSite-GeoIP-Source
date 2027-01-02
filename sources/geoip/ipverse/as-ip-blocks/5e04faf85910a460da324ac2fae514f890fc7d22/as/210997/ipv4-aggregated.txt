@@ -1,4 +1,0 @@
-# AS210997 (AS-SOFTCOMTECH)
-# SCTECH Sp. z o.o.
-#
-77.65.217.0/24

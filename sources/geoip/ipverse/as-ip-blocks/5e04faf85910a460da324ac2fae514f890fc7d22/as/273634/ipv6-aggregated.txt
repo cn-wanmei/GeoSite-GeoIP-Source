@@ -1,4 +1,0 @@
-# AS273634 (G-LINK-TELECOMUNICACOES)
-# G-Link Telecomunicações Ltda.
-#
-2804:89e8::/32

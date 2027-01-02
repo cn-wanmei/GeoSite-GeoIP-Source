@@ -1,4 +1,0 @@
-# AS138894 (IDNIC-ASLIRI-AS-ID)
-# PT ASLI Rancangan Indonesia
-#
-103.141.40.0/23

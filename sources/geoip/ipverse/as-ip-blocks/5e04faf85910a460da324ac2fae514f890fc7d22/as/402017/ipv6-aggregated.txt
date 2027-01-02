@@ -1,4 +1,0 @@
-# AS402017 (RAFASN01)
-# Radiologic Associates of Fredericksburg LTD.
-#
-2602:f543::/36

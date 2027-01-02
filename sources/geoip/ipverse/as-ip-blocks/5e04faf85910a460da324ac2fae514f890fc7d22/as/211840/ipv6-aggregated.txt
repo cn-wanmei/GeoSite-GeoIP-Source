@@ -1,4 +1,0 @@
-# AS211840 (BAJANSEN)
-# Bernardus Jansen
-#
-2001:67c:a94::/48

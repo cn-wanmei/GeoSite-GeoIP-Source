@@ -1,4 +1,0 @@
-# AS219159 (TURK-CELL)
-# Turkcell LLC
-#
-46.32.172.0/24

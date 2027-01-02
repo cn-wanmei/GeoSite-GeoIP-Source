@@ -1,5 +1,0 @@
-# AS28068 (UNIVERSIDAD-NACIONAL-SAN-LUIS)
-# Universidad Nacional de San Luis
-#
-2800:110:3400::/48
-2801:10:5::/48

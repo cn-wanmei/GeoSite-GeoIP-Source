@@ -1,4 +1,0 @@
-# AS42647 (SHVA)
-# Automatic Bank Services Limited
-#
-193.142.151.0/24

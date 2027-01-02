@@ -1,3 +1,0 @@
-# AS134479 (DNSBD1-AP)
-# DNSBD
-#

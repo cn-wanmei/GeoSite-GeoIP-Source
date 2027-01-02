@@ -1,4 +1,0 @@
-# AS266599 (CR-TECHNOLOGIE)
-# CR Technologie
-#
-2804:3e7c::/32

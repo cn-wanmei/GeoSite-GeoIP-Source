@@ -1,4 +1,0 @@
-# AS25070 (COMARCH-AS)
-# Comarch Sp. z o.o.
-#
-2001:678:504::/48

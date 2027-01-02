@@ -1,4 +1,0 @@
-# AS61351 (LINFOSYS)
-# Linfosys BV
-#
-185.206.140.0/22

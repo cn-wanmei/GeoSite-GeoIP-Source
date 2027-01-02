@@ -1,4 +1,0 @@
-# AS20909 (UNIVIO)
-# UNIVIO Sp. z o.o.
-#
-2001:67c:15c4::/48

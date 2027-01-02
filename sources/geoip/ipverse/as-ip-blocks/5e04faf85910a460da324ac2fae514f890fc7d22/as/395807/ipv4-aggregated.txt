@@ -1,4 +1,0 @@
-# AS395807 (AS-SELKIR)
-# Selkirk College
-#
-199.60.144.0/21

@@ -1,4 +1,0 @@
-# AS140971 (TENAGANASIONALBERHAD-AS-AP)
-# Tenaga Nasional Berhad
-#
-103.154.14.0/23

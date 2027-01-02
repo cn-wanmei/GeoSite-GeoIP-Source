@@ -1,4 +1,0 @@
-# AS218543 (EASYIX)
-# EasyIX Networks Limited
-#
-217.216.148.0/24

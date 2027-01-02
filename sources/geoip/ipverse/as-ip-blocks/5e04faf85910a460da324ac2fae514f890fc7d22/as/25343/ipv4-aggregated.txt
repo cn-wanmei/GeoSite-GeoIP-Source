@@ -1,4 +1,0 @@
-# AS25343 (COVENTRY-AS)
-# Coventry University
-#
-81.208.128.0/20

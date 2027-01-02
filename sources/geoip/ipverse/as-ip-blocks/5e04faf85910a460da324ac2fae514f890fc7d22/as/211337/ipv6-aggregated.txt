@@ -1,4 +1,0 @@
-# AS211337 (AS211337)
-# Alexander Gummenscheimer
-#
-2a0e:97c0:860::/48

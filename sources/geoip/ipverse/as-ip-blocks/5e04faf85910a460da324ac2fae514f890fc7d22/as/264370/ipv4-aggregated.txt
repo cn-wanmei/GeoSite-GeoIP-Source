@@ -1,4 +1,0 @@
-# AS264370 (LWART-SOLUCOES-AMBIENTAIS)
-# Lwart Solucoes Ambientais Ltda.
-#
-192.160.50.0/24

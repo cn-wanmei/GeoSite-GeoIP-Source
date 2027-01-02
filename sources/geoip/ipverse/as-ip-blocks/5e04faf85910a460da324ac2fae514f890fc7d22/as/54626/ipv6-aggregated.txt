@@ -1,3 +1,0 @@
-# AS54626 (ANALOG-DEVICES)
-# Analog Devices Inc.
-#

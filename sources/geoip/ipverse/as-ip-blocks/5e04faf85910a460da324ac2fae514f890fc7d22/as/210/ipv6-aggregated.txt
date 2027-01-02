@@ -1,4 +1,0 @@
-# AS210 (WEST-NET-WEST)
-# Utah Education Network
-#
-2001:1948::/32

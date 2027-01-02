@@ -1,4 +1,0 @@
-# AS11901 (COSWAN)
-# County of Sacramento
-#
-208.79.244.0/22

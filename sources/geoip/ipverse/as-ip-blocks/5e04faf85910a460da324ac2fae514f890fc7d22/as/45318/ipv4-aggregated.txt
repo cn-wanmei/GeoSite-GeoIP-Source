@@ -1,5 +1,0 @@
-# AS45318 (IDNIC-ITERA-AS-ID)
-# Institut Teknologi Sumatera
-#
-103.211.143.0/24
-103.213.117.0/24

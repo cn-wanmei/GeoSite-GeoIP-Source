@@ -1,4 +1,0 @@
-# AS20075 (RFERL-ORG)
-# Radio Free Europe
-#
-38.100.22.0/24

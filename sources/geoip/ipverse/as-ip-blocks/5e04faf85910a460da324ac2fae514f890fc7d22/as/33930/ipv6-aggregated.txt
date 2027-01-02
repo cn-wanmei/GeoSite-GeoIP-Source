@@ -1,5 +1,0 @@
-# AS33930 (CLOUD-TEMPLE)
-# Cloud Temple SAS
-#
-2a02:668::/36
-2a02:668:9000::/36

@@ -1,4 +1,0 @@
-# AS136437 (TRANSUNION-AS-AP)
-# TransUnion Global Technology Center LLP
-#
-103.112.160.0/23

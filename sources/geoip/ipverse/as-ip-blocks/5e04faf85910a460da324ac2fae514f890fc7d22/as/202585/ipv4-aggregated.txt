@@ -1,4 +1,0 @@
-# AS202585 (BGP-RODEO)
-# Nick Bouwhuis
-#
-157.173.75.0/24

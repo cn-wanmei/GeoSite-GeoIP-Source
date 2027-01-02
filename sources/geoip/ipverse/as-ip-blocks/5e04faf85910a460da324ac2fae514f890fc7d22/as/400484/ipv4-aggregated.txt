@@ -1,4 +1,0 @@
-# AS400484 (NMC-1441)
-# Natividad Medical Center
-#
-12.177.137.0/24

@@ -1,4 +1,0 @@
-# AS262940 (SILVA-GONCALVES-INFORMATICA)
-# Silva & Gonçalves Informática Ltda
-#
-177.129.204.0/22

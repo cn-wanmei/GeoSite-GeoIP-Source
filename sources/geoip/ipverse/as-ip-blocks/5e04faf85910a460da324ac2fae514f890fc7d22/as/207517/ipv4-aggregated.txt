@@ -1,4 +1,0 @@
-# AS207517 (HAK-AS)
-# Hrvatski autoklub
-#
-84.252.105.0/24

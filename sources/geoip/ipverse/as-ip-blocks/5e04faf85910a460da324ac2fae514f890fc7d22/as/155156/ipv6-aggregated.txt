@@ -1,4 +1,0 @@
-# AS155156 (DIGITALLINK-AS-AP)
-# Digital Link
-#
-2001:df7:f340::/48

@@ -1,4 +1,0 @@
-# AS206161 (VOIDPTR)
-# Val Steinger
-#
-44.31.160.0/24

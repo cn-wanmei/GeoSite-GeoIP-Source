@@ -1,3 +1,0 @@
-# AS123 (LOGAIRCOMNET)
-# Air Force Systems Networking
-#

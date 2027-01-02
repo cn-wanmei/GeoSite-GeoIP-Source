@@ -1,4 +1,0 @@
-# AS329044 (SURF-NET-AS)
-# Surf Net Solutions Limited
-#
-102.216.84.0/22

@@ -1,4 +1,0 @@
-# AS199124 (MEGALIMITED)
-# MEGA Privacy Kft.
-#
-2a09:a380::/40

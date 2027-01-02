@@ -1,4 +1,0 @@
-# AS61920 (LINK-EXPLORER)
-# Link Explorer
-#
-2804:1820::/32

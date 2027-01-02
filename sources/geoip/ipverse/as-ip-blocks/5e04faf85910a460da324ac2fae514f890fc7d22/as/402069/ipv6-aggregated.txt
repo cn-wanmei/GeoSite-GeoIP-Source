@@ -1,5 +1,0 @@
-# AS402069 (MONETA)
-# Moneta Solutions Inc
-#
-2602:f525:8::/48
-2602:f525:77::/48

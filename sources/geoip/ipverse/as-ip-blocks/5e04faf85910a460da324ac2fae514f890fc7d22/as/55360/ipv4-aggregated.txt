@@ -1,6 +1,0 @@
-# AS55360 (HEADSTRONG-INDIA-AS-AP)
-# Headstrong Services India Pvt. Ltd.
-#
-103.11.20.0/24
-202.58.228.0/24
-202.129.215.0/24

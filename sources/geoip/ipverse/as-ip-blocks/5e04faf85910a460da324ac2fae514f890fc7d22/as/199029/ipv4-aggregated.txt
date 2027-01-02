@@ -1,4 +1,0 @@
-# AS199029 (WORLD-REGISTRY-OF-INTERNET-DOMAINS-AS)
-# World Registry of Internet Domains LTD
-#
-91.241.64.0/22

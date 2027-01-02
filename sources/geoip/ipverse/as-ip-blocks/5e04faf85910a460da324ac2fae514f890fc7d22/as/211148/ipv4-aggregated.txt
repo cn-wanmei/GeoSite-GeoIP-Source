@@ -1,4 +1,0 @@
-# AS211148 (NETFORYOU)
-# Netforyou sp. z o.o.
-#
-193.242.186.0/24

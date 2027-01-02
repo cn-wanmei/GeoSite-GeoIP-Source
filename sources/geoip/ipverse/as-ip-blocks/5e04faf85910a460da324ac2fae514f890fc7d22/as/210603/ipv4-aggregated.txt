@@ -1,4 +1,0 @@
-# AS210603 (OMID-ENTREPRENEURSHIP-FUND)
-# omid entrepreneurship fund plc
-#
-109.107.131.0/24

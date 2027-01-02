@@ -1,4 +1,0 @@
-# AS60514 (NGN)
-# NextGenNetwork SRL
-#
-2001:67c:df4::/48

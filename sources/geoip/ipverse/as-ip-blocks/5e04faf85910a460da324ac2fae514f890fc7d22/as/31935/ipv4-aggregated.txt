@@ -1,4 +1,0 @@
-# AS31935 (APOG-NORFOLK)
-# Boldyn Networks Higher Ed LLC
-#
-76.78.144.0/24

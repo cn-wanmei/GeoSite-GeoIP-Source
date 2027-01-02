@@ -1,4 +1,0 @@
-# AS212894 (VIONETWORKS-AS)
-# vio:networks GmbH
-#
-2001:67c:2850::/48

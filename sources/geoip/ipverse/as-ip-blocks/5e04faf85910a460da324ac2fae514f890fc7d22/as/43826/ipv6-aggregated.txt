@@ -1,4 +1,0 @@
-# AS43826 (SPNETRU-AS)
-# CSIT LLC
-#
-2a06:e600::/29

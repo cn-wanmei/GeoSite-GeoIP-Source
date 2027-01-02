@@ -1,4 +1,0 @@
-# AS26258 (BASF-CORP)
-# BASF Corporation
-#
-2620:123:c000::/36

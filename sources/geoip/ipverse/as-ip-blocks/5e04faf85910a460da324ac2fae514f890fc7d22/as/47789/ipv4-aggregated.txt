@@ -1,4 +1,0 @@
-# AS47789 (REGSETI-AS)
-# Regionalniye Seti Ltd.
-#
-91.205.52.0/22

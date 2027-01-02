@@ -1,4 +1,0 @@
-# AS57420 (FORATELECOM-AS)
-# LLC Foratelecom
-#
-178.249.128.0/21

@@ -1,4 +1,0 @@
-# AS213359 (MAZEL-BIZ-AS)
-# Jan Korinek
-#
-193.34.80.0/24

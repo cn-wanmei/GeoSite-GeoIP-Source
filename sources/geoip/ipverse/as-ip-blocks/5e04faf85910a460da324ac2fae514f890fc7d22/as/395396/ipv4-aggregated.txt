@@ -1,4 +1,0 @@
-# AS395396 (AAH-OAHU)
-# Alert Alarm Hawaii
-#
-206.169.152.0/24

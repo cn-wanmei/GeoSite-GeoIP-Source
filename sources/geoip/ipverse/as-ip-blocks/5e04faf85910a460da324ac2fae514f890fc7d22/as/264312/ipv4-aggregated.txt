@@ -1,4 +1,0 @@
-# AS264312 (DEPARTAMENTO-POLICIA-RODOVIARIA)
-# Departamento de Polícia Rodoviária Federal
-#
-138.122.112.0/22

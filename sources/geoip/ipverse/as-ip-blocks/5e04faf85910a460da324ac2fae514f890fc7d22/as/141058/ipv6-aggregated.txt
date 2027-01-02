@@ -1,4 +1,0 @@
-# AS141058 (IDNIC-SOPPENGKAB-AS-ID)
-# Pemerintah Kabupaten Soppeng
-#
-2401:c420::/32

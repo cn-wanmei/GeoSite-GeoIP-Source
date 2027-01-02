@@ -1,4 +1,0 @@
-# AS137257 (LOCALHOST-AS-AP)
-# Localhost Limited
-#
-103.106.64.0/23

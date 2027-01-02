@@ -1,4 +1,0 @@
-# AS15230 (WARREN-GENERAL-HOSPITAL)
-# Warren General Hospital
-#
-204.76.157.0/24

@@ -1,4 +1,0 @@
-# AS64160 (NIMBLYNET-LIMITED)
-# NimblyNet Limited
-#
-2803:e510::/32

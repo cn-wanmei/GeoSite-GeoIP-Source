@@ -1,4 +1,0 @@
-# AS149833 (WRKPODINC-PH-AS-AP)
-# Wrkpod Inc.
-#
-103.187.140.0/23

@@ -1,4 +1,0 @@
-# AS25619 (AIROSURF)
-# Chisholm Broadband LLC
-#
-162.250.152.0/21

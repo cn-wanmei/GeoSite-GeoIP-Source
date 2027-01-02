@@ -1,4 +1,0 @@
-# AS30775 (MKS-AS)
-# UAB Worldline Lietuva
-#
-193.29.39.0/24

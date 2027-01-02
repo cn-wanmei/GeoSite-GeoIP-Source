@@ -1,4 +1,0 @@
-# AS263672 (CONSULT-TELECOM-PROVEDOR)
-# Consult Telecom Provedor LTDA ME
-#
-2804:1158::/32

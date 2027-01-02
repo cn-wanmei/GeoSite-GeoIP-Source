@@ -1,4 +1,0 @@
-# AS36908 (VTL-ASN)
-# Vodacom Tanzania Ltd
-#
-2c0f:fcf0::/32

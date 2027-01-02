@@ -1,4 +1,0 @@
-# AS21808 (PRLSS)
-# Infobip Voice Inc.
-#
-2604:fec0::/32

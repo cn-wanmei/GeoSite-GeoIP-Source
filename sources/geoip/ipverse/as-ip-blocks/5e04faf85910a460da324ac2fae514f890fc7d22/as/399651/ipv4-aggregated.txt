@@ -1,6 +1,0 @@
-# AS399651 (TBBK-USCOLO01)
-# The Bancorp Incorporated
-#
-192.51.48.0/24
-199.120.210.0/24
-204.77.161.0/24

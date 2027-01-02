@@ -1,4 +1,0 @@
-# AS21647 (LIGHTBOARD-INFRA)
-# Lightboard Realty
-#
-2602:f9c6::/40

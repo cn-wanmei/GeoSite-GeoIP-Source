@@ -1,4 +1,0 @@
-# AS212911 (TAB-DIGITAL)
-# SIA Network Operations Center
-#
-185.220.119.0/24

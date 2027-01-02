@@ -1,4 +1,0 @@
-# AS29452 (SECURA-AS)
-# Secura Hosting Ltd
-#
-2001:4b08::/32

@@ -1,4 +1,0 @@
-# AS56654 (AS56654)
-# Infinity Telecom SRL
-#
-2a04:f980::/29

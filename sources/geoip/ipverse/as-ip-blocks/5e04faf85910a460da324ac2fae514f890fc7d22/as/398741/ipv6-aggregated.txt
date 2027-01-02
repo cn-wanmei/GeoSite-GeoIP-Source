@@ -1,4 +1,0 @@
-# AS398741 (AS-VERTEXLINK-01)
-# VertexLink Inc
-#
-2602:f959::/40

@@ -1,4 +1,0 @@
-# AS21134 (ASN-DATAMANAGEMENT-RM)
-# Data Management S.r.l.
-#
-193.109.104.0/22

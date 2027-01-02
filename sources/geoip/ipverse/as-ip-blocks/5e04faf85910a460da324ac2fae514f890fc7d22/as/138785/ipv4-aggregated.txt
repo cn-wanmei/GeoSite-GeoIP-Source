@@ -1,4 +1,0 @@
-# AS138785 (INFYBPM-AS-IN)
-# Infosys BPM Limited
-#
-103.138.132.0/23

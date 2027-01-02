@@ -1,4 +1,0 @@
-# AS196824 (OKEAN-AS)
-# SE: Pugachevskaya Vera Vladimirovna
-#
-91.102.176.0/22

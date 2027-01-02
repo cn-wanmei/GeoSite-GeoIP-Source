@@ -1,4 +1,0 @@
-# AS51811 (LOKOBANK-AS)
-# Commercial Bank LOCKO-Bank JSC
-#
-91.205.180.0/22

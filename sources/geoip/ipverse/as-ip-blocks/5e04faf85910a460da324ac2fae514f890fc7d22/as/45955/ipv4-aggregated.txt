@@ -1,4 +1,0 @@
-# AS45955 (PHILLIPCAPTIAL-IN)
-# PhillipCapital (India) Private Limited
-#
-202.134.52.0/24

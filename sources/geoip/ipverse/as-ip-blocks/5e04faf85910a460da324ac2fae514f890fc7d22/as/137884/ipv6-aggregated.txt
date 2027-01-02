@@ -1,4 +1,0 @@
-# AS137884 (GNS-AS-AP)
-# Gazipur Network System
-#
-2402:f940::/32

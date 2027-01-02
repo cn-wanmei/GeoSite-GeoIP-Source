@@ -1,4 +1,0 @@
-# AS44384 (CROSSAN)
-# Crossan CableComm Ltd
-#
-2a02:5240::/32

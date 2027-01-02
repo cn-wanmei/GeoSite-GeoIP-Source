@@ -1,4 +1,0 @@
-# AS14306 (GLAXOSMITHKLINE)
-# GlaxoSmithKline
-#
-152.51.48.0/24

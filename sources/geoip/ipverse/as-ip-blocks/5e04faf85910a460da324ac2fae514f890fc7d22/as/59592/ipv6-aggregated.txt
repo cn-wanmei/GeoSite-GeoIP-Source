@@ -1,4 +1,0 @@
-# AS59592 (BACKBONE-AS)
-# intercolo GmbH
-#
-2a00:ccc4::/32

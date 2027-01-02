@@ -1,4 +1,0 @@
-# AS329680 (MICHCOM-IX-MGMT)
-# Michcom-IX
-#
-196.49.124.0/24

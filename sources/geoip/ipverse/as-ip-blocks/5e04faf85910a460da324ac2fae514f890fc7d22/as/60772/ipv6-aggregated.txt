@@ -1,4 +1,0 @@
-# AS60772 (SKYTV-AS)
-# Sky Italia srl
-#
-2a00:83a0::/32

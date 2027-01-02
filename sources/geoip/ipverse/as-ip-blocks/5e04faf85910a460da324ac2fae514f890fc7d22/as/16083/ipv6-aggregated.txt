@@ -1,4 +1,0 @@
-# AS16083 (STACK-AS)
-# StackNet Service LLC
-#
-2a00:eb9::/32

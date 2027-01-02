@@ -1,4 +1,0 @@
-# AS150988 (IDNIC-NUSANTARASAKTI-AS-ID)
-# PT Nusa Surya Ciptadana
-#
-103.252.160.0/24

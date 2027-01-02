@@ -1,4 +1,0 @@
-# AS263244 (IPERACTIVE)
-# Iperactive SA
-#
-2800:cb0::/32

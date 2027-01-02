@@ -1,4 +1,0 @@
-# AS43381 (MOD-AS)
-# Israel Ministry Of Defence
-#
-195.160.240.0/22

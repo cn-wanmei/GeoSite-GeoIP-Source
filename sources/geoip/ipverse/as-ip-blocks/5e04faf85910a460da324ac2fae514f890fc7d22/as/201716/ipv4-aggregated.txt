@@ -1,4 +1,0 @@
-# AS201716 (BAN)
-# AAS Baltijas Apdrosinasanas Nams
-#
-159.148.38.0/24

@@ -1,4 +1,0 @@
-# AS155140 (BAYCOMMUNICATION-AS-AP)
-# Bay Communication
-#
-141.229.90.0/23

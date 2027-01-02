@@ -1,4 +1,0 @@
-# AS45648 (BELLTELE-AS-IN)
-# Bell Teleservices India Pvt Ltd
-#
-2400:d280::/32

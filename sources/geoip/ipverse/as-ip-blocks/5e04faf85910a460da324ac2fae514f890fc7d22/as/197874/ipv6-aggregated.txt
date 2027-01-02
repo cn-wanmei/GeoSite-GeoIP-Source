@@ -1,4 +1,0 @@
-# AS197874 (LHM-AS-LAB)
-# Landeshauptstadt Muenchen it@M
-#
-2001:67c:22ec::/48

@@ -1,4 +1,0 @@
-# AS48451 (PRE-AS)
-# Prazska energetika a.s.
-#
-94.124.40.0/21

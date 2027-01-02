@@ -1,4 +1,0 @@
-# AS51193 (INBANK-AS)
-# OOO Inbank
-#
-91.216.198.0/24

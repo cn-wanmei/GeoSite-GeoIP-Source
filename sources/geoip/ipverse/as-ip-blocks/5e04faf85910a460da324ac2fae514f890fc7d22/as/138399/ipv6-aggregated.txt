@@ -1,4 +1,0 @@
-# AS138399 (VADACOMLIMITED-AS-AP)
-# Vadacom Limited
-#
-2403:e040::/32

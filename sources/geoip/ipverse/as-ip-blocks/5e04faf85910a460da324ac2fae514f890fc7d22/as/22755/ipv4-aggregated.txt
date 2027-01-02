@@ -1,4 +1,0 @@
-# AS22755 (DAVISVISION-ASN)
-# Davis Vision Inc.
-#
-134.195.63.0/24

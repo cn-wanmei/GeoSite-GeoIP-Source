@@ -1,4 +1,0 @@
-# AS141035 (AMSTAR1-AS-AP)
-# Amstar Telecommunications Pty Ltd
-#
-165.101.232.0/23

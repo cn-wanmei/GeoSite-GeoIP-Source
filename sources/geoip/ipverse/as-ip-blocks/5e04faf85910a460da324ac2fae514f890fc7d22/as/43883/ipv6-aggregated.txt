@@ -1,3 +1,0 @@
-# AS43883 (CITY-AS)
-# Citynet OU
-#

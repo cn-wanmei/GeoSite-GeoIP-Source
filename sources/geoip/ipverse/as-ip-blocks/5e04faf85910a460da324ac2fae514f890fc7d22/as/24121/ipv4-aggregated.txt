@@ -1,3 +1,0 @@
-# AS24121 (ASN-EQIX-OSAKA-AP)
-# Equinix Asia Pacific Pte Ltd
-#

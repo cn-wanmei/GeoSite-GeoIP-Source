@@ -1,4 +1,0 @@
-# AS45495 (INTERCHANGE-AS-VU-AP)
-# Interchange Limited
-#
-202.4.251.0/24

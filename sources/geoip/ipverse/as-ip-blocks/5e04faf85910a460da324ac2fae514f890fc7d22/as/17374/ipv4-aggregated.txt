@@ -1,4 +1,0 @@
-# AS17374 (WALMART)
-# Walmart Inc.
-#
-161.163.64.0/23

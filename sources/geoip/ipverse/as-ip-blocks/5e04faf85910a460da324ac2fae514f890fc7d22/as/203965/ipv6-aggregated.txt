@@ -1,4 +1,0 @@
-# AS203965 (ASAVM)
-# FRITZ! Technology GmbH
-#
-2a06:9380::/29

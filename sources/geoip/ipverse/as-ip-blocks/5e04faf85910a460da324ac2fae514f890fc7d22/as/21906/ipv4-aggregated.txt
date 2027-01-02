@@ -1,3 +1,0 @@
-# AS21906 (ZOSCLOUD-LLC)
-# ZosCloud LLC
-#

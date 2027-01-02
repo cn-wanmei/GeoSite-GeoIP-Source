@@ -1,4 +1,0 @@
-# AS394816 (GROCERYOUTLET)
-# Grocery Outlet Inc.
-#
-209.234.202.0/24

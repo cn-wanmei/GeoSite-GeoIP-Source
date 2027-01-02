@@ -1,4 +1,0 @@
-# AS141696 (IDNIC-ALNETWORK-ID)
-# PT Anugerah Lintas Network
-#
-160.236.229.0/24

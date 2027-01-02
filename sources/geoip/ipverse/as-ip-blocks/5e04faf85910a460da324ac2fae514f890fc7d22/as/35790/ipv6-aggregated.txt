@@ -1,5 +1,0 @@
-# AS35790 (SE-SAPPA)
-# Aktiebolaget Sappa
-#
-2a0b:cdc0::/32
-2a0b:cdc2::/32

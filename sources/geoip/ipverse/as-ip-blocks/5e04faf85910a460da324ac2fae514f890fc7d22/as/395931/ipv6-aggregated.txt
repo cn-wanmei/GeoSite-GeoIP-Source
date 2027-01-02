@@ -1,4 +1,0 @@
-# AS395931 (ACECLOUD-01)
-# Real Time Cloud Services LLC
-#
-2402:61a0:2000::/36

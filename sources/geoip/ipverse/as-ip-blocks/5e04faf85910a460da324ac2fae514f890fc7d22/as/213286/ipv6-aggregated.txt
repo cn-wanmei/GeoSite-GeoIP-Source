@@ -1,4 +1,0 @@
-# AS213286 (VERVETECHPK)
-# Junaid Uppal
-#
-2a10:2f00:131::/48

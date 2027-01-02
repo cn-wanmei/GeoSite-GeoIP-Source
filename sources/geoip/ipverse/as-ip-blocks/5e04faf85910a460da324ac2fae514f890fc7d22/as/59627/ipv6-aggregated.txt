@@ -1,4 +1,0 @@
-# AS59627 (DOCKER-RU-AS)
-# Docker LTD
-#
-2a04:8581::/32

@@ -1,4 +1,0 @@
-# AS395465 (APOG-UNCC-SOUTH)
-# Boldyn Networks Higher Ed LLC
-#
-64.189.16.0/23

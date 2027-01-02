@@ -1,4 +1,0 @@
-# AS214550 (NETSOLUTIONS)
-# Netsolutions Servicios de Telecomunicaciones SL
-#
-2a14:73c0::/29

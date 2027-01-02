@@ -1,4 +1,0 @@
-# AS48215 (BALHOST-AS)
-# Duhan Berk Bal
-#
-179.61.207.0/24

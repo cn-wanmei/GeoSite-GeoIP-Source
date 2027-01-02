@@ -1,4 +1,0 @@
-# AS140073 (DIGITALSYNAPSE-AS-AP)
-# Digital Synapse
-#
-103.147.168.0/23

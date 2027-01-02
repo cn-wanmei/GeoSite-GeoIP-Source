@@ -1,4 +1,0 @@
-# AS35145 (NYATWORK)
-# iDea Leaper Innovation Inc.
-#
-2a0e:800::/48

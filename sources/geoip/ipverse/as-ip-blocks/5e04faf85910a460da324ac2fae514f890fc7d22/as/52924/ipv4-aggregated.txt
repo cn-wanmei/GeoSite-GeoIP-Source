@@ -1,4 +1,0 @@
-# AS52924 (NEXCESS-SOLUCOES-REDES)
-# NEXCESS Soluções de Redes Ltda.
-#
-177.184.224.0/20

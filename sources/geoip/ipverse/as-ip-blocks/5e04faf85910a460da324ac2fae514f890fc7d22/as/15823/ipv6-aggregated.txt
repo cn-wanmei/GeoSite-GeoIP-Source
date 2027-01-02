@@ -1,3 +1,0 @@
-# AS15823 (RADWARE-AS)
-# Radware Ltd.
-#

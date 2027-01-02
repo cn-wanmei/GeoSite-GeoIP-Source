@@ -1,4 +1,0 @@
-# AS33273 (CURRENT-HIGH-SPEED)
-# Current Inc.
-#
-2602:f7fe::/40

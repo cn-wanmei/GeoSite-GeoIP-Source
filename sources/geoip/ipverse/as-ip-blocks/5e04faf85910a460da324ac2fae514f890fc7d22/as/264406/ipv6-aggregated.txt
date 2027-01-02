@@ -1,4 +1,0 @@
-# AS264406 (CONTILNET-TELECOM-STAFF)
-# ContilNet Telecom - Staff Computer EIRELI
-#
-2804:1e08::/32

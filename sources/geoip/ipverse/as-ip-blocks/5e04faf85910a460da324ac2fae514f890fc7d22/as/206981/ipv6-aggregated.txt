@@ -1,4 +1,0 @@
-# AS206981 (TERITUMDEVELOPMENT)
-# Christopher Mountford
-#
-2a06:1285:dead::/48

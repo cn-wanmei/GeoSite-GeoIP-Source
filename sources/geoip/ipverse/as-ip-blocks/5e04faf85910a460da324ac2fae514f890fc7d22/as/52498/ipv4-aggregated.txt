@@ -1,4 +1,0 @@
-# AS52498 (LA-CORDILLERANA)
-# La Cordillerana S.A.
-#
-191.97.28.0/22

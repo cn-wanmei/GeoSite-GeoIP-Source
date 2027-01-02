@@ -1,4 +1,0 @@
-# AS270509 (TURBINADO-TELECOM)
-# Turbinado Telecom Ltda - ME
-#
-2804:6d0c::/32

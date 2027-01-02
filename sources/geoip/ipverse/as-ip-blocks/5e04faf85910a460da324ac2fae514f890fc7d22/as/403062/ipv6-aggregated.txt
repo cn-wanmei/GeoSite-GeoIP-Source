@@ -1,4 +1,0 @@
-# AS403062 (SIGNAL24)
-# Zyno Consulting
-#
-2602:f2ac::/47

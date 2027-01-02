@@ -1,4 +1,0 @@
-# AS33921 (LEBARA-AS)
-# Lebara Ltd
-#
-2a13:a380::/40

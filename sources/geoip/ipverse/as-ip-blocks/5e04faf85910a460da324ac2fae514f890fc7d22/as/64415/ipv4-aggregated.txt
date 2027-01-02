@@ -1,5 +1,0 @@
-# AS64415 (CONNECTBIT-AS)
-# Ashgoal Limited
-#
-185.100.248.0/23
-185.100.250.0/24

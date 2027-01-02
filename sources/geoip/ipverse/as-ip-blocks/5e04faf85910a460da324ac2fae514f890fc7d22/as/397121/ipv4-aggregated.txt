@@ -1,4 +1,0 @@
-# AS397121 (KAMAN-AS-1)
-# Kaman Corporation
-#
-149.158.240.0/22

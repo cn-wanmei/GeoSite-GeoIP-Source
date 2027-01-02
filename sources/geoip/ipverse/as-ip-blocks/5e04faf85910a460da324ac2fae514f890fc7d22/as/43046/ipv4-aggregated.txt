@@ -1,5 +1,0 @@
-# AS43046 (DEVICE-SYSTEMS)
-# Device Systems SRL
-#
-91.229.0.0/23
-195.191.160.0/23

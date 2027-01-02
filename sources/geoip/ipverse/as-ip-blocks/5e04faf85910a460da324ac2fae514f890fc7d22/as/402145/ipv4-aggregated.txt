@@ -1,4 +1,0 @@
-# AS402145 (GALACTIC)
-# Galactic Services LLC
-#
-199.245.180.0/24

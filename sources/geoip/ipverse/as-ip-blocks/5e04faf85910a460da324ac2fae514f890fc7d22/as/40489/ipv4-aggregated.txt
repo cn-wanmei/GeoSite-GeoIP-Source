@@ -1,4 +1,0 @@
-# AS40489 (ALMOCORP)
-# ALMO Corporation
-#
-65.168.234.0/24

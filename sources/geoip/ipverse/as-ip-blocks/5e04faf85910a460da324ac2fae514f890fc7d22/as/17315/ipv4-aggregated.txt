@@ -1,4 +1,0 @@
-# AS17315 (OTELCO-CORP)
-# GoNetSpeed
-#
-216.220.235.0/24

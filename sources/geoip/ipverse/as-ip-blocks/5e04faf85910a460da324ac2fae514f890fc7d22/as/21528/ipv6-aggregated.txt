@@ -1,4 +1,0 @@
-# AS21528 (ALASCONNECT)
-# AlasConnect Inc.
-#
-2604:8000::/32

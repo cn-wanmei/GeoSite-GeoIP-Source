@@ -1,4 +1,0 @@
-# AS153363 (CHCL-AS-AP)
-# Cloud HM Company Limited
-#
-160.187.249.0/24

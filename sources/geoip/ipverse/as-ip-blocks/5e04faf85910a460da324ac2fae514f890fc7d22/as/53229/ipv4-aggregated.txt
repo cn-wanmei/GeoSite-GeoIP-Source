@@ -1,4 +1,0 @@
-# AS53229 (INDUSTRIAS-ARTEB)
-# Industrias Arteb S.A
-#
-186.251.232.0/22

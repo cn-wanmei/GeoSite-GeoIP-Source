@@ -1,4 +1,0 @@
-# AS137113 (SIMPLEX-AS-IN)
-# Simplex Broadband Private Limited
-#
-2400:8c20::/32

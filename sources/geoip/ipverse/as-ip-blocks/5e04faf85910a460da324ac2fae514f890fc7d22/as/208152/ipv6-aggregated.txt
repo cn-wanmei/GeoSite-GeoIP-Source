@@ -1,4 +1,0 @@
-# AS208152 (CLOUDNETWORKS)
-# Cloud Networks B.V.
-#
-2a13:86c0::/29

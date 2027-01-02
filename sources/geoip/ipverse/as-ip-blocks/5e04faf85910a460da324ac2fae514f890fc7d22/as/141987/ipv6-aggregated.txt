@@ -1,4 +1,0 @@
-# AS141987 (PROGENET-AS-AP)
-# Progenet Innovations Sdn Bhd
-#
-2001:df7:2980::/48

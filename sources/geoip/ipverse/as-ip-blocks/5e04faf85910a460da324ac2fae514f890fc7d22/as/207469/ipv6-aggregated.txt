@@ -1,4 +1,0 @@
-# AS207469 (SUNGYULI)
-# Sung Yu Li
-#
-2a0f:5707:ffe0::/48

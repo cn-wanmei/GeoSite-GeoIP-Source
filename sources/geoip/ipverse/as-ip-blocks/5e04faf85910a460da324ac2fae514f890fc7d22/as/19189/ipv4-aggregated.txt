@@ -1,5 +1,0 @@
-# AS19189 (PULSEPOINT)
-# Pulsepoint Inc
-#
-74.214.192.0/22
-198.148.26.0/24

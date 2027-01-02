@@ -1,4 +1,0 @@
-# AS25670 (THINKCSC)
-# Ideal Integrations LLC
-#
-2620:12e:3000::/44

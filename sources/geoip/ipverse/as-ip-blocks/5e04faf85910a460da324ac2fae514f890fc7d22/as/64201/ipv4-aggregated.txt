@@ -1,4 +1,0 @@
-# AS64201 (PUREIP)
-# Pure IP US LLC
-#
-38.109.158.0/23

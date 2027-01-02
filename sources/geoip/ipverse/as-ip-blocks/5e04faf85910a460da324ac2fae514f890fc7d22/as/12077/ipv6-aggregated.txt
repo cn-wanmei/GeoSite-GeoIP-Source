@@ -1,4 +1,0 @@
-# AS12077 (SUBCONSCIOUS)
-# Subconscious
-#
-2602:f9ae::/40

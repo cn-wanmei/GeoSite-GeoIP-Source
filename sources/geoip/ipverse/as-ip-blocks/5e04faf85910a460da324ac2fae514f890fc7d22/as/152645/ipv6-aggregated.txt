@@ -1,4 +1,0 @@
-# AS152645 (FLEXTECHINC-AS-AP)
-# Flextech Inc.
-#
-2401:89e0::/32

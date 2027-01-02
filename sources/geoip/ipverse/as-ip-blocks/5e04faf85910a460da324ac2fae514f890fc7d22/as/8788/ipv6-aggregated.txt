@@ -1,4 +1,0 @@
-# AS8788 (ADAMANT)
-# ADAMANT Ltd.
-#
-2a00:e780::/32

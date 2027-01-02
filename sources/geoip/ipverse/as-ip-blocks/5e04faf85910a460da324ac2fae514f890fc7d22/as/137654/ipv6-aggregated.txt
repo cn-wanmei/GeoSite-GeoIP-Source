@@ -1,4 +1,0 @@
-# AS137654 (NETSTRA-AS-IN)
-# Netstra Communications Pvt Ltd
-#
-2001:df2:cbc0::/48

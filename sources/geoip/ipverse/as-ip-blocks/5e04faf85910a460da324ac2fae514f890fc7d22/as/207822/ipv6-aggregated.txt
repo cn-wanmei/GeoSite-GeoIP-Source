@@ -1,5 +1,0 @@
-# AS207822 (NPK-MSA-AS)
-# NPK Morsvyazavtomatica LLC
-#
-2001:678:b98::/48
-2a0a:f00::/29

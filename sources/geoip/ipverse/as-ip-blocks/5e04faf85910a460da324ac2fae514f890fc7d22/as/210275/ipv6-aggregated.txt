@@ -1,4 +1,0 @@
-# AS210275 (SITCO-AS)
-# Saudi Information Technology Company CJSC
-#
-2a13:2400::/29

@@ -1,4 +1,0 @@
-# AS42579 (SARGASSO-EU-AS)
-# Comtec Enterprises Ltd
-#
-2a01:550::/32

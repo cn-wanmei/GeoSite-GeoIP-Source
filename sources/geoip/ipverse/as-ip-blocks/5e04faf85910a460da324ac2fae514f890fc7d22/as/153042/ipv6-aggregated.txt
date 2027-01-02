@@ -1,3 +1,0 @@
-# AS153042 (BEGPL-AS-AP)
-# Binary Evolution
-#

@@ -1,4 +1,0 @@
-# AS200097 (LINKSMA-AS)
-# Linksma d.o.o.
-#
-2a13:3280::/29

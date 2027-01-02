@@ -1,4 +1,0 @@
-# AS45706 (TGG-AS-ID)
-# Tele Globe Global PT
-#
-2406:a300::/32

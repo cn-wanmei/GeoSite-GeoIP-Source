@@ -1,3 +1,0 @@
-# AS57682 (HVDS-AS)
-# TOV HOST VDS
-#

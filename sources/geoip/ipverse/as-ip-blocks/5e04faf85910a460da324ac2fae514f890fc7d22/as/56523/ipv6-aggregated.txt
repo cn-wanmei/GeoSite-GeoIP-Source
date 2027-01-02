@@ -1,4 +1,0 @@
-# AS56523 (AMELEKTRONIK)
-# Marek Michalkiewicz trading as AMELEK.NET
-#
-2a04:7840::/32

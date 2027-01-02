@@ -1,4 +1,0 @@
-# AS401598 (JUNO)
-# Panchal LLC
-#
-2602:f73c::/40

@@ -1,4 +1,0 @@
-# AS62443 (AKWA)
-# Nicolas VUILLERMET
-#
-194.39.255.0/24

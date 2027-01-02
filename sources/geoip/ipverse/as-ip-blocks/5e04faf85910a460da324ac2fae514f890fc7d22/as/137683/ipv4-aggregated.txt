@@ -1,4 +1,0 @@
-# AS137683 (NIMBUSAD-AS)
-# Nimbus Adcom Pvt Ltd
-#
-103.119.220.0/23

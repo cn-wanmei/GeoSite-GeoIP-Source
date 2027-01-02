@@ -1,4 +1,0 @@
-# AS62450 (STALCO-AS)
-# Informational-measuring systems Ltd.
-#
-185.35.160.0/22

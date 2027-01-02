@@ -1,3 +1,0 @@
-# AS59120 (TINS-NET)
-# Tsukuba Internet Service Corporation
-#

@@ -1,3 +1,0 @@
-# AS63655 (HWDGNET)
-# Huawei Technologies Co. Ltd
-#

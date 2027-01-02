@@ -1,4 +1,0 @@
-# AS396514 (CI-AS)
-# Carey International Inc.
-#
-169.197.74.0/24

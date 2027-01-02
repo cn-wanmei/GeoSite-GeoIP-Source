@@ -1,4 +1,0 @@
-# AS263591 (STONE-TELECOMUNICACOES)
-# Stone Telecomunicações LTDA ME
-#
-177.10.44.0/22

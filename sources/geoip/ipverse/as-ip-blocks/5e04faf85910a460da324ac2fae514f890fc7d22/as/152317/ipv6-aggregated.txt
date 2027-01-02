@@ -1,4 +1,0 @@
-# AS152317 (WPDA-AS-AP)
-# Wangdue Phodrang Dzongkhag Administration
-#
-2401:b760::/32

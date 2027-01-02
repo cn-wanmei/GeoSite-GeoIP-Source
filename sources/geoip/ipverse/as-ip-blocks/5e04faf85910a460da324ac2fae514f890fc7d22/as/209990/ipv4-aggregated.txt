@@ -1,4 +1,0 @@
-# AS209990 (KARMUZ)
-# Diyaaeldin Moustafa trading as Karmuz
-#
-185.214.243.0/24

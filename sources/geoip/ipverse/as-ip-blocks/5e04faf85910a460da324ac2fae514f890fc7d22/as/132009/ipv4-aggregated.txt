@@ -1,4 +1,0 @@
-# AS132009 (EASYBUY-AS-AP)
-# True Internet Co. Ltd.
-#
-155.117.3.0/24

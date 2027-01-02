@@ -1,4 +1,0 @@
-# AS33975 (NETCONSULT-AS)
-# NetConsult Ltd
-#
-185.84.94.0/23

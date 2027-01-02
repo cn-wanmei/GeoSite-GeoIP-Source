@@ -1,4 +1,0 @@
-# AS12605 (LIWEST-AT)
-# LIWEST Kabelmedien GmbH
-#
-2a00:cf8::/32

@@ -1,4 +1,0 @@
-# AS53723 (ROUTESI-MAIN)
-# Routesi LLC
-#
-66.85.68.0/24

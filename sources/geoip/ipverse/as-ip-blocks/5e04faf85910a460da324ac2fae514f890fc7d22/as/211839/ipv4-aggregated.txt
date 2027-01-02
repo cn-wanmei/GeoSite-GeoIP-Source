@@ -1,4 +1,0 @@
-# AS211839 (SEEDIT4ME)
-# JMT Paso Limited
-#
-193.163.71.0/24

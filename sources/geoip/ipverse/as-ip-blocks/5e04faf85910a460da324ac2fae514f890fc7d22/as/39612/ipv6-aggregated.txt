@@ -1,3 +1,0 @@
-# AS39612 (TEVIA-AS)
-# Tevia Ltd.
-#

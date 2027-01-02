@@ -1,4 +1,0 @@
-# AS206320 (OVERSITE-ASN)
-# Oversite AB
-#
-2a01:280:318::/48

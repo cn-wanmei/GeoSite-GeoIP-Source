@@ -1,4 +1,0 @@
-# AS38594 (INNODATA-NDA-AS-IN)
-# Innodata-Isogen India Pvt Ltd
-#
-203.55.173.0/24

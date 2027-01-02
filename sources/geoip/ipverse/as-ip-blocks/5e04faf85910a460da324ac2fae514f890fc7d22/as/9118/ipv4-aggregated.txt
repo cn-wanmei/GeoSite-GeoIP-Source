@@ -1,4 +1,0 @@
-# AS9118 (NOVO-BANCO-SA)
-# Novo Banco S.A.
-#
-194.145.121.0/24

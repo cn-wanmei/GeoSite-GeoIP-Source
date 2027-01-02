@@ -1,4 +1,0 @@
-# AS395596 (INFINIRC-LLC)
-# Infinirc LLC
-#
-2602:f573::/40

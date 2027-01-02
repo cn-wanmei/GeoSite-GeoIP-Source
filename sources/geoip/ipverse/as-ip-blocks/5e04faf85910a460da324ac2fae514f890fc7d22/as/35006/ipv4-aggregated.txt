@@ -1,4 +1,0 @@
-# AS35006 (CAMERA-AS)
-# Camera dei deputati
-#
-80.64.112.0/20

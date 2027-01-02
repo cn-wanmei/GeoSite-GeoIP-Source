@@ -1,3 +1,0 @@
-# AS36109 (BCL-28205)
-# Bahakel Communications Ltd.
-#

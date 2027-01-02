@@ -1,4 +1,0 @@
-# AS209743 (LTDNBNET)
-# Enbinet Ltd.
-#
-62.3.30.0/24

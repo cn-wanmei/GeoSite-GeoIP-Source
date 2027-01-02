@@ -1,3 +1,0 @@
-# AS50102 (CA-CONNECT-AS)
-# C&A Connect SRL
-#

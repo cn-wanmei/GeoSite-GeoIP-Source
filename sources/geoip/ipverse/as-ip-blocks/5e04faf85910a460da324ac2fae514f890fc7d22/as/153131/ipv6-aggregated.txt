@@ -1,4 +1,0 @@
-# AS153131 (IDNIC-MAJUIN-AS-ID)
-# PT Maintek Juara Intisolusi
-#
-2001:df4:6b40::/48

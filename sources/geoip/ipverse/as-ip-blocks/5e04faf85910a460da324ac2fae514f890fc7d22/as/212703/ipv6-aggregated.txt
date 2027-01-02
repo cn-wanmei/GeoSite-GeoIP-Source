@@ -1,5 +1,0 @@
-# AS212703 (BONTEKOE)
-# Wieger Bontekoe
-#
-2a0e:b107:ccc::/48
-2a10:2f00:14d::/48

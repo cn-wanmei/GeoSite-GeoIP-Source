@@ -1,4 +1,0 @@
-# AS53610 (METRO-COMMUNICATIONS-COMPANY)
-# Metro Communications Company
-#
-2607:5380::/32

@@ -1,4 +1,0 @@
-# AS212981 (SCHILLER-AS)
-# Schiller AG
-#
-193.200.186.0/24

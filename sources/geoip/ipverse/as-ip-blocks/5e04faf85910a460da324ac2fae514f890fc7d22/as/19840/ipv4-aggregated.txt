@@ -1,4 +1,0 @@
-# AS19840 (OAKTREECAP)
-# Oaktree Capital Management LP
-#
-208.133.35.0/24

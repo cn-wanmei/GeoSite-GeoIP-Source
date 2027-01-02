@@ -1,3 +1,0 @@
-# AS142392 (IDNIC-NETLINK-AS-ID)
-# PT Netlink Lintas Data
-#

@@ -1,3 +1,0 @@
-# AS61981 (MACH3NET)
-# KLFREE NETWORKS s.r.o.
-#

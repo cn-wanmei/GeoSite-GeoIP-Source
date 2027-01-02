@@ -1,4 +1,0 @@
-# AS400865 (TRICKSOLUTIONS)
-# Trick Solutions
-#
-66.132.140.0/24

@@ -1,3 +1,0 @@
-# AS399890 (AVX)
-# AVX Networks
-#

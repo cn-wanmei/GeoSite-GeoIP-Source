@@ -1,4 +1,0 @@
-# AS139794 (GLOVIS-AS-AP)
-# Glovis India Anathapur Private Limited
-#
-103.145.88.0/24

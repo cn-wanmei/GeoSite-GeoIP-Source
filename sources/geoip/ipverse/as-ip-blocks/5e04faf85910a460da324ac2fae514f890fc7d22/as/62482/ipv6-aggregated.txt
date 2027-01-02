@@ -1,3 +1,0 @@
-# AS62482 (AS-LRCOMM)
-# L.R. Communications Inc.
-#

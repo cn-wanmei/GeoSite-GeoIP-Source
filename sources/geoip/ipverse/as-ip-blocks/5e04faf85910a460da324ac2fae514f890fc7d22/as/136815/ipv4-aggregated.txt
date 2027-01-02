@@ -1,4 +1,0 @@
-# AS136815 (JBCP-AS-AP)
-# Jhenaidah Broadband & Cyber Point
-#
-103.97.160.0/22

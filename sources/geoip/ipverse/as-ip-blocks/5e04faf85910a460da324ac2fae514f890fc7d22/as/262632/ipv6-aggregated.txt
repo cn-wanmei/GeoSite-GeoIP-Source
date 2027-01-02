@@ -1,4 +1,0 @@
-# AS262632 (GRAJA-FIBRA)
-# Graja Fibra
-#
-2804:744::/32

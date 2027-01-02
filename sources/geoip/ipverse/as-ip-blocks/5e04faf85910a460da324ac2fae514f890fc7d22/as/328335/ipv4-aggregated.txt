@@ -1,4 +1,0 @@
-# AS328335 (HARMONYGOLD-AS)
-# Harmony Gold Mining Company Limited
-#
-102.135.190.0/24

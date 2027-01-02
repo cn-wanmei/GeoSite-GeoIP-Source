@@ -1,4 +1,0 @@
-# AS32277 (TBAYTEL)
-# TBayTel
-#
-2605:ab00::/32

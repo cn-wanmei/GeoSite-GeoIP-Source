@@ -1,4 +1,0 @@
-# AS63302 (MFAB)
-# Museum Of Fine Arts Boston
-#
-66.97.126.0/24

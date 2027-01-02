@@ -1,4 +1,0 @@
-# AS45148 (DSPL-AS-AP)
-# Digivive Services Pvt. Ltd.
-#
-2403:2200::/48

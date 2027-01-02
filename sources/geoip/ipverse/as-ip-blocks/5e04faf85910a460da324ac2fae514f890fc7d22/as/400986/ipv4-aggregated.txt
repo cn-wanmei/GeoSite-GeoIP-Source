@@ -1,4 +1,0 @@
-# AS400986 (ADSYSTECH-AS-01)
-# Adsystech Inc.
-#
-67.202.234.0/24

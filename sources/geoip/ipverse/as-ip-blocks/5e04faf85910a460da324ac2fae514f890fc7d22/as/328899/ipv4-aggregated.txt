@@ -1,4 +1,0 @@
-# AS328899 (AFRIBONE-AS)
-# Afribone - Guinee SA
-#
-102.218.236.0/22

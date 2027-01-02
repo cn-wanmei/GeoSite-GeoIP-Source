@@ -1,4 +1,0 @@
-# AS208310 (CF)
-# team.blue Denmark A/S
-#
-193.163.153.0/24

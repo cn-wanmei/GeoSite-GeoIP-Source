@@ -1,3 +1,0 @@
-# AS147261 (VIJMAX-AS-IN)
-# Durga Data Network Service
-#

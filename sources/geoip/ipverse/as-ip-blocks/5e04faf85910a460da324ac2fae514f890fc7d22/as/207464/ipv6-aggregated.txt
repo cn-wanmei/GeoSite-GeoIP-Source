@@ -1,4 +1,0 @@
-# AS207464 (VARANGERKRAFTUTVIKLING)
-# Varanger KraftFiber AS
-#
-2a00:f0a0::/29

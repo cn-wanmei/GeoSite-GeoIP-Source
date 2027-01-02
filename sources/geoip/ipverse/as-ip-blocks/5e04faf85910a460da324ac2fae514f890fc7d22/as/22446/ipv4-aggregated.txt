@@ -1,4 +1,0 @@
-# AS22446 (MEDLINE)
-# Medline Industries
-#
-205.233.244.0/22

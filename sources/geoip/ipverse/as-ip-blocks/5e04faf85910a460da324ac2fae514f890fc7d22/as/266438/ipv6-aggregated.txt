@@ -1,4 +1,0 @@
-# AS266438 (GNF-INTERNET)
-# GNF Internet
-#
-2804:37d4::/32

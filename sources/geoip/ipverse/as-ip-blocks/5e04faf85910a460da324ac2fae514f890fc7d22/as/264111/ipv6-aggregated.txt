@@ -1,4 +1,0 @@
-# AS264111 (REDEBR-TELECOM)
-# RedeBr Telecom
-#
-2804:229c::/32

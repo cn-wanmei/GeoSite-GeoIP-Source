@@ -1,4 +1,0 @@
-# AS39256 (FANNET)
-# Dom-TV LLC
-#
-2a03:7dc0::/32

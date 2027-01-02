@@ -1,4 +1,0 @@
-# AS151590 (IDNIC-PANDAWAGLOBAL-AS-ID)
-# PT Pandawa Global Telematika
-#
-103.250.14.0/23

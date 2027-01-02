@@ -1,4 +1,0 @@
-# AS56900 (WESTLINK)
-# Lansilinkki Oy
-#
-109.69.120.0/21

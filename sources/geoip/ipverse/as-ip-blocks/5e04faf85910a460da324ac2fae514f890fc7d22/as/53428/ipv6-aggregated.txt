@@ -1,4 +1,0 @@
-# AS53428 (KCS-US-NEBIUS)
-# Nebius Inc.
-#
-2607:e840:20::/44

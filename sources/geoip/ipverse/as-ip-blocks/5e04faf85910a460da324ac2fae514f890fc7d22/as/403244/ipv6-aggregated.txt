@@ -1,3 +1,0 @@
-# AS403244 (AS-MIA)
-# Modern Infrastructure Automation Labs LLC
-#

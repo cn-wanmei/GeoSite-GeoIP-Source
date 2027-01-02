@@ -1,3 +1,0 @@
-# AS49171 (HYPERMEDIA-AS)
-# Hypermedia SRL
-#

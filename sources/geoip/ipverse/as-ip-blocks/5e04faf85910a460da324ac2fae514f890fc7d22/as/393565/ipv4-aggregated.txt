@@ -1,4 +1,0 @@
-# AS393565 (MAXPOINT-INTERACTIVE)
-# Valassis Digital Corp.
-#
-104.153.94.0/23

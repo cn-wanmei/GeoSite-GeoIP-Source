@@ -1,4 +1,0 @@
-# AS394456 (EPIK-LLC)
-# Epik LLC
-#
-2607:b6c0::/32

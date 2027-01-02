@@ -1,4 +1,0 @@
-# AS142345 (IDNIC-DGSNET-AS-ID)
-# PT Digital Gemilang Solusi
-#
-103.169.42.0/23

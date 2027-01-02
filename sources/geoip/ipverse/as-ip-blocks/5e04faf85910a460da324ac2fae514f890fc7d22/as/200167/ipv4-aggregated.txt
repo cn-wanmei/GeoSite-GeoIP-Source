@@ -1,4 +1,0 @@
-# AS200167 (EXCELLONDON)
-# London International Exhibition Centre PLC
-#
-185.23.56.0/22

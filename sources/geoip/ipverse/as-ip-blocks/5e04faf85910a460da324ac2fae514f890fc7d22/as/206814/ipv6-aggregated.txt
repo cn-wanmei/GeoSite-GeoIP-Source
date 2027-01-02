@@ -1,4 +1,0 @@
-# AS206814 (SCI-NETWORK-AS)
-# SCI-Network pInc.
-#
-2a12:b540::/29

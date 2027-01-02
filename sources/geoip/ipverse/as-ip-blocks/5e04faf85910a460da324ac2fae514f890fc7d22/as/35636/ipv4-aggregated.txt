@@ -1,4 +1,0 @@
-# AS35636 (FDL-AS)
-# SIA Worldline Latvia
-#
-195.160.171.0/24

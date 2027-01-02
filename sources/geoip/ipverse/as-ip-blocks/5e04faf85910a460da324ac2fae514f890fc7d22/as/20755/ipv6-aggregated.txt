@@ -1,4 +1,0 @@
-# AS20755 (NET-LAB)
-# net-lab GmbH
-#
-2a00:1a18::/29

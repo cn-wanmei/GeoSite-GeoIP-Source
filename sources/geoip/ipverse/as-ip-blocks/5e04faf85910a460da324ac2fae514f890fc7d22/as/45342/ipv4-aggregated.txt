@@ -1,5 +1,0 @@
-# AS45342 (HANSTECH-AS-AP)
-# HanStrong Online Services
-#
-140.150.157.0/24
-209.8.115.0/24

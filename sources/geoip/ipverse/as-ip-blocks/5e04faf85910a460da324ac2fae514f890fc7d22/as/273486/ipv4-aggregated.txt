@@ -1,4 +1,0 @@
-# AS273486 (JVN-TELECOM)
-# jvn telecom ltda
-#
-38.210.52.0/23

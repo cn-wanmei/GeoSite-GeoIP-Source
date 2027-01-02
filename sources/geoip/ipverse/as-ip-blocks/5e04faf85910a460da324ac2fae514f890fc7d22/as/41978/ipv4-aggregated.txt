@@ -1,4 +1,0 @@
-# AS41978 (KRONSOFT-AS)
-# Kronsoft Development SRL
-#
-194.35.74.0/24

@@ -1,4 +1,0 @@
-# AS327936 (KIBOCONNECT)
-# Kibo Connect
-#
-197.215.160.0/19

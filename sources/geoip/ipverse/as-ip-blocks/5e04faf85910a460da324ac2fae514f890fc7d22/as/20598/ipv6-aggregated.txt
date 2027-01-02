@@ -1,3 +1,0 @@
-# AS20598 (CYBERSPACE-AS)
-# Autonomous System number for Cyber Space
-#

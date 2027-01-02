@@ -1,4 +1,0 @@
-# AS139468 (DCI-AS-AP)
-# DC Communications Inc.
-#
-2405:9e40::/32

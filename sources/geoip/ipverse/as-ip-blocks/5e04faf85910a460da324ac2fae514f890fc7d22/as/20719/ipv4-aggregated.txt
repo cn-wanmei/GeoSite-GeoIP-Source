@@ -1,4 +1,0 @@
-# AS20719 (PS-BZU-AS)
-# Birzeit University
-#
-176.119.248.0/21

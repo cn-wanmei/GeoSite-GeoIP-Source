@@ -1,4 +1,0 @@
-# AS132424 (BRAMBLESLIMITED-AS-AP)
-# Brambles Limited
-#
-103.72.210.0/24

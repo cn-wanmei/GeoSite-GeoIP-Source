@@ -1,5 +1,0 @@
-# AS51665 (TELEDISCOUNT)
-# Telediscount AO
-#
-178.237.192.0/22
-178.237.196.0/23

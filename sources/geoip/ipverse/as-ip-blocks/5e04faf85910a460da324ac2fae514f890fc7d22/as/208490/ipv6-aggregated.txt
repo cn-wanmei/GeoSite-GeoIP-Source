@@ -1,4 +1,0 @@
-# AS208490 (IOTUNLIMITED)
-# IOT Unlimited B.V.
-#
-2a0e:7740::/32

@@ -1,4 +1,0 @@
-# AS12830 (INFRA-MAIN-AS)
-# InfraNet AG
-#
-195.242.206.0/23

@@ -1,4 +1,0 @@
-# AS215599 (ZKILLU)
-# Zkillu SAS
-#
-2a0c:b641:b0::/44

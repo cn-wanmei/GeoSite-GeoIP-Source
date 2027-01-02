@@ -1,4 +1,0 @@
-# AS8 (RICE-AS)
-# Rice University
-#
-2604:5e80::/32

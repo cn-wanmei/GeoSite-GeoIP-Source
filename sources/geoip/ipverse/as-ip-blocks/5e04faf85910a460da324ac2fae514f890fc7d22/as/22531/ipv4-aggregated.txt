@@ -1,4 +1,0 @@
-# AS22531 (UDI-SMY-01)
-# United Distributors Inc.
-#
-50.168.236.0/24

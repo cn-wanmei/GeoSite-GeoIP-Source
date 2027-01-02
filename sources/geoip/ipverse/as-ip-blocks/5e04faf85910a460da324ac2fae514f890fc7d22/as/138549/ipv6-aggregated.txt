@@ -1,4 +1,0 @@
-# AS138549 (NETCAFE-AS-AP)
-# Net Cafe
-#
-2404:40c0::/32

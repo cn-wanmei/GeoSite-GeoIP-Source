@@ -1,4 +1,0 @@
-# AS263344 (WR-NET-INFORMATICA)
-# wr net informática e telecomunicações ltda
-#
-191.36.232.0/22

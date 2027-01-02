@@ -1,4 +1,0 @@
-# AS264919 (ULTRACEU)
-# Ultraceu Ltda
-#
-168.228.228.0/22

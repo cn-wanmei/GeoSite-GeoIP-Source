@@ -1,5 +1,0 @@
-# AS20486 (ECARD-AS)
-# PayPro Spolka Akcyjna
-#
-5.252.202.0/24
-193.178.213.0/24

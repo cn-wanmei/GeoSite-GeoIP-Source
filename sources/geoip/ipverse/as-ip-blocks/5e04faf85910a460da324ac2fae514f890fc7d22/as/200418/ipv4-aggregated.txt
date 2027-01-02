@@ -1,4 +1,0 @@
-# AS200418 (UK-DAO)
-# Victor Connect Ltd.
-#
-185.107.228.0/22

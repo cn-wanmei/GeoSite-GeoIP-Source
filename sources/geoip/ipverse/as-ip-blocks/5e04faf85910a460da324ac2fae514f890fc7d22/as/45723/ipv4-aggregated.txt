@@ -1,4 +1,0 @@
-# AS45723 (OMADATA-AS-ID)
-# Omadata Indonesia PT
-#
-202.1.236.0/24

@@ -1,4 +1,0 @@
-# AS15585 (BEWAN-AS)
-# Finanzdirektion des Kantons Bern
-#
-2a07:2904::/32

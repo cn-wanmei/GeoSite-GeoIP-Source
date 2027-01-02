@@ -1,4 +1,0 @@
-# AS46133 (ET-ASN2)
-# Elite Telecom Inc
-#
-2.57.164.0/22

@@ -1,4 +1,0 @@
-# AS216025 (MULLVAD-AS)
-# Mullvad VPN AB
-#
-2a10:7402::/32

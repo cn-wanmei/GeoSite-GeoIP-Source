@@ -1,4 +1,0 @@
-# AS18532 (SECRETARIA-HACIENDA-CREDITO)
-# Secretaria de Hacienda y Credito Publico
-#
-2801:c4:93::/48

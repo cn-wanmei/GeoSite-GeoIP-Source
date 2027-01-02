@@ -1,4 +1,0 @@
-# AS31743 (IPGGIS-UK-AS)
-# Interpublic GIS (UK) Ltd
-#
-2a10:8800::/29

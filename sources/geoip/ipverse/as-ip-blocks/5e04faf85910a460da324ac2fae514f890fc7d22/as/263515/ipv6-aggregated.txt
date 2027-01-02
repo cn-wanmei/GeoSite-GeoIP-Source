@@ -1,4 +1,0 @@
-# AS263515 (FRANCA-FRANCA-COM-SERV)
-# Franca e Franca Com e Serv Ltda. ME
-#
-2804:1318::/32

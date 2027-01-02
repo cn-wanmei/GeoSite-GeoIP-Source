@@ -1,3 +1,0 @@
-# AS42312 (AS-CBC)
-# RTL Technology GmbH
-#

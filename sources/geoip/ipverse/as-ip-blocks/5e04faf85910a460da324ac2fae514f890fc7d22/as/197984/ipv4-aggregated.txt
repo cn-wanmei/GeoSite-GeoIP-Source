@@ -1,4 +1,0 @@
-# AS197984 (UNICON-UZ)
-# State Unitary Enterprise Scientific Engineering and Marketing Researches Center UNICON.UZ
-#
-194.107.115.0/24

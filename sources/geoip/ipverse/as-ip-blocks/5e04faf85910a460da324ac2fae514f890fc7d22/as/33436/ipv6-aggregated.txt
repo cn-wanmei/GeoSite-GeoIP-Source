@@ -1,5 +1,0 @@
-# AS33436 (CODETINI)
-# Codetini LLC
-#
-2602:fd09:40::/42
-2602:fd09:80::/42

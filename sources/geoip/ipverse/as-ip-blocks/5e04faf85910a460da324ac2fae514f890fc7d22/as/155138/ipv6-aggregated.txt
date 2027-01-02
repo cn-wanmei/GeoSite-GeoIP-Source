@@ -1,3 +1,0 @@
-# AS155138 (IDNIC-BANKMNC-ID)
-# PT Bank MNC International TBK
-#

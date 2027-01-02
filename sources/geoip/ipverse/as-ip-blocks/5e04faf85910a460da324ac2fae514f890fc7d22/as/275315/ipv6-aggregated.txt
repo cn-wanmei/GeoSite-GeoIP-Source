@@ -1,4 +1,0 @@
-# AS275315 (FIBRAFLEX-TELECOM)
-# Fibraflex Telecom LTDA
-#
-2804:9b24::/32

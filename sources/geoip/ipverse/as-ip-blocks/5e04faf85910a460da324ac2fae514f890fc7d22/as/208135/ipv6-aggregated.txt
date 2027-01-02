@@ -1,4 +1,0 @@
-# AS208135 (FLUEPKE-NET)
-# Carl Fabian Luepke
-#
-2a0f:5380::/29

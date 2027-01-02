@@ -1,4 +1,0 @@
-# AS61083 (DEGIRO-AS)
-# flatexDEGIRO Bank SE
-#
-149.13.78.0/23

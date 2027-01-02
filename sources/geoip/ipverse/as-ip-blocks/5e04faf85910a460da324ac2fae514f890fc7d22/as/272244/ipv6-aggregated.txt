@@ -1,4 +1,0 @@
-# AS272244 (PI-TELECOM)
-# Pi Telecom
-#
-2804:842c::/32

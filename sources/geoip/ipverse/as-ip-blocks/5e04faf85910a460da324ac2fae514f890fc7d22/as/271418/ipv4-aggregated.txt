@@ -1,4 +1,0 @@
-# AS271418 (FREYNET-TELECOM)
-# freynet telecom
-#
-181.224.40.0/22

@@ -1,4 +1,0 @@
-# AS137567 (CGPL-AS-AP)
-# Campana Group Pte. Ltd.
-#
-2402:c040::/32

@@ -1,4 +1,0 @@
-# AS35101 (PROXY-AS)
-# Teicee SARL
-#
-193.227.130.0/24

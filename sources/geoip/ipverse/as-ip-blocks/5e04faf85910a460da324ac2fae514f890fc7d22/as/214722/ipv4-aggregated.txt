@@ -1,4 +1,0 @@
-# AS214722 (LHGE)
-# Lighthouse Global Europe Limited
-#
-80.73.104.0/23

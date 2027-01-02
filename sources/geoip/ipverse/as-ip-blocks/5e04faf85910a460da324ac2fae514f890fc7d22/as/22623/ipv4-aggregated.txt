@@ -1,4 +1,0 @@
-# AS22623 (FORTISAB-1)
-# FortisAlberta Inc.
-#
-207.245.58.0/24

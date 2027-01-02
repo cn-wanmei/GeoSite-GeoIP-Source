@@ -1,4 +1,0 @@
-# AS213565 (BADONDE-NETWORKS)
-# David Davies
-#
-46.255.78.0/24

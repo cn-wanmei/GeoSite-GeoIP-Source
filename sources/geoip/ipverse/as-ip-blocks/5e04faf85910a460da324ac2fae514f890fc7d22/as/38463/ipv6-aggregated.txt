@@ -1,3 +1,0 @@
-# AS38463 (AZCOM-AS-AP)
-# AZ Communications Network Inc.
-#

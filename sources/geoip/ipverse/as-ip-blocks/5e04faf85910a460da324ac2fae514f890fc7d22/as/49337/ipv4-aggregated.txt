@@ -1,4 +1,0 @@
-# AS49337 (BOV-AS)
-# Blinkov Oleksiy Volodymyrovych
-#
-193.26.209.0/24

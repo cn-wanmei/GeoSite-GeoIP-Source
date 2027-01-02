@@ -1,3 +1,0 @@
-# AS10985 (CURTIS-ASNUM)
-# Curtis Instruments Inc.
-#

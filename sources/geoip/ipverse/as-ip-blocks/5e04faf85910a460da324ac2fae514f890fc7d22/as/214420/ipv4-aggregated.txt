@@ -1,4 +1,0 @@
-# AS214420 (CLNEXUS)
-# Conor Lewis
-#
-167.104.218.0/24

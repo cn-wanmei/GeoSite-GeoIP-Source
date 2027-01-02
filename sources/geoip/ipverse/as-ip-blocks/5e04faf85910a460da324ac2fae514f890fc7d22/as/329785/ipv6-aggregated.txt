@@ -1,4 +1,0 @@
-# AS329785 (BOLAND-CONNECT)
-# Boland Connect (PTY) Ltd
-#
-2c0f:5220::/32

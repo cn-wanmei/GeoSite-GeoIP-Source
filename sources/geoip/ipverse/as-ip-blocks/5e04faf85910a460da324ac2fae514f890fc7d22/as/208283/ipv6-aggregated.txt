@@ -1,4 +1,0 @@
-# AS208283 (CYBERNETICA2-EE)
-# Cybernetica AS
-#
-2a0e:e744::/30

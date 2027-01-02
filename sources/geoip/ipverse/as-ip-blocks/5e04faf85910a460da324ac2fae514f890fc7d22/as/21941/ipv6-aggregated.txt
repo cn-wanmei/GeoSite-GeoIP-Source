@@ -1,3 +1,0 @@
-# AS21941 (SYNCSORT-INC)
-# Precisely Software Incorporated
-#

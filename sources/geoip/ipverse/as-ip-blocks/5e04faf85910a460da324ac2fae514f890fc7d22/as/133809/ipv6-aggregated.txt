@@ -1,5 +1,0 @@
-# AS133809 (ARTORIUS-AS-ID)
-# PT. Artorius Telemetri Sentosa
-#
-2400:6f20:5::/48
-2400:6f20:6::/48

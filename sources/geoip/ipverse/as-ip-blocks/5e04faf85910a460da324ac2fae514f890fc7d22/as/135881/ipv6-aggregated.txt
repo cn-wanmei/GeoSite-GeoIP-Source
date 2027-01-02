@@ -1,4 +1,0 @@
-# AS135881 (SPARKNET-AS-AP)
-# Spark Net
-#
-2407:ff80::/32

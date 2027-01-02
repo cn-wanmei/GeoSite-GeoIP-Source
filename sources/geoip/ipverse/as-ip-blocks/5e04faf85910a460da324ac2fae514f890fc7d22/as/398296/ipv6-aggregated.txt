@@ -1,4 +1,0 @@
-# AS398296 (DIGITALSYSTEM)
-# Digitalsystem Technology Inc.
-#
-2606:8280::/36

@@ -1,4 +1,0 @@
-# AS394868 (GLN-LOOP)
-# Greenlight Networks LLC
-#
-2606:e780::/32

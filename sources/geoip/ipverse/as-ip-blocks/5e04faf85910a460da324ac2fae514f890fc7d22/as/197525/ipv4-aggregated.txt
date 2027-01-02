@@ -1,4 +1,0 @@
-# AS197525 (ECA-AS)
-# Etablissement d'assurance contre l'incendie et les elements naturels du Canton de Vaud (ECA)
-#
-195.20.147.0/24

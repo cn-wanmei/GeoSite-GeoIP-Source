@@ -1,4 +1,0 @@
-# AS395195 (CHILDNET-INC)
-# ChildNet Inc.
-#
-8.38.115.0/24

@@ -1,3 +1,0 @@
-# AS393330 (IRI-BGP)
-# Circana LLC
-#

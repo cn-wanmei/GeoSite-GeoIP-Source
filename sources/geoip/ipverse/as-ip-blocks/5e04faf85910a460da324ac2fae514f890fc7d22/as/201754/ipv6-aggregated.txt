@@ -1,4 +1,0 @@
-# AS201754 (BLUEKOM)
-# Tomasz Wasniewski trading as BLUEKOM
-#
-2001:678:fec::/48

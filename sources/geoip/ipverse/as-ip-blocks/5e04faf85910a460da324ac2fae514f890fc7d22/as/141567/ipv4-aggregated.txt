@@ -1,3 +1,0 @@
-# AS141567 (INTERSP-AS-IN)
-# Interspire Addon
-#

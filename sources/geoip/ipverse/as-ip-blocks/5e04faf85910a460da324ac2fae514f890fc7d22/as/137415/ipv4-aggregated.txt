@@ -1,4 +1,0 @@
-# AS137415 (BCGF-AS-AP)
-# Bangladesh Coast Guard Force
-#
-103.107.184.0/24

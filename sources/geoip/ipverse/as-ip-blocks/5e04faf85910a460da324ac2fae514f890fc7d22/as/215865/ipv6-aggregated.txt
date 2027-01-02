@@ -1,4 +1,0 @@
-# AS215865 (ATRIOXHOSTING)
-# Menno Job Gravekamp trading as Atrioxhosting
-#
-2a0c:b641:620::/44

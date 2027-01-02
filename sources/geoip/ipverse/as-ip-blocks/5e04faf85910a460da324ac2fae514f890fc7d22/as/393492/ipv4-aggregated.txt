@@ -1,4 +1,0 @@
-# AS393492 (DIGALERT)
-# Underground Service Alert of Southern California
-#
-198.169.62.0/23

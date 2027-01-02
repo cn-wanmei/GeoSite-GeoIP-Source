@@ -1,5 +1,0 @@
-# AS201445 (ZERVAL-NETWORK)
-# Zerval Network LLC
-#
-44.30.215.0/24
-44.30.216.0/24

@@ -1,4 +1,0 @@
-# AS135454 (IDNIC-AXATECH-AS-ID)
-# AXA Tech Indonesia
-#
-103.67.176.0/24

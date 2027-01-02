@@ -1,3 +1,0 @@
-# AS151789 (PNCERT-AS-AP)
-# Philippine National Computer Emergency Response Team
-#

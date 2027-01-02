@@ -1,5 +1,0 @@
-# AS51306 (SQYSOFT)
-# Tellam Holding SARL
-#
-194.127.244.0/23
-194.127.247.0/24

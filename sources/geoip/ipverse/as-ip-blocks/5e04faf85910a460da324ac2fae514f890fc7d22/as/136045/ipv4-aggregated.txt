@@ -1,4 +1,0 @@
-# AS136045 (DOWNSTREAM-AS-AP)
-# Downstream Connect
-#
-103.168.218.0/24

@@ -1,3 +1,0 @@
-# AS37741 (COMSOL-ASN-02)
-# Comsol Networks (PTY) Ltd
-#

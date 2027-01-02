@@ -1,4 +1,0 @@
-# AS60774 (ASTAKENET)
-# MetaComp Wurzburg GmbH
-#
-2a09:2800::/29

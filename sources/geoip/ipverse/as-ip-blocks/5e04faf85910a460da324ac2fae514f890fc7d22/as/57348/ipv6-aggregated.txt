@@ -1,4 +1,0 @@
-# AS57348 (OXYA)
-# Oxya FRANCE SA
-#
-2001:67c:1814::/48

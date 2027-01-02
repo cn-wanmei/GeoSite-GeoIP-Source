@@ -1,4 +1,0 @@
-# AS395319 (AS-RIVERBAYCORP)
-# Riverbay Corporation
-#
-63.119.216.0/24

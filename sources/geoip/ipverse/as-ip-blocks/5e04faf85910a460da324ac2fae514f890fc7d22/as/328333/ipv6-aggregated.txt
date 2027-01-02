@@ -1,4 +1,0 @@
-# AS328333 (FIXEDMOBILETELCO-AS)
-# Fixed Mobile Telecommunications (Pty) LTD
-#
-2c0f:ef28::/32

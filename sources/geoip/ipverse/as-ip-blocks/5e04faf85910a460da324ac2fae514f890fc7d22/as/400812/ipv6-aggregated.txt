@@ -1,4 +1,0 @@
-# AS400812 (SYNTHAL)
-# Synthal Inc.
-#
-2602:fadb::/40

@@ -1,4 +1,0 @@
-# AS42862 (KOLTSOVO-AS)
-# JSC Aeroport Koltsovo
-#
-87.229.130.0/24

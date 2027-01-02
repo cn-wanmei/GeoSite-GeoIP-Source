@@ -1,4 +1,0 @@
-# AS398420 (TISHOMINGO-CONNECT)
-# Tishomingo Connect LLC
-#
-2605:e940::/32

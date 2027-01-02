@@ -1,4 +1,0 @@
-# AS49490 (CIRCLENET-AS)
-# Circlenet LLP
-#
-2a12:d980::/32

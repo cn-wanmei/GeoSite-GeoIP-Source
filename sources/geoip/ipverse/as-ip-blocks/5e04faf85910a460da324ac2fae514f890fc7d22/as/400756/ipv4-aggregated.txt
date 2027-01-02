@@ -1,4 +1,0 @@
-# AS400756 (LODGEWORKS)
-# LodgeWorks
-#
-164.152.177.0/24

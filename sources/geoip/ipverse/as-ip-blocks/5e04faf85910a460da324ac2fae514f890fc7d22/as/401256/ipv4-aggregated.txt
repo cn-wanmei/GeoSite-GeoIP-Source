@@ -1,5 +1,0 @@
-# AS401256 (WKKC-NETWORKEDGE-ASN)
-# WK Kellogg Business Services LLC
-#
-64.62.231.0/24
-216.66.62.0/24

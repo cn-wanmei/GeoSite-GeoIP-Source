@@ -1,4 +1,0 @@
-# AS149479 (TWL-AS-AP)
-# TANK. Webservices Limited
-#
-2001:df0:5fc0::/48

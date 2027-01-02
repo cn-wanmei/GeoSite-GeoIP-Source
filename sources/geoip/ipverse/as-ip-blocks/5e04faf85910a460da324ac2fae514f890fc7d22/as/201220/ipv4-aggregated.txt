@@ -1,4 +1,0 @@
-# AS201220 (GRUPPOEURIS-AS)
-# Gruppo EURIS Spa
-#
-185.46.24.0/23

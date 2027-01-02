@@ -1,4 +1,0 @@
-# AS207147 (NETCOM-AS)
-# Nexera SAS
-#
-2a0b:9c00::/48

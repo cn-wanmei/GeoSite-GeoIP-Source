@@ -1,4 +1,0 @@
-# AS24584 (AEGIS)
-# Dentsu Danmark A/S
-#
-193.110.87.0/24

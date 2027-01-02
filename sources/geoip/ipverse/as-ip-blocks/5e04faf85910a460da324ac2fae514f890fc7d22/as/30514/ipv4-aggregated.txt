@@ -1,4 +1,0 @@
-# AS30514 (MAGENTA-NETWORKS-INC)
-# Magenta Networks Inc.
-#
-23.168.248.0/24

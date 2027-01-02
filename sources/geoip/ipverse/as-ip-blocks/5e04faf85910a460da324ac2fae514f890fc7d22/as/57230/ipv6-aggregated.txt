@@ -1,4 +1,0 @@
-# AS57230 (ARIAWEBCO-AS)
-# Aria Web Development LLC
-#
-2a03:9383::/48

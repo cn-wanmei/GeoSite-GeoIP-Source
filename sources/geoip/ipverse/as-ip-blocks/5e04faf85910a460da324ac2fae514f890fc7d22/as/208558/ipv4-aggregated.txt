@@ -1,4 +1,0 @@
-# AS208558 (UAOTPL-AS)
-# OTP Leasing LLC
-#
-78.25.0.0/24

@@ -1,4 +1,0 @@
-# AS32142 (ASD20)
-# Academy School District 20
-#
-199.217.32.0/19

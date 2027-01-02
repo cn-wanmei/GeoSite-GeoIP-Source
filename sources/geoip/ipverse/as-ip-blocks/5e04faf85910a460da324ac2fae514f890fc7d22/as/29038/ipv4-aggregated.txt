@@ -1,4 +1,0 @@
-# AS29038 (UMKK-AS)
-# Airport Khrabrovo JSC
-#
-78.40.223.0/24

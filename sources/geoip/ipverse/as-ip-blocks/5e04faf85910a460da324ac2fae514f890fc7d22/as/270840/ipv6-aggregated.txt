@@ -1,4 +1,0 @@
-# AS270840 (EVSOLID)
-# EVSolid LTDA
-#
-2804:7238::/32

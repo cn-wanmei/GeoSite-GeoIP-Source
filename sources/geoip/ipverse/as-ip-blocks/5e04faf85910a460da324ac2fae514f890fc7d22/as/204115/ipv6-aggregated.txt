@@ -1,4 +1,0 @@
-# AS204115 (PRO0101)
-# Khaleel Abu Kaff
-#
-2a0f:6dc0::/29

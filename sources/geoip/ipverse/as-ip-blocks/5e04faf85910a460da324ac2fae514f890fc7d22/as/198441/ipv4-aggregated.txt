@@ -1,5 +1,0 @@
-# AS198441 (MIGTELECOM)
-# Migtelecom LLC
-#
-83.139.23.0/24
-185.86.193.0/24

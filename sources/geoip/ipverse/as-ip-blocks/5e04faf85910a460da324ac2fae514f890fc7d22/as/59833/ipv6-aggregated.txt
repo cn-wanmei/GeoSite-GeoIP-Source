@@ -1,4 +1,0 @@
-# AS59833 (SEVTELECOM-AS)
-# JSC Sevastopol Telekom
-#
-2a03:3920::/32

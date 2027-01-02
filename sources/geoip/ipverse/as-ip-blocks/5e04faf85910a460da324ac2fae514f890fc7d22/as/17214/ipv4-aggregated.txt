@@ -1,4 +1,0 @@
-# AS17214 (GUIDEWIRE)
-# Guidewire Software Inc.
-#
-204.154.121.0/24

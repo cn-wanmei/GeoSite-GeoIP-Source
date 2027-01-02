@@ -1,5 +1,0 @@
-# AS39033 (MEDIAOPERATOR-AS)
-# Mediaoperator LLC
-#
-89.104.114.0/24
-185.91.125.0/24

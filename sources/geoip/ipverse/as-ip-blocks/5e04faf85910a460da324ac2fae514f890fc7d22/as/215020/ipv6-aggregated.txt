@@ -1,4 +1,0 @@
-# AS215020 (EUROJUST)
-# Eurojust
-#
-2a12:8040::/29

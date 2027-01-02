@@ -1,4 +1,0 @@
-# AS143783 (CERNET)
-# China Education and Research Network
-#
-240a:a46d::/32

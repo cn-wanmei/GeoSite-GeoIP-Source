@@ -1,5 +1,0 @@
-# AS214098 (HRZN-HOSTING)
-# Horizon Hosting Limited
-#
-158.173.1.0/24
-185.56.161.0/24

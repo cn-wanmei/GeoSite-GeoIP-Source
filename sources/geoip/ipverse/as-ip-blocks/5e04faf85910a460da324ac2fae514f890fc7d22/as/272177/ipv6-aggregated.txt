@@ -1,4 +1,0 @@
-# AS272177 (PRINFO-TELECOM)
-# Prinfo Telecom
-#
-2804:831c::/32

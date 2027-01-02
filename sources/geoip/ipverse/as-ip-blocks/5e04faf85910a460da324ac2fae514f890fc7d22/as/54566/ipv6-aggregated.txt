@@ -1,4 +1,0 @@
-# AS54566 (SERVIKUS)
-# Servikus LLC
-#
-2602:f664::/40

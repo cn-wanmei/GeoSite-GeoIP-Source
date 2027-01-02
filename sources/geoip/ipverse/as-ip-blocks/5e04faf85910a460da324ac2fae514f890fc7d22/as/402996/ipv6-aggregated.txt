@@ -1,3 +1,0 @@
-# AS402996 (BF-MA-PUBLICWIFI)
-# Blue Flag
-#

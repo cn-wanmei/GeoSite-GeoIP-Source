@@ -1,4 +1,0 @@
-# AS213359 (MAZEL-BIZ-AS)
-# Jan Korinek
-#
-2a10:d840::/29

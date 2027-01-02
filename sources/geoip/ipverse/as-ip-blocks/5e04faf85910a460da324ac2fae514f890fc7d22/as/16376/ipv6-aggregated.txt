@@ -1,3 +1,0 @@
-# AS16376 (SYSGROUP-PLC)
-# SysGroup plc
-#

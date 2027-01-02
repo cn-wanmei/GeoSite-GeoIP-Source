@@ -1,4 +1,0 @@
-# AS137941 (MABUHAY-AS-AP)
-# Mabuhay Cable TV Inc
-#
-103.250.196.0/23

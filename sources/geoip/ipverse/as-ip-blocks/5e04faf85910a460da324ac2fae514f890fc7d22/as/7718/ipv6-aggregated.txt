@@ -1,3 +1,0 @@
-# AS7718 (TRANSACT-SDN-AS)
-# AAPT Limited
-#

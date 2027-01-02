@@ -1,3 +1,0 @@
-# AS25371 (ASN-KIAM)
-# Keldysh Institute of Applied Mathematics Russian Academy of Sciences
-#

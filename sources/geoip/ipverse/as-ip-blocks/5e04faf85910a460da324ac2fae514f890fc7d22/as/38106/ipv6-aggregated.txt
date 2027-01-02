@@ -1,3 +1,0 @@
-# AS38106 (SECUREIDC-AS)
-# Korea Security Technology Co. Ltd.
-#

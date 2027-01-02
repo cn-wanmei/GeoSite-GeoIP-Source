@@ -1,4 +1,0 @@
-# AS141879 (CORBITAL-AS-IN)
-# Corbital Communications Private Limited
-#
-103.164.28.0/23

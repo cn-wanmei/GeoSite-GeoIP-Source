@@ -1,4 +1,0 @@
-# AS47642 (FIRMPLACE)
-# AI Dynamics LLC
-#
-91.208.76.0/24

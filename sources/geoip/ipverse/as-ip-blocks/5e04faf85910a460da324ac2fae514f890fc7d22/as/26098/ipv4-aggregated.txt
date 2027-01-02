@@ -1,4 +1,0 @@
-# AS26098 (GAA)
-# Greensboro Auto Auction
-#
-64.128.216.0/24

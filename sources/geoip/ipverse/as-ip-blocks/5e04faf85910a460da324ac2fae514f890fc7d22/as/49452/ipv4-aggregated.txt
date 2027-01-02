@@ -1,4 +1,0 @@
-# AS49452 (A1-SYSTEMS-AS)
-# A1 Systems Ltd.
-#
-91.213.5.0/24

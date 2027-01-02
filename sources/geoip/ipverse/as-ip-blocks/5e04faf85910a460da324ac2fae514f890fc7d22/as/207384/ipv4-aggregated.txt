@@ -1,4 +1,0 @@
-# AS207384 (ORIGINAL-AS)
-# OOO Negotsiant
-#
-217.117.186.0/24

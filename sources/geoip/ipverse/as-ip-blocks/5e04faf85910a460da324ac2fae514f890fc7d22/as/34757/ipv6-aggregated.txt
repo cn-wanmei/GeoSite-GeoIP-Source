@@ -1,4 +1,0 @@
-# AS34757 (SIBSET-NSK-AS)
-# Sibirskie Seti Ltd.
-#
-2a00:bfc0::/35

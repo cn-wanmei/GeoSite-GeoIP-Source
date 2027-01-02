@@ -1,4 +1,0 @@
-# AS396476 (AMELIORATELABS)
-# Ameliorate Laboratories Incorporated
-#
-2602:fadf::/40

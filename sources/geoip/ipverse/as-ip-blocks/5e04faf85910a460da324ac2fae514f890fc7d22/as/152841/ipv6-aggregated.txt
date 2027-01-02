@@ -1,4 +1,0 @@
-# AS152841 (IDNIC-LINTASMEDIASOLUSINDO-AS-ID)
-# PT Lintas Media Solusindo
-#
-2001:df4:cc0::/48

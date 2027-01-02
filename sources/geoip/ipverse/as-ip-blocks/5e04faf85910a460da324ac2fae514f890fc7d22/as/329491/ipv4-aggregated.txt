@@ -1,4 +1,0 @@
-# AS329491 (BUBBLE-CLOUD-MOZAMBIQUE-SA)
-# Bubble Cloud Mozambique SA
-#
-102.202.196.0/24

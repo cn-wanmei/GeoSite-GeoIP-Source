@@ -1,4 +1,0 @@
-# AS216205 (AMNGOSTAR)
-# Amn Gostare Hasin Co
-#
-46.36.99.0/24

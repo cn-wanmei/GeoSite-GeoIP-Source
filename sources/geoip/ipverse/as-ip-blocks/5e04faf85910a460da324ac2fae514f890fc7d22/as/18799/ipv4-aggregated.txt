@@ -1,4 +1,0 @@
-# AS18799 (AS-GREMLIN)
-# gremlin.ca
-#
-198.134.246.0/24

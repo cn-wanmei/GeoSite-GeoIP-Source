@@ -1,4 +1,0 @@
-# AS23120 (LEGACY-OKC-ASN)
-# Legacy
-#
-12.204.59.0/24

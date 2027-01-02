@@ -1,4 +1,0 @@
-# AS57594 (FAN-TEX)
-# FAN-TEX Aleksander Grzegorz HIRSZTRITT
-#
-91.233.76.0/22

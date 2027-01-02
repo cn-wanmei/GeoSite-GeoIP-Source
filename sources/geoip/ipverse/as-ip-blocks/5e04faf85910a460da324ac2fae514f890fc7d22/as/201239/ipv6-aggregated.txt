@@ -1,4 +1,0 @@
-# AS201239 (LOGISPIN-AS)
-# Logifuture Austria GmbH
-#
-2a0a:7c84::/32

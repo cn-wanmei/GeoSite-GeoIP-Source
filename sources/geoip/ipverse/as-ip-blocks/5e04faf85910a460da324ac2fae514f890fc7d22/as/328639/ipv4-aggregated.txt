@@ -1,4 +1,0 @@
-# AS328639 (GHANA-NATIONAL-PETROLEUM)
-# Ghana National Petroleum Corporation
-#
-102.223.111.0/24

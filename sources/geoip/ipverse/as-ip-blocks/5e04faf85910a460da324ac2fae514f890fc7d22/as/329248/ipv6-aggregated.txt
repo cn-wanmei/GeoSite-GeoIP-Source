@@ -1,4 +1,0 @@
-# AS329248 (SIMTEL-ISP-AS)
-# Simtel ISP
-#
-2c0f:440::/32

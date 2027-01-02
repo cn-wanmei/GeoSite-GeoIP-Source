@@ -1,4 +1,0 @@
-# AS18889 (CITY-OF-RUSTON)
-# Rightfiber
-#
-192.152.192.0/23

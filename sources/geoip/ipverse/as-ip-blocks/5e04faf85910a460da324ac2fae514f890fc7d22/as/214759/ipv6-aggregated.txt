@@ -1,4 +1,0 @@
-# AS214759 (ZHANG-CHEN)
-# xTom OU
-#
-2001:67c:2c1c::/48

@@ -1,4 +1,0 @@
-# AS13547 (PORTER-HOSPITAL)
-# Porter Hospital
-#
-64.30.34.0/24

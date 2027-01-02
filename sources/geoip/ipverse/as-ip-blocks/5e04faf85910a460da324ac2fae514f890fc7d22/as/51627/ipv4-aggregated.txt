@@ -1,4 +1,0 @@
-# AS51627 (TRANS-SPED-AS)
-# Trans Sped SRL
-#
-91.220.14.0/24

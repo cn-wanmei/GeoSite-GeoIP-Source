@@ -1,4 +1,0 @@
-# AS64026 (IDNIC-CIREBONKAB-AS-ID)
-# Pemerintah Kabupaten Cirebon
-#
-103.212.211.0/24

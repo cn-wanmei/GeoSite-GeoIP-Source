@@ -1,4 +1,0 @@
-# AS153981 (DAFFODIL1-AS-AP)
-# Daffodil International University
-#
-165.101.22.0/24

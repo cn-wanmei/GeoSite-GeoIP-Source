@@ -1,4 +1,0 @@
-# AS10973 (KALAMA)
-# Scatter Creek InfoNet Inc.
-#
-2604:3700::/32

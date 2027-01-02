@@ -1,4 +1,0 @@
-# AS56337 (WAVENET)
-# Wave Net LLC
-#
-185.101.18.0/24

@@ -1,4 +1,0 @@
-# AS11848 (SECUREVISION-GULFCOAST)
-# SecureVision
-#
-2607:1e80::/32

@@ -1,4 +1,0 @@
-# AS36316 (GONETSPEED-VT)
-# GoNetSpeed
-#
-2607:4a00::/36

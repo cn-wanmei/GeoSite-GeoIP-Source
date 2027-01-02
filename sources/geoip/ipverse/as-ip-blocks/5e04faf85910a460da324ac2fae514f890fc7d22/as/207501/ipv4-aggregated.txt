@@ -1,4 +1,0 @@
-# AS207501 (BIKIN-AS)
-# Bikinskie Elektronnye Systemy OOO
-#
-188.130.250.0/24

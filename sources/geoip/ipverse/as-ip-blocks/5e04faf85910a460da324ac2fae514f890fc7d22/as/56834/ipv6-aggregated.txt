@@ -1,4 +1,0 @@
-# AS56834 (MATRIXNET-AS)
-# Koseniuk Oleksandr Volodimirovich
-#
-2a09:d280::/29

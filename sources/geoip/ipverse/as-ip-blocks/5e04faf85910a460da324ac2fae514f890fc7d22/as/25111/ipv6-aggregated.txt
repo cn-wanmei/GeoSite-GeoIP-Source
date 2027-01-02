@@ -1,4 +1,0 @@
-# AS25111 (COLOPLAST-AS)
-# Coloplast A/S
-#
-2001:67c:184::/48

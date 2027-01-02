@@ -1,5 +1,0 @@
-# AS136959 (UNICOM-FUOSHAN-IDC)
-# China Unicom Guangdong IP network
-#
-2408:8756:4c00::/40
-2408:8756:4d01::/48

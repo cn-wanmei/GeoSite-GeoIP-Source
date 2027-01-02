@@ -1,4 +1,0 @@
-# AS272676 (BRASIL-PROVEDOR-INTERNET)
-# Brasil Provedor de Internet
-#
-209.61.50.0/23

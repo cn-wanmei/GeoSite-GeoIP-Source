@@ -1,4 +1,0 @@
-# AS61910 (DVORANEM-FERNANDES)
-# Dvoranem E Fernandes Ltda
-#
-201.87.232.0/22

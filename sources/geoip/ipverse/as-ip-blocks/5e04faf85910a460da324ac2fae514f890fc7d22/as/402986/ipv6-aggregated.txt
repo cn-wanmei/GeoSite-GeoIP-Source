@@ -1,3 +1,0 @@
-# AS402986 (KEYSTONE-AS-US)
-# KeyStone
-#

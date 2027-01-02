@@ -1,4 +1,0 @@
-# AS210225 (DINGS-AS)
-# David Dings
-#
-2001:67c:1710::/48

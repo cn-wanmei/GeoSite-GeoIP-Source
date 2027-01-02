@@ -1,3 +1,0 @@
-# AS44288 (BPC-AS)
-# JSC Banks Processing Center
-#

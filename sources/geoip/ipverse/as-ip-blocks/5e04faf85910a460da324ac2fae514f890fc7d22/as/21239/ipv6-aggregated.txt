@@ -1,3 +1,0 @@
-# AS21239 (DNS-BELGIUM)
-# DNS-Belgium VZW
-#

@@ -1,4 +1,0 @@
-# AS14993 (MHASN4-01)
-# Millennium Health LLC
-#
-67.206.185.0/24

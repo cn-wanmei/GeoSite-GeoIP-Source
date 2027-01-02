@@ -1,5 +1,0 @@
-# AS328702 (ADN-AS)
-# Agence pour le Developpement du Numérique
-#
-102.222.216.0/24
-196.192.31.0/24

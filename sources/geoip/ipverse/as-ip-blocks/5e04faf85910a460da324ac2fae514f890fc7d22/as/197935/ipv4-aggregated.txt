@@ -1,4 +1,0 @@
-# AS197935 (PARP-AS)
-# Polska Agencja Rozwoju Przedsiebiorczosci
-#
-91.227.76.0/24

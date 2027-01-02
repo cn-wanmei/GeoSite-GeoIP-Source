@@ -1,5 +1,0 @@
-# AS396350 (BOOMCOMMUNICATIONS-US)
-# Boom Communications
-#
-2001:418:1416::/48
-2602:f950::/36

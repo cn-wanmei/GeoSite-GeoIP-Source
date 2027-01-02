@@ -1,4 +1,0 @@
-# AS394923 (ARTFILES-LLC-AS)
-# Artfiles LLC
-#
-31.210.148.0/23

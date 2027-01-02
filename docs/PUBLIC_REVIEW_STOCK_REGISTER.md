@@ -61,8 +61,12 @@ docs/GEOIP_SERVICE.md）、review 25、restricted 1（MaxMind GeoLite2）。
   `storage.kind=metadata-only / visibility=private`；经公开树核对，除上文
   sing legacy SRS 与 sing manifest 元数据外，**其余 24 个 review/restricted
   来源无数据文件存量进入公开树**（`sources/` 下仅有 approved 的
-  v2fly/felixonmars/gfwlist/crazy-max/metacubex 配置文件、ipverse、DB-IP
-  与 approved-with-obligations 的 Loyalsoldier GEOIP 服务类最新版）。
+  v2fly/felixonmars/gfwlist/crazy-max/metacubex 配置文件、DB-IP
+  与 approved-with-obligations 的 Loyalsoldier GEOIP 服务类最新版；
+  ipverse 旧 pin Git 树副本 294,818 文件与旧 manifest JSONL 已于
+  2027-01-02 经用户批准从当前树移除，当前 pin 只存 Release r2
+  资产，Git 只留 summary/试点样本/恢复 manifest，见
+  `manifests/ipverse-recovery-manifest.json`；sing legacy SRS 未动）。
 - Actions 产物：本仓库未过期产物 186 个，名称均为
   source-file-manifest-dry-run / ipverse / dbip / label-coverage 类，
   无 sing 规则明细产物（Database 侧含 sing 明细的 39 个产物已于本轮删除，

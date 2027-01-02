@@ -1,4 +1,0 @@
-# AS208202 (FIBERVERKET)
-# Fiberverket AS
-#
-2a0f:ad00::/31

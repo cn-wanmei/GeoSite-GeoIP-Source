@@ -1,4 +1,0 @@
-# AS219292 (OTTOKRAHN)
-# Otto Krahn Holding GmbH
-#
-91.227.240.0/24

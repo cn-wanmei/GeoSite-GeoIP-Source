@@ -1,4 +1,0 @@
-# AS58052 (VOLTERIC)
-# Volteric Limited
-#
-2a12:bec0:19e::/47

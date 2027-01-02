@@ -1,5 +1,0 @@
-# AS393230 (DM-TECH-INTERNET)
-# DM-Tech Internet
-#
-38.80.128.0/21
-38.133.112.0/21

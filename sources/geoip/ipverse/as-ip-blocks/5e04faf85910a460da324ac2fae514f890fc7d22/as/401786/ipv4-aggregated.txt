@@ -1,4 +1,0 @@
-# AS401786 (FRACCTAL)
-# Fracctal Inc.
-#
-23.140.220.0/24

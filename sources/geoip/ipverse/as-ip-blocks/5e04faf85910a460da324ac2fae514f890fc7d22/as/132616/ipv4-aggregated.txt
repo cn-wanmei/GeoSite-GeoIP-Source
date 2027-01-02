@@ -1,4 +1,0 @@
-# AS132616 (ICC-AS-AP)
-# Ipswich City Council
-#
-103.17.132.0/22

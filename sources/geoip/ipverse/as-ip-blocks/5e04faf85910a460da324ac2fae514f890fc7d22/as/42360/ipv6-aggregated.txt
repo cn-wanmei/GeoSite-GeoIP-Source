@@ -1,4 +1,0 @@
-# AS42360 (SSP-EUROPE)
-# Anexia Cloud Solutions GmbH
-#
-2a00:11c0:77::/48

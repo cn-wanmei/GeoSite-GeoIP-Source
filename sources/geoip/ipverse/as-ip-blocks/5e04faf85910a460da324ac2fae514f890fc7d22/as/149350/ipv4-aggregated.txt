@@ -1,4 +1,0 @@
-# AS149350 (IDNIC-KUMARAHOTSPOT-AS-ID)
-# PT Pusaka Kreasi Mandiri
-#
-103.179.252.0/23

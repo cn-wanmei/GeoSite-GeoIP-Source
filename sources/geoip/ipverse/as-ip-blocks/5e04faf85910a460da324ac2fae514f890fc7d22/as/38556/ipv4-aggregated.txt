@@ -1,4 +1,0 @@
-# AS38556 (NARAENETWORKS-AS-AP)
-# Narae Networks
-#
-116.212.184.0/24

@@ -1,4 +1,0 @@
-# AS271464 (DISTAKNET-TELECOM)
-# DistakNET Telecom
-#
-2804:7bf0::/32

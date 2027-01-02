@@ -1,3 +1,0 @@
-# AS11951 (MCSP)
-# Medical Computer Systems
-#

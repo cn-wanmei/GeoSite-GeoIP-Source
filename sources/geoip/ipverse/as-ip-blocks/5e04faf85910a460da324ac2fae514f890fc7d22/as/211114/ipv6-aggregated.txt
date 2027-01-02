@@ -1,4 +1,0 @@
-# AS211114 (ASDATACENTER)
-# LLC DataCenter
-#
-2a10:cbc6::/32

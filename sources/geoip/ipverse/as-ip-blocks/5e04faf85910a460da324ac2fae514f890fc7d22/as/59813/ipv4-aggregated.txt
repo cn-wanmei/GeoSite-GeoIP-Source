@@ -1,4 +1,0 @@
-# AS59813 (DELIGHTFIBER-AS)
-# Konstantin Verba
-#
-194.124.237.0/24

@@ -1,5 +1,0 @@
-# AS35179 (KORBANK-AS)
-# Korbank S. A.
-#
-2a01:96e0::/32
-2a0a:e640::/32

@@ -1,4 +1,0 @@
-# AS394130 (STEALTHBYTE)
-# StealthByte Network LLC
-#
-216.23.108.0/22

@@ -1,4 +1,0 @@
-# AS394678 (BPC-76-AS)
-# Bluewater Power Corporation
-#
-2606:be80::/32

@@ -1,3 +1,0 @@
-# AS211798 (QEMUGENCLOUD)
-# Core Nextgen SL
-#

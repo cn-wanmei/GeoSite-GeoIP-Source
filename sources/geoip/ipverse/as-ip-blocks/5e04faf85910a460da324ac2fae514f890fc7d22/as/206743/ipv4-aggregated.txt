@@ -1,4 +1,0 @@
-# AS206743 (SECURITASICELAND)
-# Securitas hf.
-#
-185.177.132.0/22

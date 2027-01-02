@@ -1,4 +1,0 @@
-# AS198754 (WEBCRAFT-UA-ASN)
-# Webcraft LLC
-#
-193.0.142.0/23

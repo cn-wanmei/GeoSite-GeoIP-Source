@@ -1,4 +1,0 @@
-# AS49346 (IS-AS)
-# Internet Service Ltd.
-#
-193.169.32.0/23

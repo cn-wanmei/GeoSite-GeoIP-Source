@@ -1,3 +1,0 @@
-# AS24867 (ADAPT-AS)
-# Rackspace Ltd.
-#

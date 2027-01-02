@@ -1,4 +1,0 @@
-# AS132542 (CHINETWORKS1-AS-AP)
-# Chinetworks India Pvt. Ltd.
-#
-103.245.200.0/22

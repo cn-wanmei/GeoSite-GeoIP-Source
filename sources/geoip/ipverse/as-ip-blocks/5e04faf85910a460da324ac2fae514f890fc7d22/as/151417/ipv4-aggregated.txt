@@ -1,4 +1,0 @@
-# AS151417 (ZENHOSTING-AS-AP)
-# Zen Hosting
-#
-103.188.23.0/24

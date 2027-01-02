@@ -1,3 +1,0 @@
-# AS208111 (BAREMETAL-AE)
-# Falcon FZE LLC
-#

@@ -1,4 +1,0 @@
-# AS19357 (NESL)
-# New Enterprise Stone & Lime Company
-#
-172.84.158.0/24

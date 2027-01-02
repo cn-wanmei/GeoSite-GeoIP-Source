@@ -1,4 +1,0 @@
-# AS138600 (ABI-AS-AP)
-# Achiever Broadband Internet
-#
-103.134.56.0/22

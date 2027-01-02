@@ -1,4 +1,0 @@
-# AS402657 (QUESTMARK)
-# QuestMark Information Management Inc.
-#
-38.114.218.0/24

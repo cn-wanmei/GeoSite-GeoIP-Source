@@ -1,4 +1,0 @@
-# AS35807 (AS-SKYNET-SPB)
-# SkyNet Ltd.
-#
-2a05:3580::/29

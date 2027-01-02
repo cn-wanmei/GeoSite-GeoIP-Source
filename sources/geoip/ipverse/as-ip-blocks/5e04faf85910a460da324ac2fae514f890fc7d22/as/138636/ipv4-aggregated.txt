@@ -1,4 +1,0 @@
-# AS138636 (LAKSHMIPURONLINE-AS-AP)
-# Lakshmipur Online
-#
-103.135.76.0/22

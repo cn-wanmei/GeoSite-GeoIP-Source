@@ -1,4 +1,0 @@
-# AS47657 (DEVEXPERTS-AS)
-# dxFeed Solutions IE Limited
-#
-91.206.150.0/23

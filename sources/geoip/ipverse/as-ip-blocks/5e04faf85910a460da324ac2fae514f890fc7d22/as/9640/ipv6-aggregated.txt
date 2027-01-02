@@ -1,3 +1,0 @@
-# AS9640 (KRCERT-AS)
-# Korea Internet Security Agency
-#

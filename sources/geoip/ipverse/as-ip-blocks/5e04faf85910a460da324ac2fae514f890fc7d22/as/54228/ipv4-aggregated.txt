@@ -1,4 +1,0 @@
-# AS54228 (INVTECHNOLOGIES)
-# Invision Technologies LLC
-#
-170.39.90.0/23

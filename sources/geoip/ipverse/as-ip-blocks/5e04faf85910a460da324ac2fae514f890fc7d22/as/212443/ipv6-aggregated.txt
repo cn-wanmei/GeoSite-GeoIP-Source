@@ -1,5 +1,0 @@
-# AS212443 (LEONET-AS)
-# Leonet GmbH
-#
-2a01:a980::/29
-2a05:fa40::/29

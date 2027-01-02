@@ -1,4 +1,0 @@
-# AS141639 (IDNIC-L1V-AS-ID)
-# PT Lintas Satu Visi
-#
-103.162.36.0/23

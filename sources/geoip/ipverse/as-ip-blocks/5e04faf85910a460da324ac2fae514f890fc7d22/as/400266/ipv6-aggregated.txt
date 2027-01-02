@@ -1,3 +1,0 @@
-# AS400266 (WFIBER-ASN)
-# Wind Net
-#

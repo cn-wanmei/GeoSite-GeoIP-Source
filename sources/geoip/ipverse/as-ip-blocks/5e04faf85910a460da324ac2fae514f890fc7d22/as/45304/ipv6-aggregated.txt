@@ -1,4 +1,0 @@
-# AS45304 (PETRA-AS-ID)
-# PetraNet Surabaya Indonesia
-#
-2001:df0:99::/48

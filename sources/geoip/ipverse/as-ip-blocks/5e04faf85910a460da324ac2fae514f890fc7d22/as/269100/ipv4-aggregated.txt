@@ -1,4 +1,0 @@
-# AS269100 (LCA-PROVEDOR-INTERNET)
-# LCA Provedor de Internet LTDA
-#
-45.179.204.0/22

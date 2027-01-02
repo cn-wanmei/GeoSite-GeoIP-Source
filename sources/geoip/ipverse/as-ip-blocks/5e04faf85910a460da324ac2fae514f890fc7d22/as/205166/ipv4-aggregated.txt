@@ -1,4 +1,0 @@
-# AS205166 (MOBILELINKS-AS)
-# Mobile Links Europe AB
-#
-185.228.28.0/22

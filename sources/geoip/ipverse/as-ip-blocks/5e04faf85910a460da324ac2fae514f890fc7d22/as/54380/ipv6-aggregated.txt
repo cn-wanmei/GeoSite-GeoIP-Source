@@ -1,4 +1,0 @@
-# AS54380 (THOUGHTWAVE)
-# ThoughtWave Technologies Inc.
-#
-2607:6100::/32

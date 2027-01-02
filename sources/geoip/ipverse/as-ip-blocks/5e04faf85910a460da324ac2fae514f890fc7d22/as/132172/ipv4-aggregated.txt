@@ -1,4 +1,0 @@
-# AS132172 (FPO-AS-AP)
-# Fiscal Policy Office
-#
-103.6.165.0/24

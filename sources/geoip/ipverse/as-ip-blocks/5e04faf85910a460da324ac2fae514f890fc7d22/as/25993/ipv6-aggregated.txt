@@ -1,4 +1,0 @@
-# AS25993 (ATT-LABS-AUSTIN-TX)
-# AT&T Enterprises LLC
-#
-2620:10d:900f::/48

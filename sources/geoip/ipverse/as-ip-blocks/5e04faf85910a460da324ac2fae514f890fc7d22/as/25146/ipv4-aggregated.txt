@@ -1,5 +1,0 @@
-# AS25146 (ADVANIA-AS)
-# Advania Sverige AB
-#
-80.87.48.0/20
-81.92.64.0/20

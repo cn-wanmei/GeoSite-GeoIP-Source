@@ -1,4 +1,0 @@
-# AS35206 (NOVATREND-AS)
-# NovaTrend Services GmbH
-#
-2a02:6200::/29

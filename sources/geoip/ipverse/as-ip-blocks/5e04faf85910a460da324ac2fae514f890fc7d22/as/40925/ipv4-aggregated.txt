@@ -1,4 +1,0 @@
-# AS40925 (AS-SMU)
-# Saint Mary's University
-#
-140.184.0.0/21

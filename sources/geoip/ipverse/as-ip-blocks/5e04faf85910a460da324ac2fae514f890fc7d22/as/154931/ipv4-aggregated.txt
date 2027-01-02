@@ -1,4 +1,0 @@
-# AS154931 (NNI-AS-AP)
-# novalink networks incorporated
-#
-163.52.210.0/23

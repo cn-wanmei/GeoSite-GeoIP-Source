@@ -1,4 +1,0 @@
-# AS153834 (MSSDENTERPRISE-AS-AP)
-# S.D Enterprise
-#
-163.227.194.0/24

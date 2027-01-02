@@ -1,4 +1,0 @@
-# AS198122 (DIGITAL-TECHNOLOGY-AS)
-# Digital Technology Ltd.
-#
-91.245.60.0/22

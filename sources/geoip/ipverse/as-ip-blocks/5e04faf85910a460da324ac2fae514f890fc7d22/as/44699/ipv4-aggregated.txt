@@ -1,4 +1,0 @@
-# AS44699 (STROITELNAYA-INNOVACIA)
-# LLC TechStroyCorporation
-#
-89.113.112.0/21

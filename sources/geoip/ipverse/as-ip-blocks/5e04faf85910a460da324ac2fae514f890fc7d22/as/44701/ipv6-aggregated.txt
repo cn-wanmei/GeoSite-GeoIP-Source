@@ -1,3 +1,0 @@
-# AS44701 (SWDES-AS)
-# Software Design srl
-#

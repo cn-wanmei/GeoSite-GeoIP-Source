@@ -1,4 +1,0 @@
-# AS202238 (BREKOM-AS)
-# BREKOM GmbH
-#
-2a01:50e0::/32

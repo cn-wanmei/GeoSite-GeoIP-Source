@@ -1,3 +1,0 @@
-# AS131117 (CBN-MPLS-AS-ID)
-# MPLS Network Provider
-#

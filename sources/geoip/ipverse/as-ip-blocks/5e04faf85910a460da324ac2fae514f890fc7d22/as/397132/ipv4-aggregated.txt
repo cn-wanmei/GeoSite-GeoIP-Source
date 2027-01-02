@@ -1,4 +1,0 @@
-# AS397132 (MCCB)
-# MIssissippi Community College Board
-#
-207.181.47.0/24

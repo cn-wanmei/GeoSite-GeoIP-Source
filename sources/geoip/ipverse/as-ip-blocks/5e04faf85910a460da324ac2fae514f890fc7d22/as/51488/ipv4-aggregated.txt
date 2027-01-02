@@ -1,4 +1,0 @@
-# AS51488 (GARANTTELESETI-AS)
-# Garant-Teleseti LLC
-#
-193.42.123.0/24

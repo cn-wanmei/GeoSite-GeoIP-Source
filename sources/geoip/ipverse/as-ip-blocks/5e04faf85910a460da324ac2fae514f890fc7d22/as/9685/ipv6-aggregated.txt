@@ -1,3 +1,0 @@
-# AS9685 (FACT-AS)
-# KOAT
-#

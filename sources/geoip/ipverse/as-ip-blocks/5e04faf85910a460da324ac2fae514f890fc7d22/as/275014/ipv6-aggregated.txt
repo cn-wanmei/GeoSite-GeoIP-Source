@@ -1,4 +1,0 @@
-# AS275014 (D-T-COMPANY)
-# D & T COMPANY S.A.C
-#
-2803:4b30::/32

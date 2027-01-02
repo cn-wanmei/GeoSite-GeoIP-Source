@@ -1,4 +1,0 @@
-# AS402567 (THANKYOU-AI)
-# 39 AI Inc
-#
-2602:f38b::/48

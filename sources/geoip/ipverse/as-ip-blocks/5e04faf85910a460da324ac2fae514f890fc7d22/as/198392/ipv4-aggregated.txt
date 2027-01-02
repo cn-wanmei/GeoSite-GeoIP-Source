@@ -1,4 +1,0 @@
-# AS198392 (PICAS-KW)
-# Petrochemical Industries Company (PIC)
-#
-31.217.224.0/21

@@ -1,4 +1,0 @@
-# AS42707 (EQUEST-AS)
-# e-Quest IT-diensten B.V.
-#
-2a00:5140::/31

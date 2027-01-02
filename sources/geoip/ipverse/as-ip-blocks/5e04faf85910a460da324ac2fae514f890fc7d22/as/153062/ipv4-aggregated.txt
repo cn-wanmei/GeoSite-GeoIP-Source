@@ -1,4 +1,0 @@
-# AS153062 (IDNIC-SULBARNET-AS-ID)
-# PT Sulbar Layanan Internet
-#
-160.25.120.0/23

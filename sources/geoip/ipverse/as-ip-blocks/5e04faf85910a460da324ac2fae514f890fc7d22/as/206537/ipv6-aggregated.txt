@@ -1,4 +1,0 @@
-# AS206537 (FIT-IT-BE)
-# Fit IT NV
-#
-2a0b:e80::/29

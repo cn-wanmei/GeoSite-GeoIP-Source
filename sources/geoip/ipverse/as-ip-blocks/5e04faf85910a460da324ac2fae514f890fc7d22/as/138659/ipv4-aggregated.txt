@@ -1,4 +1,0 @@
-# AS138659 (CYBERLINK-AS-AP)
-# Cyberlink Online
-#
-103.135.232.0/23

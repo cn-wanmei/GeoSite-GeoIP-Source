@@ -1,4 +1,0 @@
-# AS212259 (ASTRIX-EU)
-# Astrix Co. Ltd.
-#
-2402:6020::/32

@@ -1,4 +1,0 @@
-# AS395559 (FORCE-BROADBAND)
-# Force Broadband LLC
-#
-2605:b440::/32

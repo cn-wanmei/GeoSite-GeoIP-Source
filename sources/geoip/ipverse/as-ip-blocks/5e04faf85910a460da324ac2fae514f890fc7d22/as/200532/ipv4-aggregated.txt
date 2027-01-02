@@ -1,4 +1,0 @@
-# AS200532 (WOOPPAY-AST)
-# LLP Kompaniya Hoster.KZ
-#
-185.249.192.0/23

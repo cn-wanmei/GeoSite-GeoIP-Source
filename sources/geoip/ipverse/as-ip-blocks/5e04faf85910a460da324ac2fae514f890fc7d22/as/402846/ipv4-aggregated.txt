@@ -1,4 +1,0 @@
-# AS402846 (PALTHAUS)
-# StudentHPC
-#
-198.178.201.0/24

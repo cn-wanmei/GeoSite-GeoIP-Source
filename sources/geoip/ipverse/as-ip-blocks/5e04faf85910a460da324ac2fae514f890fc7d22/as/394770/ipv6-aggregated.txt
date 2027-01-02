@@ -1,4 +1,0 @@
-# AS394770 (AXIGENT-TECHNOLOGIES-GROUP)
-# Axigent Technologies Group Inc.
-#
-2607:68c0::/32

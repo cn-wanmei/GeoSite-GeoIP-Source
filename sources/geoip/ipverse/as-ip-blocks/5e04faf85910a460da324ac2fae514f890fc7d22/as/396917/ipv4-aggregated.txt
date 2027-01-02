@@ -1,4 +1,0 @@
-# AS396917 (VELOX-AS-TILLSONBURG)
-# Velox Wireless Inc.
-#
-198.182.254.0/23

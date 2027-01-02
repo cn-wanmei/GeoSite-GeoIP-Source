@@ -1,4 +1,0 @@
-# AS217889 (MINKYU)
-# Minkyu Kim
-#
-2a0c:9a40:e310::/48

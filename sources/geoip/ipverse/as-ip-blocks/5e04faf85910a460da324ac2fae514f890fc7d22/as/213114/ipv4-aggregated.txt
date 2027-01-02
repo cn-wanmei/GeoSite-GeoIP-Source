@@ -1,6 +1,0 @@
-# AS213114 (ZAMOLOTSKIKH-AS)
-# Zamolotskikh Kirill Alexandrovich
-#
-94.232.47.0/24
-185.69.222.0/24
-193.233.229.0/24

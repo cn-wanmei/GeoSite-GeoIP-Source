@@ -1,4 +1,0 @@
-# AS138752 (SOBPL-AS)
-# Starone Broadband Private Limited
-#
-2402:11e0::/32

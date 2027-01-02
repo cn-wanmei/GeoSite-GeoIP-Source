@@ -1,4 +1,0 @@
-# AS42478 (YUG-LINK-AS)
-# Yug-Link Ltd.
-#
-77.233.0.0/19

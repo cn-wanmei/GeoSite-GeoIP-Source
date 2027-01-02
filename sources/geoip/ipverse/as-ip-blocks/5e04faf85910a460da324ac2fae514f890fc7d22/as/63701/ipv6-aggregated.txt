@@ -1,4 +1,0 @@
-# AS63701 (JSMNET)
-# Jishi Media Co . Ltd.
-#
-2407:4980::/32

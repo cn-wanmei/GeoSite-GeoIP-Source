@@ -1,4 +1,0 @@
-# AS21029 (KHRSA)
-# Kharkiv Regional State Administration
-#
-194.29.205.0/24

@@ -1,4 +1,0 @@
-# AS394100 (ANTHEMCONNECT-LAL)
-# Anthem Broadband
-#
-2602:f2b8::/36

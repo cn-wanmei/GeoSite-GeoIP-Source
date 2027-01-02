@@ -1,4 +1,0 @@
-# AS51704 (SWGFL)
-# RM Education Ltd
-#
-2a03:c500::/32

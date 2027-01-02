@@ -1,4 +1,0 @@
-# AS19515 (ORICOM-AS19515)
-# Oricom Internet inc.
-#
-2605:c500::/32

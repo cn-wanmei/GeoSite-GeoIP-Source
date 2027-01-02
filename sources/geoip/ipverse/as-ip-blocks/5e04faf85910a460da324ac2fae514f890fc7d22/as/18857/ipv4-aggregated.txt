@@ -1,4 +1,0 @@
-# AS18857 (USD231-AS)
-# USD 231 Gardner Edgerton
-#
-199.244.204.0/24

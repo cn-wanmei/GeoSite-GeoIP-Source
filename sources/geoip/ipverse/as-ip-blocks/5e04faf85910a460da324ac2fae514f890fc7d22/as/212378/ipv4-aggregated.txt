@@ -1,4 +1,0 @@
-# AS212378 (AS212378)
-# Aleksei Papulovskii
-#
-193.169.143.0/24

@@ -1,5 +1,0 @@
-# AS151582 (IDNIC-DNSOLUSINDO-AS-ID)
-# PT Dream Network Solusindo
-#
-103.80.230.0/23
-160.22.204.0/23

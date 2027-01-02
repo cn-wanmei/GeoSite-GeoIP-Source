@@ -1,4 +1,0 @@
-# AS53639 (VNB-WAYNE)
-# Valley National Bank
-#
-148.78.102.0/24

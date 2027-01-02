@@ -1,4 +1,0 @@
-# AS213312 (BATOBAJO-AS)
-# Batobajo Holding GmbH
-#
-2001:678:10bc::/48

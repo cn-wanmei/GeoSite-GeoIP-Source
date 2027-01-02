@@ -1,4 +1,0 @@
-# AS10219 (SKYMEDIA-AS-MAIN)
-# Skymedia Corporation
-#
-2405:ae00::/32

@@ -1,3 +1,0 @@
-# AS20391 (PRGPARKING-DOMAIN)
-# The Parking Spot
-#

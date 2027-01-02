@@ -1,4 +1,0 @@
-# AS53704 (EMONEYPROD)
-# eMoney Advisor
-#
-192.88.0.0/24

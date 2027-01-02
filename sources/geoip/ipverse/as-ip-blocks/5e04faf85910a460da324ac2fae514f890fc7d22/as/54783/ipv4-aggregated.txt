@@ -1,4 +1,0 @@
-# AS54783 (AS-CSDUROY)
-# Commission scolaire du Chemin-du-Roy
-#
-205.237.29.0/24

@@ -1,4 +1,0 @@
-# AS198501 (JASPERHUGO)
-# Jasper Hugo
-#
-2001:67c:112c::/48

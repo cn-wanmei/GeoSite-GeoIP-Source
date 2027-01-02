@@ -1,4 +1,0 @@
-# AS19244 (TELMEX-USA)
-# Telmex USA
-#
-2604:d440::/32

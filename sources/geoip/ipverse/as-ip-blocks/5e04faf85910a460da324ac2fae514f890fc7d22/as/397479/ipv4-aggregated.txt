@@ -1,4 +1,0 @@
-# AS397479 (HUBER-AS-01)
-# Huber & Associates Inc.
-#
-38.65.108.0/24

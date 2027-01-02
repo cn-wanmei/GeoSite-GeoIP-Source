@@ -1,4 +1,0 @@
-# AS22104 (GELB)
-# Gelber Group LLC
-#
-208.86.28.0/22

@@ -1,4 +1,0 @@
-# AS6642 (HYPERGROUP-NETWORK)
-# Hyper Group Network LLC
-#
-2602:f7dc:200::/48

@@ -1,4 +1,0 @@
-# AS139720 (DHAKANET-AS-AP)
-# Dhaka Net
-#
-103.167.16.0/24

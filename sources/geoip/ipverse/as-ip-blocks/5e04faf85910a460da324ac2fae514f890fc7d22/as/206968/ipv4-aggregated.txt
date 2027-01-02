@@ -1,4 +1,0 @@
-# AS206968 (ROSSETI-AS)
-# PJSC Rosseti
-#
-195.133.240.0/24

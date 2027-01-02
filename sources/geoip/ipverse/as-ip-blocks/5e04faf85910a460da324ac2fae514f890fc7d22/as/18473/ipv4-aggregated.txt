@@ -1,4 +1,0 @@
-# AS18473 (EC-BACKUP)
-# Spring View Hospital
-#
-65.203.75.0/24

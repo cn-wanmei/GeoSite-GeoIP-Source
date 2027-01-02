@@ -1,4 +1,0 @@
-# AS329657 (BINARY-INSTITUTE-TANZANIA)
-# Binary Institute Tanzania Limited
-#
-102.204.8.0/22

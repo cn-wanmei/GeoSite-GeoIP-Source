@@ -1,4 +1,0 @@
-# AS206214 (TELCOPACK)
-# Telco Pack SA
-#
-89.249.46.0/23

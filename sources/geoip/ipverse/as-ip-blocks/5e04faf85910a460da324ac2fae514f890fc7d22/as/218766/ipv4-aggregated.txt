@@ -1,4 +1,0 @@
-# AS218766 (HDS-AS)
-# Semjon Horvath
-#
-143.246.142.0/24

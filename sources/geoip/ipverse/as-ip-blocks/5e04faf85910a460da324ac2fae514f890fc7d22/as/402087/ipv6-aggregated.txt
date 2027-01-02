@@ -1,4 +1,0 @@
-# AS402087 (COMPUTER-JONES-AS)
-# Computer Jones
-#
-2602:f51f::/36

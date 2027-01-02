@@ -1,5 +1,0 @@
-# AS403001 (MIRAGE-GLOBAL-TECH)
-# Mirage Global Technologies LLC
-#
-23.165.12.0/24
-156.9.216.0/22

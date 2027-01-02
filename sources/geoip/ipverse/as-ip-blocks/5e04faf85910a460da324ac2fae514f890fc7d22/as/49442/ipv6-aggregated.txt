@@ -1,3 +1,0 @@
-# AS49442 (SONET-AS)
-# Solar Network Ltd.
-#

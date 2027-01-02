@@ -1,4 +1,0 @@
-# AS402076 (CMSU)
-# Canon Medical Systems USA Inc.
-#
-198.100.18.0/24

@@ -1,4 +1,0 @@
-# AS213979 (SPACE-NET)
-# TzOV Space Net
-#
-45.87.89.0/24

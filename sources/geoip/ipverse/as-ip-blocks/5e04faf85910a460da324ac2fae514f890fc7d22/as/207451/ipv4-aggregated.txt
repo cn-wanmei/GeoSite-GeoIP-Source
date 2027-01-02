@@ -1,4 +1,0 @@
-# AS207451 (PEARHOST-AS)
-# Ales Hruska
-#
-188.130.232.0/24

@@ -1,4 +1,0 @@
-# AS394509 (RIS)
-# Reseau Inter-Systeme inc.
-#
-206.108.228.0/24

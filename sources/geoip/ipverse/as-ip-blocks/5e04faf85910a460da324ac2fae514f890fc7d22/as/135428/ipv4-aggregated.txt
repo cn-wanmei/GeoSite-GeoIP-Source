@@ -1,5 +1,0 @@
-# AS135428 (FENZ-AS-AP)
-# Fire and Emergency New Zealand
-#
-103.138.184.0/24
-103.219.113.0/24

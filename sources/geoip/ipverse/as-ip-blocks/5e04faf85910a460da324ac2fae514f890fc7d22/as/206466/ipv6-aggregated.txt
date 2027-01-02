@@ -1,4 +1,0 @@
-# AS206466 (PALEXPO)
-# Palexpo SA
-#
-2a0b:6880::/32

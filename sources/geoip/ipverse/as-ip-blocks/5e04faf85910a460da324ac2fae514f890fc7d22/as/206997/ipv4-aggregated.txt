@@ -1,4 +1,0 @@
-# AS206997 (HNB-AS)
-# Hrvatska narodna banka
-#
-185.158.80.0/22

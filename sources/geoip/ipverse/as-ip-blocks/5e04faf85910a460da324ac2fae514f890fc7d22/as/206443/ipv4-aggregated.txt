@@ -1,4 +1,0 @@
-# AS206443 (SEWIM-CLOUD)
-# Sasan SalehZadeh
-#
-94.184.44.0/24

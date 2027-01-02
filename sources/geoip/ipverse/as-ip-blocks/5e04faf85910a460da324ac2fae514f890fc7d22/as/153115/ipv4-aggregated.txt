@@ -1,4 +1,0 @@
-# AS153115 (IDNIC-NUANSATEKNOLOGI-AS-ID)
-# PT Nuansa Teknologi Informasi
-#
-157.20.48.0/23

@@ -1,5 +1,0 @@
-# AS23152 (NDC-INTERNET1-AS)
-# Nissan North America Inc.
-#
-205.144.96.0/21
-205.144.105.0/24

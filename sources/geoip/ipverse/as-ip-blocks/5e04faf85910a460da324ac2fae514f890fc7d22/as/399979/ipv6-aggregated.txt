@@ -1,3 +1,0 @@
-# AS399979 (AS-493NETWORKING)
-# 49.3 Networking LLC
-#

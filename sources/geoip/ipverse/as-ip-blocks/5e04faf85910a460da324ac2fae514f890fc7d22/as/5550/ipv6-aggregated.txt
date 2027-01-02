@@ -1,4 +1,0 @@
-# AS5550 (TASK-AS)
-# Technical University of Gdansk Academic Computer Center TASK
-#
-2001:4070::/33

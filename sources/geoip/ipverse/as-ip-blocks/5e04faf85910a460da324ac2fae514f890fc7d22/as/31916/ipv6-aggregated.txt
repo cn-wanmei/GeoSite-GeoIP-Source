@@ -1,4 +1,0 @@
-# AS31916 (LAYERONE-LLC)
-# ReviveHost
-#
-2602:fa81::/40

@@ -1,4 +1,0 @@
-# AS272193 (FLY-CONECTA-INTERNET)
-# Fly Conecta Internet LTDA
-#
-170.247.108.0/22

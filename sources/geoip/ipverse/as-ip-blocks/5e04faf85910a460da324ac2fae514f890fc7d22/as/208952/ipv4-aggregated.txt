@@ -1,4 +1,0 @@
-# AS208952 (PARKHOLDING)
-# Park Holding A.S.
-#
-45.14.32.0/22

@@ -1,4 +1,0 @@
-# AS57510 (TSB-AS)
-# JSC Transstroibank
-#
-193.42.145.0/24

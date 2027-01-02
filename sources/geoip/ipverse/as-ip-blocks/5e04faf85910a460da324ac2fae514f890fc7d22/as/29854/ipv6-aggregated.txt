@@ -1,4 +1,0 @@
-# AS29854 (WESTHOST)
-# WestHost Inc.
-#
-2607:fc98::/32

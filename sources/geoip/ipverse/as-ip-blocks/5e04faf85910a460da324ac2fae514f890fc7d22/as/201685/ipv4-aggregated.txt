@@ -1,4 +1,0 @@
-# AS201685 (LANXESS-LEV)
-# LANXESS Deutschland GmbH
-#
-195.242.226.0/23

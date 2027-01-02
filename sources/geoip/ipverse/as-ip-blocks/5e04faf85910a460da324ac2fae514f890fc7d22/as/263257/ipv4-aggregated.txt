@@ -1,4 +1,0 @@
-# AS263257 (UNIMED-REGIONAL-MARINGA)
-# Unimed Regional Maringá
-#
-191.37.255.0/24

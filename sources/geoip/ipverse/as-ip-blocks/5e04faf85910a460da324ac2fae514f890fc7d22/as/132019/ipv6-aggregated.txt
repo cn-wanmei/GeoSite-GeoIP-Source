@@ -1,4 +1,0 @@
-# AS132019 (EARTHNET-AS)
-# Earth network technology (Shanghai) Co. Ltd
-#
-2405:f580::/32

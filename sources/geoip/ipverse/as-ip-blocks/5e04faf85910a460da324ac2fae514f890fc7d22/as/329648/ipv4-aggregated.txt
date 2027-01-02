@@ -1,4 +1,0 @@
-# AS329648 (CSSI-AS)
-# CSSi South Africa (Pty) Ltd.
-#
-102.204.36.0/22

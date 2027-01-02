@@ -1,5 +1,0 @@
-# AS208743 (TEMPLASS)
-# Ali Rayan trading as Templass
-#
-2a06:9801:1564::/48
-2a06:9801:159b::/48

@@ -1,4 +1,0 @@
-# AS152822 (IDNIC-BIFIMERAH-AS-ID)
-# PT Bifimerah Network Solution
-#
-160.22.197.0/24

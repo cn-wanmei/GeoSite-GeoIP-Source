@@ -1,4 +1,0 @@
-# AS18781 (ASTRACORE-VENTURES)
-# AstraCore Ventures LLC
-#
-2602:f711::/40

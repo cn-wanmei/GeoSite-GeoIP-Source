@@ -1,4 +1,0 @@
-# AS329122 (FIBERFLY)
-# FiberFly PTY Ltd
-#
-2c0f:5020::/32

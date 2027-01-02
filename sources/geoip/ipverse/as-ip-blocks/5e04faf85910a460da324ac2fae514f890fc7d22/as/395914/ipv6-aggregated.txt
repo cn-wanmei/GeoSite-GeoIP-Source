@@ -1,4 +1,0 @@
-# AS395914 (ADVWIRELESS)
-# Advanced Wireless
-#
-2607:8ec0::/32

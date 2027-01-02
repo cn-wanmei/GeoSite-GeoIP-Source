@@ -1,4 +1,0 @@
-# AS202114 (BLUE-SKY-SYSTEMS)
-# Blue Sky Systems Limited
-#
-2a01:bca0::/32

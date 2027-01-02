@@ -1,4 +1,0 @@
-# AS18710 (ASHTONSETH)
-# Ashton S Williams Sole Proprietorship
-#
-23.160.52.0/24

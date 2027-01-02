@@ -1,4 +1,0 @@
-# AS217718 (FLIPPER)
-# Flipper Devices Inc.
-#
-95.141.244.0/24

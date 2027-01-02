@@ -1,4 +1,0 @@
-# AS213238 (BDBOS-AS1)
-# Bundesrepublik Deutschland vertreten durch das BMDS
-#
-193.30.81.0/24

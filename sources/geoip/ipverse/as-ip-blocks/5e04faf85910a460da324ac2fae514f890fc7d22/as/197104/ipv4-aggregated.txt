@@ -1,4 +1,0 @@
-# AS197104 (GENTOO-AS)
-# Gentoo Group Limited
-#
-91.216.143.0/24

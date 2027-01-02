@@ -1,4 +1,0 @@
-# AS204024 (GRIFFINBANK)
-# Griffin Bank Ltd
-#
-2a10:1140:1000::/48

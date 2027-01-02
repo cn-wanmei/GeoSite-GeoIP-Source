@@ -1,3 +1,0 @@
-# AS56945 (NEANET-AS)
-# NEANET Lukasz Lugowski
-#

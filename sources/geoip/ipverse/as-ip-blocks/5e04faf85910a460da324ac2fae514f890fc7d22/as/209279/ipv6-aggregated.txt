@@ -1,4 +1,0 @@
-# AS209279 (POSHTVAR-AS)
-# Padideh Sazan Poshtvar Co. PJS
-#
-2a12:3ec0::/47

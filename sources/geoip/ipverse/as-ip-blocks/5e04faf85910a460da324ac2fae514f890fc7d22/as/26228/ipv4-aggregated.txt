@@ -1,3 +1,0 @@
-# AS26228 (SERVEPATH)
-# DataPipe, Inc.
-#

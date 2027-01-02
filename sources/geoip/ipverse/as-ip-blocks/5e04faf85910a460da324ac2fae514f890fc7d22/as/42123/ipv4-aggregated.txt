@@ -1,4 +1,0 @@
-# AS42123 (IQM-AS)
-# IQ Management SRL
-#
-89.41.136.0/23

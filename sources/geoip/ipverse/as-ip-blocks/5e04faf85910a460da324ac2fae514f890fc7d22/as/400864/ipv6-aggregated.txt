@@ -1,3 +1,0 @@
-# AS400864 (TNX-DFW1)
-# Telnetrix, LLC
-#

@@ -1,4 +1,0 @@
-# AS213023 (ICTSHIFT)
-# Marco Tiggelaar trading as ICT Shift
-#
-185.189.180.0/24

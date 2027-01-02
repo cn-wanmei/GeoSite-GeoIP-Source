@@ -1,4 +1,0 @@
-# AS61311 (PROFIGROUP-AS)
-# ProfiGroup Lukasz Grzelak
-#
-91.202.178.0/23

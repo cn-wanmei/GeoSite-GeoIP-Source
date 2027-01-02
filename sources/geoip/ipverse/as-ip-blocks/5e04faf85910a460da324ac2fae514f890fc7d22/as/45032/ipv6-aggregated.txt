@@ -1,4 +1,0 @@
-# AS45032 (FABIT-AS)
-# Fab:IT ApS
-#
-2a00:df0::/32

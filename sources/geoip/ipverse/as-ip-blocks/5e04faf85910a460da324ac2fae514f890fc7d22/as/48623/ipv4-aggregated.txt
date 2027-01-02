@@ -1,4 +1,0 @@
-# AS48623 (CYDB-AS)
-# CYPRUS Development Bank Limited
-#
-81.4.154.0/24

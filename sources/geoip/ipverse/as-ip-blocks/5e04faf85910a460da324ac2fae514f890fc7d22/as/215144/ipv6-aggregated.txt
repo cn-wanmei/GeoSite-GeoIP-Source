@@ -1,3 +1,0 @@
-# AS215144 (HWHOST)
-# Association HwHost
-#

@@ -1,4 +1,0 @@
-# AS141197 (PACIFICCOMMUNITY-AS-AP)
-# Pacific Community
-#
-202.0.159.0/24

@@ -1,4 +1,0 @@
-# AS137612 (CDCN-AS-IN)
-# Chandra Digital Communications And Networks
-#
-103.117.38.0/24

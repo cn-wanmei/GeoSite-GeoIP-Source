@@ -1,4 +1,0 @@
-# AS141154 (IFOSOURCEBROADBANDINTERNET-AS-AP)
-# Ifosource Broadband Internet
-#
-103.155.98.0/23

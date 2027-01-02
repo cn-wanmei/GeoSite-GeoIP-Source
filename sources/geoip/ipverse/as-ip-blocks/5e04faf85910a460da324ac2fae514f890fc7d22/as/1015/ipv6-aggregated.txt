@@ -1,4 +1,0 @@
-# AS1015 (SERVERSTARTERHOST)
-# Server Starter Host LLC
-#
-2602:f6bb::/40

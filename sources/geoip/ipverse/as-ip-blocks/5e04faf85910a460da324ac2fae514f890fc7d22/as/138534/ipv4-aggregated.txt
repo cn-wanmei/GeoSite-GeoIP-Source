@@ -1,4 +1,0 @@
-# AS138534 (MATRIXBD-AS-AP)
-# Matrix BD
-#
-103.132.88.0/22

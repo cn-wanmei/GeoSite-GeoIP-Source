@@ -1,4 +1,0 @@
-# AS56803 (AS-DATASOURCE)
-# Datasource AG
-#
-2a05:ad00::/29

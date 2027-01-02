@@ -1,4 +1,0 @@
-# AS47703 (PROSPECTIUNI-AS)
-# Prospectiuni SA
-#
-91.236.228.0/24

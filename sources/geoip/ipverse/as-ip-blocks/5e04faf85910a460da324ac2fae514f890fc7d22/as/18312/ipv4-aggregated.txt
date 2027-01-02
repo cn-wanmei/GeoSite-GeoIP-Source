@@ -1,5 +1,0 @@
-# AS18312 (KAMCO-AS)
-# Korea Asset Management COrporation
-#
-61.108.83.0/24
-211.53.32.0/24

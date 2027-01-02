@@ -1,4 +1,0 @@
-# AS29476 (RTS-TELECOM-AS)
-# OOO RTS Telecom
-#
-91.209.67.0/24

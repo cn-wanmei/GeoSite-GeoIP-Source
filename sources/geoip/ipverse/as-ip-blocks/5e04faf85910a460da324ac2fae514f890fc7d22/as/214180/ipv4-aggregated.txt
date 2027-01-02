@@ -1,4 +1,0 @@
-# AS214180 (BRA-INTERNET)
-# Liero AB
-#
-80.88.110.0/24

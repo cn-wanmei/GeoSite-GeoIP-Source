@@ -1,4 +1,0 @@
-# AS54981 (MANDOLARE-01)
-# Mandolare LLC
-#
-2602:fa16::/48

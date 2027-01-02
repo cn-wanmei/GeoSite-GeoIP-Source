@@ -1,4 +1,0 @@
-# AS33814 (RRPS-AS)
-# Rolls-Royce Power Systems AG
-#
-46.235.192.0/21

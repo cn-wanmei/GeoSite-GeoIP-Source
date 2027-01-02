@@ -1,4 +1,0 @@
-# AS14140 (AUBURN-ESSENTIAL-SERVICES)
-# Auburn Essential Services
-#
-2607:1900::/32

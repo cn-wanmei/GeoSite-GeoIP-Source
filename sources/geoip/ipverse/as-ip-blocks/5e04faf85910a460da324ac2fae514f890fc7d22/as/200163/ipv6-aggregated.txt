@@ -1,4 +1,0 @@
-# AS200163 (NO-ITERANETWORKS)
-# Move AS
-#
-2a02:7e0::/32

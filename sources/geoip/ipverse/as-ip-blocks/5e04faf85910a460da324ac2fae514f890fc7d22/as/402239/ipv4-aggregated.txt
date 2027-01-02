@@ -1,4 +1,0 @@
-# AS402239 (TECHLOQ-US-02)
-# Techloq Limited
-#
-209.204.124.0/24

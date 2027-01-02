@@ -1,4 +1,0 @@
-# AS45763 (OPTICOMMCOPTYLTD-AS-AP)
-# Opticomm Co Pty Ltd
-#
-2401:820::/32

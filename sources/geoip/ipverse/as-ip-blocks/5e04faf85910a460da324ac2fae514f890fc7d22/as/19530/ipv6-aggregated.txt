@@ -1,4 +1,0 @@
-# AS19530 (NDIN-STATE)
-# State of North Dakota ITD
-#
-2001:4930::/32

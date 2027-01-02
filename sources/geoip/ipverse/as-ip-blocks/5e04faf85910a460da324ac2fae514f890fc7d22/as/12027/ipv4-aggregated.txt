@@ -1,4 +1,0 @@
-# AS12027 (HYTRON-CA)
-# Hytron Network Services (US) LLC
-#
-82.41.34.0/23

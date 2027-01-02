@@ -1,3 +1,0 @@
-# AS155083 (IDNIC-TERA-ID)
-# PT Teradata Megah
-#

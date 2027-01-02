@@ -1,4 +1,0 @@
-# AS199852 (JOCKE-AS)
-# Joachim Tingvold
-#
-2001:67c:197c::/48

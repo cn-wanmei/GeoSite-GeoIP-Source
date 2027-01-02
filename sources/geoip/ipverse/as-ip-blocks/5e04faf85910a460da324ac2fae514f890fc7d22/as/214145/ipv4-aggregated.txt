@@ -1,4 +1,0 @@
-# AS214145 (POURIA)
-# Seyed Pouria Mousavizadeh Tehrani
-#
-5.159.192.0/24

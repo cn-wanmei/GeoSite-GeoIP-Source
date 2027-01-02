@@ -1,4 +1,0 @@
-# AS203535 (WORKBETTER-AS)
-# Work Better LTD
-#
-151.251.224.0/24

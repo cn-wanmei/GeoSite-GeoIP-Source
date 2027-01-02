@@ -1,4 +1,0 @@
-# AS1922 (SIX-SK-IX-SERVICES)
-# The Slovak Internet eXchange Services
-#
-2001:67c:2700::/48

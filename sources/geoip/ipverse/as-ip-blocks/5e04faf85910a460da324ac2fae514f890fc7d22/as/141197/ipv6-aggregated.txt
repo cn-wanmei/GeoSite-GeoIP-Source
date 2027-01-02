@@ -1,4 +1,0 @@
-# AS141197 (PACIFICCOMMUNITY-AS-AP)
-# Pacific Community
-#
-2407:1240:1::/48

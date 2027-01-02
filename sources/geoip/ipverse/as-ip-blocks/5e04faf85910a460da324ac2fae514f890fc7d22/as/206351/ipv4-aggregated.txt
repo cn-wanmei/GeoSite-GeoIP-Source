@@ -1,4 +1,0 @@
-# AS206351 (AUCA)
-# Institution American University of Central Asia
-#
-185.78.234.0/24

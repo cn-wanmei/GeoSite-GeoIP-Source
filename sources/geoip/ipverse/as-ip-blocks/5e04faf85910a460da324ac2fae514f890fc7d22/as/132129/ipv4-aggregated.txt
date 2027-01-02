@@ -1,4 +1,0 @@
-# AS132129 (SYSLAND-AS-AP)
-# Sysland Speed Online Network
-#
-103.134.192.0/22

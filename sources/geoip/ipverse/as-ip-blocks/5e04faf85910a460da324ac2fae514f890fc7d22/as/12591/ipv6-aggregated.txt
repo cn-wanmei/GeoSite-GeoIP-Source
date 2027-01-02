@@ -1,4 +1,0 @@
-# AS12591 (SMARTCOMBG)
-# Smartcom Bulgaria AD
-#
-2001:67c:2154::/48

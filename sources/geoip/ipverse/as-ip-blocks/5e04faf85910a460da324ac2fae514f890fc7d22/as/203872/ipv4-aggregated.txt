@@ -1,4 +1,0 @@
-# AS203872 (ASL)
-# AdGuard Software Limited
-#
-23.27.222.0/24

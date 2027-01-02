@@ -1,4 +1,0 @@
-# AS270681 (TRIBUNAL-JUSTICA-PARAIBA)
-# Tribunal de Justiça do Estado da Paraíba
-#
-200.6.49.0/24

@@ -1,4 +1,0 @@
-# AS47988 (PHOTOSOFPICKLES)
-# Charles Allom
-#
-195.114.13.0/24

@@ -1,4 +1,0 @@
-# AS44335 (NOCYO-AS)
-# nocyo GmbH
-#
-2a00:1c08::/32

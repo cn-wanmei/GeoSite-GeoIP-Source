@@ -1,4 +1,0 @@
-# AS218867 (SYZ-AS)
-# Sun Youzhi
-#
-2a0d:88c4::/30

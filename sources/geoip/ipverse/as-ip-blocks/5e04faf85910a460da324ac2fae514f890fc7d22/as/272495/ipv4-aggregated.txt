@@ -1,4 +1,0 @@
-# AS272495 (STAR-TELECOMUNICACOES)
-# Star Telecomunicações LTDA
-#
-170.150.55.0/24

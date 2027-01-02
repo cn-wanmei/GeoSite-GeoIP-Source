@@ -1,4 +1,0 @@
-# AS136948 (TODAYVISION-BD)
-# Today Vision
-#
-103.99.248.0/22

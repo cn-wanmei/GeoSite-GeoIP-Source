@@ -1,4 +1,0 @@
-# AS45570 (NETPRES-AS-AP)
-# Richard Lester Siggs
-#
-2400:c400::/31

@@ -1,4 +1,0 @@
-# AS22045 (NYCERS)
-# New York City Employees' Retirement System
-#
-65.219.195.0/24

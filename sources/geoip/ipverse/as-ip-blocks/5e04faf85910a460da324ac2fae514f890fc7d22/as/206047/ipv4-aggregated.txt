@@ -1,4 +1,0 @@
-# AS206047 (MNPZ-AS)
-# JSC Mozyr oil refinery
-#
-79.98.52.0/24

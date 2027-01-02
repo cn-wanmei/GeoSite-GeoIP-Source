@@ -1,4 +1,0 @@
-# AS395745 (SQPT-OPS-LLC-AS)
-# SquarePoint Ops LLC
-#
-192.147.66.0/24

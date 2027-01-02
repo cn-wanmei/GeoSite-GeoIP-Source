@@ -1,4 +1,0 @@
-# AS399542 (FGS-NETWORK)
-# Flying Goose Systems
-#
-2602:f8ef::/40

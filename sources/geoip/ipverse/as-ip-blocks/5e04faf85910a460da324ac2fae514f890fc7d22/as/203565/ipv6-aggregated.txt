@@ -1,3 +1,0 @@
-# AS203565 (VRLAN-NET)
-# PE Gumenova Olga
-#

@@ -1,4 +1,0 @@
-# AS51786 (VELDER-AS)
-# Patrick Velder
-#
-2a0a:79c0:1901::/48

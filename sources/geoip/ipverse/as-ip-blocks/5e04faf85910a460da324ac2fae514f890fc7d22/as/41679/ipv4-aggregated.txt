@@ -1,4 +1,0 @@
-# AS41679 (CADENCE)
-# Cadence SIA
-#
-185.69.27.0/24

@@ -1,4 +1,0 @@
-# AS39718 (MIR-AS)
-# Mir Telecom LLC
-#
-81.30.127.0/24

@@ -1,4 +1,0 @@
-# AS198258 (NAUMEN-AS)
-# JSC NAU Service
-#
-91.232.196.0/24

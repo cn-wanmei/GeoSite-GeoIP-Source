@@ -1,4 +1,0 @@
-# AS51728 (SELTIMIL-AS)
-# Seltimil Oy
-#
-2a00:ac00::/32

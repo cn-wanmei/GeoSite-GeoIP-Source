@@ -1,5 +1,0 @@
-# AS62459 (DUBROVKA-AS)
-# Dubrovka Telecom LLC
-#
-46.243.60.0/23
-185.35.36.0/22

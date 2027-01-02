@@ -1,5 +1,0 @@
-# AS52112 (GENTLENT-AS)
-# Gentlent GmbH
-#
-2a09:2500::/46
-2a13:9641::/48

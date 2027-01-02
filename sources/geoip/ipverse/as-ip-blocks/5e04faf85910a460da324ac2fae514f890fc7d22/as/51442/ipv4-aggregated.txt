@@ -1,4 +1,0 @@
-# AS51442 (STREAMTELECOM-AS)
-# Stream Telecom Ltd.
-#
-91.217.46.0/23

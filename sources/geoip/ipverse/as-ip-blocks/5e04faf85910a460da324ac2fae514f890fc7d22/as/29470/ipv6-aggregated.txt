@@ -1,4 +1,0 @@
-# AS29470 (RETNRU-MSK-AS)
-# JSC RetnNet
-#
-2a02:24b0::/32

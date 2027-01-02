@@ -1,4 +1,0 @@
-# AS273503 (G-P-SERVICOS)
-# G P Serviços Ltda
-#
-2804:8fa4::/32

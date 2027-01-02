@@ -1,4 +1,0 @@
-# AS212712 (IP-AS)
-# PE Alexey Grishin
-#
-109.248.3.0/24

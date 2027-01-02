@@ -1,4 +1,0 @@
-# AS264297 (CONECTJA-TELECOM)
-# Conectja Telecom
-#
-2804:25b4::/32

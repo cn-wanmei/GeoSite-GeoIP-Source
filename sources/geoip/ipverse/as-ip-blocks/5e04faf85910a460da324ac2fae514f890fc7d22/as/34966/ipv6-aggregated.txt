@@ -1,4 +1,0 @@
-# AS34966 (RALFBENDER-AS)
-# Ralf Bender
-#
-2a0c:280::/30

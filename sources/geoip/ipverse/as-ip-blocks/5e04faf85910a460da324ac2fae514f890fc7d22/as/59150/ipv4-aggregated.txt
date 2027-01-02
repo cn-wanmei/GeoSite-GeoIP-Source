@@ -1,4 +1,0 @@
-# AS59150 (RTIGA-AS-ID)
-# PT Rtiga Global Media
-#
-103.81.194.0/23

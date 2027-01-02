@@ -1,4 +1,0 @@
-# AS59653 (ATEL-AS)
-# Alpha Online Ltd
-#
-2a02:cd40::/32

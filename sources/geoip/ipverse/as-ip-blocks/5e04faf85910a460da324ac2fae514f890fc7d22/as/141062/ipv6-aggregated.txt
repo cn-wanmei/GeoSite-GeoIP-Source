@@ -1,4 +1,0 @@
-# AS141062 (MULKAN-AS-ID)
-# PT Mulkan Sarana Solusi
-#
-2406:70c0::/32

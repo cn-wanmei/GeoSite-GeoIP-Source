@@ -1,4 +1,0 @@
-# AS216417 (HALALSHOP)
-# Mahdi Dehestani
-#
-2a04:5040:6003::/48

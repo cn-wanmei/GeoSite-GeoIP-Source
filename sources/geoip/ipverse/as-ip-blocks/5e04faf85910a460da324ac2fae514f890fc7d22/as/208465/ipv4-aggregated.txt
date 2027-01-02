@@ -1,4 +1,0 @@
-# AS208465 (CELLBRITE)
-# Cellebrite DI Ltd
-#
-147.234.29.0/24

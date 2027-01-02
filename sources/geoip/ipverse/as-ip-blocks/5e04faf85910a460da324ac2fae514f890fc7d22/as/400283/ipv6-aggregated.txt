@@ -1,4 +1,0 @@
-# AS400283 (ENDLESS-GROUP)
-# Endless Group
-#
-2602:fbf9::/40

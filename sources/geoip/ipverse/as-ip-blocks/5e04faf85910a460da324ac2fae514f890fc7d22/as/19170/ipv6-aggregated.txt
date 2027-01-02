@@ -1,4 +1,0 @@
-# AS19170 (MISN)
-# Meramec Interactive Services Network
-#
-2607:f450::/32

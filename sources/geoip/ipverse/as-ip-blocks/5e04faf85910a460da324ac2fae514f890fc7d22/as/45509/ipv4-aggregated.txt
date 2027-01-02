@@ -1,4 +1,0 @@
-# AS45509 (BMDNET-AS-MN-AP)
-# BMD Inc
-#
-115.187.88.0/22

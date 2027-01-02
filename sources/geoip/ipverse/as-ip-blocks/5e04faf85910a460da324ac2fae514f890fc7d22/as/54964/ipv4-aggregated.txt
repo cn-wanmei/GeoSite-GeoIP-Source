@@ -1,4 +1,0 @@
-# AS54964 (PBC-CORPASN)
-# Premier Business Centers
-#
-131.143.80.0/24

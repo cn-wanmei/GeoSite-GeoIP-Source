@@ -1,4 +1,0 @@
-# AS44073 (ZDLJ-NET-AS)
-# Zdravstveni Dom Ljubljana
-#
-91.198.112.0/24

@@ -1,4 +1,0 @@
-# AS150550 (IDNIC-TEENNET-AS-ID)
-# PT Telekomunikasi Network Nusantara
-#
-2001:df2:8240::/48

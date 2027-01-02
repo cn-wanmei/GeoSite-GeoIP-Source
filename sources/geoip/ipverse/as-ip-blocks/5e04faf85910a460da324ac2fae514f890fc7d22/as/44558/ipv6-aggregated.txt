@@ -1,4 +1,0 @@
-# AS44558 (NETONLINE)
-# Netonline Bilisim Sirketi LTD
-#
-2a07:7580::/29

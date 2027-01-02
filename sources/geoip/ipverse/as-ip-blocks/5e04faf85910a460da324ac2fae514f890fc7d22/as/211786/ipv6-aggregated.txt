@@ -1,4 +1,0 @@
-# AS211786 (CHEESEHOSTING)
-# KaasHosting B.V.
-#
-2a10:92c0::/29

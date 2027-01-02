@@ -1,3 +1,0 @@
-# AS131196 (ENABLENET-AS-AP)
-# Enable Networks
-#

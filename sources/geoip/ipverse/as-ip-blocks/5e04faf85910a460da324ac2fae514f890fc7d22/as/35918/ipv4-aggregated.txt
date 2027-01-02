@@ -1,4 +1,0 @@
-# AS35918 (BPUIL-ASN)
-# Brookfield Properties (USA II) LLC
-#
-204.77.24.0/24

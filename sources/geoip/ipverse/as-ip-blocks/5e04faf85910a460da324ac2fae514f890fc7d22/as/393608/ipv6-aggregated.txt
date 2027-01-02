@@ -1,3 +1,0 @@
-# AS393608 (MARKLOGIC-CORP)
-# Mark Logic Corporation
-#

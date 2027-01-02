@@ -1,4 +1,0 @@
-# AS205901 (RUSK-AS)
-# Evgenii Diakov
-#
-2a12:bec4:1e10::/47

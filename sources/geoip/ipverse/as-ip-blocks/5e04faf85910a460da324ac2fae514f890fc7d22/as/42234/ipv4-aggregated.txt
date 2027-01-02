@@ -1,4 +1,0 @@
-# AS42234 (CSCT-AS)
-# Constanta South Container Terminal SRL
-#
-193.200.19.0/24

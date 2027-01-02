@@ -1,4 +1,0 @@
-# AS402853 (CONTENT-CRITICAL-SOLUTIONS)
-# Content Critical Solutions
-#
-198.190.195.0/24

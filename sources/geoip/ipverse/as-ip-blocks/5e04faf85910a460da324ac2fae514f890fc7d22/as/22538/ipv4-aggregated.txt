@@ -1,5 +1,0 @@
-# AS22538 (IBM-CIOUS)
-# IBM Business Consulting Services
-#
-12.131.3.0/24
-207.120.254.0/24

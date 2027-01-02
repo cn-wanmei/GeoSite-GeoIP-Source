@@ -1,4 +1,0 @@
-# AS21436 (ALMANID-AS-BSL)
-# almanid group GmbH
-#
-193.108.164.0/23

@@ -1,4 +1,0 @@
-# AS275818 (ATIV-SOLUCOES-EM-TECNOLOGIA)
-# ATIV Soluções em Tecnologia
-#
-2804:9a00::/32

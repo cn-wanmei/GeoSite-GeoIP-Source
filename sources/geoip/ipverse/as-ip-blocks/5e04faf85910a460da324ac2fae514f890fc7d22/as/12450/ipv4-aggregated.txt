@@ -1,4 +1,0 @@
-# AS12450 (TRANSCOR-AS)
-# Agentia Transcor SRL
-#
-185.162.132.0/22

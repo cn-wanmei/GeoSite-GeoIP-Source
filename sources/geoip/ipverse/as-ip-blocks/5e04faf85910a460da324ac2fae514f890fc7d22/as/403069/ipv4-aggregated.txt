@@ -1,4 +1,0 @@
-# AS403069 (DEVVENTURE)
-# AutoSweet
-#
-192.150.114.0/24

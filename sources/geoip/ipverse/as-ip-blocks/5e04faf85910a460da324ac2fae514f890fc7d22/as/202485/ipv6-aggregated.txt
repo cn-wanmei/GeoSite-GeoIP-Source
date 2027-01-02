@@ -1,4 +1,0 @@
-# AS202485 (NUBISYSTEM)
-# Mathias Giovanni Spadaro trading as NubiSystem
-#
-2a12:de40:34::/48

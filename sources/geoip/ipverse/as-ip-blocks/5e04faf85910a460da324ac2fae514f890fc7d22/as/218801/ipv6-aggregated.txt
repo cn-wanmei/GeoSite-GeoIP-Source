@@ -1,3 +1,0 @@
-# AS218801 (NETARMOR-AE)
-# NetArmor Software Design L.L.C
-#

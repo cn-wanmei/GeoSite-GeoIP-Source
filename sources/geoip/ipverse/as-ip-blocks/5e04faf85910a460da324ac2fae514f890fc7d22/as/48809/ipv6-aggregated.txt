@@ -1,3 +1,0 @@
-# AS48809 (HOSTEUR-ANYCAST)
-# Hosteur SAS
-#

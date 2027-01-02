@@ -1,4 +1,0 @@
-# AS52088 (PORTRIX)
-# portrix Systems GmbH
-#
-46.30.30.0/23

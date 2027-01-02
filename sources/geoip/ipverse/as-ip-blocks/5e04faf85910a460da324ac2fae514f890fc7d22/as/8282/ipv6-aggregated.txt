@@ -1,4 +1,0 @@
-# AS8282 (BINK)
-# Bink Group Ltd
-#
-2a01:2c0::/32

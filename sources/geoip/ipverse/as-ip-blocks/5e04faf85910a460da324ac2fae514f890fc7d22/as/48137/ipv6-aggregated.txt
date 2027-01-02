@@ -1,4 +1,0 @@
-# AS48137 (PI-GROUP)
-# PI-GROUP BV
-#
-2a02:f00::/48

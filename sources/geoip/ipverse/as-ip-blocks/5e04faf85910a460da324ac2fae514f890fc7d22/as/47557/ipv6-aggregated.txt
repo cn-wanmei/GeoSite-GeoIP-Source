@@ -1,4 +1,0 @@
-# AS47557 (ICARD-AS)
-# Icard Services EAD
-#
-2a07:c881::/32

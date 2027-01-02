@@ -1,4 +1,0 @@
-# AS268556 (RG-CORREA-TELECOMUNICACOES)
-# RG Correa Telecomunicaçoes
-#
-2804:5300::/32

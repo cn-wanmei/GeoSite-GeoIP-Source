@@ -1,4 +1,0 @@
-# AS329619 (GREEN-G-TECHNOLOGIES)
-# Green G Technologies
-#
-2c0f:74c0::/32

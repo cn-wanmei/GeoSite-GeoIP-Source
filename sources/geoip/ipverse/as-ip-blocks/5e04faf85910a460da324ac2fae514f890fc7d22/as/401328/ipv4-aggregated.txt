@@ -1,4 +1,0 @@
-# AS401328 (FASTWIRELESSLLC)
-# Fast Wireless LLC
-#
-23.131.20.0/24

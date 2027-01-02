@@ -1,4 +1,0 @@
-# AS50542 (VORONEZH-AS)
-# JSC ER-Telecom Holding
-#
-2a02:2698:1400::/38

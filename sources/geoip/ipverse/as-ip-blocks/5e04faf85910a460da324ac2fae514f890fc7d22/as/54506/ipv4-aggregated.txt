@@ -1,4 +1,0 @@
-# AS54506 (STAYPINEAPPLE)
-# Pineapple Hospitality Company
-#
-23.152.80.0/24

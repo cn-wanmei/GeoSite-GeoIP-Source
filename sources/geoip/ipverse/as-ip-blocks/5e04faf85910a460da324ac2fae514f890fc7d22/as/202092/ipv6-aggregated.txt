@@ -1,4 +1,0 @@
-# AS202092 (SYNERGY-ACCESS)
-# Synergy Networks GmbH
-#
-2a04:71c0::/32

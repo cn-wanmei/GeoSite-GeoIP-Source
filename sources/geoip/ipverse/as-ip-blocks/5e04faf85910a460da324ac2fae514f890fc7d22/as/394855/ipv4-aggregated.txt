@@ -1,5 +1,0 @@
-# AS394855 (STRATUS-VIDEO)
-# AMN Healthcare Language Services Inc.
-#
-108.163.0.0/22
-108.163.5.0/24

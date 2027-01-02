@@ -1,4 +1,0 @@
-# AS19692 (EMH)
-# Ephraim McDowell Health Inc.
-#
-23.141.64.0/24

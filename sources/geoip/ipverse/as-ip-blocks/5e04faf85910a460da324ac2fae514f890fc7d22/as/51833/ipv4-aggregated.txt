@@ -1,4 +1,0 @@
-# AS51833 (NICKZ-AS)
-# Association of IT Companies of Kazakhstan
-#
-194.0.21.0/24

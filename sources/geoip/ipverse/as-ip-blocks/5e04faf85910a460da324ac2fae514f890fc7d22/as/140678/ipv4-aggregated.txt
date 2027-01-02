@@ -1,4 +1,0 @@
-# AS140678 (VHUBNETWORK-AS-AP)
-# vHub Network
-#
-103.151.174.0/24

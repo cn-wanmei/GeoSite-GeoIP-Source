@@ -1,4 +1,0 @@
-# AS46850 (MILKCAT)
-# MilkCat Networks LLC
-#
-23.129.164.0/24

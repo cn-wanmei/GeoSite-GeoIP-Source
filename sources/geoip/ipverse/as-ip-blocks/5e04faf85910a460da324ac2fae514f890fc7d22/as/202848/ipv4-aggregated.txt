@@ -1,4 +1,0 @@
-# AS202848 (ASLUBLINUW)
-# Lubelski Urzad Wojewodzki w Lublinie
-#
-69.46.41.0/24

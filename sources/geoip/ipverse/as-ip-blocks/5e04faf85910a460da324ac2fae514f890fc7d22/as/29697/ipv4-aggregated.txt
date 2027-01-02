@@ -1,4 +1,0 @@
-# AS29697 (BEEKS-AS)
-# BeeksFX VPS USA Inc.
-#
-69.168.49.0/24

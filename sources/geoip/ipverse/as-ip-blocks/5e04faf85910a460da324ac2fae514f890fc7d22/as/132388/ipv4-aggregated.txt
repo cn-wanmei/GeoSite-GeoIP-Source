@@ -1,4 +1,0 @@
-# AS132388 (INTUIT-IN)
-# Intuit India Product Development Center Private Limited
-#
-103.15.250.0/24

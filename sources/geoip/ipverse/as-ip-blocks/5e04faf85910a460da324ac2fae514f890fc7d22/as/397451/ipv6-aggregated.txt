@@ -1,4 +1,0 @@
-# AS397451 (ZEROBOUNCE)
-# ZeroBounce
-#
-2a09:e880::/48

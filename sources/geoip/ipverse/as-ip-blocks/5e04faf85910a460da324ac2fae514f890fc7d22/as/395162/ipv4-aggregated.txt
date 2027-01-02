@@ -1,4 +1,0 @@
-# AS395162 (MOD-PTC)
-# Markit On Demand Inc.
-#
-209.234.224.0/21

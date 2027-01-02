@@ -1,4 +1,0 @@
-# AS271482 (MEGA-TELECOM)
-# Mega Telecom Ltda
-#
-2804:7c38::/32

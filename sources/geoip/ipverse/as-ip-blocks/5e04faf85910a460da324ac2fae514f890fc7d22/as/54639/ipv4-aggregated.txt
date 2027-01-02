@@ -1,4 +1,0 @@
-# AS54639 (APOG-OSU-OK)
-# Boldyn Networks Higher Ed LLC
-#
-76.78.158.0/23

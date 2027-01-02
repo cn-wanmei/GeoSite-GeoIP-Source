@@ -1,4 +1,0 @@
-# AS44151 (MOBYLON-AS)
-# Mobilon Telecommunications LLC
-#
-91.199.46.0/24

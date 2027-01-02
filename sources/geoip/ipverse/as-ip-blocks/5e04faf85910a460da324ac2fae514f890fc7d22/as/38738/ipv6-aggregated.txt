@@ -1,4 +1,0 @@
-# AS38738 (LCS-AS-VN)
-# L.C.S Company. ltd
-#
-2405:cd00::/48

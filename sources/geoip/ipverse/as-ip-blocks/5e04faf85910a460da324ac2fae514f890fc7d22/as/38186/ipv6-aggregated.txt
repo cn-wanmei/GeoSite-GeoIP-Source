@@ -1,4 +1,0 @@
-# AS38186 (FTG-AS-AP)
-# Forewin Telecom Group Limited
-#
-2404:ee00::/32

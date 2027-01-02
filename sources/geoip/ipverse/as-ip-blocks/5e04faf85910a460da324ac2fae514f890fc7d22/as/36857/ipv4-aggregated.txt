@@ -1,5 +1,0 @@
-# AS36857 (FREUDE)
-# Freudenberg-NOK General Parternership
-#
-137.170.110.0/24
-137.170.132.0/22

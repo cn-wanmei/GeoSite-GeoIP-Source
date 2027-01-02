@@ -1,4 +1,0 @@
-# AS59933 (SENSICAL)
-# Sensical Services Limited
-#
-2a01:4ae0::/32

@@ -1,3 +1,0 @@
-# AS264846 (LACNIC-32BITAS-TEST2)
-# LACNIC - Latin American and Caribbean IP address
-#

@@ -1,5 +1,0 @@
-# AS133707 (LAPOINTE-AS)
-# La Pointe Telecom Solutions Pvt Ltd
-#
-103.47.124.0/23
-103.47.127.0/24

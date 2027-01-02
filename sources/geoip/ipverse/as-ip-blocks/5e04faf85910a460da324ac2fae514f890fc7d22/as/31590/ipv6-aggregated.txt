@@ -1,4 +1,0 @@
-# AS31590 (RACKHOSTING-AS)
-# Rackhosting.com ApS
-#
-2a02:4de0::/32

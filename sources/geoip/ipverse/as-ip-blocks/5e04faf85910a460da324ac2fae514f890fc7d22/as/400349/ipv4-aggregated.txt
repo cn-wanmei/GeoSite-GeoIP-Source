@@ -1,4 +1,0 @@
-# AS400349 (BOLD-HOWARDU)
-# Boldyn Networks Higher Ed LLC
-#
-76.78.166.0/23

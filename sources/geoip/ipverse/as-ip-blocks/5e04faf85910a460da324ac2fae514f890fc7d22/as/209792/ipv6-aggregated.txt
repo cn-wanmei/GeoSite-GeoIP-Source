@@ -1,4 +1,0 @@
-# AS209792 (DJVG)
-# Daan van Gorkum
-#
-2a09:2280::/47

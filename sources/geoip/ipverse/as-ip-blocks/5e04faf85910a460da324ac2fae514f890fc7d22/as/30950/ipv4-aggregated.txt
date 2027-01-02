@@ -1,4 +1,0 @@
-# AS30950 (EVINY-AS30950)
-# Eviny Fiber AS
-#
-193.28.236.0/24

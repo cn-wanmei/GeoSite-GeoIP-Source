@@ -1,4 +1,0 @@
-# AS44112 (SWEB-AS)
-# SpaceWeb Ltd
-#
-2a02:408:7722::/48

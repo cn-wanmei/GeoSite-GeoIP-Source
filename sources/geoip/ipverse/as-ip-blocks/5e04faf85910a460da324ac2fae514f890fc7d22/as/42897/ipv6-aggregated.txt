@@ -1,4 +1,0 @@
-# AS42897 (TELNET-LTD-AS)
-# BaikalWestCom Ltd
-#
-2a0e:f400::/29

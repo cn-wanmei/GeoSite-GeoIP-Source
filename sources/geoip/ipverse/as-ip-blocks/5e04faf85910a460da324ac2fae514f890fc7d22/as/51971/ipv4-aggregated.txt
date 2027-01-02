@@ -1,4 +1,0 @@
-# AS51971 (SKOLKOVO)
-# Skolkovo Managment LLC
-#
-91.220.219.0/24

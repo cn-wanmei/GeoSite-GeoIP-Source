@@ -1,4 +1,0 @@
-# AS401662 (HEIMDALLTEK)
-# HeimdallTek
-#
-2602:f680::/48

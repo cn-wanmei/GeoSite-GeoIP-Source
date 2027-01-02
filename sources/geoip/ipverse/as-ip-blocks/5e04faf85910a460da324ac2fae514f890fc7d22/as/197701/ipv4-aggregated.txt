@@ -1,6 +1,0 @@
-# AS197701 (NET-KOMP-AS)
-# Krystian Kania trading as Net-komp
-#
-46.245.232.0/24
-185.228.57.0/24
-192.166.255.0/24

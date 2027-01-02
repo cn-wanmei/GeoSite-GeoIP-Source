@@ -1,4 +1,0 @@
-# AS396865 (BACKBLAZE)
-# Backblaze Inc
-#
-2605:72c0:a000::/36

@@ -1,4 +1,0 @@
-# AS30997 (GIXA-AS)
-# Ghana Internet Exchange Association
-#
-196.49.14.0/24

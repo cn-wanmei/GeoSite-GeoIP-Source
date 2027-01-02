@@ -1,4 +1,0 @@
-# AS206104 (PHINOM-AG-AS)
-# Phinom AG
-#
-194.126.249.0/24

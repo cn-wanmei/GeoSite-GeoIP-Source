@@ -1,3 +1,0 @@
-# AS197617 (SCALABILITY)
-# Scalability AB
-#

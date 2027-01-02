@@ -1,4 +1,0 @@
-# AS329636 (IMANI-LABS-LIMITED)
-# Imani Labs Limited
-#
-102.204.123.0/24

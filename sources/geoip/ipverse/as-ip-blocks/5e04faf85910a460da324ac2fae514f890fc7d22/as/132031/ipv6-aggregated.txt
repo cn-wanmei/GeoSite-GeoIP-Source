@@ -1,3 +1,0 @@
-# AS132031 (SUBNETSER-AS-AP)
-# M/S. Subnet Services
-#

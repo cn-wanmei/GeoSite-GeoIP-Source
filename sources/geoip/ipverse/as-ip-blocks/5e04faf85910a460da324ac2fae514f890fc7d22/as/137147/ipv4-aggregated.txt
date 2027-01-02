@@ -1,4 +1,0 @@
-# AS137147 (INTELICS-AS-IN)
-# Writer Business Services Private Limited
-#
-103.251.252.0/23

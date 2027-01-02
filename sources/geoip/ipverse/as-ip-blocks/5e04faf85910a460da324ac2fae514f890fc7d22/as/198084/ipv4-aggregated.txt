@@ -1,4 +1,0 @@
-# AS198084 (ORBICOM)
-# Orbicom LLP
-#
-194.32.212.0/24

@@ -1,4 +1,0 @@
-# AS208582 (EASYNAME)
-# dogado GmbH
-#
-2a01:aee0::/32

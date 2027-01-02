@@ -1,3 +1,0 @@
-# AS212212 (AS-POWERVPP)
-# Power NMS VPP SRL
-#

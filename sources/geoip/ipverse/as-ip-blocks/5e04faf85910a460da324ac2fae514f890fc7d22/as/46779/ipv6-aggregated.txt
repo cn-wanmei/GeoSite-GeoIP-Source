@@ -1,4 +1,0 @@
-# AS46779 (WALMART-ION)
-# Walmart Inc.
-#
-2606:6440:8::/48

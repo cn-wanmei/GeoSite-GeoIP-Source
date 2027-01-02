@@ -1,4 +1,0 @@
-# AS20918 (PI-AS)
-# CENIT PI Informatik GmbH
-#
-80.68.160.0/20

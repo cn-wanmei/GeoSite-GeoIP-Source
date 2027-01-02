@@ -1,4 +1,0 @@
-# AS8956 (FLENS-NET)
-# Stadt Flensburg
-#
-193.188.197.0/24

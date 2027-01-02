@@ -1,4 +1,0 @@
-# AS200538 (DK-RUDERSDAL)
-# Rudersdal Kommune
-#
-185.85.44.0/22

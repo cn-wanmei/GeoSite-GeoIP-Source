@@ -1,4 +1,0 @@
-# AS265244 (MAFRA-TELECOM)
-# Mafra Telecom
-#
-2804:2ccc::/32

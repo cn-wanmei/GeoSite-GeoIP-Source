@@ -1,3 +1,0 @@
-# AS153490 (DATALINKPLC-AS-AP)
-# DataLink
-#

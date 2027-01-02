@@ -1,4 +1,0 @@
-# AS135220 (YUVARAC-AS)
-# Yuva Networks
-#
-2404:c880::/35

@@ -1,4 +1,0 @@
-# AS214609 (REDTEC-2)
-# Google Cloud EMEA Ltd
-#
-34.3.192.0/18

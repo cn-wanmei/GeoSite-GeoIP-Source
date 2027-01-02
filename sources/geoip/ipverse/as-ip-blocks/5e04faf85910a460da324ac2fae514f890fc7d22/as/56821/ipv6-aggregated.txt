@@ -1,4 +1,0 @@
-# AS56821 (KNVNET1-AS)
-# KnVnet services s.r.o.
-#
-2a14:9880::/32

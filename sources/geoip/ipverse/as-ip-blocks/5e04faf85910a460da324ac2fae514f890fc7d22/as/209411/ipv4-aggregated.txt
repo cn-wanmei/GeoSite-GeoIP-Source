@@ -1,4 +1,0 @@
-# AS209411 (D1-SI)
-# RETIP Informacijske Storitve d.o.o.
-#
-185.114.144.0/24

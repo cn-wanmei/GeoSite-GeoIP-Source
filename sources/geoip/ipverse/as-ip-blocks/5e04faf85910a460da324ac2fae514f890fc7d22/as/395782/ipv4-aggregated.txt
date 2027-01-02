@@ -1,4 +1,0 @@
-# AS395782 (COHR-AS-FINISAR)
-# Finisar Corp
-#
-8.34.95.0/24

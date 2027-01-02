@@ -1,4 +1,0 @@
-# AS397730 (MILDPANIC2)
-# Wavelet Systems Ltd
-#
-2602:f761:40::/43

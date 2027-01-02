@@ -1,3 +1,0 @@
-# AS37703 (ATLAX-ASN)
-# ATLAX.com Autonomous System Number
-#

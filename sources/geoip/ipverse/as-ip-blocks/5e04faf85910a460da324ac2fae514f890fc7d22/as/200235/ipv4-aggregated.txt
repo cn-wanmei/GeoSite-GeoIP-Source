@@ -1,4 +1,0 @@
-# AS200235 (IKNOWIT-AS)
-# Kniazev Ilia Igorevich
-#
-92.119.162.0/24

@@ -1,4 +1,0 @@
-# AS43017 (PROFIX-AS)
-# TOV 'ProFIX Company'
-#
-91.194.34.0/23

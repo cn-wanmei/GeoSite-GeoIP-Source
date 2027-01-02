@@ -1,4 +1,0 @@
-# AS137375 (ISP-NET-AS-ID)
-# PT Internet Solusi Prima
-#
-103.118.184.0/22

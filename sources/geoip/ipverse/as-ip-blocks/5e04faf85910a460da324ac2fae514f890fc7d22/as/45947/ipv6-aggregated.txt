@@ -1,3 +1,0 @@
-# AS45947 (SECUREPAY-AS-AP)
-# SecurePay Pty Ltd
-#

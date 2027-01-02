@@ -1,4 +1,0 @@
-# AS141375 (CIL-AS-AP)
-# Central Internet Link
-#
-103.157.203.0/24

@@ -1,4 +1,0 @@
-# AS6659 (NEXINTO-DE)
-# PlusServer GmbH
-#
-87.119.194.0/24

@@ -1,4 +1,0 @@
-# AS45692 (DOCS-ASN)
-# Department of Customer Service
-#
-203.57.8.0/24

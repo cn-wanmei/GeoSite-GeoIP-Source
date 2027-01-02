@@ -1,4 +1,0 @@
-# AS152447 (MMCL-AS-AP)
-# My Mandalay Company Limited
-#
-2401:7ae0::/32

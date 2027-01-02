@@ -1,4 +1,0 @@
-# AS61727 (SPN-TELECOM)
-# SPN Telecom
-#
-131.72.124.0/22

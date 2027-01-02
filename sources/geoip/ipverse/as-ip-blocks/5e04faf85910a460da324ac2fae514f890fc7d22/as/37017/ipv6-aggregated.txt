@@ -1,3 +1,0 @@
-# AS37017 (EDGE-CONNECT)
-# Edge connect (pty) Ltd
-#

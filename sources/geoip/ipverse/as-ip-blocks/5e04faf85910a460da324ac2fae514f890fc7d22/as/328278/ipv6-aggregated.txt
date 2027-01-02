@@ -1,4 +1,0 @@
-# AS328278 (WIBERSOLUTIONS-AS)
-# WiberSolutions (Pty) Ltd
-#
-2c0f:ec98::/32

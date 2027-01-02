@@ -1,4 +1,0 @@
-# AS214875 (ALTIBOXAS)
-# Altibox Danmark AS
-#
-2a00:fd00::/31

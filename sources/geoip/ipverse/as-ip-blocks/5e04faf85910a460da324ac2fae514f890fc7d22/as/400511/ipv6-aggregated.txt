@@ -1,4 +1,0 @@
-# AS400511 (CWAVEFIBER)
-# Clearwave Fiber
-#
-2606:7280::/32

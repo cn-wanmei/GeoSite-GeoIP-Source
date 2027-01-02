@@ -1,4 +1,0 @@
-# AS268321 (SM-PASSOS-KAYSER)
-# SM Passos Kayser Sistemas de Comunicações ME
-#
-2804:4f58::/32

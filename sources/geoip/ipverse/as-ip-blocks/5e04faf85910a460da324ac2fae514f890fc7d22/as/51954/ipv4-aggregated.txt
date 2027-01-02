@@ -1,4 +1,0 @@
-# AS51954 (SIMPALS-AS)
-# Simpals SRL
-#
-91.220.207.0/24

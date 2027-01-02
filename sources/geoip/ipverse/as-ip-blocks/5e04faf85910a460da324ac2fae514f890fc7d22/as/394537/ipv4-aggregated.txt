@@ -1,4 +1,0 @@
-# AS394537 (DOW-CREDIT-UNION-01)
-# Dow Credit Union
-#
-75.141.91.0/24

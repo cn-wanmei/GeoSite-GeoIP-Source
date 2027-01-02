@@ -1,4 +1,0 @@
-# AS51787 (GALLERY-AS)
-# Gallery LLC
-#
-45.141.95.0/24

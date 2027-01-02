@@ -1,4 +1,0 @@
-# AS271079 (ASA-SANNRES-TELECOM)
-# Asa-Sannres Telecom Ltda
-#
-181.191.136.0/22

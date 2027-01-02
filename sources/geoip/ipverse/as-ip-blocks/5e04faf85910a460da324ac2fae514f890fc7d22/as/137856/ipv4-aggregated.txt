@@ -1,5 +1,0 @@
-# AS137856 (TNICF-AS-AP)
-# Thai Network Information Center Foundation
-#
-203.159.76.0/24
-203.159.79.0/24

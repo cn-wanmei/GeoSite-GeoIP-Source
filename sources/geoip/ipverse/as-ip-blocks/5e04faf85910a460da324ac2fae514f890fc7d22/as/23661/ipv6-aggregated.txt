@@ -1,4 +1,0 @@
-# AS23661 (CLARA-AS-AP)
-# CLARA Inc.
-#
-2406:800::/32

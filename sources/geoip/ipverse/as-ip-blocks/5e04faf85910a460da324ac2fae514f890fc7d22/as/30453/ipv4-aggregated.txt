@@ -1,4 +1,0 @@
-# AS30453 (INTERNET)
-# Central Ohio Transit Authority
-#
-192.110.153.0/24

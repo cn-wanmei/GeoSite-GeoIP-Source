@@ -1,3 +1,0 @@
-# AS142580 (EOPL-AP)
-# Edgevirt
-#

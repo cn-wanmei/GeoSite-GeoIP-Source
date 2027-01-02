@@ -1,4 +1,0 @@
-# AS211632 (ORG-ISI14-RIPE)
-# Internet Solutions & Innovations LTD.
-#
-5.181.86.0/24

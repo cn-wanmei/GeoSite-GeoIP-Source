@@ -1,4 +1,0 @@
-# AS141952 (IDNIC-LINKKITA-AS-ID)
-# PT Link Kita Teknologi
-#
-103.166.160.0/23

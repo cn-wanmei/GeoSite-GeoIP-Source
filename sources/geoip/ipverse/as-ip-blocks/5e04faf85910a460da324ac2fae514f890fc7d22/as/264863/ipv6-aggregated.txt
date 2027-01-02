@@ -1,4 +1,0 @@
-# AS264863 (NEW-HELP-TELECOMUNICACOES)
-# New Help Telecomunicaçoes Ltda-Me
-#
-2804:2ef4:8300::/46

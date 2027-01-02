@@ -1,4 +1,0 @@
-# AS132721 (GNADS-AS-AP)
-# Gartech Network and Data Solution
-#
-162.4.0.0/23

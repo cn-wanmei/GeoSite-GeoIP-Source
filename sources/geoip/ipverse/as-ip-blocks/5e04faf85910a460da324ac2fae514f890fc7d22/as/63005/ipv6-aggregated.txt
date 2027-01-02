@@ -1,3 +1,0 @@
-# AS63005 (NEXUS-22-63005)
-# Nexusguard Inc
-#

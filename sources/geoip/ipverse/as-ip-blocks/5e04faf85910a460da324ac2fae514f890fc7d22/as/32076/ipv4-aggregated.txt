@@ -1,4 +1,0 @@
-# AS32076 (ASN-EXXONMOBIL-US)
-# Exxon Mobil Corporation
-#
-64.30.148.0/24

@@ -1,4 +1,0 @@
-# AS64179 (ZUX-NET-EAS)
-# ZUX NET E.A.S.
-#
-2803:8930::/32

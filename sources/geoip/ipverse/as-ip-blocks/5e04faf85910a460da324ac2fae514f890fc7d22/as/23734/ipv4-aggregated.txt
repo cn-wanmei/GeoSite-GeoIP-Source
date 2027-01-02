@@ -1,4 +1,0 @@
-# AS23734 (NETROUTINGINC-AS-AP)
-# Netrouting Inc
-#
-103.165.242.0/24

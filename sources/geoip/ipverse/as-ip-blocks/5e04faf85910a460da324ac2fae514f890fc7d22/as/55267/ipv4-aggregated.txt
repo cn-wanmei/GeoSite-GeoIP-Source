@@ -1,4 +1,0 @@
-# AS55267 (MIDRANGE-AS)
-# Mid-Range Computer Group Inc.
-#
-162.210.180.0/22

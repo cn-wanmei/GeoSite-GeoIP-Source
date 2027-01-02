@@ -1,4 +1,0 @@
-# AS198947 (RETNRU-SPB-AS)
-# JSC RetnNet
-#
-2a00:65e0::/32

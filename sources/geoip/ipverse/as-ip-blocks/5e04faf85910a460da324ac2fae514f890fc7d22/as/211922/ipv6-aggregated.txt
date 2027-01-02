@@ -1,4 +1,0 @@
-# AS211922 (IPDISTR)
-# IP Connect Inc
-#
-2a10:5fc7::/47

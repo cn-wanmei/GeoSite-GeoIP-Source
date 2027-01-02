@@ -1,4 +1,0 @@
-# AS21344 (PKO-BP)
-# Powszechna Kasa Oszczednosci Bank Polski SA
-#
-2001:67c:2010::/48

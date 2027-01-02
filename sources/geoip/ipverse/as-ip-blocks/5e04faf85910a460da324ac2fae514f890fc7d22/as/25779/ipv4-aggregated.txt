@@ -1,5 +1,0 @@
-# AS25779 (MASSIVE-NETWORKS-INC)
-# Massive Networks Inc.
-#
-206.168.9.0/24
-207.174.202.0/24

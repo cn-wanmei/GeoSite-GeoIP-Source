@@ -1,4 +1,0 @@
-# AS147140 (IDNIC-HIMNET-AS-ID)
-# PT Hijrah Mandiri Network
-#
-103.177.6.0/23

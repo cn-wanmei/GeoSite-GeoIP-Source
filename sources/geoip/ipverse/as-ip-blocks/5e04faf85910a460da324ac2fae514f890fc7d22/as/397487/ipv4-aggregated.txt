@@ -1,4 +1,0 @@
-# AS397487 (RAVENS-ASN)
-# Baltimore Ravens Limited Partnership
-#
-50.230.13.0/24

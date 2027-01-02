@@ -1,4 +1,0 @@
-# AS25448 (VOIP-UA-AS)
-# PE Avtsynov Mikhail Alexandrovich
-#
-195.26.16.0/23

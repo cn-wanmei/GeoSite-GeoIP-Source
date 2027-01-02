@@ -1,4 +1,0 @@
-# AS134213 (NCC-AS-AP)
-# Netify Communications Corp.
-#
-103.191.106.0/23

@@ -1,4 +1,0 @@
-# AS47227 (SERVOLOGY)
-# Charles Briscoe-Smith trading as Servology
-#
-93.190.168.0/21

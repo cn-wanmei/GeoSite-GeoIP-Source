@@ -1,4 +1,0 @@
-# AS58299 (OPENFACTORY-AS)
-# Default Gateway GmbH
-#
-45.11.248.0/24

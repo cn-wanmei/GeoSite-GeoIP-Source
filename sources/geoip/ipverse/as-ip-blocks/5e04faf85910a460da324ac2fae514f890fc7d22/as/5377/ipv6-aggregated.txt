@@ -1,4 +1,0 @@
-# AS5377 (MARLINK-EMEA)
-# Marlink AS
-#
-2a02:6600::/29

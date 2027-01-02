@@ -1,3 +1,0 @@
-# AS133488 (SERVICE-AS-AP)
-# service limited
-#

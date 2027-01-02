@@ -1,4 +1,0 @@
-# AS264328 (ECLIPSE-TELECOM)
-# Eclipse Telecom
-#
-2804:2658::/32

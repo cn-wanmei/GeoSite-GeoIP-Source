@@ -1,4 +1,0 @@
-# AS12443 (FINANCE-DEPARTMENT-OF)
-# Finance Department of Riga State City Municipality
-#
-92.240.90.0/23

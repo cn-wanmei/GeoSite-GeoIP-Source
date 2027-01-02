@@ -1,4 +1,0 @@
-# AS329798 (ORANNGE-LIBYA-FOR-TELECOMMUNICATION)
-# Orannge Libya for Telecommunication and Modern Technology
-#
-102.201.116.0/22

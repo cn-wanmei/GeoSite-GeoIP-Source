@@ -1,4 +1,0 @@
-# AS45660 (FINO-IN)
-# Financial Information Network & Operations Ltd.
-#
-202.58.125.0/24

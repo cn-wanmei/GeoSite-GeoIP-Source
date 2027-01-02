@@ -1,3 +1,0 @@
-# AS57359 (PYHANET-AS)
-# Pyhanet Oy
-#

@@ -1,4 +1,0 @@
-# AS141076 (IDNIC-ARTHAMAS-AS-ID)
-# PT. Arthamas Cipta
-#
-2001:df4:db80::/48

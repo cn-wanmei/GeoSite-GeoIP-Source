@@ -1,4 +1,0 @@
-# AS4640 (ASN-TIC-HK)
-# The Internetworking Corporation
-#
-89.38.67.0/24

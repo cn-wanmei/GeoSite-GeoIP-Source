@@ -1,4 +1,0 @@
-# AS45356 (MOBITEL-LK)
-# Mobitel Pvt Ltd
-#
-2407:c00::/32

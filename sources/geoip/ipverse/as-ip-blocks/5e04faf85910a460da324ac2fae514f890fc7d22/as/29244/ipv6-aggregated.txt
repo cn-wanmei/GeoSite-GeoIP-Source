@@ -1,4 +1,0 @@
-# AS29244 (TELENORBG-AS)
-# CETIN Bulgaria EAD
-#
-2a12:4700::/32

@@ -1,3 +1,0 @@
-# AS135123 (SAMBA-AS-AP)
-# Samba Bank Limited
-#

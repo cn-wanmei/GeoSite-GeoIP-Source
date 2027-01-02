@@ -1,4 +1,0 @@
-# AS202595 (SQUIZUS)
-# Squiz UK Limited
-#
-203.82.26.0/24

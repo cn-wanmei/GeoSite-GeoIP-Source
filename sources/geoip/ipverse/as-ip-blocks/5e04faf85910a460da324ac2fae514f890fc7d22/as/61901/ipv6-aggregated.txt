@@ -1,4 +1,0 @@
-# AS61901 (RMR-ASSESSORIA-TECNICA)
-# RMR Assessoria Técnica em Teleinformática LTDA-ME
-#
-2804:1370::/32

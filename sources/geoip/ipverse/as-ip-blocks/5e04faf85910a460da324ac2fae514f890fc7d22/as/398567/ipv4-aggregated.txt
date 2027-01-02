@@ -1,4 +1,0 @@
-# AS398567 (LIGHTING-READY-HOSTING-LLC)
-# Lightning Ready Hosting LLC
-#
-23.162.80.0/24

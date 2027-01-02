@@ -1,4 +1,0 @@
-# AS205951 (MCBBANKDXB)
-# Anwar Bahadar
-#
-212.108.126.0/24

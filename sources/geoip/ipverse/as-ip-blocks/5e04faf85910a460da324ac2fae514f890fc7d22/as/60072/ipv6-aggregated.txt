@@ -1,3 +1,0 @@
-# AS60072 (EGS-TELECOM-AS)
-# LLC EGS-Telecom
-#

@@ -1,4 +1,0 @@
-# AS403152 (ACORN-NET)
-# Acorn Data Solutions Inc.
-#
-23.167.148.0/24

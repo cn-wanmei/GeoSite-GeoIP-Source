@@ -1,4 +1,0 @@
-# AS56843 (CNT-ISP-AS)
-# Centar Novih Tehnologija DOO
-#
-94.154.104.0/22

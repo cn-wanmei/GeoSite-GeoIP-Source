@@ -1,4 +1,0 @@
-# AS215729 (SYS4PAY)
-# 4Pay Systems SRL
-#
-77.81.190.0/24

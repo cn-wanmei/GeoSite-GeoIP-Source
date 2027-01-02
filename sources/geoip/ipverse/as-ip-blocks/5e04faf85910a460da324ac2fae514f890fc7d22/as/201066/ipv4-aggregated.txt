@@ -1,4 +1,0 @@
-# AS201066 (PINGUIN)
-# eGroup Technologies AG
-#
-193.35.212.0/22

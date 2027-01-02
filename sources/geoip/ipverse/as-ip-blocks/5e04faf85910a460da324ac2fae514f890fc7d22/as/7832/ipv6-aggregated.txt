@@ -1,3 +1,0 @@
-# AS7832 (PCI-FIBER-ASN-1)
-# PCI Fiber LLC
-#

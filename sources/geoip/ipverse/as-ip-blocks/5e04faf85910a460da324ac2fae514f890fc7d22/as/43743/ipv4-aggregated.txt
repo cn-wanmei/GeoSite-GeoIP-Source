@@ -1,4 +1,0 @@
-# AS43743 (KRUIZUA-AS)
-# Kruiz LLC
-#
-94.131.210.0/23

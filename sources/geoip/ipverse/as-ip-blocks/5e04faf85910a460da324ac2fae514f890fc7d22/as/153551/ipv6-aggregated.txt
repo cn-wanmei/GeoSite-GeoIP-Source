@@ -1,3 +1,0 @@
-# AS153551 (AXENTECPLC-AS-AP)
-# Axentec PLC
-#

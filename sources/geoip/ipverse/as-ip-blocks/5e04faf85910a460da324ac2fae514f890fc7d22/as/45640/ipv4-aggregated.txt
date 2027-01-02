@@ -1,4 +1,0 @@
-# AS45640 (MAN-INVESTMENTS-HK-AP)
-# Man Investments
-#
-203.223.178.0/24

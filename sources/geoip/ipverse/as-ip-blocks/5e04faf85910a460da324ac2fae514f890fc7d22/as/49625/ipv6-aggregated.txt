@@ -1,3 +1,0 @@
-# AS49625 (GOCLOUD)
-# gocloud.gmbh
-#

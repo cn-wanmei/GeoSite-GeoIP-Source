@@ -1,4 +1,0 @@
-# AS209066 (KALASOFT)
-# Kalasoft Sp. z o.o.
-#
-185.60.228.0/24

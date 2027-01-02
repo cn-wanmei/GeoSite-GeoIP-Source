@@ -1,5 +1,0 @@
-# AS141339 (AS-LALATISP-IN)
-# Lalat Internet Service Pvt Ltd
-#
-103.158.52.0/23
-103.171.52.0/23

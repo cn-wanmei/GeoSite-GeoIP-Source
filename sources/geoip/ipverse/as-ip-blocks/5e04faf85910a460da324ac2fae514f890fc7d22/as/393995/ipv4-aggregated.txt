@@ -1,4 +1,0 @@
-# AS393995 (PFFCUGW)
-# Police and Fire Federal Credit Union
-#
-8.43.22.0/24

@@ -1,4 +1,0 @@
-# AS22011 (SIXSIGMA-NETWORKS-MEXICO)
-# Sixsigma Networks Mexico S.A. de C.V.
-#
-2001:1270:4000::/34

@@ -1,3 +1,0 @@
-# AS141690 (IBIPL-AS-AP)
-# Interactive Brokers India Private Limited
-#

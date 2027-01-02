@@ -1,4 +1,0 @@
-# AS26326 (US-SIGNAL-AZ01)
-# US Signal Company L.L.C.
-#
-2001:18c8:500::/40

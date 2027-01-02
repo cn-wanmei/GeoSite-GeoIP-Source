@@ -1,3 +1,0 @@
-# AS9564 (ANZ-BANK-AP)
-# SingTel Optus Pty Ltd
-#

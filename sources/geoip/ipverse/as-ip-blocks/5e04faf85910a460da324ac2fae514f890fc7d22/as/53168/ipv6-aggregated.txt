@@ -1,4 +1,0 @@
-# AS53168 (EQUATORIAL-ENERGIA)
-# Equatorial Energia S/A
-#
-2804:198:ff00::/40

@@ -1,4 +1,0 @@
-# AS263410 (INSTITUTO-FEDERAL-CATARINENSE)
-# Instituto Federal Catarinense
-#
-191.52.0.0/18

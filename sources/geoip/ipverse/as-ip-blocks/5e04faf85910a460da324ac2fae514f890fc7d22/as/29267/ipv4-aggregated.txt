@@ -1,4 +1,0 @@
-# AS29267 (RO-QUEST)
-# Quest Communication SRL
-#
-195.85.211.0/24

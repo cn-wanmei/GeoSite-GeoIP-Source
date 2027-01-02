@@ -1,4 +1,0 @@
-# AS57738 (HARD-AS)
-# Marktgemeinde Hard
-#
-2001:678:1438::/48

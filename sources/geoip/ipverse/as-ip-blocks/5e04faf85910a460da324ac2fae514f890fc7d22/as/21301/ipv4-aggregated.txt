@@ -1,4 +1,0 @@
-# AS21301 (UK-NATWEST-AS21301)
-# Natwest Markets PLC
-#
-155.136.0.0/16

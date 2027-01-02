@@ -1,4 +1,0 @@
-# AS210750 (KWB)
-# KWB Energiesysteme GmbH
-#
-77.235.95.0/24

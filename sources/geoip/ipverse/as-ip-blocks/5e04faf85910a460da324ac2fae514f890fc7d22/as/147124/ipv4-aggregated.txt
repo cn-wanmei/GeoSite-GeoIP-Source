@@ -1,4 +1,0 @@
-# AS147124 (IDNIC-HOSTINGAN-AS-ID)
-# PT Hostingan Awan Indonesia
-#
-103.175.206.0/23

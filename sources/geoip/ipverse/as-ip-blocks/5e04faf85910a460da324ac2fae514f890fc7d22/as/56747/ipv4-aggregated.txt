@@ -1,4 +1,0 @@
-# AS56747 (ASNELSON)
-# Nelson Services s.r.o.
-#
-31.130.164.0/22

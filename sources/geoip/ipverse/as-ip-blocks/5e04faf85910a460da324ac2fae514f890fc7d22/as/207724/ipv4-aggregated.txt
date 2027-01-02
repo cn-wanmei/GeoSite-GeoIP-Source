@@ -1,4 +1,0 @@
-# AS207724 (WEBDADE)
-# Web Dadeh Paydar Co (Ltd)
-#
-85.8.232.0/24

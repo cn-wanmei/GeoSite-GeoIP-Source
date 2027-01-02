@@ -1,4 +1,0 @@
-# AS12754 (COOLNET)
-# Coolnet New Communication Provider
-#
-2a00:4e80::/32

@@ -1,5 +1,0 @@
-# AS208751 (GOOSSENS)
-# Michelle Goossens
-#
-45.135.151.0/24
-45.147.5.0/24

@@ -1,3 +1,0 @@
-# AS197658 (KBEUG-NETWORK)
-# Konstantin Beug
-#

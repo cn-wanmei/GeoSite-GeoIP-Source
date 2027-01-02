@@ -1,4 +1,0 @@
-# AS208089 (UNZER-AS)
-# Unzer Group GmbH
-#
-2a09:ea00::/40

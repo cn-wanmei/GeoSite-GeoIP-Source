@@ -1,4 +1,0 @@
-# AS54034 (LEGACY-INFOGIX)
-# Precisely Software Incorporated
-#
-198.17.178.0/24

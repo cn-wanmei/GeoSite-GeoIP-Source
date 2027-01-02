@@ -1,3 +1,0 @@
-# AS16150 (PORT80-GLOBALTRANSIT)
-# Availo Networks AB
-#

@@ -1,5 +1,0 @@
-# AS205051 (CONNETTA)
-# Connetta Srl
-#
-2a0c:8100::/29
-2a0e:dac0::/29

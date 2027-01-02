@@ -1,4 +1,0 @@
-# AS394550 (SFCOMPUTE)
-# San Francisco Compute Company
-#
-2606:c4c0:1::/48

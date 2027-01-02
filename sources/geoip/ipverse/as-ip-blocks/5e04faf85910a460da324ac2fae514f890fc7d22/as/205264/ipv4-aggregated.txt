@@ -1,4 +1,0 @@
-# AS205264 (ROCKETNET-AS)
-# RocketNet Ltd.
-#
-93.170.74.0/23

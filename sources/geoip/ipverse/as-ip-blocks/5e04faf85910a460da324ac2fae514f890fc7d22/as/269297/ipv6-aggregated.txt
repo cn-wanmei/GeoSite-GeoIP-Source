@@ -1,4 +1,0 @@
-# AS269297 (FLAVIO-LOPES-SILVA)
-# flavio lopes da silva
-#
-2804:6270::/32

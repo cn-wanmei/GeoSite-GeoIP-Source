@@ -1,4 +1,0 @@
-# AS206681 (IVISTA)
-# Ivista Limited
-#
-2a06:36c0::/29

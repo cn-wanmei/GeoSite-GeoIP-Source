@@ -1,4 +1,0 @@
-# AS214239 (AMBIFOX)
-# ambiFOX GmbH
-#
-185.210.54.0/24

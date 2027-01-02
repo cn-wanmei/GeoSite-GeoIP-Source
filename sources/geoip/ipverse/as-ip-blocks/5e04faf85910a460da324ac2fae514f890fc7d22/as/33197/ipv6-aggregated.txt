@@ -1,5 +1,0 @@
-# AS33197 (FULCRUM-SFO01)
-# Fulcrum Services LLC
-#
-2600:1304::/32
-2607:e100::/40

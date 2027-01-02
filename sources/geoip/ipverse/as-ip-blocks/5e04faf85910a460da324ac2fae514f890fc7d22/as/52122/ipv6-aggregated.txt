@@ -1,4 +1,0 @@
-# AS52122 (BONANETTO-AS)
-# Bona Netto SL
-#
-2a01:9140::/32

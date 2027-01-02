@@ -1,4 +1,0 @@
-# AS209153 (ARVID)
-# Arvid Logicum OU
-#
-2a09:f542::/32

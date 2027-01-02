@@ -1,4 +1,0 @@
-# AS200416 (BG-MED)
-# Genius Sports UK Limited
-#
-185.107.198.0/24

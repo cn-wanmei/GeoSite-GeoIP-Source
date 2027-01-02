@@ -1,4 +1,0 @@
-# AS13154 (REISHAUER-AG-AS)
-# Reishauer AG
-#
-193.105.161.0/24

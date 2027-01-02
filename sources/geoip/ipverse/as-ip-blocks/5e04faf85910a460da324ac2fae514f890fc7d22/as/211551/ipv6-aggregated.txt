@@ -1,4 +1,0 @@
-# AS211551 (KODMYRAN)
-# Kodmyran AB
-#
-2001:678:f20::/48

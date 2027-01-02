@@ -1,4 +1,0 @@
-# AS138572 (DPL-AS-AP)
-# DGTEK PTY LTD
-#
-2404:4ac0::/32

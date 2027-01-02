@@ -1,4 +1,0 @@
-# AS56028 (BTG-NZ)
-# Business Technology Group Limited
-#
-2406:1a00::/32

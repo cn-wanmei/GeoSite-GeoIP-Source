@@ -1,4 +1,0 @@
-# AS329658 (NETPOINT-SOLUTIONS)
-# Net Point Solutions Limited
-#
-102.204.4.0/22

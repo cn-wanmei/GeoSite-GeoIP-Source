@@ -1,4 +1,0 @@
-# AS150074 (SASHBPL-AS-IN)
-# Sash Broadband Private Limited
-#
-103.91.60.0/23

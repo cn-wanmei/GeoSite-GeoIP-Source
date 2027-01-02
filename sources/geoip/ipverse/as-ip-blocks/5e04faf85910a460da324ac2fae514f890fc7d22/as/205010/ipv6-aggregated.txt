@@ -1,4 +1,0 @@
-# AS205010 (LANETCIE)
-# LaNetCie SAS
-#
-2a0c:2600::/29

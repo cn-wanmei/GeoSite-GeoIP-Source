@@ -1,4 +1,0 @@
-# AS138165 (SISP-AS-AP)
-# Strategic Integrated Solutions P/L
-#
-2407:40c0:4000::/36

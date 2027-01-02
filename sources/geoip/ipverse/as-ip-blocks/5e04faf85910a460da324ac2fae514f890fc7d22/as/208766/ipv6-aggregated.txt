@@ -1,4 +1,0 @@
-# AS208766 (ISSDE-AS)
-# ISS Facility Services Holding GmbH
-#
-2a0e:cc80::/29

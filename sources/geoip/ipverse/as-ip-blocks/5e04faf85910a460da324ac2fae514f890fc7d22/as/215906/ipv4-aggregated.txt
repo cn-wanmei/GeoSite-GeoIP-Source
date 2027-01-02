@@ -1,4 +1,0 @@
-# AS215906 (FIRATNET)
-# Firatnet Telekom Internet Hizmetleri Sanayi Ve Ticaret Limited Sirketi
-#
-176.118.179.0/24

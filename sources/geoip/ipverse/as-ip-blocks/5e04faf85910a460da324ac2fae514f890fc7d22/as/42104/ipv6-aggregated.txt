@@ -1,3 +1,0 @@
-# AS42104 (CENTRLAN-AS)
-# Maxima Ltd.
-#

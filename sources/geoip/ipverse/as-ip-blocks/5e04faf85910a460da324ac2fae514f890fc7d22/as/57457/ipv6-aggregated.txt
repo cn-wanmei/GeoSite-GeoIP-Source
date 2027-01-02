@@ -1,3 +1,0 @@
-# AS57457 (ASAN-AS)
-# Asan Pardakht Persian Co. LTD
-#

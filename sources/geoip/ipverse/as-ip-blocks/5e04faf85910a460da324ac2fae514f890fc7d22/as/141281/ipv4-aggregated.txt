@@ -1,4 +1,0 @@
-# AS141281 (MAXCOMP-AS-IN)
-# Max Computer
-#
-103.158.172.0/23

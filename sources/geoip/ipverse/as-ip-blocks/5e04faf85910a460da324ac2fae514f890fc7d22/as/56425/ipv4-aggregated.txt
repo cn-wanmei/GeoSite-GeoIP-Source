@@ -1,4 +1,0 @@
-# AS56425 (SYSXX-AS)
-# LLC HandySolutions
-#
-91.223.138.0/24

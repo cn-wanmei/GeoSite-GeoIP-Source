@@ -1,4 +1,0 @@
-# AS35482 (REGIONAUVERGNE-AS)
-# Region Auvergne-Rhone-Alpes
-#
-45.66.180.0/23

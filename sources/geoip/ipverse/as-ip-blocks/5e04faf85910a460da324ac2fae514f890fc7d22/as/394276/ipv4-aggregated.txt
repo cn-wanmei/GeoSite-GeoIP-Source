@@ -1,4 +1,0 @@
-# AS394276 (TAF)
-# TurnAround Factor Inc.
-#
-208.94.208.0/24

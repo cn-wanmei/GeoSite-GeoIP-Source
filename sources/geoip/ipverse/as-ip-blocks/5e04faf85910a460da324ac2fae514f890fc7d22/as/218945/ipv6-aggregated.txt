@@ -1,4 +1,0 @@
-# AS218945 (BASALTIC)
-# Bycoded Tecnologia LTDA
-#
-2a03:5840:370::/46

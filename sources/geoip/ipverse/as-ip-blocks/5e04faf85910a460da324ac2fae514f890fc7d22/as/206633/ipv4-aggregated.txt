@@ -1,3 +1,0 @@
-# AS206633 (BROKEN-SYMLINK)
-# Mantas Mikulenas
-#

@@ -1,4 +1,0 @@
-# AS207541 (ECONET)
-# OMONIA d.o.o.
-#
-2a0b:7940::/29

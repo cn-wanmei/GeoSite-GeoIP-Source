@@ -1,4 +1,0 @@
-# AS26457 (NONEXISTE-AS)
-# nonexiste.net
-#
-2620:135:5000::/44

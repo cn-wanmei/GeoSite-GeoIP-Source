@@ -1,5 +1,0 @@
-# AS267971 (DONNER-SILVA-MUNIZ)
-# Donner Silva Muniz
-#
-2804:5604::/32
-2804:83d0::/32

@@ -1,4 +1,0 @@
-# AS203541 (ATKTVPILLERSEE)
-# Kabelfernsehen Pillersee GmbH
-#
-37.61.184.0/21

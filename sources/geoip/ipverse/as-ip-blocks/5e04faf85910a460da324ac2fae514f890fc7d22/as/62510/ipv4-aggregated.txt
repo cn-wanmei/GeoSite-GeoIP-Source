@@ -1,4 +1,0 @@
-# AS62510 (NESATX)
-# North East Independent School District
-#
-198.140.242.0/24

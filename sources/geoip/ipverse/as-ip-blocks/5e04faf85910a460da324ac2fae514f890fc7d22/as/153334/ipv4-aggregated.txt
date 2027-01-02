@@ -1,4 +1,0 @@
-# AS153334 (ORIGIN-AS-AP)
-# Origin TechLab Sdn Bhd
-#
-160.187.96.0/24

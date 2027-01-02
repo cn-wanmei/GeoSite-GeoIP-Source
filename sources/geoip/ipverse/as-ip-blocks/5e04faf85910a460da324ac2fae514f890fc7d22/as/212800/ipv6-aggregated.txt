@@ -1,4 +1,0 @@
-# AS212800 (COCOBRI-AS)
-# Cocobri OOO
-#
-2a10:4540::/48

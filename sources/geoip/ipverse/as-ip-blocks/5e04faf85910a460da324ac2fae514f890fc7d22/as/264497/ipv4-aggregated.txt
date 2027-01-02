@@ -1,4 +1,0 @@
-# AS264497 (MAIS-NET-TELECOMUNICACOES)
-# Mais Net Telecomunicaçoes Eirelli
-#
-131.255.188.0/22

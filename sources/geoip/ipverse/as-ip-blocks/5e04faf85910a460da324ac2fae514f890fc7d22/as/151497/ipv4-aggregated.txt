@@ -1,4 +1,0 @@
-# AS151497 (IA-AS-AP)
-# Imaging Associates
-#
-138.252.90.0/24

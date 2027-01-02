@@ -1,4 +1,0 @@
-# AS329659 (LINESERVE)
-# Lineserve Limited
-#
-102.204.0.0/22

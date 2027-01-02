@@ -1,4 +1,0 @@
-# AS24597 (ITL-AS)
-# Instytut Lacznosci - Panstwowy Instytut Badawczy
-#
-2001:67c:25ac::/48

@@ -1,4 +1,0 @@
-# AS21506 (FUNDACAO-UNIVERSIDADE-BRASILIA)
-# Fundação Universidade de Brasília
-#
-164.41.0.0/16

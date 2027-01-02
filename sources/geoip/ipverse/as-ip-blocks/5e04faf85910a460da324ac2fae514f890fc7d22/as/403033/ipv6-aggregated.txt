@@ -1,4 +1,0 @@
-# AS403033 (PRISM-STRATEGIES)
-# Prism Strategies LLC
-#
-2602:81f:c00e::/48

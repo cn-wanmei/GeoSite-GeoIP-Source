@@ -1,4 +1,0 @@
-# AS30208 (CASSCLAY)
-# Cass Clay Wireless
-#
-23.169.72.0/24

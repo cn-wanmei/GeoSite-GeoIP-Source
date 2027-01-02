@@ -1,4 +1,0 @@
-# AS36384 (GOOGLE-IT)
-# Google LLC
-#
-104.132.0.0/14

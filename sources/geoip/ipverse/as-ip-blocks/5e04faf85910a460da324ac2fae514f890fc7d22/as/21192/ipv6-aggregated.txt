@@ -1,3 +1,0 @@
-# AS21192 (DPA-AS)
-# dpa Deutsche Presse Agentur GmbH
-#

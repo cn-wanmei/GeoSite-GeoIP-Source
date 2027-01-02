@@ -1,3 +1,0 @@
-# AS49529 (DUPLEX-AS)
-# Duplex tel LLC
-#

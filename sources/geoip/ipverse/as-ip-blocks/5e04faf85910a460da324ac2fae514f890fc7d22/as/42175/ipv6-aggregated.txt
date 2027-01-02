@@ -1,4 +1,0 @@
-# AS42175 (EQUINOR-AS)
-# Equinor ASA
-#
-2001:67c:228::/48

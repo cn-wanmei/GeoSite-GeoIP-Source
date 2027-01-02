@@ -1,4 +1,0 @@
-# AS47681 (RIOMEDIA)
-# O2 Czech Republic a.s.
-#
-185.191.184.0/22

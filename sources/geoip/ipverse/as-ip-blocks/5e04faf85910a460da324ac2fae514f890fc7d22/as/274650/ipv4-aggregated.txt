@@ -1,4 +1,0 @@
-# AS274650 (MONTECH-INFORMATICA)
-# Montech Informatica Ltda Me
-#
-177.73.134.0/23

@@ -1,4 +1,0 @@
-# AS262148 (UNIVERSIDAD-APEC)
-# Universidad APEC
-#
-2801:0:80::/48

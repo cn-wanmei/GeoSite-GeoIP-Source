@@ -1,4 +1,0 @@
-# AS205094 (PERSONAL-PACKET)
-# Tivon Haeberlein
-#
-2a12:f140::/29

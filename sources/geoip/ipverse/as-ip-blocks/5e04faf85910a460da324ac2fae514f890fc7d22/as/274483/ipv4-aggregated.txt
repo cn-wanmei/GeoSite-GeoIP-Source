@@ -1,4 +1,0 @@
-# AS274483 (LOCAWEB-SERVICOS-INTERNET)
-# Locaweb Serviços de Internet S/A
-#
-186.202.224.0/21

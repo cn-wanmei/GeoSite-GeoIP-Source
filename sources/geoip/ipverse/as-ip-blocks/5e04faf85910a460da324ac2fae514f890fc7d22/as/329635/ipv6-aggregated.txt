@@ -1,4 +1,0 @@
-# AS329635 (SPACELINK-NETWORK-TECHNOLOGY)
-# Spacelink Network Technology Limited
-#
-2c0f:79c0::/32

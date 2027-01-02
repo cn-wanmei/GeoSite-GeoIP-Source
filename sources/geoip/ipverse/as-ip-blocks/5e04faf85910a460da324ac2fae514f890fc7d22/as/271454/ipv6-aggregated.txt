@@ -1,4 +1,0 @@
-# AS271454 (INEW-TELECOM)
-# iNEW Telecom LTDA
-#
-2804:7bc8::/32

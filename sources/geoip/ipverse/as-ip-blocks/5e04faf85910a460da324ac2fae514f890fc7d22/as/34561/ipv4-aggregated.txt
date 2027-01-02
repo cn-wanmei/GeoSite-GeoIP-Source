@@ -1,4 +1,0 @@
-# AS34561 (URALTRANSCOM-AS)
-# Company Uraltranskom Ltd.
-#
-195.19.198.0/24

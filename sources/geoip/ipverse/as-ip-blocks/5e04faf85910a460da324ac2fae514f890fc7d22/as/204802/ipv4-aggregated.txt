@@ -1,4 +1,0 @@
-# AS204802 (FREEDOM-NETWORK)
-# Freedom Network SARL
-#
-185.239.108.0/24

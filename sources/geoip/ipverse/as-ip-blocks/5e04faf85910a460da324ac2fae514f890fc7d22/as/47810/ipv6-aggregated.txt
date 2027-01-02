@@ -1,4 +1,0 @@
-# AS47810 (PROSERVICE)
-# Proservice LLC
-#
-2a0a:4400::/29

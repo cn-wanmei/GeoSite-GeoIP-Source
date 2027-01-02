@@ -1,4 +1,0 @@
-# AS16785 (USANA-INC)
-# USANA Health Sciences Inc
-#
-50.236.214.0/24

@@ -1,4 +1,0 @@
-# AS41412 (MIVITEC-AS)
-# WIIT AG
-#
-2a00:14e0::/32

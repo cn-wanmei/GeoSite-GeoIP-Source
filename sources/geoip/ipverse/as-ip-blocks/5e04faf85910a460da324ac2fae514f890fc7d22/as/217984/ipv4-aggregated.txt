@@ -1,4 +1,0 @@
-# AS217984 (HOSTGRAP)
-# Vidurath Jayaweera trading as HostGrap Technologies
-#
-135.126.44.0/24

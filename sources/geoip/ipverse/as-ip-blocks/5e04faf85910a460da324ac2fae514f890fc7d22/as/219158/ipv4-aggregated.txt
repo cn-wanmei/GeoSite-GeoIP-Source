@@ -1,4 +1,0 @@
-# AS219158 (MDWS)
-# Benjamin Meadows
-#
-44.30.210.0/24

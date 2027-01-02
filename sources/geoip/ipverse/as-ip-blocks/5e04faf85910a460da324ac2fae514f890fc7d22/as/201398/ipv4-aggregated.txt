@@ -1,4 +1,0 @@
-# AS201398 (AS201398-NETWORK)
-# Guwin Universal Services LLC
-#
-217.217.223.0/24

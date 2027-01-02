@@ -1,4 +1,0 @@
-# AS401467 (ANDERSON-KELLY)
-# Anderson-Kelly Associates Inc.
-#
-2602:81a:a000::/48

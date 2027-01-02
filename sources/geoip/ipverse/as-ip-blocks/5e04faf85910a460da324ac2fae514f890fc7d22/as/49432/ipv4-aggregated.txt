@@ -1,4 +1,0 @@
-# AS49432 (SCHALLERT-AS)
-# Dominic Schallert trading as schallert.com e.U.
-#
-195.128.231.0/24

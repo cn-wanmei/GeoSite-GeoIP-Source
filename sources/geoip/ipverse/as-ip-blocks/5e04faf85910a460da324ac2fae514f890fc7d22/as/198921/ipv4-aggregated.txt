@@ -1,4 +1,0 @@
-# AS198921 (UNIXSTORM-AS)
-# Unix Storm - Michal Gottlieb
-#
-91.227.122.0/23

@@ -1,3 +1,0 @@
-# AS14039 (BTCONF-VIDEO)
-# BT Conferencing
-#

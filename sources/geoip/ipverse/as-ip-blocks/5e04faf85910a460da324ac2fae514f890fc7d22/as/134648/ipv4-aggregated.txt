@@ -1,4 +1,0 @@
-# AS134648 (TIDAR-AS-ID)
-# PT Tidar Lintas Nusa
-#
-103.208.100.0/22

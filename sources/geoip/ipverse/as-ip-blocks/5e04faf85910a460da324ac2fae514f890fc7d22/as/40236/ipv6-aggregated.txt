@@ -1,3 +1,0 @@
-# AS40236 (NMTCDBAMATCOTOOLS)
-# Matco Tools
-#

@@ -1,5 +1,0 @@
-# AS54128 (POKEMON-BELLEVUE)
-# The Pokemon Company International Inc.
-#
-50.147.226.0/24
-213.86.124.0/24

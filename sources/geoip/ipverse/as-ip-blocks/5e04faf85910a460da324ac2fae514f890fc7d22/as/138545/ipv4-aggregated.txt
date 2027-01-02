@@ -1,4 +1,0 @@
-# AS138545 (ZCCCCL-AS-AP)
-# Zero Cirrus Cloud Computing (Shanghai) Co. Ltd.
-#
-103.147.198.0/23

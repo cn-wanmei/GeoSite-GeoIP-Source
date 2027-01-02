@@ -1,4 +1,0 @@
-# AS60175 (WAG)
-# Wortmann AG
-#
-2a00:dca0::/29

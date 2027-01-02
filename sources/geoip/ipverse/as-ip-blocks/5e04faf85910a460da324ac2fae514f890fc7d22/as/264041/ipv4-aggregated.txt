@@ -1,4 +1,0 @@
-# AS264041 (METAWEB-INTERNET)
-# Metaweb Internet Ltda
-#
-143.137.190.0/23

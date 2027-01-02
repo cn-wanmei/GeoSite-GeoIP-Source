@@ -1,4 +1,0 @@
-# AS22796 (CCC-HART)
-# Campus Crusade for Christ Inc.
-#
-8.10.140.0/24

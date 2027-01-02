@@ -1,3 +1,0 @@
-# AS9642 (KISA)
-# Korea Internet Security Agency
-#

@@ -1,4 +1,0 @@
-# AS403147 (UGI-NETWORKS-01)
-# UG Imports LLC
-#
-2620:2c:f020::/48

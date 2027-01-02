@@ -1,3 +1,0 @@
-# AS50975 (AVX-AS)
-# KYOCERA AVX Components s.r.o.
-#

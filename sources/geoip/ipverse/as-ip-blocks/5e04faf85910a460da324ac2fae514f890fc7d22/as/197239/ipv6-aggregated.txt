@@ -1,4 +1,0 @@
-# AS197239 (CLEARNET)
-# HyperLXC Medical Ltd
-#
-2a06:9801:74b::/48

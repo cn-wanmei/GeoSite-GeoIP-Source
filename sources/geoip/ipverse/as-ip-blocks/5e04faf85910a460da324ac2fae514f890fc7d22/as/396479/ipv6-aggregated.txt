@@ -1,3 +1,0 @@
-# AS396479 (MAILGUN-US)
-# Mailgun Technologies Inc.
-#

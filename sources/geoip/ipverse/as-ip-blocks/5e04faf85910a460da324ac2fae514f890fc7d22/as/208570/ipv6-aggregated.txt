@@ -1,3 +1,0 @@
-# AS208570 (SPARK-IQ)
-# Spark for Information Technology Services Ltd
-#

@@ -1,4 +1,0 @@
-# AS218215 (NETWORK)
-# Artem Zinoviev
-#
-91.194.11.0/24

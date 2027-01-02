@@ -1,4 +1,0 @@
-# AS216081 (GOBBATO-IT-SOLUTIONS)
-# Paulo Gobbato trading as Gobbato IT Loesungen
-#
-37.114.61.0/24

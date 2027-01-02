@@ -1,3 +1,0 @@
-# AS213650 (CDNINFRA-AS)
-# CDN Infra Limited
-#

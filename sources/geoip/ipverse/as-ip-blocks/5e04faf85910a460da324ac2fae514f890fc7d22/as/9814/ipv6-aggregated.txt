@@ -1,3 +1,0 @@
-# AS9814 (FIBRLINK)
-# Beijing FibrLINK Networks Co. Ltd.
-#

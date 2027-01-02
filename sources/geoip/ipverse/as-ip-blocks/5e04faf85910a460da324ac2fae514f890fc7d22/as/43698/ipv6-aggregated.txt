@@ -1,4 +1,0 @@
-# AS43698 (ARIEGE-TELECOM-AS)
-# Ariege Telecom
-#
-2a00:8d80::/32

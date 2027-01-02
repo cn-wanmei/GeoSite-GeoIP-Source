@@ -1,5 +1,0 @@
-# AS9644 (SKTELECOM-NET-AS)
-# SK Telecom
-#
-2001:2d8::/32
-2001:f28::/32

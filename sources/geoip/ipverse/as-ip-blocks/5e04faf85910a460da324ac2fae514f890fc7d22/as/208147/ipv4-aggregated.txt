@@ -1,4 +1,0 @@
-# AS208147 (SNUGGLE)
-# Evie Snuggle
-#
-44.32.187.0/24

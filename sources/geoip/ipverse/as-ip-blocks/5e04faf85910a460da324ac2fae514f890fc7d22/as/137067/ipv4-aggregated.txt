@@ -1,4 +1,0 @@
-# AS137067 (FLASHNET-AS-AP)
-# Flashnet Enterprise
-#
-103.149.56.0/23

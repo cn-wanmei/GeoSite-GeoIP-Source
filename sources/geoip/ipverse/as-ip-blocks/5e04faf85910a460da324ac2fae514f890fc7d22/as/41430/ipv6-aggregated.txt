@@ -1,4 +1,0 @@
-# AS41430 (RNCB-AS)
-# VTB Bank (Public Joint-Stock Company)
-#
-2001:67c:28bc::/48

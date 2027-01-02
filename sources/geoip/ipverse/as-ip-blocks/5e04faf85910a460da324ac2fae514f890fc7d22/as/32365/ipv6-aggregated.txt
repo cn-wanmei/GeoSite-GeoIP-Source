@@ -1,4 +1,0 @@
-# AS32365 (SANDYNET)
-# City of Sandy
-#
-2607:280::/32

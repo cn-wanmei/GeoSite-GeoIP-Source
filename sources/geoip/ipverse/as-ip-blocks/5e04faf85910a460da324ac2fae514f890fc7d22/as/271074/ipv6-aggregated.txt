@@ -1,4 +1,0 @@
-# AS271074 (BRASIL-FIBRA-COMUNICACAO)
-# Brasil Fibra comunicação multimidia LTD
-#
-2804:75dc:8000::/33

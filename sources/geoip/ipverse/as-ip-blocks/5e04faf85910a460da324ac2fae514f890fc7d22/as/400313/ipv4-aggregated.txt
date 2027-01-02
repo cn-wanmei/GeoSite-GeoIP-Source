@@ -1,4 +1,0 @@
-# AS400313 (APOG-UNA)
-# Boldyn Networks Higher Ed LLC
-#
-76.78.160.0/23

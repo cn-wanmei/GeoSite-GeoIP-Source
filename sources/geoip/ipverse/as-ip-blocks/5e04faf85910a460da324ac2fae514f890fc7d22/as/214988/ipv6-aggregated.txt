@@ -1,4 +1,0 @@
-# AS214988 (SOLIT)
-# McCloud.nl B.V.
-#
-2a0e:f6c2::/31

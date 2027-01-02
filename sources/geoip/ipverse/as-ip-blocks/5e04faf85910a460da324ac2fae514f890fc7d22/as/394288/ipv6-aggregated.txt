@@ -1,5 +1,0 @@
-# AS394288 (COHES-ASN-01)
-# Cohesity Inc.
-#
-2602:fad6:1::/48
-2602:fad6:5::/48

@@ -1,4 +1,0 @@
-# AS271394 (PEDRO-ERNANI-GONCALVES)
-# Pedro Ernani Gonçalves Mansinho
-#
-179.49.80.0/22

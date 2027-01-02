@@ -1,4 +1,0 @@
-# AS46964 (BROADINSTITUTE-AS)
-# The Broad Institute Inc.
-#
-69.173.64.0/18

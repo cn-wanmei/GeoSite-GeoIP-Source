@@ -1,4 +1,0 @@
-# AS154729 (IDNIC-ARKANOVA-AS-ID)
-# PT Arkanova Cipta Inovasi
-#
-2001:df7:2440::/48

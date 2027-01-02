@@ -1,4 +1,0 @@
-# AS400167 (NORTHERN-WIRELESS)
-# Northern Wireless
-#
-2606:9240::/40

@@ -1,4 +1,0 @@
-# AS9583 (SIFY-AS-IN)
-# Sify Limited
-#
-2001:e48::/32

@@ -1,5 +1,0 @@
-# AS45192 (APNICTRAINING-DC)
-# APNIC Training Unit Team
-#
-2001:df0:a::/48
-2001:df2:ee00::/47

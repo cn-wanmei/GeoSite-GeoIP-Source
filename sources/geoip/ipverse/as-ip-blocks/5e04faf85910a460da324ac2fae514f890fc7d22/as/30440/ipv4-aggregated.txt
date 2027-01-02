@@ -1,4 +1,0 @@
-# AS30440 (XAPIENS)
-# Xapiens Corporation
-#
-24.139.169.0/24

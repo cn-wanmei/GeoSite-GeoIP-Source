@@ -1,4 +1,0 @@
-# AS2585 (OPTICTELECOM-AS)
-# Optic Telecom LLC
-#
-91.234.152.0/22

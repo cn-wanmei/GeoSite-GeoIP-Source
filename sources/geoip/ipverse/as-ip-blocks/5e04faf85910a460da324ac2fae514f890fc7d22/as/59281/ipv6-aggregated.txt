@@ -1,4 +1,0 @@
-# AS59281 (SKINET-AS-ID)
-# PT Sumber Koneksi Indonesia
-#
-2400:cd80::/32

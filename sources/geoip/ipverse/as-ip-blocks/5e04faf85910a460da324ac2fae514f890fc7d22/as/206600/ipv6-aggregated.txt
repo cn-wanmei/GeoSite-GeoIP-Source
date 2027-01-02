@@ -1,4 +1,0 @@
-# AS206600 (MFALV)
-# Ministry of foreign affairs of the Republic of Latvia
-#
-2001:678:324::/48

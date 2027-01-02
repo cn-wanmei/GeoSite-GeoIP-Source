@@ -1,4 +1,0 @@
-# AS141256 (PWCIN-AS-IN)
-# Pricewaterhousecoopers Pvt Ltd
-#
-103.158.88.0/23

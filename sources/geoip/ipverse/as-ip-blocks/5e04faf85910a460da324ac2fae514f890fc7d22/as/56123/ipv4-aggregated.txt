@@ -1,4 +1,0 @@
-# AS56123 (VERNET-AS-AP)
-# VERNet Pty Ltd
-#
-115.124.8.0/21

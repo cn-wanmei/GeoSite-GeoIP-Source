@@ -1,4 +1,0 @@
-# AS328994 (NCL4-AS)
-# NuruNet Communications Ltd
-#
-2c0f:3f00::/32

@@ -1,4 +1,0 @@
-# AS270989 (IP-TELECOMUNICACOES)
-# IP Telecomunicacoes LTDA
-#
-2804:7490::/32

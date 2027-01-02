@@ -1,3 +1,0 @@
-# AS400724 (EZPNET)
-# EZProvider Networks Inc.
-#

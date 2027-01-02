@@ -1,5 +1,0 @@
-# AS24198 (DATAKOMNAP-AS-ID)
-# PT. Datakom Padma Jaya (DatakomNAP)
-#
-103.155.186.0/24
-202.93.242.0/23

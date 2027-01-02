@@ -1,4 +1,0 @@
-# AS141473 (JESSOREIT-AS-AP)
-# Jessore IT
-#
-103.159.188.0/23

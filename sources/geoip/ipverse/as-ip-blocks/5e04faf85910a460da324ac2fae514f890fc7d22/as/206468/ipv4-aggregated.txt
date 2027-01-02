@@ -1,4 +1,0 @@
-# AS206468 (TREBORADICENET-AS)
-# wvg solution s.r.o.
-#
-185.174.171.0/24

@@ -1,4 +1,0 @@
-# AS19594 (SALEMHOSPITALASN)
-# Salem Hospital
-#
-198.180.206.0/24

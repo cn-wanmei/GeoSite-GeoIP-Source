@@ -1,4 +1,0 @@
-# AS152865 (LC-NET)
-# Tokyo University of Technology Linux Club
-#
-2406:7ec0:1008::/46

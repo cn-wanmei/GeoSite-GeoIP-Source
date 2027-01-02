@@ -1,4 +1,0 @@
-# AS270655 (BLASTERNET-TELECOM)
-# Blasternet Telecom LTDA
-#
-2804:6f5c::/32

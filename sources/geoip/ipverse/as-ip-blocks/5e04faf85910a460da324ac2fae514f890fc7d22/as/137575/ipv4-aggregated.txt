@@ -1,4 +1,0 @@
-# AS137575 (SQUAREALPHAPTYLTD-AS-AP)
-# SquareAlpha Pty Ltd
-#
-103.113.244.0/23

@@ -1,4 +1,0 @@
-# AS263944 (FIBERNET-TELECOMUNICACOES)
-# FiberNet Telecomunicacoes
-#
-2804:2828::/32

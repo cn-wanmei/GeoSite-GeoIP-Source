@@ -1,3 +1,0 @@
-# AS211722 (NULLROUTE-AS)
-# Nullroute ry
-#

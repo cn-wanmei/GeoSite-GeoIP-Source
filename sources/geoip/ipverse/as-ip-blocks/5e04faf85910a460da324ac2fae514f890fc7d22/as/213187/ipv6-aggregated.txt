@@ -1,4 +1,0 @@
-# AS213187 (LIDER-NET-AS)
-# Lider-net Ltd.
-#
-2001:678:d54::/48

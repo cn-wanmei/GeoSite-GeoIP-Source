@@ -1,4 +1,0 @@
-# AS50156 (BOXED-IT)
-# Boxed IT Ltd.
-#
-2001:67c:344::/48

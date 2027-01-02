@@ -1,3 +1,0 @@
-# AS47849 (NETCOMLAN-AS)
-# Global Communication Net Plc
-#

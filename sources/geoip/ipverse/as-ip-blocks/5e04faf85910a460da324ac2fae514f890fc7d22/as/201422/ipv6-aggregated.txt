@@ -1,4 +1,0 @@
-# AS201422 (MEDIEVALSNAIL-ASN)
-# Medieval Snail Limited
-#
-2a06:9801:29::/48

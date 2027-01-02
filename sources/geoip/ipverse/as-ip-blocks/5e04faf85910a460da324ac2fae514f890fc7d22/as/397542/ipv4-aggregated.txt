@@ -1,4 +1,0 @@
-# AS397542 (ACCDPEC)
-# Austin Convention Center Department
-#
-74.80.220.0/24

@@ -1,4 +1,0 @@
-# AS36033 (MOON-AS)
-# Moon Capital Master Fund Ltd.
-#
-38.105.147.0/24

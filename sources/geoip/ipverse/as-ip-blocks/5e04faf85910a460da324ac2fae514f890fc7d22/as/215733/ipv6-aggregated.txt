@@ -1,4 +1,0 @@
-# AS215733 (BKBB)
-# Blacknight Internet Solutions Limited
-#
-2a01:ac::/31

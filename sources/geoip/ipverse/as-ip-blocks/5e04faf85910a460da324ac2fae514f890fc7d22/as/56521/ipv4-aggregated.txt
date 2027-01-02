@@ -1,4 +1,0 @@
-# AS56521 (KANDYKSF)
-# Skyvera LLC
-#
-31.25.112.0/24

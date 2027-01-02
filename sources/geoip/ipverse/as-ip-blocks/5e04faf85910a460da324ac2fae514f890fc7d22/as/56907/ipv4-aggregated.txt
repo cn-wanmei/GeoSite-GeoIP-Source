@@ -1,4 +1,0 @@
-# AS56907 (STVGROUP)
-# SBK Service LLC
-#
-91.228.219.0/24

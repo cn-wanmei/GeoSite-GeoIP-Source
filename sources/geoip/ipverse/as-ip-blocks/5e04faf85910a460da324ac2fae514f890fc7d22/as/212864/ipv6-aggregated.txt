@@ -1,4 +1,0 @@
-# AS212864 (MICHAELS)
-# Lukas Michaels
-#
-2001:67c:2ba4::/48

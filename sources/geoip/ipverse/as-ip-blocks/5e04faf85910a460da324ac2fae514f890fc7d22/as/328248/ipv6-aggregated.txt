@@ -1,3 +1,0 @@
-# AS328248 (MAINTAINER-FOR-APNIC)
-# Maintainer for APNIC placeholder records
-#

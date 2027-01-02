@@ -1,4 +1,0 @@
-# AS210858 (SPARTEO)
-# Sparteo SAS
-#
-2a0b:100::/29

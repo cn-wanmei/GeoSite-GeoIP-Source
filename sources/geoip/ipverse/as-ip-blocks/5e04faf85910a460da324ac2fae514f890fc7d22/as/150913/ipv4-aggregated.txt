@@ -1,4 +1,0 @@
-# AS150913 (IDNIC-ADANTARA-AS-ID)
-# PT Alam Daur Nusantara
-#
-103.89.242.0/23

@@ -1,5 +1,0 @@
-# AS213680 (MOFA-QA)
-# Ministry of Foreign Affairs
-#
-2a14:c600:1000::/47
-2a14:c600:2000::/47

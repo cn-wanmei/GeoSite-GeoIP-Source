@@ -1,4 +1,0 @@
-# AS208303 (SKI-AS)
-# LLC Svyazkontaktinform
-#
-194.190.136.0/24

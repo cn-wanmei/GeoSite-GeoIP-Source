@@ -1,4 +1,0 @@
-# AS265877 (COTELVO)
-# Cotelvo Ltda.
-#
-2803:9e20::/32

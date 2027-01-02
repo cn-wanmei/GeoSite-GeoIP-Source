@@ -1,3 +1,0 @@
-# AS395360 (FLIGHTAWARE-01)
-# FlightAware
-#

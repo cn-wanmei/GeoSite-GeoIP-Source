@@ -1,4 +1,0 @@
-# AS403140 (BLUEGRASS-FIBER)
-# Bluegrass Fiber LLC
-#
-2602:f24b::/40

@@ -1,4 +1,0 @@
-# AS149581 (ZESSNPL-AS-IN)
-# Zess Networks Private Limited
-#
-103.187.196.0/23

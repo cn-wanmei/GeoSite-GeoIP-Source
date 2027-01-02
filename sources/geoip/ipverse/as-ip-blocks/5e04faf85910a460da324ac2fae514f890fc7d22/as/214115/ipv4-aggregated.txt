@@ -1,4 +1,0 @@
-# AS214115 (TOPNET72-AS)
-# Nikolai Borisov
-#
-146.120.88.0/24

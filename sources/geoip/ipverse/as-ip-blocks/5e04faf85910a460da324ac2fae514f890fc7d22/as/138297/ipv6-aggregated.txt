@@ -1,3 +1,0 @@
-# AS138297 (NETLINKW-AS)
-# Netlink Websolution Pvt. Ltd.
-#

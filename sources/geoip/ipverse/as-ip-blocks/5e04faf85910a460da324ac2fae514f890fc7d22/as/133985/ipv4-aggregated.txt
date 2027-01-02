@@ -1,4 +1,0 @@
-# AS133985 (TAFE-AS-IN)
-# Tractor and farm equipmemts Ltd
-#
-103.57.69.0/24

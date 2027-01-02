@@ -1,4 +1,0 @@
-# AS263937 (HI-TECH-NET)
-# Hi Tech Net Ltda - ME
-#
-2804:280c::/32

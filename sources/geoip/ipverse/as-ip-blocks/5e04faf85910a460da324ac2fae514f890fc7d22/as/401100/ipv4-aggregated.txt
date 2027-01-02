@@ -1,4 +1,0 @@
-# AS401100 (BMUS-ISP-AS01)
-# Bradley Morrissey (US) LLC
-#
-140.235.126.0/24

@@ -1,4 +1,0 @@
-# AS395517 (REDTEAM)
-# Red Team LTD
-#
-163.5.198.0/24

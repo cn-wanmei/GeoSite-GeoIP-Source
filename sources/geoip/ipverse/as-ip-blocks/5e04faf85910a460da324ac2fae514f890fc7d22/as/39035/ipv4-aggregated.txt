@@ -1,4 +1,0 @@
-# AS39035 (RESMED-DE)
-# ResMed GmbH & Co KG
-#
-195.234.33.0/24

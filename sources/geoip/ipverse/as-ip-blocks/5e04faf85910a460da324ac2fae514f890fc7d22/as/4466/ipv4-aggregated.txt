@@ -1,4 +1,0 @@
-# AS4466 (EASYLINK2)
-# AT&T Enterprises LLC
-#
-204.127.196.0/24

@@ -1,3 +1,0 @@
-# AS30128 (ISC-F)
-# Internet Systems Consortium, Inc.
-#

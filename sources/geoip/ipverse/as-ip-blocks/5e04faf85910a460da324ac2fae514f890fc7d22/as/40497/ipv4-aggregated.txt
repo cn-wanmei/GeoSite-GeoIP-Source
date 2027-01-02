@@ -1,4 +1,0 @@
-# AS40497 (BETHEL-ASN1)
-# Bethel University
-#
-50.150.217.0/24

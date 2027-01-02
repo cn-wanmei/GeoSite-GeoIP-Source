@@ -1,4 +1,0 @@
-# AS52918 (INFO-HOUSE-INFORMATICA)
-# Info House Informática e Papeis Ltda
-#
-177.10.124.0/22

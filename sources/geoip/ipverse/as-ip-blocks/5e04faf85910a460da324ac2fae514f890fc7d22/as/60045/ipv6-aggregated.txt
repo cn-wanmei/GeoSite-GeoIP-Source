@@ -1,3 +1,0 @@
-# AS60045 (KUBE-AS)
-# Kube Networks Ltd
-#

@@ -1,4 +1,0 @@
-# AS206261 (DYNANET-AS)
-# DynaNet GmbH
-#
-2a06:24c0::/29

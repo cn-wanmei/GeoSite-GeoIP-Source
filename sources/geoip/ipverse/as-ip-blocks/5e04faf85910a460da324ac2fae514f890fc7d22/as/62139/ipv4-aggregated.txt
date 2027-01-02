@@ -1,4 +1,0 @@
-# AS62139 (GOTTEX)
-# Gottex Brokers SA
-#
-185.46.80.0/22

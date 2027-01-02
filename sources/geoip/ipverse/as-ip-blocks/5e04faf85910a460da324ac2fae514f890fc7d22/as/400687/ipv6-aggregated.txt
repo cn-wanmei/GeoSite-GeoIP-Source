@@ -1,4 +1,0 @@
-# AS400687 (SOLYTRO-LTD)
-# Solytro LTD
-#
-2602:fb76::/36

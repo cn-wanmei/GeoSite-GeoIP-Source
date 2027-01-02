@@ -1,5 +1,0 @@
-# AS200248 (MPLUSCROATIA-AS)
-# M Plus Croatia d.o.o.
-#
-85.10.59.0/24
-85.10.60.0/24

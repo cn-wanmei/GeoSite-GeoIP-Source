@@ -1,3 +1,0 @@
-# AS30916 (NETWAY-AS)
-# Primetel PLC
-#

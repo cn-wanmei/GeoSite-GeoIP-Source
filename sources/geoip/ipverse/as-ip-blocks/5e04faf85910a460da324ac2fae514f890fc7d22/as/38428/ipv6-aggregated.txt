@@ -1,3 +1,0 @@
-# AS38428 (KICC-AS)
-# Korea Information Communicaions Co.
-#

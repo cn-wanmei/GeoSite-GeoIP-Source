@@ -1,3 +1,0 @@
-# AS207657 (ERC-ROSATOM)
-# JSC Emergency Technical Center of Rosatom
-#

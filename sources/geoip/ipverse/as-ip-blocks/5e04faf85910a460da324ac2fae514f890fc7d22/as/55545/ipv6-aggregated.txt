@@ -1,4 +1,0 @@
-# AS55545 (SUT-AS-AP)
-# Suranaree University of Technology
-#
-2001:3c8:c301::/48

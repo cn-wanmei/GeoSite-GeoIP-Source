@@ -1,4 +1,0 @@
-# AS50818 (MUONA)
-# Muona SAS
-#
-2a03:42c0::/32

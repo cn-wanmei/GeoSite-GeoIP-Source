@@ -1,4 +1,0 @@
-# AS140087 (JMIS-AS-AP)
-# Jannat Mir Internet Service
-#
-103.148.82.0/23

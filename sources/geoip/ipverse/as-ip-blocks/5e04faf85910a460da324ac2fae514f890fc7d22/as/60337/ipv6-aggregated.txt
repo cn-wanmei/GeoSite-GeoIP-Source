@@ -1,4 +1,0 @@
-# AS60337 (MEDIATEK-AS)
-# MEDIATEK Limited
-#
-2a0a:7d80:1001::/48

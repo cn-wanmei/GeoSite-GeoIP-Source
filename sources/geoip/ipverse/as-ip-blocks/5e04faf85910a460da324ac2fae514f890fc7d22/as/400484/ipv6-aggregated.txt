@@ -1,3 +1,0 @@
-# AS400484 (NMC-1441)
-# Natividad Medical Center
-#

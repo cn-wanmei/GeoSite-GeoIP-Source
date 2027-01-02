@@ -1,3 +1,0 @@
-# AS40971 (NVIDIA-ARC)
-# NVIDIA ARC GmbH
-#

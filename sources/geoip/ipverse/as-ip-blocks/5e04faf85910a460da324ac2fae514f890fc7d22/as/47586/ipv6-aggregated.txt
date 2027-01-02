@@ -1,4 +1,0 @@
-# AS47586 (BUSINESS-SVYAZ)
-# Dmitriy V. Kozmenko
-#
-2a00:b160::/32

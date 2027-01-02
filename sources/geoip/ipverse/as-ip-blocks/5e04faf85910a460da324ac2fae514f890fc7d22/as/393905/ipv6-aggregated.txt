@@ -1,3 +1,0 @@
-# AS393905 (HOST-HAVOC)
-# Host Havoc
-#

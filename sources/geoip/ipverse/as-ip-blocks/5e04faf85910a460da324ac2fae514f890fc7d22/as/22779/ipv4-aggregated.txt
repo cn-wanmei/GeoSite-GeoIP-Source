@@ -1,4 +1,0 @@
-# AS22779 (JERICH-EU)
-# Jerich USA Inc.
-#
-148.66.39.0/24

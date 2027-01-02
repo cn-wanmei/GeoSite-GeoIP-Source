@@ -1,4 +1,0 @@
-# AS204462 (ALGOSYSTEMS-GR)
-# Algosystems Anonymi Techniki Emporiki Etaireia Pliroforikis kai Aftomatismon S.A.
-#
-185.212.182.0/24

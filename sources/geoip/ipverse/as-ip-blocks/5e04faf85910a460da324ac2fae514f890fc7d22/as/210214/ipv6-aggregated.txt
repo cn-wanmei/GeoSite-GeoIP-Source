@@ -1,4 +1,0 @@
-# AS210214 (PATRIZIA-AG)
-# Patrizia SE
-#
-2a0c:f8c0::/30

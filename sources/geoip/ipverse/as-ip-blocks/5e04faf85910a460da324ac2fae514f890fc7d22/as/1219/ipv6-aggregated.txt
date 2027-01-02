@@ -1,4 +1,0 @@
-# AS1219 (NCUBE-OREGON-AS)
-# Oracle Corporation
-#
-2606:b400:8020::/48

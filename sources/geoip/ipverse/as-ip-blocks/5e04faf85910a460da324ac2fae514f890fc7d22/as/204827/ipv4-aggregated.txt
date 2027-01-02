@@ -1,4 +1,0 @@
-# AS204827 (RESO-AS)
-# JSC Bank RESO Credit
-#
-77.220.210.0/24

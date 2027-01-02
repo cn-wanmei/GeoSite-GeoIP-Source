@@ -1,4 +1,0 @@
-# AS51402 (COM-IN)
-# COM-IN Telekommunikations GmbH
-#
-2a02:2760::/32

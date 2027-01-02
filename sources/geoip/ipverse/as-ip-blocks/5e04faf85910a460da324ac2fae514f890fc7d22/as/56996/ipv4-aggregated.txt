@@ -1,4 +1,0 @@
-# AS56996 (ROSNEFTEFLOT-AS)
-# JSC Rosnefteflot
-#
-91.229.237.0/24

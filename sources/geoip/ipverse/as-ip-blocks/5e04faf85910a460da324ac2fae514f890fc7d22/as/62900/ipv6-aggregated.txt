@@ -1,4 +1,0 @@
-# AS62900 (KERFUFFLE-62900)
-# Kerfuffle LLC
-#
-2602:2d5:f0::/47

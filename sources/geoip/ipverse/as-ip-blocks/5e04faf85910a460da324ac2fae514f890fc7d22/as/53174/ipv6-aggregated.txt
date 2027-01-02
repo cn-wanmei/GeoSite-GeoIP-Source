@@ -1,4 +1,0 @@
-# AS53174 (PANNET-SERVICOS-ON-LINE)
-# Pannet Serviços On Line Ltda
-#
-2804:3a5c::/32

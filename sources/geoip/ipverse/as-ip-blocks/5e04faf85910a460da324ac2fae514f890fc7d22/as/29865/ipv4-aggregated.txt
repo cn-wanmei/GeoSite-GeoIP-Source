@@ -1,4 +1,0 @@
-# AS29865 (CONTREALTYCORP)
-# Continental Realty Corporation
-#
-107.0.131.0/24

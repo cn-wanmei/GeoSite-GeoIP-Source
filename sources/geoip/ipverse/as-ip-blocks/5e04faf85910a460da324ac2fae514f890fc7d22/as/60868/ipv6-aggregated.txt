@@ -1,4 +1,0 @@
-# AS60868 (BRANDWATCH-AS)
-# Runtime Collective Limited
-#
-2a00:77e0::/32

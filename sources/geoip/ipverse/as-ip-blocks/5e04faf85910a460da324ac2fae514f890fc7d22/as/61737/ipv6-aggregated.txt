@@ -1,4 +1,0 @@
-# AS61737 (COMPUTEX-INFORMATICA)
-# Computex Informática Ltda
-#
-2804:1b9c::/32

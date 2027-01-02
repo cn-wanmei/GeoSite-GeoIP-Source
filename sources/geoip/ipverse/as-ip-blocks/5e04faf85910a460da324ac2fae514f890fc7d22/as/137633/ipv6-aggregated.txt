@@ -1,4 +1,0 @@
-# AS137633 (GIGALINE-AS)
-# Gigaline Teleservices Opc Private Limited
-#
-2001:df5:81c0::/48

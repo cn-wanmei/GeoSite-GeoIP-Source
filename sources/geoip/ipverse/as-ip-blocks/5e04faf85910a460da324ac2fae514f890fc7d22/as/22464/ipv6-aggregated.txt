@@ -1,4 +1,0 @@
-# AS22464 (NELTC-ISP)
-# Northeast Louisiana Telephone Company Inc.
-#
-2604:500::/32

@@ -1,4 +1,0 @@
-# AS139680 (RUMELIT-AS-AP)
-# Rumel IT
-#
-103.143.150.0/23

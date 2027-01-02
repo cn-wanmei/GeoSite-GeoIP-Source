@@ -1,4 +1,0 @@
-# AS399747 (AMSP-ASN)
-# Aaron McDaniel Sole Proprietor
-#
-23.181.144.0/24

@@ -1,4 +1,0 @@
-# AS212582 (BEON)
-# beON consult GmbH
-#
-2a14:9680::/32

@@ -1,4 +1,0 @@
-# AS31055 (CONSULTIX-AS)
-# Consultix GmbH
-#
-62.168.192.0/19

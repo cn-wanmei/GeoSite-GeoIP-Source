@@ -1,3 +1,0 @@
-# AS23351 (ANSYSNH)
-# Synopsys Inc.
-#

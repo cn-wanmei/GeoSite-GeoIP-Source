@@ -1,4 +1,0 @@
-# AS212073 (NETUREZA)
-# Netureza Lda.
-#
-91.209.16.0/24

@@ -1,4 +1,0 @@
-# AS62770 (ROGERS-COMMUNICATIONS-CANADA)
-# Rogers Communications Canada Inc.
-#
-173.46.17.0/24

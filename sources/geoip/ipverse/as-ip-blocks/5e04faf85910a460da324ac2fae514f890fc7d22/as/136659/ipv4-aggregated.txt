@@ -1,4 +1,0 @@
-# AS136659 (TSITEC-AS)
-# Itec Department Government Of Telangana
-#
-103.122.128.0/22

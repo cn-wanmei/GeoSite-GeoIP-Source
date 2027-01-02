@@ -1,4 +1,0 @@
-# AS55114 (IDEATIVES)
-# Ideatives Inc
-#
-23.149.76.0/24

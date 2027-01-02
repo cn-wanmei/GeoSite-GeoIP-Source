@@ -1,4 +1,0 @@
-# AS271287 (INTERCOM-INFORMATICA)
-# Intercom Informática LTDA ME
-#
-200.36.148.0/22

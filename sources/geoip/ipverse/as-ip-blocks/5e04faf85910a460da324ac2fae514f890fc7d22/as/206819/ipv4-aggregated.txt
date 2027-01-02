@@ -1,4 +1,0 @@
-# AS206819 (MARKAHOST-LLC)
-# Markahost LLC
-#
-199.38.252.0/22

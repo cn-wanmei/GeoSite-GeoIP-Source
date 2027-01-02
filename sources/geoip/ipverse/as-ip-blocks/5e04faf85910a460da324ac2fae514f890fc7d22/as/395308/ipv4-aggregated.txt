@@ -1,4 +1,0 @@
-# AS395308 (ALPINE-INTERNET)
-# Alpine Internet
-#
-38.19.185.0/24

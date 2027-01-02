@@ -1,4 +1,0 @@
-# AS12363 (DADA-AS)
-# REGISTER S.P.A.
-#
-2a0e:f080:1::/48

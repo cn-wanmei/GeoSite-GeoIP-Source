@@ -1,4 +1,0 @@
-# AS219279 (YOLOMEDIA)
-# Yolo Media B.V.
-#
-150.251.60.0/24

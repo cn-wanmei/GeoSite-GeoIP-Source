@@ -1,3 +1,0 @@
-# AS35197 (VISP-LB-AS)
-# Virtual ISP s.a.l.
-#

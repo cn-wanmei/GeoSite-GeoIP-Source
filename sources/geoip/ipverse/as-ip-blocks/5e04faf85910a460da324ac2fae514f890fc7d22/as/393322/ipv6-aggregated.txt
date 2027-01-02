@@ -1,3 +1,0 @@
-# AS393322 (CALERO)
-# Calero MDSL
-#

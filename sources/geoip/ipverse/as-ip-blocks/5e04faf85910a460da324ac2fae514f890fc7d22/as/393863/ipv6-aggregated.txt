@@ -1,3 +1,0 @@
-# AS393863 (DMA-IND-DC)
-# DMA
-#

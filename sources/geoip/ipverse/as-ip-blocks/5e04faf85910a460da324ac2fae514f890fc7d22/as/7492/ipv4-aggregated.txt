@@ -1,4 +1,0 @@
-# AS7492 (NEXON-GLOBAL-BACKBONE-ASN)
-# Nexon Australia
-#
-103.157.244.0/23

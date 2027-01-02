@@ -1,4 +1,0 @@
-# AS54892 (AS-CBPP)
-# Center on Budget and Policy Priorities
-#
-65.213.92.0/24

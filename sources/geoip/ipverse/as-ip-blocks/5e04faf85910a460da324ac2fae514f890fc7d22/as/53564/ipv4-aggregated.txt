@@ -1,4 +1,0 @@
-# AS53564 (AS-EMPIRELIFE)
-# Empire Life
-#
-207.61.86.0/24

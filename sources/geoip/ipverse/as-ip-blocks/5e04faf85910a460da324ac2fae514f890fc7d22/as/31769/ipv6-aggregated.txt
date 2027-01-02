@@ -1,4 +1,0 @@
-# AS31769 (GIGSTREEM-NYC)
-# Gigstreem
-#
-2606:8180:5000::/40

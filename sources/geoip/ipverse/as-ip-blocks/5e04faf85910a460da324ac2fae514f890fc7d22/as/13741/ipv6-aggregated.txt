@@ -1,3 +1,0 @@
-# AS13741 (SHIELDCLOUD-DATACENTER)
-# ShieldCloud
-#

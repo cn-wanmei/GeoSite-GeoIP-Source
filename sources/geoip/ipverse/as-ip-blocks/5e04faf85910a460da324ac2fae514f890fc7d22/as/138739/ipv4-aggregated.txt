@@ -1,4 +1,0 @@
-# AS138739 (CCPL-AS-IN)
-# Coimbatore Capital Ltd
-#
-103.139.187.0/24

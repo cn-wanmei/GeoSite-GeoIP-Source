@@ -1,4 +1,0 @@
-# AS269338 (JATO-NET-TELECOMUNICACOES)
-# jato net telecomunicaçoes ltda
-#
-45.184.184.0/22

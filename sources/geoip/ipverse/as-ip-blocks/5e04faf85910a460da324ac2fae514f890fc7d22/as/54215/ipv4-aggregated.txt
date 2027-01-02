@@ -1,5 +1,0 @@
-# AS54215 (FLEXENTIAL-COLORADO-CORP)
-# Flexential Colorado Corp.
-#
-198.28.31.0/24
-216.58.156.0/24

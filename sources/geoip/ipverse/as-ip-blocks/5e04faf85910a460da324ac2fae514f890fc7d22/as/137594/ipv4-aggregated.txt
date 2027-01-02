@@ -1,4 +1,0 @@
-# AS137594 (FCNPL-AS-IN)
-# Flashcom Network Private Limited
-#
-103.129.108.0/22

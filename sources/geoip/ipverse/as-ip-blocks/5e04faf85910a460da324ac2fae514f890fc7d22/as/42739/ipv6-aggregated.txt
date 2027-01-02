@@ -1,4 +1,0 @@
-# AS42739 (FONE-ASN)
-# Hawe Telekom S.A.
-#
-2a02:7f0::/40

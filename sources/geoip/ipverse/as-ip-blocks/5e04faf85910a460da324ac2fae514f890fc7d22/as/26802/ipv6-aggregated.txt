@@ -1,3 +1,0 @@
-# AS26802 (OTN)
-# Ontario Telemedicine Network
-#

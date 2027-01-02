@@ -1,3 +1,0 @@
-# AS134498 (FREMANTLE-AS-AP)
-# Fremantle Port Authority
-#

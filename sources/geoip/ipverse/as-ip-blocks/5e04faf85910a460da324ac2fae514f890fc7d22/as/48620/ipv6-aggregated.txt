@@ -1,4 +1,0 @@
-# AS48620 (BEAMING)
-# Beaming Ltd
-#
-2a00:1cd8::/29

@@ -1,4 +1,0 @@
-# AS51658 (LUCESEM-AS)
-# lucesem technology GmbH
-#
-2a0a:d6c0:1::/48

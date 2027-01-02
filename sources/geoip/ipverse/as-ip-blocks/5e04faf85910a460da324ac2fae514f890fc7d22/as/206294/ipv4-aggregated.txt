@@ -1,4 +1,0 @@
-# AS206294 (ALBERSCHWEITZER-AS)
-# Albert Schweitzer Ziekenhuis
-#
-145.22.254.0/24

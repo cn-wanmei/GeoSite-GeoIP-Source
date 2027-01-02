@@ -1,5 +1,0 @@
-# AS54417 (STIMULUS-TECHNOLOGIES)
-# Stimulus Technologies
-#
-161.129.48.0/21
-199.233.60.0/22

@@ -1,4 +1,0 @@
-# AS141444 (WICKED-AS-AP)
-# Wicked Networks Limited
-#
-103.159.138.0/24

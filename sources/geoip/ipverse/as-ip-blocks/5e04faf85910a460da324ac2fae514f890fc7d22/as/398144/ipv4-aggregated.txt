@@ -1,4 +1,0 @@
-# AS398144 (FOS)
-# Fiserv Solutions LLC
-#
-12.47.39.0/24

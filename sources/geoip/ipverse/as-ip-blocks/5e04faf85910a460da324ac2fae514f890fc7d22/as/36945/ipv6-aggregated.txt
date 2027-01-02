@@ -1,3 +1,0 @@
-# AS36945 (MCELISP)
-# Mocambique Celular SARL
-#

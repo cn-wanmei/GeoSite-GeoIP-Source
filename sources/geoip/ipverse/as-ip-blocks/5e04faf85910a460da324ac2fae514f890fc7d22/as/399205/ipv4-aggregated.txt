@@ -1,4 +1,0 @@
-# AS399205 (MAYSTREET-INET-01)
-# Maystreet
-#
-204.225.64.0/24

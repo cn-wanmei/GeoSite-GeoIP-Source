@@ -1,4 +1,0 @@
-# AS268478 (WEBMAIS-INTERNET)
-# WebMais Internet
-#
-45.161.232.0/22

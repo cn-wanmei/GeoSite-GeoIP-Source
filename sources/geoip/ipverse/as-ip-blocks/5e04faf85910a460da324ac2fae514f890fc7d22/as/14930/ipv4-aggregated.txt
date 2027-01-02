@@ -1,4 +1,0 @@
-# AS14930 (ALLANT-GROUP)
-# The Allant Group Inc.
-#
-199.67.51.0/24

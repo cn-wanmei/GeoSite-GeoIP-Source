@@ -1,4 +1,0 @@
-# AS59415 (HAKER)
-# Mateusz Dymitruk trading as PPHU Haker
-#
-2a07:fa80::/29

@@ -1,4 +1,0 @@
-# AS199645 (INTEGRATE-IT)
-# integrate-it Netzwerke GmbH
-#
-185.2.16.0/22

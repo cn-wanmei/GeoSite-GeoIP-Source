@@ -1,4 +1,0 @@
-# AS204048 (VFT-AS)
-# Joint Stock Volga Shipping
-#
-189.74.126.0/24

@@ -1,3 +1,0 @@
-# AS400454 (AS-DATAREMOTE)
-# DataRemote Inc.
-#

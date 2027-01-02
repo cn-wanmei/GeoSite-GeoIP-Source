@@ -1,4 +1,0 @@
-# AS60340 (SAIPA-AS)
-# Iranian company of Saipa automobile manufacturing Public Joint Stock
-#
-185.32.128.0/22

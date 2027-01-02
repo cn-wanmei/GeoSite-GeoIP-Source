@@ -1,4 +1,0 @@
-# AS60803 (SKYWEBTV-AS)
-# Clio S.R.L. SB
-#
-2a00:8260::/32

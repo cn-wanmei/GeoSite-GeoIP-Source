@@ -1,4 +1,0 @@
-# AS140887 (MERCANTILE-AS-AP)
-# Mercantile Bank Limited
-#
-103.152.228.0/23

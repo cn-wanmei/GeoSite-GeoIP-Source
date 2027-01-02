@@ -1,4 +1,0 @@
-# AS262437 (INNET-PONTO-COM)
-# InNET Ponto Com Ltda.
-#
-2804:47c::/32

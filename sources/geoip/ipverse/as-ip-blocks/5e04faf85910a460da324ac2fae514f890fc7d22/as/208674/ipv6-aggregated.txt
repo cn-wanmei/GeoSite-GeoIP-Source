@@ -1,4 +1,0 @@
-# AS208674 (TEKITUP)
-# Association TekitUp
-#
-2a0c:b641:890::/44

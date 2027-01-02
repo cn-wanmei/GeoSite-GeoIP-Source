@@ -1,4 +1,0 @@
-# AS138245 (XPRESS-AS-IN)
-# Xpress Net Solution
-#
-2001:df5:f980::/48

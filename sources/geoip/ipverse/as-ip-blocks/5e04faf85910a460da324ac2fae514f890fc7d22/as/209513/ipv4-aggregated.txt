@@ -1,4 +1,0 @@
-# AS209513 (VEDIF-ASN)
-# Franciliane SAS
-#
-152.89.140.0/22

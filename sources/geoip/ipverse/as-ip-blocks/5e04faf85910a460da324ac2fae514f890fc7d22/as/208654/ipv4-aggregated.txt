@@ -1,4 +1,0 @@
-# AS208654 (GOUDA)
-# Gemeente Gouda
-#
-45.85.148.0/22

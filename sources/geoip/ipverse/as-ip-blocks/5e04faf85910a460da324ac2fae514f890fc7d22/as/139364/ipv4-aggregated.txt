@@ -1,5 +1,0 @@
-# AS139364 (IDNIC-KOMINFOGUNUNGKIDUL-AS-ID)
-# Pemerintah Kabupaten Gunungkidul
-#
-103.141.234.0/24
-103.169.200.0/24

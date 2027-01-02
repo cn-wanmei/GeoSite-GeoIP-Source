@@ -1,4 +1,0 @@
-# AS29008 (NIEDERMAYR)
-# Niedermayr IT GmbH
-#
-2a02:958::/32

@@ -1,4 +1,0 @@
-# AS133706 (GISPL-AS)
-# Gigantic Internet Services Pvt. Ltd.
-#
-2407:8ac0::/32

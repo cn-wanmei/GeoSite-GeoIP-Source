@@ -1,4 +1,0 @@
-# AS51672 (BANKLVIV-AS)
-# Joint-Stock Company Joint Stock Bank 'Lviv'
-#
-91.220.3.0/24

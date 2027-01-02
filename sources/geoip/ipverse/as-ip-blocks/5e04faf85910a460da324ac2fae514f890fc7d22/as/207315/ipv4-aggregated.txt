@@ -1,4 +1,0 @@
-# AS207315 (INTERNETARCHIVEEU)
-# Stichting Internet Archive
-#
-145.116.0.0/24

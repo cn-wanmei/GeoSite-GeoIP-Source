@@ -1,3 +1,0 @@
-# AS49427 (NETRC)
-# NETRC LLC
-#

@@ -1,4 +1,0 @@
-# AS208834 (COOPPANK)
-# Coop Pank AS
-#
-2a0e:7c80::/29

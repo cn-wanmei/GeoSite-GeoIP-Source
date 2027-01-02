@@ -1,4 +1,0 @@
-# AS32983 (CORELIGHTNET-GOVCLOUD)
-# Corelight Inc.
-#
-152.55.144.0/23

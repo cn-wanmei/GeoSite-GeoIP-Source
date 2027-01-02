@@ -1,4 +1,0 @@
-# AS263613 (FUNDACAO-UNIVERSITARIA-DESENVOLVIMENTO)
-# Fundação Universitaria do Desenvolvimento do Oeste
-#
-179.124.144.0/20

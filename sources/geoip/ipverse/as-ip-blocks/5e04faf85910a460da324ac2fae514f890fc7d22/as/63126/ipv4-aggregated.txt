@@ -1,5 +1,0 @@
-# AS63126 (AS-APTIENT)
-# Aptient Consulting Group Inc.
-#
-103.60.91.0/24
-192.42.73.0/24

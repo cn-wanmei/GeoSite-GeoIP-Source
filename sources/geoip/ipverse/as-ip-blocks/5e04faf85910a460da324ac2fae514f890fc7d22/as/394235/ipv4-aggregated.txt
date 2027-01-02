@@ -1,4 +1,0 @@
-# AS394235 (SKYNETII2)
-# Two Squared LLC
-#
-38.65.239.0/24

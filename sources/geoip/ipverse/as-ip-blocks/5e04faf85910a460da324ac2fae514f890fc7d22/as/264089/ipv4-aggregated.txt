@@ -1,4 +1,0 @@
-# AS264089 (NOVA-TELECOM)
-# Nova Telecom Ltda
-#
-143.208.32.0/22

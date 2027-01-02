@@ -1,3 +1,0 @@
-# AS10337 (IBMAS400DIV)
-# IBM AS/400 Division
-#

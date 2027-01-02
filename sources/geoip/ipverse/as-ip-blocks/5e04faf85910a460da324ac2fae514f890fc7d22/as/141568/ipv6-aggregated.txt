@@ -1,4 +1,0 @@
-# AS141568 (OCACIPV6-AS)
-# Orissa Computer Appliction Centre
-#
-2001:df0:c080::/48

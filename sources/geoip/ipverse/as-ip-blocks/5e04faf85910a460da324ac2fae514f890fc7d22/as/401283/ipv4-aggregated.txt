@@ -1,4 +1,0 @@
-# AS401283 (CHP)
-# Capital Health Plan Inc.
-#
-206.197.170.0/24

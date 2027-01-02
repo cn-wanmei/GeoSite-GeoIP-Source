@@ -1,4 +1,0 @@
-# AS31564 (HEXAGLOBE-AS)
-# Hexaglobe SAS
-#
-2001:67c:8d0::/48

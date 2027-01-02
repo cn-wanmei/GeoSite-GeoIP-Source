@@ -1,3 +1,0 @@
-# AS51693 (FIREBIRD-AS-51693)
-# Supercom LLC
-#

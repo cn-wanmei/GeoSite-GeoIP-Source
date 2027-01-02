@@ -1,4 +1,0 @@
-# AS274471 (WIFI-NET-SERVICOS)
-# Wifi net serviços de telecomunicações
-#
-2804:949c::/32

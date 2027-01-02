@@ -1,4 +1,0 @@
-# AS49466 (AS-KLAYER)
-# Klayer LLC
-#
-23.186.64.0/24

@@ -1,4 +1,0 @@
-# AS401921 (GRACE)
-# Grace Money Co.
-#
-69.80.226.0/23

@@ -1,4 +1,0 @@
-# AS218098 (ALBISTECH)
-# AlbisTech Kft.
-#
-45.143.8.0/24

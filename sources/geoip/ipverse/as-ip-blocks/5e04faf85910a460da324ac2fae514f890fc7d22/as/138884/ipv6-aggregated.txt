@@ -1,4 +1,0 @@
-# AS138884 (CENTRONETWORK-AS-ID)
-# PT Centronet Data Indonesia
-#
-2404:ce40::/32

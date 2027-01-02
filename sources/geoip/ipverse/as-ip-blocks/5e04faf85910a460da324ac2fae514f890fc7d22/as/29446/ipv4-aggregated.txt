@@ -1,4 +1,0 @@
-# AS29446 (CHUNKYCHIPS-AS)
-# ChunkyChips.net Limited
-#
-82.146.128.0/19

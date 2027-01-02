@@ -1,5 +1,0 @@
-# AS63862 (PASCALNET-AS-ID)
-# PT Pascal Solusi Nusantara
-#
-2401:f980::/34
-2401:f980:4000::/35

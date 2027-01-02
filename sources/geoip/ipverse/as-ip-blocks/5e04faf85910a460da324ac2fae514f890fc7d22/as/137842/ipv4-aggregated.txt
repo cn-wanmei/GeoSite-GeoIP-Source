@@ -1,4 +1,0 @@
-# AS137842 (MHONLINE-AS-AP)
-# M H Online
-#
-103.115.156.0/23

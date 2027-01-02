@@ -1,4 +1,0 @@
-# AS329660 (ASATEL)
-# Asatel Technologies LTD
-#
-102.206.140.0/24

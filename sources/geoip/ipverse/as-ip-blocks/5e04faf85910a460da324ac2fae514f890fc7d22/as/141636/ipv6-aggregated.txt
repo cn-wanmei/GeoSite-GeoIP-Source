@@ -1,4 +1,0 @@
-# AS141636 (IDNIC-MDP-AS-ID)
-# PT Mega Data Perkasa
-#
-2400:afa0::/32

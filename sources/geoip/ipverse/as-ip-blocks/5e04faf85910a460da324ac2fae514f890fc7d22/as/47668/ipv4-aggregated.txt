@@ -1,4 +1,0 @@
-# AS47668 (SCANEX-AS)
-# LLC R&D Center ScanEx
-#
-91.208.39.0/24

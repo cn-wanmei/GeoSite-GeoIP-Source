@@ -1,3 +1,0 @@
-# AS25511 (ASN-NET21)
-# JSC RCS
-#

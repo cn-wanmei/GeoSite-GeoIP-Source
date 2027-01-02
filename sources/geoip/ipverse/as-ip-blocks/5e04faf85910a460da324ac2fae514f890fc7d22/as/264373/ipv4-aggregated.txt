@@ -1,4 +1,0 @@
-# AS264373 (VIRTUAL-NET-TELECOM)
-# Virtual Net Telecom LTDA
-#
-131.161.76.0/22

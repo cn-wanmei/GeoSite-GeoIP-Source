@@ -1,3 +1,0 @@
-# AS63121 (CP-IX)
-# Cloud Propeller
-#

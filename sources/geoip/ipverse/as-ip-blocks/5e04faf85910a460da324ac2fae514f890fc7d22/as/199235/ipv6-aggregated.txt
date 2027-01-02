@@ -1,4 +1,0 @@
-# AS199235 (MIKROHALO-HU-AS)
-# Mikrohalo Zrt.
-#
-2a02:6f40::/32

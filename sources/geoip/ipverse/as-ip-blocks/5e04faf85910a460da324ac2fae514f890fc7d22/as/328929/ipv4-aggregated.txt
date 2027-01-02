@@ -1,4 +1,0 @@
-# AS328929 (GSPL-AS)
-# Global Sense Pty Ltd
-#
-102.220.122.0/23

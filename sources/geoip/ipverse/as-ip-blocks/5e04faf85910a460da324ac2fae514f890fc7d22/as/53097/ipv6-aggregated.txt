@@ -1,4 +1,0 @@
-# AS53097 (SUPERIP-TELECOMUNICACOES)
-# Superip Telecomunicações LTDA
-#
-2804:3190::/32

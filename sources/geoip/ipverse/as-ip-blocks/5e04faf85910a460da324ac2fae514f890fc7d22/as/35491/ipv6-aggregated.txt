@@ -1,4 +1,0 @@
-# AS35491 (TPNETS)
-# TPnets.com sp. z o.o.
-#
-2a12:1e40::/29

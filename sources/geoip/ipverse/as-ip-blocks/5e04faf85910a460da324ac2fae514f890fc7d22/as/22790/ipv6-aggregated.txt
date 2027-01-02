@@ -1,3 +1,0 @@
-# AS22790 (SCADACORE-01)
-# SCADACore Inc.
-#

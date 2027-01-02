@@ -1,4 +1,0 @@
-# AS154760 (IDNIC-TIMURTEL-AS-ID)
-# PT Timur Telekomunikasi Nusantara
-#
-160.236.89.0/24

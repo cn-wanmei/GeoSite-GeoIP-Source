@@ -1,4 +1,0 @@
-# AS141142 (PC24NET-AS-ID)
-# PT PC24 Telekomunikasi Indonesia
-#
-122.248.44.0/24

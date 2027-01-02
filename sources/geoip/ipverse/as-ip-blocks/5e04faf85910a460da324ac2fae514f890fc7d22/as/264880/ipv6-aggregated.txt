@@ -1,4 +1,0 @@
-# AS264880 (RF-CONNECT-PROVEDOR)
-# RF Connect Provedor de Acesso LTDA
-#
-2804:2f40::/32

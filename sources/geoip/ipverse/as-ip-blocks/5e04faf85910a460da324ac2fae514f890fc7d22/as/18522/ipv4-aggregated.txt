@@ -1,4 +1,0 @@
-# AS18522 (YUMBRANDS)
-# Yum! Brands Inc.
-#
-168.182.0.0/19

@@ -1,4 +1,0 @@
-# AS136022 (JANANITECHNOLOGY-AS-AP)
-# Janani Technology
-#
-103.134.41.0/24

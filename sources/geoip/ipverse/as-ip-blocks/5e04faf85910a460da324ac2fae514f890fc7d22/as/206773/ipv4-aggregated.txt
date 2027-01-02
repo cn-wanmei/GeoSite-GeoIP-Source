@@ -1,4 +1,0 @@
-# AS206773 (MSXI)
-# MSX International Ltd
-#
-198.22.105.0/24

@@ -1,4 +1,0 @@
-# AS263455 (LEV-TELECOM)
-# LEV Telecom
-#
-2804:1214::/32

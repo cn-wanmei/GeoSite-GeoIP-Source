@@ -1,3 +1,0 @@
-# AS30239 (TRAVELPORT)
-# Travelport Operations Inc.
-#

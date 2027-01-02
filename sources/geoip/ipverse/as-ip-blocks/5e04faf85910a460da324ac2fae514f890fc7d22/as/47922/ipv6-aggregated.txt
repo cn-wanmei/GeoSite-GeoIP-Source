@@ -1,3 +1,0 @@
-# AS47922 (LGIA-AS)
-# Latvian Geospatial Information Agency
-#

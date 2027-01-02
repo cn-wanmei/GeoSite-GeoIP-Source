@@ -1,3 +1,0 @@
-# AS209764 (RAIDVM)
-# Dawid Iwanski
-#

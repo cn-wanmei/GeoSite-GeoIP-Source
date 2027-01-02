@@ -1,4 +1,0 @@
-# AS51093 (VMCITY)
-# VMCity LLC
-#
-2a06:300::/29

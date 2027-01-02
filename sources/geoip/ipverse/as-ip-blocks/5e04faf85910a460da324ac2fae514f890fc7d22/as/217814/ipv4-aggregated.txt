@@ -1,4 +1,0 @@
-# AS217814 (SECURELAYER-AS)
-# SecureLayer Kft.
-#
-177.29.223.0/24

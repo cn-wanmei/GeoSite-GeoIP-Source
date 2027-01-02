@@ -1,4 +1,0 @@
-# AS24378 (REALFUTURE-AS-AP)
-# True Move Company Limited
-#
-2404:8d00::/32

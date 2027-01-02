@@ -1,4 +1,0 @@
-# AS152305 (EASYNETWORK-AS-AP)
-# Easy Network
-#
-157.10.82.0/24

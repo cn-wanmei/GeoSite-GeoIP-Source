@@ -1,4 +1,0 @@
-# AS401472 (PACKETFEED)
-# Packetfeed
-#
-2602:f7af::/40

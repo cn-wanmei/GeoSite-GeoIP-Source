@@ -1,5 +1,0 @@
-# AS10055 (KORAIL-AS)
-# Korean National Railroad Administration
-#
-211.173.8.0/23
-211.173.10.0/24

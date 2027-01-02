@@ -1,4 +1,0 @@
-# AS197087 (KPT-AS)
-# Kielecki Park Technologiczny
-#
-91.234.186.0/23

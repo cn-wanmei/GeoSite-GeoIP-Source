@@ -1,4 +1,0 @@
-# AS56581 (CIT-AS)
-# GBU Centre of Information Technologies of Amur Region
-#
-192.162.120.0/22

@@ -1,4 +1,0 @@
-# AS141930 (IDNIC-GASNET-AS-ID)
-# PT Galunggung Access Solutions
-#
-103.163.111.0/24

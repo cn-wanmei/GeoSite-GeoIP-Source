@@ -1,3 +1,0 @@
-# AS40966 (L7GUARD-AS)
-# ZAO Web Hosting
-#

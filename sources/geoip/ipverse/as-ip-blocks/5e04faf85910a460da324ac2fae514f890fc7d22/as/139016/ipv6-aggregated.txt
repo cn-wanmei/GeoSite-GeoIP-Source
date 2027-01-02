@@ -1,4 +1,0 @@
-# AS139016 (EXONHOST-AS-AP)
-# ExonHost
-#
-2400:7920::/32

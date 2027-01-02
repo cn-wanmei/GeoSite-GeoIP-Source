@@ -1,4 +1,0 @@
-# AS137396 (BBARIANET-AS-AP)
-# B-Baria Net
-#
-2405:cf40::/32

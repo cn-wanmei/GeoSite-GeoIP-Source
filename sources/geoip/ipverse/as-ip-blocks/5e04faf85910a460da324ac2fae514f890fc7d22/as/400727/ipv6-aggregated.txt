@@ -1,4 +1,0 @@
-# AS400727 (CVEC-ISP)
-# Concho Valley Electric Cooperative Inc.
-#
-2607:440::/32

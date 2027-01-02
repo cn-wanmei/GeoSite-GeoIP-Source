@@ -1,4 +1,0 @@
-# AS131969 (SSC-2)
-# Suzuyo Shinwart Corporation
-#
-133.88.20.0/22

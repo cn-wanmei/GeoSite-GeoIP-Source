@@ -1,7 +1,0 @@
-# AS137816 (CLOUDNET-AS-AP)
-# Cloud Net Technologies Limited
-#
-38.71.47.0/24
-38.75.92.0/24
-103.114.192.0/22
-198.15.31.0/24

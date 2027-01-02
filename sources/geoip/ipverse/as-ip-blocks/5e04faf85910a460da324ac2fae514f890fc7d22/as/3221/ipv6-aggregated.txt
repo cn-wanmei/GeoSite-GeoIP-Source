@@ -1,4 +1,0 @@
-# AS3221 (EENET-AS)
-# Haridus- ja Teadusministeerium
-#
-2001:bb8::/32

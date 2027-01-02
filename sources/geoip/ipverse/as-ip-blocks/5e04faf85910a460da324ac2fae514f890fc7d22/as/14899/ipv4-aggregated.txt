@@ -1,4 +1,0 @@
-# AS14899 (MOBILEXUSA)
-# MobilexUSA
-#
-208.82.200.0/23

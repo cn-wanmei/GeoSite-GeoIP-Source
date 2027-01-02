@@ -1,4 +1,0 @@
-# AS137834 (AOT-AS-AP)
-# Adel Online Technology
-#
-103.115.118.0/24

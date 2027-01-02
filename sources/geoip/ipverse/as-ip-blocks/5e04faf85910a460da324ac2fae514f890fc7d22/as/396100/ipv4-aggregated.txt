@@ -1,6 +1,0 @@
-# AS396100 (BEYONDAIR)
-# Beyond Air Networks Limited
-#
-23.164.168.0/24
-141.193.0.0/23
-154.61.170.0/23

@@ -1,4 +1,0 @@
-# AS8082 (WORLDSITE)
-# Worldsite Networks
-#
-209.134.0.0/19

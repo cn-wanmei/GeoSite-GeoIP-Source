@@ -1,4 +1,0 @@
-# AS42716 (ASSAN-BILISIM-ASN)
-# Assan Bilisim A.S.
-#
-77.73.216.0/24

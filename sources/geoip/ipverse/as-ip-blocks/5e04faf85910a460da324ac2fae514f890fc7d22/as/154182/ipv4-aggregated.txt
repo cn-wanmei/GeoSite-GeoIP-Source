@@ -1,4 +1,0 @@
-# AS154182 (TEGL-AS-AP)
-# TarekWell Energy Group Limited
-#
-202.6.204.0/23

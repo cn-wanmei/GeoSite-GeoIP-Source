@@ -1,3 +1,0 @@
-# AS394536 (CLOUDFLARENET-SFO)
-# Cloudflare Inc.
-#

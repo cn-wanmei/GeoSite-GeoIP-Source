@@ -1,3 +1,0 @@
-# AS48094 (ELECTRA-UA-AS)
-# PBF Electra
-#

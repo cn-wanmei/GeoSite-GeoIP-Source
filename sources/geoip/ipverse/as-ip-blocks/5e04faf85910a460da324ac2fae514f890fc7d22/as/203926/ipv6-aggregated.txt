@@ -1,4 +1,0 @@
-# AS203926 (SGN-HK)
-# Saint Gobain Group Digital & IT International SAS
-#
-2a07:8144::/36

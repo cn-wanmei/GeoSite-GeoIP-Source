@@ -1,4 +1,0 @@
-# AS47661 (DELOITTE-DE)
-# Deloitte GmbH Wirtschaftspruefungsgesellschaft
-#
-185.87.72.0/22

@@ -1,4 +1,0 @@
-# AS6562 (CLAROVANTD)
-# Clarovant Digital Inc
-#
-199.175.0.0/24

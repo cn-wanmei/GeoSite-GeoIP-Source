@@ -1,4 +1,0 @@
-# AS206803 (ASTERABIT)
-# LLC Terabit
-#
-2a09:d006::/48

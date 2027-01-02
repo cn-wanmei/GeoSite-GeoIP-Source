@@ -1,4 +1,0 @@
-# AS19431 (ACCESSWEB)
-# Accessweb Corporation
-#
-158.51.236.0/22

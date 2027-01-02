@@ -1,4 +1,0 @@
-# AS35691 (PLAN-COM)
-# Plan Communications Ltd
-#
-185.185.108.0/22

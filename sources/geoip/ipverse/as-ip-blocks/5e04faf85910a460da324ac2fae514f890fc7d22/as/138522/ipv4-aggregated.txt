@@ -1,4 +1,0 @@
-# AS138522 (CHOCOLATE-BROADBAND-AS-AP)
-# Chocolate Broadband
-#
-103.127.176.0/22

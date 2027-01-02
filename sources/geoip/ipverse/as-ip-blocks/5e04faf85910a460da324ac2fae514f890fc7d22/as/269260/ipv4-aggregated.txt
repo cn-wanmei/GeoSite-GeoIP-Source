@@ -1,4 +1,0 @@
-# AS269260 (FABREU-TELECOM-SERVICOS)
-# Fabreu Telecom & Serviços
-#
-45.182.232.0/22

@@ -1,4 +1,0 @@
-# AS53018 (VIANA-VIANA-COMUNICACAO)
-# Viana & Viana Comunicaçao LTDA-ME
-#
-2804:354c::/32

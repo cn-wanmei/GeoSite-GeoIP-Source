@@ -1,4 +1,0 @@
-# AS43172 (GDPL-GDYNIA-AS)
-# GD.PL Sp. z o.o.
-#
-91.194.122.0/23

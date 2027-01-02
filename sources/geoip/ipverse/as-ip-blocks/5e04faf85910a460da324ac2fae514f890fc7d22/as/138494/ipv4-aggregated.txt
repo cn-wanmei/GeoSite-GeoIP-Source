@@ -1,4 +1,0 @@
-# AS138494 (TARO-AS-AP)
-# Campana TARO Co. Ltd.
-#
-103.126.249.0/24

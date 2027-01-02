@@ -1,4 +1,0 @@
-# AS48572 (AIRPORT-CGN-AS)
-# Flughafen Koeln/Bonn GmbH
-#
-2a09:bc80::/29

@@ -1,4 +1,0 @@
-# AS45461 (TELENET-AS-AP)
-# TeleNet
-#
-2403:200::/32

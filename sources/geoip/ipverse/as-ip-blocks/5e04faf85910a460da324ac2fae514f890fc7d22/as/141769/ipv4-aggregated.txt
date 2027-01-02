@@ -1,4 +1,0 @@
-# AS141769 (ITCO1-AS-AP)
-# iTCo Solutions Limited
-#
-103.163.172.0/23

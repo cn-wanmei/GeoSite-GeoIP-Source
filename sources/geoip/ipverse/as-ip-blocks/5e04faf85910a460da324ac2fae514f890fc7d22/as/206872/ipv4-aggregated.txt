@@ -1,4 +1,0 @@
-# AS206872 (CONTROLEXPERT)
-# ControlExpert GmbH
-#
-195.216.235.0/24

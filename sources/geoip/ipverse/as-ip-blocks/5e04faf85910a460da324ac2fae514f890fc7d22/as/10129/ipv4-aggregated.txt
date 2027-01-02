@@ -1,4 +1,0 @@
-# AS10129 (SSMB-AS-AP)
-# AAPT Limited
-#
-192.193.0.0/22

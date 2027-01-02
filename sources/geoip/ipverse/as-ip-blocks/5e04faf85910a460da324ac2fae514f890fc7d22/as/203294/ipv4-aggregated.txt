@@ -1,4 +1,0 @@
-# AS203294 (COPERNICO)
-# Copernico s.r.l.
-#
-185.137.204.0/22

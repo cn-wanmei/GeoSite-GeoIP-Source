@@ -1,4 +1,0 @@
-# AS22121 (TOPSHAM-COMMUNICATIONS)
-# Topsham Communications LLC
-#
-2604:14c0::/32

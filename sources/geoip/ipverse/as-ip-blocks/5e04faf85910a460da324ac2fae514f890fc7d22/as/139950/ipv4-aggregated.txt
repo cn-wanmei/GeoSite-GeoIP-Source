@@ -1,4 +1,0 @@
-# AS139950 (IDNIC-ANRI-AS-ID)
-# Arsip Nasional Republik Indonesia
-#
-103.147.68.0/24

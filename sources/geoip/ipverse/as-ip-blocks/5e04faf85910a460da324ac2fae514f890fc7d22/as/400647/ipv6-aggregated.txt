@@ -1,4 +1,0 @@
-# AS400647 (CASSIA-COUNTY-ID)
-# Cassia County
-#
-2602:f8ce::/40

@@ -1,4 +1,0 @@
-# AS56196 (IBSYS-AS-AP)
-# IBSS Nepal
-#
-2400:fe20::/32

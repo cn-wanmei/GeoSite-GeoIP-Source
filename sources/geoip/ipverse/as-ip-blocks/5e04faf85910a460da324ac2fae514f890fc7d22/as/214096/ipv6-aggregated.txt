@@ -1,3 +1,0 @@
-# AS214096 (PROFIX-UAPL-AS)
-# TOV 'ProFIX Company'
-#

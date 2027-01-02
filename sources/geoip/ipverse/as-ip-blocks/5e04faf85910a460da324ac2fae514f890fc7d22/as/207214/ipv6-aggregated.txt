@@ -1,4 +1,0 @@
-# AS207214 (NXHOP)
-# Ybuconseil SASU
-#
-2a09:6f40::/29

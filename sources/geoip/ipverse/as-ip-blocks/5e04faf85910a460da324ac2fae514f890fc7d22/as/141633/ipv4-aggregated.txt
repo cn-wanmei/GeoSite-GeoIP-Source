@@ -1,4 +1,0 @@
-# AS141633 (IDNIC-UHO-AS-ID)
-# Universitas Halu Oleo
-#
-103.161.192.0/24

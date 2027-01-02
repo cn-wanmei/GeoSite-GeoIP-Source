@@ -1,4 +1,0 @@
-# AS29076 (CITYTELECOM-AS)
-# Citytelecom LLC
-#
-2a00:13c0::/32

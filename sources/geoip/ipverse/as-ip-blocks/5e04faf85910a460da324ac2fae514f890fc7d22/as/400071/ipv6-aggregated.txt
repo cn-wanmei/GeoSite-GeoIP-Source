@@ -1,4 +1,0 @@
-# AS400071 (SIMON-TEL-AS)
-# Simon Telephonics
-#
-2602:fc31::/48

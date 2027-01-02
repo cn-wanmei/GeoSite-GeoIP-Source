@@ -162,8 +162,9 @@ class CatalogRegistrationTests(unittest.TestCase):
         # Loyalsoldier GEOIP service sets (google/netflix/telegram/
         # twitter only, CC-BY-SA-4.0/GPL-3.0 + MaxMind attribution,
         # latest version only, below the gate, non-legacy).
-        # Legacy Git bytes of sing/ipverse old pins are retained
-        # untouched (stop-new, never delete/rewrite).
+        # Legacy Git bytes of sing old pins are retained untouched;
+        # ipverse legacy-pin tree copies were removed from the current
+        # tree 2027-01-02 (user-approved slimming, history kept).
         self.assertEqual(len(git_sources), 7)
         for source in git_sources:
             if source["source_id"] in ("geoip.dbip.lite",

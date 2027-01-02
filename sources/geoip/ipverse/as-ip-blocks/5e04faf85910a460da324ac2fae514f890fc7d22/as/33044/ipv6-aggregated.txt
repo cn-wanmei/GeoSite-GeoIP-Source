@@ -1,4 +1,0 @@
-# AS33044 (MEGAWIRE)
-# Megawire Inc.
-#
-2606:8900::/32

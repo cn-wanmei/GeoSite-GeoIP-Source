@@ -1,4 +1,0 @@
-# AS47309 (INFO-AS)
-# q.beyond AG
-#
-2a02:e240::/29

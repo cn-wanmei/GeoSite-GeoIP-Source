@@ -1,4 +1,0 @@
-# AS11430 (BESTNAP)
-# Austin Bestline
-#
-2606:4800::/32

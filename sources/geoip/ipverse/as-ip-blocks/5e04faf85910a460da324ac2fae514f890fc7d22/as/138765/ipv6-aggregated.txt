@@ -1,4 +1,0 @@
-# AS138765 (RAJSRVIC-AS)
-# Raj Services
-#
-2001:df2:4540::/48

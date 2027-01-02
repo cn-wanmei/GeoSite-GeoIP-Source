@@ -1,4 +1,0 @@
-# AS23118 (SKYBEST)
-# Skyline Telephone
-#
-2606:4600::/32

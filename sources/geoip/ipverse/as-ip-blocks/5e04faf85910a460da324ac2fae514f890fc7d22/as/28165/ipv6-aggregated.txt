@@ -1,4 +1,0 @@
-# AS28165 (WIRELESS-COMM-SERVICES)
-# Wireless Comm Services LTDA
-#
-2804:340::/32

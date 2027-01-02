@@ -1,5 +1,0 @@
-# AS27613 (TYLERTECH-CCS1)
-# Tyler Technologies Inc.
-#
-2607:4060::/46
-2607:4060:4::/48

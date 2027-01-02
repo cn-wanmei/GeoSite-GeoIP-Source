@@ -1,4 +1,0 @@
-# AS209779 (SOLID-AS)
-# Joint Stock Company Commercial Bank Solidarnost
-#
-91.193.142.0/24

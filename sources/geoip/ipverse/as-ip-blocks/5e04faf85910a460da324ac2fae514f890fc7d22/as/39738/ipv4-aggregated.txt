@@ -1,4 +1,0 @@
-# AS39738 (TCLM-AS)
-# Telecom Castilla La Mancha SA
-#
-82.86.0.0/18

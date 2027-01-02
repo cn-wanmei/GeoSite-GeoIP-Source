@@ -1,4 +1,0 @@
-# AS396100 (BEYONDAIR)
-# Beyond Air Networks Limited
-#
-2607:7540::/32

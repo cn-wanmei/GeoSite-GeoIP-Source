@@ -1,4 +1,0 @@
-# AS266632 (SUL-INTERNET-EQUIPAMENTOS)
-# Sul Internet Equipamentos de Informática Ltda ME
-#
-128.201.148.0/22

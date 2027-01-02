@@ -1,3 +1,0 @@
-# AS23940 (RAPL-AP)
-# Refinitiv Australia PTY Limited
-#

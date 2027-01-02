@@ -1,4 +1,0 @@
-# AS63447 (GOTEKKY)
-# Gotekky
-#
-2602:ff98::/36

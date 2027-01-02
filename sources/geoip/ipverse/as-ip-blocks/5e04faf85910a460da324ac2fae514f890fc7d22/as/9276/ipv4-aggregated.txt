@@ -1,4 +1,0 @@
-# AS9276 (CHINAE-AS)
-# JT Chinae Savings Bank
-#
-211.44.27.0/24

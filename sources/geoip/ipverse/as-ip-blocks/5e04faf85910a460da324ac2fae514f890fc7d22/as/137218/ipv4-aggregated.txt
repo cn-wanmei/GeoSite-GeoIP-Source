@@ -1,4 +1,0 @@
-# AS137218 (BEXIMCO1-AS-AP)
-# Beximco Communications Limited
-#
-103.56.2.0/24

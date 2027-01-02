@@ -1,4 +1,0 @@
-# AS263615 (CELERTECH-SOLUCOES)
-# Celertech Solucoes Ltda.
-#
-2804:1008::/32

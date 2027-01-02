@@ -1,4 +1,0 @@
-# AS33864 (WDC-AS)
-# Wallonie Data Center SA
-#
-2a02:1760::/32

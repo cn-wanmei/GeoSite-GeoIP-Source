@@ -1,4 +1,0 @@
-# AS395311 (MIDWAYUSA01)
-# MidwayUSA
-#
-66.180.65.0/24

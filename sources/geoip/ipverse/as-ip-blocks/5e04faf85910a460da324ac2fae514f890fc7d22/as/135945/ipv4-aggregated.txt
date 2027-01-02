@@ -1,4 +1,0 @@
-# AS135945 (VTCONLINE-AS-VN)
-# VTC Online Joint Stock Company
-#
-103.116.100.0/22

@@ -1,5 +1,0 @@
-# AS207667 (JERUSALEM-BANK)
-# Bank of Jerusalem Limited
-#
-147.234.74.0/23
-147.234.88.0/23

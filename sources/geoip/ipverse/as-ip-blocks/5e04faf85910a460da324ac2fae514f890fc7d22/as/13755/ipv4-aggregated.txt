@@ -1,4 +1,0 @@
-# AS13755 (SPJC)
-# St. Petersburg College
-#
-66.194.104.0/23

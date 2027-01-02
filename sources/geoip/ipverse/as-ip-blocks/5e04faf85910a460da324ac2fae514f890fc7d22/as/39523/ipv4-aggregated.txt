@@ -1,4 +1,0 @@
-# AS39523 (DV-LINK-AS)
-# Vasilyev Ivan Ivanovich
-#
-146.120.216.0/22

@@ -1,4 +1,0 @@
-# AS211733 (ATLASIP)
-# Prime creation events SAS
-#
-2a10:9b40::/29

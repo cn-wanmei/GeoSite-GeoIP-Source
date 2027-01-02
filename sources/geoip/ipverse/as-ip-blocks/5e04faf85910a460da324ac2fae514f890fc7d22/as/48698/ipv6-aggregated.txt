@@ -1,3 +1,0 @@
-# AS48698 (NETIP)
-# Net IP Ltd.
-#

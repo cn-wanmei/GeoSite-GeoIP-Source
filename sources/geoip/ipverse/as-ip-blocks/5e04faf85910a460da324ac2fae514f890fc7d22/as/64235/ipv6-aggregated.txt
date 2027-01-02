@@ -1,3 +1,0 @@
-# AS64235 (ZIMAGE-01)
-# zImage LLC
-#

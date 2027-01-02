@@ -1,4 +1,0 @@
-# AS206021 (WKSTMK)
-# Wirtschaftskammer Steiermark
-#
-185.197.44.0/22

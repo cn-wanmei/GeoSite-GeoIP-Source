@@ -1,4 +1,0 @@
-# AS395566 (LINKUP)
-# Orbital Media Networks Inc.
-#
-216.117.240.0/21

@@ -1,4 +1,0 @@
-# AS197459 (PPL-NET-AS)
-# Przedsiebiorstwo Panstwowe Porty Lotnicze
-#
-91.221.144.0/23

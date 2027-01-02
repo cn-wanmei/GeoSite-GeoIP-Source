@@ -1,4 +1,0 @@
-# AS200594 (ASN-SOFT-PARTNER)
-# Soft Partner Szczypiorski Spolka Jawna
-#
-155.133.48.0/21

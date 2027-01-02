@@ -1,4 +1,0 @@
-# AS5564 (SOL-AS)
-# Brightsolid Online Technology Ltd
-#
-2a00:5580::/29

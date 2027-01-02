@@ -1,4 +1,0 @@
-# AS148979 (FWCPL-AS-AP)
-# Fiberworld Communication Private Limited
-#
-103.175.92.0/23

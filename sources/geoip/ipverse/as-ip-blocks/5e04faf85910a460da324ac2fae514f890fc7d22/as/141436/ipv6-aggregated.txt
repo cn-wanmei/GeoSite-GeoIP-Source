@@ -1,3 +1,0 @@
-# AS141436 (NET1-AS-AP)
-# M/S Net Connect
-#

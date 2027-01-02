@@ -1,4 +1,0 @@
-# AS62454 (LILLYCDN)
-# intercolo GmbH
-#
-2a00:ccc7::/32

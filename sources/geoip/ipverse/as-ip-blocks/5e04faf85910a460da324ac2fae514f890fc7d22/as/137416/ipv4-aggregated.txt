@@ -1,4 +1,0 @@
-# AS137416 (NETPARK-AS-AP)
-# Netpark Communication
-#
-103.107.132.0/22

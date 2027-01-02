@@ -1,4 +1,0 @@
-# AS151820 (MAXSPEED-AS-AP)
-# Max Speed
-#
-103.204.42.0/23

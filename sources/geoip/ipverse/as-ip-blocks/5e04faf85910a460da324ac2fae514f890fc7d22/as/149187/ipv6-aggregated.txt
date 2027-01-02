@@ -1,4 +1,0 @@
-# AS149187 (BILALISP-AS-IN)
-# Bilal Internet Services Private Limited
-#
-2400:4620::/32

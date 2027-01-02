@@ -1,4 +1,0 @@
-# AS6596 (ASN-BUNGI)
-# Bungi Communications
-#
-2001:48d8::/32

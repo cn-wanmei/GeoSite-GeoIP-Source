@@ -1,4 +1,0 @@
-# AS202289 (LOVITEL-WIFI-AS)
-# Lovitel LLC
-#
-185.155.16.0/24

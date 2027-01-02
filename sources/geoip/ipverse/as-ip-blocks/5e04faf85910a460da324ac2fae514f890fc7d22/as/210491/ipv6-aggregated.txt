@@ -1,4 +1,0 @@
-# AS210491 (QUANTEK-AS)
-# OOO Quantek
-#
-2a14:5b80::/32

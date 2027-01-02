@@ -1,4 +1,0 @@
-# AS138979 (GSSCCCL-AS-AP)
-# Guangzhou Shujie Suyuan Culture Communication Co. Ltd.
-#
-103.247.191.0/24

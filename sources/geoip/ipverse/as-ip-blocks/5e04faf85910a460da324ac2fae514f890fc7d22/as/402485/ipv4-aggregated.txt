@@ -1,4 +1,0 @@
-# AS402485 (AMCONSULTING)
-# Adam Maloney Consulting
-#
-23.158.244.0/24

@@ -1,4 +1,0 @@
-# AS43528 (BEHPARDAZ)
-# Behpardaz Jahan PJSC
-#
-193.201.192.0/22

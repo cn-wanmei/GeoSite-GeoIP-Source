@@ -1,4 +1,0 @@
-# AS215351 (MGADMIN-AS)
-# Mohammadreza Gholami
-#
-213.176.2.0/24

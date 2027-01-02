@@ -1,3 +1,0 @@
-# AS37026 (SALT-ASN)
-# Salt Essential Information Technology
-#

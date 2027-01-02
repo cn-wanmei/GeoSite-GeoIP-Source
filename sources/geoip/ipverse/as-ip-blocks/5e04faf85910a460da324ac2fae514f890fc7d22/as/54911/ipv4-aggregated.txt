@@ -1,4 +1,0 @@
-# AS54911 (SUPERNET-1)
-# SMR Communications Inc.
-#
-104.171.32.0/20

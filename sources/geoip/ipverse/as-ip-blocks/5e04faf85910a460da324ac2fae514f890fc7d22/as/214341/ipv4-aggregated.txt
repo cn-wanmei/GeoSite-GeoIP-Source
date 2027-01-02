@@ -1,4 +1,0 @@
-# AS214341 (SYNOTICUS)
-# Stefan Mincu
-#
-169.40.127.0/24

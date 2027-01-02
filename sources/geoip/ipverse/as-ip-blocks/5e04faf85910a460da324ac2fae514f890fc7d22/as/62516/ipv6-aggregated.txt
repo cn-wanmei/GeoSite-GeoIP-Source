@@ -1,4 +1,0 @@
-# AS62516 (ABB-ASN)
-# Alamo Broadband Inc.
-#
-2604:4940::/32

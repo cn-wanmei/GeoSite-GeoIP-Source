@@ -1,4 +1,0 @@
-# AS51995 (TERNNET)
-# Toroptsev Igor
-#
-91.220.230.0/24

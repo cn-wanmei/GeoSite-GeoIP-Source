@@ -1,4 +1,0 @@
-# AS45179 (SITEHOST-AS-AP)
-# SiteTech Solutions Limited
-#
-2403:7000::/32

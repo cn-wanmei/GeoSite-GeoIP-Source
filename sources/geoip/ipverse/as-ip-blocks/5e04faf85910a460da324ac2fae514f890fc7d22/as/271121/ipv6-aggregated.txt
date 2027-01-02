@@ -1,4 +1,0 @@
-# AS271121 (SP-LINK-PROVEDOR-INTERNET)
-# Sp Link Provedor de Internet LTDA
-#
-2804:7694::/32

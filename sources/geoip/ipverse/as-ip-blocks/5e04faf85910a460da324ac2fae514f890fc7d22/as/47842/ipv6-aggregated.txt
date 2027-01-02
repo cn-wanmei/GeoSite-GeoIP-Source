@@ -1,3 +1,0 @@
-# AS47842 (TPCHEL-AS)
-# JSC Teplopribor
-#

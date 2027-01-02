@@ -1,4 +1,0 @@
-# AS212961 (JUNGHEINRICH-AS)
-# Jungheinrich AG
-#
-2a0c:abc0::/29

@@ -1,4 +1,0 @@
-# AS39941 (PACIFIC-WAVE)
-# Pacific Wave
-#
-2001:504:b::/48

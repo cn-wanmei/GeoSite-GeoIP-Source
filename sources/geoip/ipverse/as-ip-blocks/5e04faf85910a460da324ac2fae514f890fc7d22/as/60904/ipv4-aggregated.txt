@@ -1,4 +1,0 @@
-# AS60904 (ATSTEL-AS)
-# ATC Telecom LTD.
-#
-158.255.80.0/22

@@ -1,4 +1,0 @@
-# AS53957 (MILLERS-CAPITAL)
-# Millers Capital Insurance Company
-#
-138.207.87.0/24

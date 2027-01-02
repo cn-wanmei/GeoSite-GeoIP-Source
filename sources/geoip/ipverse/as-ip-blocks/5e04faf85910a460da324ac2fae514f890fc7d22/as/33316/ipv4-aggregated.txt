@@ -1,4 +1,0 @@
-# AS33316 (AV-INC)
-# AeroVironment Inc.
-#
-199.48.185.0/24

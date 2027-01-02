@@ -1,4 +1,0 @@
-# AS264120 (G20-TELECOMUNICACOES)
-# G20 Telecomunicacoes Ltda
-#
-2804:22c0::/32

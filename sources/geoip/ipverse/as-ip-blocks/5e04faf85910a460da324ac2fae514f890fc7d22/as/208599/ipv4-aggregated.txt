@@ -1,4 +1,0 @@
-# AS208599 (KALAJOENKUITU)
-# Lounea Palvelut Oy
-#
-45.82.148.0/22

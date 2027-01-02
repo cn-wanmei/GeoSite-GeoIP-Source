@@ -1,4 +1,0 @@
-# AS138583 (IMDEX-AS-AP)
-# Imdex Limited
-#
-103.133.212.0/24

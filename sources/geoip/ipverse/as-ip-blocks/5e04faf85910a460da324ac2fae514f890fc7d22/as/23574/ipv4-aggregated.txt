@@ -1,4 +1,0 @@
-# AS23574 (KISPRICING-AS)
-# KISPricing
-#
-222.110.192.0/24

@@ -1,4 +1,0 @@
-# AS269951 (BANCO-PROMERICA-SOCIEDAD)
-# Banco Promerica Sociedad Anónima
-#
-190.89.32.0/24

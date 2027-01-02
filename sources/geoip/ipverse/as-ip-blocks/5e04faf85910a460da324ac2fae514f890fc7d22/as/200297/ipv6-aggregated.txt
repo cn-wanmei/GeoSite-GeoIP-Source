@@ -1,4 +1,0 @@
-# AS200297 (ACS-IP)
-# ACS Solutions GmbH
-#
-2a05:1740::/29

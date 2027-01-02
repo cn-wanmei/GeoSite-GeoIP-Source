@@ -1,4 +1,0 @@
-# AS201656 (HKIT)
-# Helgeland Kraft AS
-#
-185.72.220.0/22

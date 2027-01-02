@@ -1,4 +1,0 @@
-# AS32434 (IMP-NET)
-# Imperial Network
-#
-2602:f6a8::/40

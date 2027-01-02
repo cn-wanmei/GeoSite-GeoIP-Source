@@ -1,3 +1,0 @@
-# AS141208 (GBNS-AS-AP)
-# Green Broadband Network Service
-#

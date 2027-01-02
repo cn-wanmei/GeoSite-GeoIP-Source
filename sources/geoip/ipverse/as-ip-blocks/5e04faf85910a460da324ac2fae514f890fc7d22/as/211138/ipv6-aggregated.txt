@@ -1,4 +1,0 @@
-# AS211138 (PRIVATEHOSTING-NET)
-# Private-Hosting di Cipriano oscar
-#
-2a06:9801:fc8::/48

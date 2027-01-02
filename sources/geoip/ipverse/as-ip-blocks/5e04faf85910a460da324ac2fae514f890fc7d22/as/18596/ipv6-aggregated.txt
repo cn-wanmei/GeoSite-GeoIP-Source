@@ -1,4 +1,0 @@
-# AS18596 (MADISONTELCO)
-# Madison Telephone Company
-#
-2605:1680::/32

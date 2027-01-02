@@ -1,4 +1,0 @@
-# AS18850 (HDCS-AS-01)
-# Hurricane Computer Solutions Inc.
-#
-2602:f7a0::/36

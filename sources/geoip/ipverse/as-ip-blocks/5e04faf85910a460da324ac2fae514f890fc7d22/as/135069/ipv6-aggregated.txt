@@ -1,4 +1,0 @@
-# AS135069 (FEENIX-AS-AP)
-# Feenix Communications Limited
-#
-2404:4880::/32

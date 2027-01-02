@@ -1,4 +1,0 @@
-# AS29048 (EQUIDUCT)
-# Equiduct Systems Limited
-#
-193.104.35.0/24

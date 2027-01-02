@@ -1,3 +1,0 @@
-# AS41748 (VSS-SAMARA-AS)
-# OOO VolgaSvyazService
-#

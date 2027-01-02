@@ -1,4 +1,0 @@
-# AS39452 (MAXTEL-AS)
-# Myphone LLC
-#
-89.150.0.0/23

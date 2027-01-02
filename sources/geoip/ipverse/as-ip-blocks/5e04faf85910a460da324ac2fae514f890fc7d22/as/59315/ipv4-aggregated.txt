@@ -1,4 +1,0 @@
-# AS59315 (AIL-BD)
-# aamra Infotainment Ltd.
-#
-103.243.76.0/22

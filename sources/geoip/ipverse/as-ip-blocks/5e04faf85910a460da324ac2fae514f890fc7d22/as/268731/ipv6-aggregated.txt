@@ -1,4 +1,0 @@
-# AS268731 (ESY-INTERNET)
-# e@sy Internet
-#
-2804:59e0::/32

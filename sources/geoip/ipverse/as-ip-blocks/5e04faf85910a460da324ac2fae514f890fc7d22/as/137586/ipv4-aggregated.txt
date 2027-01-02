@@ -1,4 +1,0 @@
-# AS137586 (NEXTECHH-AS-IN)
-# Nextech Infosys
-#
-103.106.176.0/22

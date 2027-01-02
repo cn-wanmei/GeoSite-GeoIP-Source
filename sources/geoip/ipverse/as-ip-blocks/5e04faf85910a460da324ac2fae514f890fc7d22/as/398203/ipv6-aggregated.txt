@@ -1,4 +1,0 @@
-# AS398203 (MIDSOUTH-FIBER-AS)
-# MidSouth Fiber
-#
-2605:8cc0::/32

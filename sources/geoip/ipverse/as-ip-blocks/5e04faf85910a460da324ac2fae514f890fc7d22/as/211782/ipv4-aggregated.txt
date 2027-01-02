@@ -1,4 +1,0 @@
-# AS211782 (GREENFIBER)
-# Green Fiber S.R.L.
-#
-46.255.26.0/24

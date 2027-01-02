@@ -1,4 +1,0 @@
-# AS29759 (OXFORD-INDUSTRIES)
-# Oxford Industries
-#
-216.207.17.0/24

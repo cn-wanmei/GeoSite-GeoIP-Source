@@ -1,4 +1,0 @@
-# AS153334 (ORIGIN-AS-AP)
-# Origin TechLab Sdn Bhd
-#
-2001:df4:4b40::/48

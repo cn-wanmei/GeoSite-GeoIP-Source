@@ -1,4 +1,0 @@
-# AS205278 (NETCOM)
-# NetCom ISP Sh.p.k.
-#
-195.8.107.0/24

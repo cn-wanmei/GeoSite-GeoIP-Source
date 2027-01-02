@@ -1,4 +1,0 @@
-# AS54324 (GSI-ASN)
-# Geographic Solutions Inc.
-#
-74.221.88.0/21

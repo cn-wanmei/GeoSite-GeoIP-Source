@@ -1,4 +1,0 @@
-# AS45939 (FSL-AS-AP)
-# Foundation Securities (Private) Limited
-#
-202.4.167.0/24

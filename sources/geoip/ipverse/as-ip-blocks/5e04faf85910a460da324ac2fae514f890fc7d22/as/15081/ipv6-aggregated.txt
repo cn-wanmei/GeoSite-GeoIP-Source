@@ -1,4 +1,0 @@
-# AS15081 (OMNI-FIBER)
-# Omni Fiber
-#
-2606:c040::/32

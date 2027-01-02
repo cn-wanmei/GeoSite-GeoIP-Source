@@ -1,3 +1,0 @@
-# AS394956 (CAVIUM)
-# Cavium, Inc
-#

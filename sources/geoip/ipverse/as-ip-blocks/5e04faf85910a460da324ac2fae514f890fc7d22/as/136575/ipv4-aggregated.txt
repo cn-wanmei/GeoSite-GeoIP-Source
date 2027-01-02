@@ -1,4 +1,0 @@
-# AS136575 (SAILPOINT-AS-AP)
-# SailPoint Technologies India Private Limited
-#
-103.93.47.0/24

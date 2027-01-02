@@ -1,4 +1,0 @@
-# AS153495 (OFIBER)
-# OFiber Communications Inc.
-#
-2401:e7e0::/32

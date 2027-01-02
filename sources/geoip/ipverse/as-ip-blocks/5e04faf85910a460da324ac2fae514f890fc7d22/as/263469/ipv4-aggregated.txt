@@ -1,4 +1,0 @@
-# AS263469 (J-P-SOUZA-TELECOMUNICACOES)
-# J P de Souza Telecomunicações EPP
-#
-191.242.40.0/24

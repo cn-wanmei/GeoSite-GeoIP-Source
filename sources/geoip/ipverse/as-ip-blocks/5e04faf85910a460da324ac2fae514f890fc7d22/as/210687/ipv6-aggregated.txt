@@ -1,3 +1,0 @@
-# AS210687 (QWIRELESS-AS)
-# QWireless srls
-#

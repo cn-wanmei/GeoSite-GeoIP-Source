@@ -1,4 +1,0 @@
-# AS267670 (NETLINK-TELECOM)
-# NetLink Telecom Ltda
-#
-2804:4510::/32

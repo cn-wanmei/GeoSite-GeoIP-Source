@@ -1,4 +1,0 @@
-# AS45061 (SIN)
-# Shanghai Information Network Co. Ltd.
-#
-2400:8200::/32

@@ -1,4 +1,0 @@
-# AS262651 (LIBNET-COMUNICACAO-INTERATIVA)
-# LIBnet Comunicação Interativa Ltda
-#
-177.105.192.0/22

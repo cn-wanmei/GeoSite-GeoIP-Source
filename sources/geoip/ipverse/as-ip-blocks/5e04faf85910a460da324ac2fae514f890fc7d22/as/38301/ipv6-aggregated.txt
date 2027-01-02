@@ -1,3 +1,0 @@
-# AS38301 (TREC-GLOBAL-AS-AP)
-# Trec Global Pacific Transit AS
-#

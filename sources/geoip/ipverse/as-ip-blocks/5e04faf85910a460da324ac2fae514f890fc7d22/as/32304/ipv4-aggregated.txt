@@ -1,4 +1,0 @@
-# AS32304 (AS-NATUSMED)
-# Natus Medical Inc.
-#
-192.30.224.0/23

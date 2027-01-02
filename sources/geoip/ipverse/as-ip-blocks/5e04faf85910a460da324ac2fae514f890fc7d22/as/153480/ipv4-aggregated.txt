@@ -1,4 +1,0 @@
-# AS153480 (IDNIC-ACS-ID)
-# PT Andal Ciptamedia Sarana
-#
-160.191.232.0/23

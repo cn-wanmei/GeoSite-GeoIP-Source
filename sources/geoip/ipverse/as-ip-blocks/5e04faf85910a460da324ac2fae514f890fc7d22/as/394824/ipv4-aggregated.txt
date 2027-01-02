@@ -1,4 +1,0 @@
-# AS394824 (CBU)
-# Christian Brothers University
-#
-50.146.225.0/24

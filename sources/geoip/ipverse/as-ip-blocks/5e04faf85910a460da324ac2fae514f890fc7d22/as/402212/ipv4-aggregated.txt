@@ -1,4 +1,0 @@
-# AS402212 (NICKTRONICIT)
-# NicktronicIT LLC
-#
-23.158.212.0/24

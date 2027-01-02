@@ -1,4 +1,0 @@
-# AS329033 (SYSTEL-LIMITED)
-# Systel Limited
-#
-102.216.64.0/22

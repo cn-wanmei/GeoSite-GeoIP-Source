@@ -1,4 +1,0 @@
-# AS35372 (DATACOM)
-# GeniusMind S.A.
-#
-2a0c:b100::/48

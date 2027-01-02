@@ -1,4 +1,0 @@
-# AS30885 (BNR)
-# Banca Nationala a Romaniei
-#
-2001:678:10fc::/48

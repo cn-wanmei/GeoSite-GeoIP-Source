@@ -1,4 +1,0 @@
-# AS218260 (EGOV-AS)
-# O'zbekiston Respublikasi Raqamli Texnologiyalar Vazirligi Huzuridagi Raqamli Hukumat Loyihalarini Boshqarish Markazi Davlat Muassasasi
-#
-141.133.148.0/22

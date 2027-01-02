@@ -1,4 +1,0 @@
-# AS55666 (GMEDIA-AS-ID)
-# PT Media Sarana Data
-#
-2401:1700::/32

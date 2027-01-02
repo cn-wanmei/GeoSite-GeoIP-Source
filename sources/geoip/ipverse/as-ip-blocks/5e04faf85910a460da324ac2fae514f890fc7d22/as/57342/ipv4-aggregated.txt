@@ -1,4 +1,0 @@
-# AS57342 (NETZNUTZ)
-# NetzNutz GmbH
-#
-194.76.112.0/24

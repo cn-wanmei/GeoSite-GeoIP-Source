@@ -1,4 +1,0 @@
-# AS208472 (SDB)
-# Social Development Bank
-#
-194.11.247.0/24

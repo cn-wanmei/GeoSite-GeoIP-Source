@@ -1,4 +1,0 @@
-# AS208819 (ZILLNER-IT)
-# Uwe Zillner trading as Zillner IT
-#
-185.212.36.0/22

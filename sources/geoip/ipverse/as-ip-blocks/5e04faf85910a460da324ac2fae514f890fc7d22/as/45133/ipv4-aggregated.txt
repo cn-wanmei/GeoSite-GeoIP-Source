@@ -1,4 +1,0 @@
-# AS45133 (SINGAPORE-POLYTECHNIC-AS-AP)
-# Singapore Polytechnic
-#
-164.78.0.0/16

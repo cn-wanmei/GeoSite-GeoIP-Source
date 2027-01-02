@@ -1,4 +1,0 @@
-# AS402628 (ACUBENET)
-# IDC Cube
-#
-2602:f864::/32

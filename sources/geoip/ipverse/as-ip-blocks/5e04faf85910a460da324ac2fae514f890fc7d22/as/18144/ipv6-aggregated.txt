@@ -1,4 +1,0 @@
-# AS18144 (AS-ENECOM)
-# Enecom Inc.
-#
-2402:bc00::/29

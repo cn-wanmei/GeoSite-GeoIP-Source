@@ -1,4 +1,0 @@
-# AS43877 (TELEGLOBAL-AS)
-# Teleglobal SIA
-#
-87.99.77.0/24

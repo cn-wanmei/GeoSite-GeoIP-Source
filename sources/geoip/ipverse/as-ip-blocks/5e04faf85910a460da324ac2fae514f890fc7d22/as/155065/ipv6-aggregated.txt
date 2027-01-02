@@ -1,4 +1,0 @@
-# AS155065 (IDNIC-LACP-ID)
-# PT Laguna Cipta Persada
-#
-2001:df7:c8c0::/48

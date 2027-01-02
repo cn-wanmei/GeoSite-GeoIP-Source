@@ -1,5 +1,0 @@
-# AS21658 (CHAMELEON-LABS)
-# Chameleon Labs LLC
-#
-2602:f748::/32
-2602:f926::/36

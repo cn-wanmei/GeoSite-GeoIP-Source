@@ -1,4 +1,0 @@
-# AS394865 (TPU)
-# Tacoma Public Utilities
-#
-131.191.126.0/23

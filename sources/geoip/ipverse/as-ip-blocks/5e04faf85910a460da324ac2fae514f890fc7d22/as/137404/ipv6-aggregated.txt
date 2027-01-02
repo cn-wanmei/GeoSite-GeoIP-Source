@@ -1,4 +1,0 @@
-# AS137404 (KCAT-AS-AP)
-# Kabankalan Community Antenna Television System Inc
-#
-2402:4f40::/32

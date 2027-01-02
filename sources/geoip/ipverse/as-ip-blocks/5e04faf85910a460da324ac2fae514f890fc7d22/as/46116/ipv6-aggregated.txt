@@ -1,3 +1,0 @@
-# AS46116 (FIXNETIX-ARIN-BGP-ASN)
-# Fixnetix Inc
-#

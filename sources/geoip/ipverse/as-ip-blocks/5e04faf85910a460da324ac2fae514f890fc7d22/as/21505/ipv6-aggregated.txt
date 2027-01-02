@@ -1,5 +1,0 @@
-# AS21505 (MMNET)
-# Multi Media LLC
-#
-2602:f53c::/47
-2602:f53c:10::/47

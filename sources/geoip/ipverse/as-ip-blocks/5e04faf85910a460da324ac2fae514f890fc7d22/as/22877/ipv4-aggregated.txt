@@ -1,4 +1,0 @@
-# AS22877 (UMUC)
-# University of Maryland Global Campus
-#
-131.171.0.0/16

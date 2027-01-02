@@ -1,4 +1,0 @@
-# AS218514 (LLC-ICOMTECH)
-# LLC Icomtech
-#
-159.200.245.0/24

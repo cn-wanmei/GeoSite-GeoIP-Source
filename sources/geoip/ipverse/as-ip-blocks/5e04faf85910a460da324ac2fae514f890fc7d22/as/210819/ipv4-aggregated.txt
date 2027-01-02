@@ -1,4 +1,0 @@
-# AS210819 (SERVERHINO)
-# Netversor GmbH
-#
-92.246.88.0/22

@@ -1,4 +1,0 @@
-# AS53733 (JERICH-USA-INC)
-# Jerich USA Inc.
-#
-148.66.38.0/24

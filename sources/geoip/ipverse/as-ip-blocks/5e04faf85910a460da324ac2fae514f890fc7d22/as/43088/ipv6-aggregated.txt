@@ -1,4 +1,0 @@
-# AS43088 (HOSTCENTER-AS)
-# Itm8 A/S
-#
-2a02:2530::/32

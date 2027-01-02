@@ -1,5 +1,0 @@
-# AS397078 (RNETWORKS-ASN)
-# rNetworks LLC
-#
-64.112.52.0/22
-204.16.46.0/24

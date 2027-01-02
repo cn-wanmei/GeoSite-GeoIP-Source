@@ -1,3 +1,0 @@
-# AS57280 (IOPS-AS)
-# Lindbak IT AS
-#

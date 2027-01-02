@@ -1,4 +1,0 @@
-# AS151245 (YUELUNGU-NETWORK)
-# Shanghai Yuelungu Network Technology Co. Ltd
-#
-160.236.234.0/24

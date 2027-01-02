@@ -1,3 +1,0 @@
-# AS62732 (BCC-BGP)
-# Boston Coach Corp.
-#

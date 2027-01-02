@@ -1,4 +1,0 @@
-# AS24069 (WINC-AS-AP)
-# Winc Australia Pty Limited
-#
-103.56.150.0/24

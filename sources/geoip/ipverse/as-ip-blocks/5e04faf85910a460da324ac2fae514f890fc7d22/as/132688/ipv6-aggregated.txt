@@ -1,4 +1,0 @@
-# AS132688 (UM-AS-AP)
-# University of Malaya
-#
-2001:df3::/48

@@ -1,4 +1,0 @@
-# AS138651 (SPIDERNET-AS-AP)
-# Spider Net
-#
-2404:7ec0::/35

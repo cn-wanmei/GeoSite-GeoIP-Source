@@ -1,4 +1,0 @@
-# AS395112 (BEAUMONT-ISD-01)
-# Beaumont ISD
-#
-170.76.243.0/24

@@ -1,3 +1,0 @@
-# AS328784 (CREDIT-BANK)
-# Credit Bank PLC
-#

@@ -1,4 +1,0 @@
-# AS140045 (MULTICITY-AS-AP)
-# Multi City Broad Band Pvt Ltd
-#
-2400:a520::/32

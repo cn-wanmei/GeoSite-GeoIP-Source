@@ -1,4 +1,0 @@
-# AS218419 (WAVELENGTH-BROADBAND)
-# Wavelength Studios LLC
-#
-79.110.4.0/23

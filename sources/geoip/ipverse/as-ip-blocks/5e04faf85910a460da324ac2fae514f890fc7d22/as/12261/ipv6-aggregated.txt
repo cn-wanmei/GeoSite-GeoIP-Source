@@ -1,4 +1,0 @@
-# AS12261 (DEKALB)
-# DTC Communications Inc.
-#
-2606:900::/32

@@ -1,4 +1,0 @@
-# AS137883 (SKCOMMUNICATION-AS-AP)
-# SK Communication
-#
-2402:f840::/32

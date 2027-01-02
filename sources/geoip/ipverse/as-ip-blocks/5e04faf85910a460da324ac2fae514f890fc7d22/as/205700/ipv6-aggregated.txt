@@ -1,4 +1,0 @@
-# AS205700 (ASIT-SWF)
-# TeleMark Telekommunikationsgesellschaft Mark mbH
-#
-2001:67c:2bdc::/48

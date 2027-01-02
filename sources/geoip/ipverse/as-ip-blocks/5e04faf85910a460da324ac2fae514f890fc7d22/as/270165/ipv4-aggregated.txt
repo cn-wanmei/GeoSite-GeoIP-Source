@@ -1,6 +1,0 @@
-# AS270165 (SERVICIOS-BEST-CTC)
-# Servicios Best CTC S.A. de C.V.
-#
-38.19.204.0/22
-38.43.96.0/22
-38.158.84.0/22

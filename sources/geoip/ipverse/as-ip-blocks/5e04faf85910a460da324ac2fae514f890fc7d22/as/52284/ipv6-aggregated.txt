@@ -1,4 +1,0 @@
-# AS52284 (PANAMASERVERCOM)
-# Panamaserver.com
-#
-2803:200::/32

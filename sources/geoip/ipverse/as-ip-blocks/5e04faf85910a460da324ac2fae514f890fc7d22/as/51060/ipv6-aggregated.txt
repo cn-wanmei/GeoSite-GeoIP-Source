@@ -1,4 +1,0 @@
-# AS51060 (LANDTECH-AS)
-# LandTech Sp. z.o.o.
-#
-2a01:ae60::/32

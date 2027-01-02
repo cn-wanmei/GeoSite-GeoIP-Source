@@ -1,4 +1,0 @@
-# AS22706 (MAZA-GLOBAL-CARRIER)
-# MAZA Global Carrier
-#
-200.152.80.0/20

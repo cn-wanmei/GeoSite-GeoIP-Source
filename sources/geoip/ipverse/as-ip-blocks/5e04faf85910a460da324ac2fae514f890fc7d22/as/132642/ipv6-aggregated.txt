@@ -1,4 +1,0 @@
-# AS132642 (IDNIC-UAD-AS-ID)
-# Universitas Ahmad Dahlan
-#
-2405:3dc0::/32

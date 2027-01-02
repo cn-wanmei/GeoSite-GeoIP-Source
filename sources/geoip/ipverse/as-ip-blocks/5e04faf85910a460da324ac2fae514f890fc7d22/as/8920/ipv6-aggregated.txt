@@ -1,3 +1,0 @@
-# AS8920 (VTC-AS)
-# JSC RTComm.RU
-#

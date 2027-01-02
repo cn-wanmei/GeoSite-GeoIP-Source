@@ -1,4 +1,0 @@
-# AS42161 (TEPUCOM-AS)
-# Legaco Networks B.V.
-#
-108.165.187.0/24

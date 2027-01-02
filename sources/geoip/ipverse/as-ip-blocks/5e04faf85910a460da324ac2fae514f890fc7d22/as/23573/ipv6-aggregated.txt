@@ -1,3 +1,0 @@
-# AS23573 (OCIC-AS)
-# OCI Information Communication
-#

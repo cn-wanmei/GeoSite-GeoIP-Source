@@ -1,4 +1,0 @@
-# AS203716 (AS-CDC)
-# FOP Kushnarev Sergii Mikolayevich
-#
-193.169.135.0/24

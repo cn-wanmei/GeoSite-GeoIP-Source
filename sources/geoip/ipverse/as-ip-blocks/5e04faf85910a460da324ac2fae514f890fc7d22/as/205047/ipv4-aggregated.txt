@@ -1,4 +1,0 @@
-# AS205047 (GEVURA-AS)
-# Montera LLC
-#
-176.122.16.0/24

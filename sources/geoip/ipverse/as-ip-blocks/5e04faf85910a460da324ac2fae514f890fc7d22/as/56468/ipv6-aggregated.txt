@@ -1,4 +1,0 @@
-# AS56468 (MCNET)
-# MC NETWORKING Sh.p.k.
-#
-2a00:a260::/32

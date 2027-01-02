@@ -1,4 +1,0 @@
-# AS273647 (PROTECTUM)
-# Protectum LTDA
-#
-2804:8a18::/32

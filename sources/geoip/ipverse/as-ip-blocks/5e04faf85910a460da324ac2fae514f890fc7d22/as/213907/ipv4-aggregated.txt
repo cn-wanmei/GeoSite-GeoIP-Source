@@ -1,4 +1,0 @@
-# AS213907 (CONTROL-PROCESS-SA)
-# Control Process S.A.
-#
-91.231.241.0/24

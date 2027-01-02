@@ -1,4 +1,0 @@
-# AS51256 (OEZ-AS)
-# JSC Special Economic Zone of Technology-Innovative Type Tomsk
-#
-91.216.211.0/24

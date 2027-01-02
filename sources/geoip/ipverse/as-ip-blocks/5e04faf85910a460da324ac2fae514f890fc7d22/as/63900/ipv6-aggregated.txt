@@ -1,4 +1,0 @@
-# AS63900 (ZUSO)
-# ZUSO Generation Co. Ltd.
-#
-2402:30e0::/32

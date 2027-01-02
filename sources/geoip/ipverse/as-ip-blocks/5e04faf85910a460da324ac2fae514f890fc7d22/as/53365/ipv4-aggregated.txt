@@ -1,6 +1,0 @@
-# AS53365 (WEBAIR-INTERNET-MTL)
-# Webair Internet Development Company Inc
-#
-66.207.36.0/22
-173.225.114.0/24
-173.239.60.0/24

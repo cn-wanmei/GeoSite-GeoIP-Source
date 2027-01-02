@@ -1,4 +1,0 @@
-# AS56561 (AS-CBA)
-# Central Bank of the Republic of Armenia
-#
-5.39.204.0/22

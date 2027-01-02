@@ -1,4 +1,0 @@
-# AS131412 (SAV-AS-VN)
-# State Audit Office of Vietnam
-#
-103.237.60.0/22

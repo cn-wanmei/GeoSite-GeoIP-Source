@@ -1,4 +1,0 @@
-# AS272460 (MS-FIBRA)
-# Ms Fibra Ltda
-#
-2804:8188::/32

@@ -1,4 +1,0 @@
-# AS402320 (WELCHCO-DC1)
-# Welch & Company Inc.
-#
-38.248.7.0/24

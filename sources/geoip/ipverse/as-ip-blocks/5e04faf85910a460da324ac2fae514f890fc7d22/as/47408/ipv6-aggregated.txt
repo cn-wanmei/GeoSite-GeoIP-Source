@@ -1,4 +1,0 @@
-# AS47408 (MANDARIN-AS)
-# Mandarin S.p.A.
-#
-2a01:5f80::/32

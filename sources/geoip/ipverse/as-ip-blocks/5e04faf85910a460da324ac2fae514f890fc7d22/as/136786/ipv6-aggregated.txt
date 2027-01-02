@@ -1,4 +1,0 @@
-# AS136786 (I-BEAM-AS-AP)
-# Information Beam Company Limited
-#
-2001:df1:c700::/47

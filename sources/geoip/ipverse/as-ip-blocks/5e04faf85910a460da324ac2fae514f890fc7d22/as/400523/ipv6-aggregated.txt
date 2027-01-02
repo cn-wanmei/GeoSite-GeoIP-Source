@@ -1,3 +1,0 @@
-# AS400523 (INTERSYSTEMS)
-# InterSystems Corporation
-#

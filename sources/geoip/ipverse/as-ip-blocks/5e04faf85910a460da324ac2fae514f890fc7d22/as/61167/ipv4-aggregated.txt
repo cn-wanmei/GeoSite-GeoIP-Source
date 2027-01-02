@@ -1,4 +1,0 @@
-# AS61167 (DEAAS2)
-# LEPL Digital Governance Agency
-#
-5.159.20.0/24

@@ -1,4 +1,0 @@
-# AS212936 (ZEONIT-AS)
-# Zeonit LLC
-#
-82.115.221.0/24

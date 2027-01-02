@@ -1,4 +1,0 @@
-# AS42345 (GRANAROLO-AS)
-# Granarolo SpA
-#
-185.88.168.0/22

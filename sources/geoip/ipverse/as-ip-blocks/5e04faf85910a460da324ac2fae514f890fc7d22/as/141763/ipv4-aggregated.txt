@@ -1,4 +1,0 @@
-# AS141763 (MTE-AS-AP)
-# Titas Enterprise
-#
-103.163.170.0/24

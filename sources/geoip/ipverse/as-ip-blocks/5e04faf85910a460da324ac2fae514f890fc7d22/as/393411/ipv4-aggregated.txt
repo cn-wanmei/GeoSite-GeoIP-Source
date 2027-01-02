@@ -1,4 +1,0 @@
-# AS393411 (BOLD-NPU-IL)
-# Boldyn Networks Higher Ed LLC
-#
-64.189.102.0/23

@@ -1,4 +1,0 @@
-# AS57945 (QUICKTEL-AS)
-# Quicktel Sp zoo
-#
-91.236.233.0/24

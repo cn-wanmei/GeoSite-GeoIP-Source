@@ -1,4 +1,0 @@
-# AS9115 (INFB-AS9115)
-# Hostpapa UK Ltd.
-#
-2a01:7f60::/32

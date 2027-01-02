@@ -1,4 +1,0 @@
-# AS218712 (MLL-AS)
-# Marketing Laboratory LLC
-#
-9.247.77.0/24

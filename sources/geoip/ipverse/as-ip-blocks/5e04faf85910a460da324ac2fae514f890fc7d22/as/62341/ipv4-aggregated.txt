@@ -1,4 +1,0 @@
-# AS62341 (KYTENCE)
-# Kontrast Communication GmbH
-#
-185.110.40.0/22

@@ -1,4 +1,0 @@
-# AS136431 (OSPL-AS-AP)
-# Operational Systems Pty Ltd
-#
-103.87.210.0/23

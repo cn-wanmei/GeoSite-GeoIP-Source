@@ -1,4 +1,0 @@
-# AS132108 (ISSL-AS)
-# IL&FS Securities Services Ltd
-#
-103.28.140.0/22

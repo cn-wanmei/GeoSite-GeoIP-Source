@@ -1,4 +1,0 @@
-# AS199746 (SHRDSERV)
-# SharedServ Ltd
-#
-2a09:3f06:6767::/48

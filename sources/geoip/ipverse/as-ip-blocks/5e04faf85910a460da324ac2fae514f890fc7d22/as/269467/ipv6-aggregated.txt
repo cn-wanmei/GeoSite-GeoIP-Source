@@ -1,4 +1,0 @@
-# AS269467 (P4NET-TELECOM)
-# P4NET Telecom
-#
-2804:6514::/32

@@ -1,3 +1,0 @@
-# AS213810 (SONET-AS)
-# SONET LLC
-#

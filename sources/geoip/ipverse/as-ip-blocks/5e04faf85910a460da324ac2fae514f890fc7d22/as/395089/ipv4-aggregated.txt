@@ -1,4 +1,0 @@
-# AS395089 (HEXTET)
-# Hextet Systems
-#
-192.160.102.0/24

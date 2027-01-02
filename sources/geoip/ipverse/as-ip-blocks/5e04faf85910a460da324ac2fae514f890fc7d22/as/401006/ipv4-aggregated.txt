@@ -1,4 +1,0 @@
-# AS401006 (DEEPINTENT)
-# DeepIntent Inc.
-#
-38.29.146.0/24

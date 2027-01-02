@@ -1,3 +1,0 @@
-# AS25391 (SSH-AS)
-# SSH Communications Security Corporation
-#

@@ -1,4 +1,0 @@
-# AS211033 (ASCORIAWEB)
-# Jose Poyato Prieto
-#
-2001:678:ff4::/48

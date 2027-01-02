@@ -1,4 +1,0 @@
-# AS62505 (AS-PHX)
-# Noble Systems Corporation
-#
-192.210.46.0/24

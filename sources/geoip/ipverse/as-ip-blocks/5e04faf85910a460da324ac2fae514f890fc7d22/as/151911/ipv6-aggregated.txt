@@ -1,4 +1,0 @@
-# AS151911 (VERICHAINS-VN)
-# Verichains Joint Stock Company
-#
-2401:8920::/48

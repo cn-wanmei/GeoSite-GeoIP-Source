@@ -1,4 +1,0 @@
-# AS45960 (YTLCOMMS-AS-AP)
-# YTL Communications Sdn Bhd
-#
-2402:b400::/32

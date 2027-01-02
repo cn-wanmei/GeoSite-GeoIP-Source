@@ -1,3 +1,0 @@
-# AS212150 (RTMNETWORKS-AS2)
-# RTM Networks B.V.
-#

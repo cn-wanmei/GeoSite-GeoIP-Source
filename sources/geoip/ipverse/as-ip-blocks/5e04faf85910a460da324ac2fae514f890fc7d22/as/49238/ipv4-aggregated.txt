@@ -1,4 +1,0 @@
-# AS49238 (DRWEB-AS)
-# Doctor Web LLC
-#
-195.88.252.0/23

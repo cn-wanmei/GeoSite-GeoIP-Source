@@ -1,4 +1,0 @@
-# AS263537 (MAIS-VIA-FIBRA)
-# Mais Via Fibra Internet Banda Larga LTDA
-#
-2804:1384::/32

@@ -1,4 +1,0 @@
-# AS210957 (SCHNEIDERIT-SOLUTIONS)
-# Tobias Schneider
-#
-130.78.240.0/24

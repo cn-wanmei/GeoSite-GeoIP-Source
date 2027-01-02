@@ -1,5 +1,0 @@
-# AS53578 (DISNEY-WDAS-AS)
-# Disney Worldwide Services Inc.
-#
-192.147.170.0/24
-198.187.190.0/24

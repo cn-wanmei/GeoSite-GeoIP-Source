@@ -1,3 +1,0 @@
-# AS1216 (ORACLE-OCI-IAD1)
-# Oracle Corporation
-#

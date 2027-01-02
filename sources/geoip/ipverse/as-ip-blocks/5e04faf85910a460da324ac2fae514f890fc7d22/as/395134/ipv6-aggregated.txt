@@ -1,4 +1,0 @@
-# AS395134 (CITYOFDAVIS)
-# City of Davis
-#
-2620:11e::/40

@@ -1,4 +1,0 @@
-# AS35873 (MOVE-NETWORKS)
-# Move Networks
-#
-2620:12b:d002::/48

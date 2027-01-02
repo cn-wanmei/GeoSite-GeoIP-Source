@@ -1,4 +1,0 @@
-# AS18544 (NKTR-AS01)
-# Nektar Therapeutics
-#
-12.176.90.0/24

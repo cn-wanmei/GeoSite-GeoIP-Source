@@ -1,4 +1,0 @@
-# AS9113 (VLANT-AS)
-# VLANT LLC
-#
-2a01:548::/32

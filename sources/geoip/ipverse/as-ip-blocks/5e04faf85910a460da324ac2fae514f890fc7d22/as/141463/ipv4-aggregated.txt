@@ -1,4 +1,0 @@
-# AS141463 (TOTALITSOLUTIONS-AS-AP)
-# Total IT Solutions
-#
-103.161.182.0/23

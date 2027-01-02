@@ -1,4 +1,0 @@
-# AS42236 (DTUSCIENCEPARK)
-# DTU Science Park a/s
-#
-77.72.48.0/21

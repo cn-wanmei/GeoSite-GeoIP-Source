@@ -1,4 +1,0 @@
-# AS61152 (FREEDH-AS)
-# Freedom House Ltd.
-#
-31.133.120.0/21

@@ -1,4 +1,0 @@
-# AS56413 (PROSERVIS-AS)
-# UAB Proservis
-#
-91.224.134.0/23

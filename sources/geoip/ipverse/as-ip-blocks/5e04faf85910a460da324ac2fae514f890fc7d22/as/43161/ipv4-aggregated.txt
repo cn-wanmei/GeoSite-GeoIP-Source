@@ -1,4 +1,0 @@
-# AS43161 (AS-WISDOMIC)
-# Frendy Oy
-#
-45.156.252.0/22

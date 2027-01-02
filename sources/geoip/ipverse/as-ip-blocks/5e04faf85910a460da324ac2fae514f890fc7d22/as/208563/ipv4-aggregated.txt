@@ -1,4 +1,0 @@
-# AS208563 (LINUXGEMINI)
-# CodeReactor Limited
-#
-44.32.70.0/24

@@ -1,5 +1,0 @@
-# AS396187 (BRIVMRC)
-# Benaroya Research Institute
-#
-198.233.237.0/24
-198.233.243.0/24
