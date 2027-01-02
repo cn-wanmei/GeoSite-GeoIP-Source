@@ -42,6 +42,22 @@ class DocsGovernanceTest(unittest.TestCase):
             self.assertTrue((ROOT / rel).is_file(), rel)
         self.assertFalse((ROOT / "CI_FAILURE_AUDIT.md").exists())
 
+    def test_public_review_stock_register(self):
+        # Claude review fix A (2027-01-02): sing SRS legacy stock in the
+        # public tree is registered (count/location/license), not deleted
+        # and not silently drifting. Count changes must update the register.
+        reg = (ROOT / "docs/PUBLIC_REVIEW_STOCK_REGISTER.md").read_text(
+            encoding="utf-8")
+        for token in ("4,064", "license_status=review",
+                      "public_distribution_allowed=false",
+                      "sources/geosite/sagernet/sing-geosite/rule-set/",
+                      "sources/geosite/sagernet/sing-geosite/rule-set-unstable/"):
+            self.assertIn(token, reg)
+        for branch in ("rule-set", "rule-set-unstable"):
+            srs = list((ROOT / "sources/geosite/sagernet/sing-geosite"
+                        / branch).glob("*.srs"))
+            self.assertEqual(len(srs), 2032, branch)
+
 
 if __name__ == "__main__":
     unittest.main()

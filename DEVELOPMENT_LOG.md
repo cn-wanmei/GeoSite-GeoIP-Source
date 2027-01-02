@@ -385,3 +385,28 @@
 
 ### 后续安排
 1. 上游 pin 升级时三表一并重跑逐条对账（行数/条目/唯一/哈希），不得只更新 accelerated 表。
+
+## 2027-01-02：Claude 审查修复 A 线（Source：公开 review 存量登记）
+
+### 核实结论
+- 以远端 main `1ba91ede2674a31660bcb3726b60d8afecf4e988` 为准经 GitHub API 逐目录树核对：公开树 sing SRS 存量 **4,064 个**（stable `sources/geosite/sagernet/sing-geosite/rule-set/` 2,032 个、unstable `rule-set-unstable/` 2,032 个，均为存储政策前旧 pin legacy 快照 `5bc90412…`/`8faf0060…`），`license_status=review`、`public_distribution_allowed=false`。catalog 中 metadata-only/private 指当前 pin（`7eae2783…`/`2d2ed8f6…`）新快照只登记元数据、内部归档，不代表公开树无 sing 数据——此前无单一登记文档把这层口径与实际存量对齐，属登记缺口。
+- catalog 38 来源（approved 10、approved-with-obligations 1、review 26、restricted 1）中，除 sing legacy SRS 与 6 个 sing 文件级 manifest 元数据外，其余 25 个 review/restricted 来源无数据文件存量进入公开树。本仓库未过期 Actions 产物 186 个无 sing 规则明细产物（Database 侧 39 个含 sing 明细产物已删除，见 Database 日志同日条目）。
+
+### 推进详情
+- 新增 `docs/PUBLIC_REVIEW_STOCK_REGISTER.md`：sing SRS 计数/位置/字节/清单指纹 SHA256/存量 pin 与当前 pin/许可证状态、6 个 sing manifest 元数据清单、catalog 全量状态与公开树实际存量对照、处置口径。
+- `tests/test_docs_governance.py` 新增守卫：登记文档关键口径存在，且两目录 `.srs` 实数各 2,032，存量变化必须同步更新登记，不得静默漂移。
+- 按底线**不删除** sing SRS、不改写 Git 历史；legacy 存量是否迁移私有存储或删当前树待用户单独决策。review 隔离与公开分发范围不变。
+
+### 当前进度 / 是否成功
+- 变更已备齐待 PR/CI；本地未运行仓库测试（执行环境限制），以 PR CI 为准，不预先宣称通过。PR 号/CI/合并 SHA 见回填节。
+
+### 失败与修复
+- 无。
+
+### 后续安排
+1. PR 合并后回读 main 确认登记文档与守卫生效。
+2. legacy SRS 处置（迁移/删除/保留）待用户决策；决策前保持 review、不进公开分发。
+
+### 回填（2027-01-02，PR/CI 结果）
+- Source PR #28（分支 `muse/claude-fix-a-review-stock-register-20270102`，提交 `e77a34ba852c776f9635d56b2af986cc834d14ab`，3 文件）；PR CI Validate source manifests Run 53230565269 success（含新增存量登记守卫）。本地未运行仓库测试（执行风险检查限制，改走 API 核实 + CI 全量验证），如实记录。
+- Database 侧：PR #35 reports/ 明细摘要化+门禁扩围，39 个含 sing 明细产物已删除；详见 Database DEVELOPMENT_LOG 同日条目。
