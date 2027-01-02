@@ -371,3 +371,17 @@
 - README 现代化：新增 CI/License 徽章、特性、快速开始、目录结构、数据来源与许可证、更新与回滚、参与贡献等段落；文末「当前状态（2027-01-02，单一事实源）」段逐字保留（含 PR #24 的 DB-IP 2027-01 状态更新），docs 守卫测试同步扩展（归档索引、审计报告新路径、README 骨架断言）。
 - 底线不变：公开导出保持关闭；review/restricted 数据不进入公开分发；本轮未触碰 sources/、manifests/ 数据与任何 workflow。
 - 结果：清理 PR #25（分支 muse/cleanup-source-20270102，head `6b546730ab3db9d9245852ba9876295b338ab203`）CI Validate source manifests Run 53221060897 success，已合并，合并提交 `000d0a264997838cc273c7c9cf85b9d6f24c8246`；合并后清理分支已删除。分支清理共删 15 个已合并 muse/* 分支，远端保留 main 与未合并的 muse/docs-governance-20270102。
+
+## 2027-01-02：google-cn / apple-cn 全链补齐（Source 侧记录，无数据变更）
+
+### 推进详情
+- 背景：用户现用 MetaCubeX/meta-rules-dat 的 google-cn/apple-cn 来自 felixonmars dnsmasq-china-list 的 google.china.conf（117 行）/apple.china.conf（165 行），Meta 按 `full:` 精确匹配编译。此前两厂商表在 Database 侧列为范围外、另设类别；2027-01-02 用户要求补齐即批准另设。
+- Source 侧无新采集：两文件已随 china-list 批次归档于 `sources/geosite/felixonmars/dnsmasq-china-list/`（pin `1353593db277f38fc4fad54ead95b9671183c342`，WTFPL 用户已放行该来源），manifest 登记 google 112 条/5,219 bytes（blob `7d0ccfef6ec78db50b0a7e612e18d6a4f59270d2`，sha256 `ac6d5a7f6c034694bcb81dde0350bbed940e47d03a87da0a318afc99780bb7c6`）、apple 165 条/8,055 bytes（blob `21c50b97989caf0a2d74c4966d5aec3b7b4a07d0`，sha256 `5b85e3febd8067233d86483299f257806428b5d520c65e3da3c0ce9465568f64`），entry/unique 与 Database 逐条对账一致（google 117 行 = 3 空 + 2 注释 + 112 条）。
+- 消费方：Database 解析为独立类别 google-cn/apple-cn（matcher=`domain` full/精确，与 Meta 等量，刻意窄于 dnsmasq 后缀原义），snapshot schema 1.3.0 counts.google_cn=112/apple_cn=165；Rules 全客户端渲染 + 逐条对账门禁 + publish-dist 新 tag Raw 回验。china-list（accelerated，domain_suffix 107,645）不变，三类别互不合并。
+
+### 当前进度 / 是否成功
+- Source 数据、pin、manifest、许可证登记均未变更；本节仅记录消费关系，避免后续误以为两厂商表仍未接入。PR/CI/合并 SHA 于回填核对。
+- `public_export=false` 口径不变，review/restricted 隔离不变。
+
+### 后续安排
+1. 上游 pin 升级时三表一并重跑逐条对账（行数/条目/唯一/哈希），不得只更新 accelerated 表。
