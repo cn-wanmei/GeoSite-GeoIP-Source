@@ -1,6 +1,6 @@
 {
   "catalog_version": "1.1.0",
-  "generated_at": "2027-01-02T00:10:00Z",
+  "generated_at": "2027-01-02T01:48:42Z",
   "status": "provisional-audit-snapshot",
   "notice": "Source-level registry only. It is not a file-level provenance manifest and does not grant redistribution rights. Every upstream file must receive its own immutable commit/path/blob SHA/SHA256/license decision before collection or publication. dependency_source_ids records explicit source-to-input dependency edges; dynamic inputs remain metadata-only until immutable snapshots and license decisions are complete. Catalog 1.1.0 (2027-01-02) adds a storage registration (kind/locator/visibility/retention) to every source per docs/STORAGE_POLICY.md; stock bytes already in this public Git tree are registered truthfully as kind=git with legacy=true, all other sources as metadata-only/private. Registration does not move bytes, does not grant redistribution rights, and public export remains closed.",
   "sources": [
@@ -478,19 +478,27 @@
       "source_id": "geoip.loyalsoldier.geoip",
       "dataset_kind": "geoip",
       "repository": "Loyalsoldier/geoip",
-      "ref": "master",
-      "commit_sha": "18316e94e87170d4888258b87d1920e05ff2b721",
-      "path": "config.json",
-      "license": "CC-BY-SA-4.0 repository license; separate GPL license file also present",
-      "license_status": "review",
-      "reason": "Config mixes MaxMind GeoLite2 Country/ASN, China Operator IP, Tor, Cloudflare, Telegram, Google, Fastly, AWS CloudFront and private ranges.",
-      "collection_mode": "metadata-and-controlled-review",
+      "ref": "202612310016",
+      "commit_sha": "5f9d62ce7792bc54d7ce7597baed6194d9519b3a",
+      "path": "text/{google,netflix,telegram,twitter}.txt",
+      "license": "CC-BY-SA-4.0 AND GPL-3.0-only",
+      "license_status": "approved-with-obligations",
+      "reason": "User-approved 2027-01-02 per upstream license: Loyalsoldier/geoip service sets google/netflix/telegram/twitter (6,887 CIDRs at release 202612310016) under CC-BY-SA-4.0 + GPL-3.0 dual license files (scope not divided upstream; both texts ship) with MaxMind GeoLite2 attribution and EULA obligations: share-alike, downstream obligations, latest-version-only distribution and destruction of superseded versions within 30 days. Category geoip-service, strictly separate from geoip-country (DB-IP geolocation) and rir-country (RIR registration).",
+      "collection_mode": "controlled-fetch-with-attribution",
       "storage": {
-        "kind": "metadata-only",
-        "locator": null,
-        "visibility": "private",
-        "retention": "metadata-only"
-      }
+        "kind": "git",
+        "locator": "sources/geoip/loyalsoldier/service/202612310016",
+        "visibility": "public",
+        "retention": "delete-per-obligations"
+      },
+      "license_scope": "repository",
+      "evidence_urls": [
+        "https://github.com/Loyalsoldier/geoip/blob/master/README.md",
+        "https://creativecommons.org/licenses/by-sa/4.0/",
+        "https://www.maxmind.com/en/geolite/eula"
+      ],
+      "required_attribution": "GeoIP service prefix sets by Loyalsoldier/geoip (CC-BY-SA-4.0 / GPL-3.0); This product includes GeoLite2 data created by MaxMind, available from https://www.maxmind.com.",
+      "license_file": "LICENSE-CC-BY-SA-4.0.txt"
     },
     {
       "source_id": "geoip.maxmind.geolite2",
