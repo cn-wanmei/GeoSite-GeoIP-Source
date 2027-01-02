@@ -370,4 +370,4 @@
 - CI_FAILURE_AUDIT.md 由根目录移至 docs/archive/CI_FAILURE_AUDIT.md，内容逐字不变（复用同一 blob）；DEVELOPMENT_PLAN.md 中 3 处现行指针同步更新，归档日志内的历史提及不回改。
 - README 现代化：新增 CI/License 徽章、特性、快速开始、目录结构、数据来源与许可证、更新与回滚、参与贡献等段落；文末「当前状态（2027-01-02，单一事实源）」段逐字保留（含 PR #24 的 DB-IP 2027-01 状态更新），docs 守卫测试同步扩展（归档索引、审计报告新路径、README 骨架断言）。
 - 底线不变：公开导出保持关闭；review/restricted 数据不进入公开分发；本轮未触碰 sources/、manifests/ 数据与任何 workflow。
-- 结果：见本清理 PR 的 CI 与合并记录（合并后回填 PR 号与 CI run）。
+- 结果：清理 PR #25（分支 muse/cleanup-source-20270102，head `6b546730ab3db9d9245852ba9876295b338ab203`）CI Validate source manifests Run 53221060897 success，已合并，合并提交 `000d0a264997838cc273c7c9cf85b9d6f24c8246`；合并后清理分支已删除。分支清理共删 15 个已合并 muse/* 分支，远端保留 main 与未合并的 muse/docs-governance-20270102。
