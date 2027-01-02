@@ -1,0 +1,70 @@
+name: 功能建议
+description: 新客户端、新类别/数据源或使用方式建议（上游数据采集与归档（v2fly / ipverse / china-list 等 pin 与 manifest））
+title: "[功能建议] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        新数据源/新类别请尽量提供上游链接与许可证线索：技术上能合并不代表许可证允许合并，review/restricted 数据不会进入公开分发，RIR 注册国家不会冒充 IP 地理位置。
+  - type: dropdown
+    id: client
+    attributes:
+      label: 涉及客户端
+      description: 希望支持的客户端；通用建议选「不涉及客户端」
+      options:
+        - Mihomo
+        - sing-box
+        - Egern
+        - Surge
+        - Loon
+        - V2Ray
+        - Xray
+        - Shadowrocket
+        - Quantumult X
+        - 其他
+        - 不涉及客户端
+    validations:
+      required: true
+  - type: input
+    id: client-version
+    attributes:
+      label: 客户端版本（如涉及）
+      placeholder: "如目标客户端的最新版本号；不涉及填「无」"
+    validations:
+      required: false
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 使用场景
+      placeholder: "你想解决什么问题、现在怎么绕过"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期效果
+      placeholder: "希望新增的类别/格式/链接形态，以及预期行为"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 现状（实际行为）
+      placeholder: "现在缺什么、哪里不方便；附现有链接（如有）"
+    validations:
+      required: true
+  - type: textarea
+    id: upstream
+    attributes:
+      label: 上游来源与许可证线索
+      placeholder: "上游仓库/文档链接、许可证名称；没有可填「无」"
+    validations:
+      required: false
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 替代方案
+      placeholder: "你考虑过的其他做法"
+    validations:
+      required: false
