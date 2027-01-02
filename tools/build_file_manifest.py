@@ -31,7 +31,7 @@ TARGETS = {
  "geosite.crazy-max.windows-spy-blocker": {"repo":"crazy-max/WindowsSpyBlocker","exact_paths":["data/hosts/spy.txt","data/hosts/update.txt","data/hosts/extra.txt"],"scope":"geosite","artifact_type":"raw-source-file"},
  "geosite.metacubex.meta-rules-dat-config-files": {"repo":"MetaCubeX/meta-rules-dat","exact_paths":["configs/geosite.yaml","configs/geosite-lite.yaml","patches/cn-remove.txt"],"scope":"geosite","artifact_type":"generator-config"},
  "geoip.v2fly.geoip": {"repo":"v2fly/geoip","exact_paths":["config.json"],"scope":"geoip","artifact_type":"generator-config"},
- "geoip.loyalsoldier.geoip": {"repo":"Loyalsoldier/geoip","exact_paths":["text/google.txt","text/netflix.txt","text/telegram.txt","text/twitter.txt"],"scope":"geoip","artifact_type":"raw-source-file"},
+ "geoip.loyalsoldier.geoip": {"repo":"Loyalsoldier/geoip","exact_paths":["text/cloudflare.txt","text/cloudfront.txt","text/facebook.txt","text/fastly.txt","text/google.txt","text/netflix.txt","text/private.txt","text/telegram.txt","text/tor.txt","text/twitter.txt"],"scope":"geoip","artifact_type":"raw-source-file"},
  "geoip.china-operator-ip": {"repo":"gaoyifan/china-operator-ip","prefix":"","suffix":".txt","root_only":True,"scope":"geoip","artifact_type":"raw-source-file"},
 }
 

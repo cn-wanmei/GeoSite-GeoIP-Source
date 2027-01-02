@@ -1,6 +1,6 @@
 {
   "catalog_version": "1.1.0",
-  "generated_at": "2027-01-02T03:52:00Z",
+  "generated_at": "2027-01-02T05:18:22Z",
   "status": "provisional-audit-snapshot",
   "notice": "Source-level registry only. It is not a file-level provenance manifest and does not grant redistribution rights. Every upstream file must receive its own immutable commit/path/blob SHA/SHA256/license decision before collection or publication. dependency_source_ids records explicit source-to-input dependency edges; dynamic inputs remain metadata-only until immutable snapshots and license decisions are complete. Catalog 1.1.0 (2027-01-02) adds a storage registration (kind/locator/visibility/retention) to every source per docs/STORAGE_POLICY.md; stock bytes already in this public Git tree are registered truthfully as kind=git with legacy=true, all other sources as metadata-only/private. Registration does not move bytes, does not grant redistribution rights, and public export remains closed. Slimming (2027-01-02, user-approved): the superseded ipverse legacy-pin Git-tree copies (294,822 files incl. legacy manifest JSONL) were removed from the current tree without rewriting history or deleting Releases; current ipverse pins live only in immutable Release r2 assets, Git keeps summary JSON plus manifests/ipverse-recovery-manifest.json. sing legacy SRS stock is untouched.",
   "sources": [
@@ -480,10 +480,10 @@
       "repository": "Loyalsoldier/geoip",
       "ref": "202612310016",
       "commit_sha": "5f9d62ce7792bc54d7ce7597baed6194d9519b3a",
-      "path": "text/{google,netflix,telegram,twitter}.txt",
+      "path": "text/{cloudflare,cloudfront,facebook,fastly,google,netflix,private,telegram,tor,twitter}.txt",
       "license": "CC-BY-SA-4.0 AND GPL-3.0-only",
       "license_status": "approved-with-obligations",
-      "reason": "User-approved 2027-01-02 per upstream license: Loyalsoldier/geoip service sets google/netflix/telegram/twitter (6,887 CIDRs at release 202612310016) under CC-BY-SA-4.0 + GPL-3.0 dual license files (scope not divided upstream; both texts ship) with MaxMind GeoLite2 attribution and EULA obligations: share-alike, downstream obligations, latest-version-only distribution and destruction of superseded versions within 30 days. Category geoip-service, strictly separate from geoip-country (DB-IP geolocation) and rir-country (RIR registration).",
+      "reason": "User-approved 2027-01-02 per upstream license: Loyalsoldier/geoip service sets cloudflare/cloudfront/facebook/fastly/google/netflix/private/telegram/tor/twitter (9,039 CIDRs at release 202612310016; expanded from the original four categories the same day) under CC-BY-SA-4.0 + GPL-3.0 dual license files (scope not divided upstream; both texts ship) with MaxMind GeoLite2 attribution and EULA obligations: share-alike, downstream obligations, latest-version-only distribution and destruction of superseded versions within 30 days. Category geoip-service, strictly separate from geoip-country (DB-IP geolocation) and rir-country (RIR registration).",
       "collection_mode": "controlled-fetch-with-attribution",
       "storage": {
         "kind": "git",

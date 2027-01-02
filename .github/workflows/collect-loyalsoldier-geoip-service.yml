@@ -1,6 +1,8 @@
 name: Collect pinned Loyalsoldier/geoip service sets (GEOIP)
 
-# GEOIP google/netflix/telegram/twitter (geoip-service category),
+# GEOIP ten service categories (cloudflare/cloudfront/facebook/
+# fastly/google/netflix/private/telegram/tor/twitter;
+# geoip-service category),
 # user-approved 2027-01-02 per upstream license: CC-BY-SA-4.0 +
 # GPL-3.0 dual license files (scope not divided upstream) plus
 # MaxMind GeoLite2 attribution/EULA obligations. Latest version
@@ -44,7 +46,7 @@ jobs:
           set -euo pipefail
           mkdir -p /tmp/loyalsoldier-geoip-service
           base="https://raw.githubusercontent.com/Loyalsoldier/geoip/5f9d62ce7792bc54d7ce7597baed6194d9519b3a/text"
-          for category in google netflix telegram twitter; do
+          for category in cloudflare cloudfront facebook fastly google netflix private telegram tor twitter; do
             curl --fail --location --silent --show-error --retry 3 \
               "${base}/${category}.txt" \
               --output "/tmp/loyalsoldier-geoip-service/${category}.txt"

@@ -1,15 +1,21 @@
 #!/usr/bin/env python3
 """Collect the pinned Loyalsoldier/geoip service prefix sets.
 
-User-approved 2027-01-02: GEOIP google/netflix/telegram/twitter are
-included per the upstream license. The upstream repository carries
+User-approved 2027-01-02: GEOIP service sets are included per the
+upstream license -- initially google/netflix/telegram/twitter, then
+expanded the same day to ten categories (adding cloudflare,
+cloudfront, facebook, fastly, tor and private) at the same pinned
+release. The upstream repository carries
 CC-BY-SA-4.0 (LICENSE) and GPL-3.0 (LICENSE-GPL) side by side without
 dividing code/data scope, and its README states both plus the
 MaxMind attribution sentence ("This product includes GeoLite2 data
-created by MaxMind, available from https://www.maxmind.com."). The
-four service sets are official-feed (google/telegram only) union
-MaxMind GeoLite2 ASN selections (netflix/twitter are ASN-only), so
-the GeoLite EULA obligations ride along: attribution, share-alike,
+created by MaxMind, available from https://www.maxmind.com."). The ten
+service sets mix official feeds (cloudflare/fastly/google/telegram,
+AWS ip-ranges filtered to CloudFront, and the Tor bulk exit list),
+MaxMind GeoLite2 ASN selections (facebook/netflix/twitter are
+ASN-only; cloudflare/fastly/google/telegram union feed and ASN
+sets) and the config's private ranges, so the GeoLite EULA
+obligations ride along for the set as a whole: attribution, share-alike,
 downstream obligations, and -- critically -- only the latest version
 is distributed; a superseded version must stop being used and be
 destroyed within 30 days of the new version's publication.
@@ -52,19 +58,39 @@ ATTRIBUTION = (
 TARGET_REL = f"sources/geoip/loyalsoldier/service/{RELEASE}"
 # category -> (records, ipv4, ipv6, sha256, size_bytes) at the pin.
 CATEGORIES = {
+    "cloudflare": (917, 837, 80,
+                   "b9b3345ec2ea456f847ad7a09719bc68cb3408a40328a9b194a2bf9279ffd581",
+                   14257),
+    "cloudfront": (249, 184, 65,
+                   "53acc0ff699e5a9df9a519bb358264a888ce75b46c6bfe13fd106da5598304fc",
+                   4310),
+    "facebook": (124, 80, 44,
+                 "8e75fbaa099758485b00ab58fa1475e6926ea9854e217b5ac5ef1a6fb7c799dc",
+                 2146),
+    "fastly": (95, 57, 38,
+               "e1f68b3892d0130ed38e119cfb30da3b9c5fc43e52e16d785838505e7dbe698d",
+               1593),
     "google": (6733, 3036, 3697,
                "9896acd360e102dbf0beaf4b0f7ab6491cb9c531a2bb269ee6b319ea091e7de8",
                137181),
     "netflix": (122, 36, 86,
                 "d7c71269113609b715d66f6986bec29774527d2d131cbc0dea9c7280dcc5c779",
                 2245),
+    "private": (28, 16, 12,
+                "dcde78bca5ce41e7505b5612b0fa2f0f71761abfdb3cdad641759c929ec12440",
+                355),
     "telegram": (12, 8, 4,
                  "53437464eec1ac4396b00e8b6ad427ed0cf54bfac6339575a2cef48d8753e961",
                  193),
+    "tor": (739, 739, 0,
+            "698f1f752c7c8e1fc004a4e642c4d79da26905922aec184f584cb423f265f330",
+            12735),
     "twitter": (20, 17, 3,
                 "655a38a1c06a6131c4c705783c00b033a187d6c39bf15fde4b936207f4c00961",
                 323),
 }
+CATEGORY_NAMES = sorted(CATEGORIES)
+CATEGORY_PATH = "text/{" + ",".join(CATEGORY_NAMES) + "}.txt"
 LICENSE_FILES = {
     "LICENSE-CC-BY-SA-4.0.txt": (
         "5e436ff8ffbb77d8607220e9bce20c8915d860010feeb6c1ebef5a85688e9b39",
@@ -146,6 +172,10 @@ def collect(input_dir: Path, repo_root: Path, captured_at: str) -> dict:
 
     target = root / TARGET_REL
     manifest_path = target / "UPSTREAM_MANIFEST.json"
+    # Idempotent only when the archive already holds every pinned
+    # category byte-identical: an archive collected under an older,
+    # smaller category set (e.g. the original four) falls through
+    # and is topped up to the full set at the same release.
     if entry.get("ref") == RELEASE and manifest_path.is_file() and all(
             (target / "text" / f"{c}.txt").is_file()
             and sha256((target / "text" / f"{c}.txt").read_bytes())
@@ -193,10 +223,13 @@ def collect(input_dir: Path, repo_root: Path, captured_at: str) -> dict:
         "total_records": total_records,
         "files": files,
         "semantics": (
-            "Service prefix sets (google/netflix/telegram/twitter), "
-            "category geoip-service; official feed (google/telegram) "
-            "union MaxMind GeoLite2 ASN selection (netflix/twitter "
-            "ASN-only). Not IP geolocation country (geoip-country) "
+            "Service prefix sets (cloudflare/cloudfront/facebook/fastly/google/netflix/private/telegram/tor/twitter), "
+            "category geoip-service; official feeds (cloudflare/"
+            "fastly/google/telegram, AWS ip-ranges filtered to "
+            "CloudFront, Tor bulk exit list) union MaxMind GeoLite2 "
+            "ASN selection (facebook/netflix/twitter ASN-only), "
+            "plus config private ranges. Not IP geolocation country "
+            "(geoip-country) "
             "and not RIR registration country (rir-country)."),
         "retention": (
             "Latest version only: superseded versions stop being "
@@ -213,7 +246,8 @@ def collect(input_dir: Path, repo_root: Path, captured_at: str) -> dict:
     (target / "UPSTREAM_NOTICE.md").write_text(
         "# 上游来源与署名（CC-BY-SA-4.0 / GPL-3.0 + MaxMind GeoLite2）\n\n"
         "- 项目：Loyalsoldier/geoip 服务类前缀集"
-        "（google / netflix / telegram / twitter）\n"
+        "（cloudflare / cloudfront / facebook / fastly / google / "
+        "netflix / private / telegram / tor / twitter）\n"
         "- 上游：https://github.com/Loyalsoldier/geoip\n"
         f"- 固定发行：{RELEASE}（release 分支 commit "
         f"`{RELEASE_COMMIT}`；master commit `{MASTER_COMMIT}`）\n"
@@ -221,9 +255,12 @@ def collect(input_dir: Path, repo_root: Path, captured_at: str) -> dict:
         "GPL-3.0（LICENSE-GPL-3.0.txt）双文件，上游未划分代码/数据"
         "各自适用范围，两份全文随附、不得只取其一标注。\n"
         f"- 署名：{ATTRIBUTION}\n"
-        "- 来源构成：google/telegram = 官方 feed ∪ MaxMind GeoLite2 "
-        "ASN 筛选；netflix/twitter = 纯 MaxMind GeoLite2 ASN 筛选"
-        "（无官方 feed）；逐条 provenance 上游未标注。\n"
+        "- 来源构成：cloudflare/fastly/google/telegram = 官方 feed "
+        "∪ MaxMind GeoLite2 ASN 筛选；facebook/netflix/twitter = 纯 "
+        "MaxMind GeoLite2 ASN 筛选（无官方 feed）；cloudfront = AWS "
+        "ip-ranges 过滤 CLOUDFRONT/CLOUDFRONT_ORIGIN_FACING；tor = "
+        "Tor bulk exit list；private = 上游配置私有/保留地址集；"
+        "逐条 provenance 上游未标注。\n"
         "- 义务：署名、share-alike、下游承担相同或实质相似义务；"
         "**仅分发最新版，旧版在新版发布后 30 天内停止使用并销毁**"
         "（GeoLite EULA）；不得用于识别特定家庭/个人/街道地址，"
@@ -238,14 +275,15 @@ def collect(input_dir: Path, repo_root: Path, captured_at: str) -> dict:
     entry.update({
         "ref": RELEASE,
         "commit_sha": RELEASE_COMMIT,
-        "path": "text/{google,netflix,telegram,twitter}.txt",
+        "path": CATEGORY_PATH,
         "license": LICENSE,
         "license_status": "approved-with-obligations",
         "license_scope": "repository",
         "reason": (
             "User-approved 2027-01-02 per upstream license: "
-            "Loyalsoldier/geoip service sets google/netflix/telegram/"
-            "twitter (6,887 CIDRs at release 202612310016) under "
+            "Loyalsoldier/geoip service sets cloudflare/cloudfront/facebook/fastly/google/netflix/private/telegram/tor/twitter "
+            "(9,039 CIDRs at release 202612310016; expanded from "
+            "the original four categories the same day) under "
             "CC-BY-SA-4.0 + GPL-3.0 dual license files (scope not "
             "divided upstream; both texts ship) with MaxMind "
             "GeoLite2 attribution and EULA obligations: share-alike, "
@@ -288,7 +326,7 @@ def collect(input_dir: Path, repo_root: Path, captured_at: str) -> dict:
             "ref_type": "release",
             "ref_name": RELEASE,
             "commit_sha": RELEASE_COMMIT,
-            "source_path": "text/{google,netflix,telegram,twitter}.txt",
+            "source_path": CATEGORY_PATH,
             "upstream_default_branch": "master",
             "content_format": "text-cidr",
             "upstream_license_file": "LICENSE",
@@ -302,7 +340,7 @@ def collect(input_dir: Path, repo_root: Path, captured_at: str) -> dict:
         },
         "artifact": {
             "artifact_type": "raw-source-file",
-            "file_name": "text/{google,netflix,telegram,twitter}.txt",
+            "file_name": CATEGORY_PATH,
             "sha256": aggregate,
             "sha256_status": "verified",
             "checksums": {},
@@ -327,10 +365,13 @@ def collect(input_dir: Path, repo_root: Path, captured_at: str) -> dict:
                 "并销毁（GeoLite EULA）。",
             ],
             "review_notes": (
-                f"用户 2027-01-02 确认按上游许可纳入 GEOIP 四类别。"
-                f"固定发行 {RELEASE}（release commit "
-                f"{RELEASE_COMMIT}）：google 6,733 / netflix 122 / "
-                "telegram 12 / twitter 20，合计 6,887 条 CIDR，"
+                f"用户 2027-01-02 确认按上游许可纳入 GEOIP 服务类，"
+                f"同日由四类别扩至十类别。固定发行 {RELEASE}"
+                f"（release commit {RELEASE_COMMIT}）：cloudflare "
+                "917 / cloudfront 249 / facebook 124 / fastly 95 / "
+                "google 6,733 / netflix 122 / private 28 / "
+                "telegram 12 / tor 739 / twitter 20，合计 9,039 "
+                "条 CIDR，"
                 "逐文件 SHA-256 与条数 pin 校验。署名全链"
                 "（文件头/catalog/README/manifest/ATTRIBUTION）由 "
                 "Database/Rules 门禁强制，缺失即拒绝分发。"),
@@ -363,43 +404,56 @@ def collect(input_dir: Path, repo_root: Path, captured_at: str) -> dict:
 
     log_path = root / "DEVELOPMENT_LOG.md"
     section = (
-        f"\n## 2027-01-02：Loyalsoldier/geoip GEOIP 服务类 {RELEASE} "
-        "采集（Source 阶段，geoip-service / CC-BY-SA+GPL+MaxMind 署名全链）\n\n"
+        f"\n## 2027-01-02：Loyalsoldier/geoip GEOIP 服务类扩至十类别"
+        f"（同一发行 {RELEASE} 补齐采集，geoip-service / "
+        "CC-BY-SA+GPL+MaxMind 署名全链）\n\n"
         "### 推进详情\n"
-        "- 用户确认 Claude 审查修复并批准 GEOIP google/netflix/"
-        "telegram/twitter 按上游许可全链纳入：Source 采集、Database "
-        "标准化为 geoip-service 命名空间（与 rir-country/"
-        "geoip-country 严格区分）、Rules 全客户端渲染与重新分发；"
-        "署名全链，逐条对账。\n"
-        f"- 固定上游最新版 {RELEASE}（release 分支 commit "
-        f"`{RELEASE_COMMIT}`，master `{MASTER_COMMIT}`）："
-        "google 6,733（IPv4 3,036/IPv6 3,697）、netflix 122"
-        "（36/86）、telegram 12（8/4）、twitter 20（17/3），"
-        "合计 6,887 条 CIDR，逐文件 SHA-256/条数/规范形 pin 校验。\n"
-        "- 许可证证据：上游 LICENSE（CC-BY-SA-4.0）与 LICENSE-GPL"
-        "（GPL-3.0）双文件未划分代码/数据范围，README 并列两者并附 "
-        "MaxMind 署名句；两份全文随归档，catalog 由 review 改为 "
-        "approved-with-obligations，storage=git/public/"
-        "delete-per-obligations。\n"
-        "- 保留口径：仅最新版分发，旧版只归档不分发且在新版发布后 "
-        "30 天内销毁（GeoLite EULA）；Source 只保留最新版目录，"
-        "pin 升级同提交移除旧版目录，dist 旧 tag 按 docs/"
-        "GEOIP_SERVICE.md 在 30 天内删除；Git 历史无法抹除如实记录。\n\n"
+        "- geoip-service 由原四类别（google/netflix/telegram/"
+        "twitter，6,887 条）扩至十类别，新增 cloudflare 917"
+        "（IPv4 837/IPv6 80）、cloudfront 249（184/65）、"
+        "facebook 124（80/44）、fastly 95（57/38）、tor 739"
+        "（739/0）、private 28（16/12），合计新增 2,152 条、"
+        "总计 9,039 条 CIDR（IPv4 5,010/IPv6 4,029）。新增六类"
+        "与原四类同一固定发行 "
+        f"{RELEASE}（release 分支 commit `{RELEASE_COMMIT}`，"
+        f"master `{MASTER_COMMIT}`），逐文件 SHA-256/条数/家族"
+        "拆分/规范形 pin 于采集工具 CATEGORIES 并 fail-closed "
+        "校验。\n"
+        "- 来源构成：cloudflare/fastly/google/telegram = 官方 "
+        "feed ∪ MaxMind GeoLite2 ASN 筛选；facebook/netflix/"
+        "twitter = 纯 ASN 筛选；cloudfront = AWS ip-ranges 过滤 "
+        "CLOUDFRONT/CLOUDFRONT_ORIGIN_FACING；tor = Tor bulk "
+        "exit list；private = 上游配置私有/保留地址集；逐条 "
+        "provenance 上游未标注。许可证与署名口径不变："
+        "CC-BY-SA-4.0 与 GPL-3.0 双全文随附、MaxMind GeoLite2 "
+        "署名、share-alike、下游同等义务、仅最新版分发、旧版 "
+        "30 天销毁（docs/GEOIP_SERVICE.md）。\n"
+        "- 幂等短路修正口径：仅当归档已含全部十类别且逐文件"
+        "哈希与 pin 一致时才 ALREADY-COLLECTED 跳过；已采集旧"
+        "四类的归档同发行重跑自动补齐六类并重写 manifest/"
+        "catalog/file-level 登记，不重复追加本节于已补齐后。\n"
+        "- 同步更新：采集工具 CATEGORIES 与全部文案/计数、"
+        "workflow 下载类别清单、tests 期望条数与补齐回归、"
+        "docs/GEOIP_SERVICE.md 十类别表、README、"
+        "docs/LICENSE_REVIEW_MATRIX.md、"
+        "tools/build_file_manifest.py exact_paths；catalog/"
+        "manifests 由采集工具运行生成（captured_at 为运行时刻 "
+        "UTC）。\n\n"
         "### 当前进度\n"
-        "- Source 采集工具 collect_loyalsoldier_geoip_service.py + "
-        "workflow collect-loyalsoldier-geoip-service.yml 落地；"
-        "PR/CI/合并 SHA 于回填节核对，不预先宣称通过。\n\n"
+        "- Source 阶段十类别采集与登记完成（本地运行，未 "
+        "push）；Database geoip-service canonical 与 Rules "
+        "全客户端渲染须同步扩至十类别后重新分发，PR/CI/合并 "
+        "SHA 于回填节核对，不预先宣称通过。\n\n"
         "### 是否成功、失败与修复\n"
-        "- 采集 fail-closed：pin 哈希/条数/家族拆分/许可证文本/"
-        "catalog 决策不一致均拒绝；同发行重跑幂等跳过；旧版目录"
-        "未移除时拒绝采集新版。\n\n"
+        "- 采集 fail-closed：pin 哈希/条数/家族拆分/许可证"
+        "文本/catalog 决策不一致均拒绝；旧四类归档补齐路径与"
+        "补齐后幂等跳过均有回归测试覆盖。\n\n"
         "### 后续安排\n"
-        "1. Database 解析为 geoip-service canonical（snapshot "
-        "schema 1.4.0、八来源），与 geoip-country/rir-country "
-        "命名/目录严格分开。\n"
-        "2. Rules 全客户端渲染 + 署名全链（文件头/catalog/README/"
-        "manifest/ATTRIBUTION），新门禁全量验证后重新分发 dist "
-        "新 tag 并 Raw 回验；失败保留上一版。sing review 仍不分发。\n"
+        "1. Database 解析扩至十类别 geoip-service canonical，"
+        "与 geoip-country/rir-country 命名/目录严格分开。\n"
+        "2. Rules 全客户端渲染十类别 + 署名全链，逐条对账"
+        "（合计 9,039）后重新分发 dist 新 tag 并 Raw 回验；"
+        "失败保留上一版。sing review 仍不分发。\n"
     )
     with log_path.open("a", encoding="utf-8") as stream:
         stream.write(section)
@@ -413,7 +467,7 @@ def collect(input_dir: Path, repo_root: Path, captured_at: str) -> dict:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input-dir", type=Path, required=True,
-                        help="Dir with {google,netflix,telegram,twitter}.txt "
+                        help="Dir with the ten category .txt files "
                              "+ LICENSE-CC-BY-SA-4.0.txt + LICENSE-GPL-3.0.txt")
     parser.add_argument("--repo-root", type=Path, default=Path("."))
     parser.add_argument("--captured-at")
