@@ -11,7 +11,7 @@
 | MetaCubeX/meta-rules-dat | GPL-3.0 LICENSE | 配置引用多个外部数据源；release 是生成产物 | review | 先追踪输入源 |
 | MetaCubeX/geo | GPL-3.0 LICENSE | 当前核验主要是 Go 实现代码，不是独立规则数据集 | review | 仅作实现参考 |
 | v2fly/geoip | CC-BY-SA-4.0 LICENSE | README 指明 DB-IP Lite 数据 CC-BY-4.0；当前 config 输入 DB-IP Country MMDB | review | 按数据集分别署名/遵守许可 |
-| Loyalsoldier/geoip | CC-BY-SA-4.0 LICENSE；另有 LICENSE-GPL | GeoLite2、China Operator IP、Tor、Cloudflare、Google、AWS、Fastly、Telegram 等混合输入 | review | 每个输入源独立审查 |
+| Loyalsoldier/geoip | CC-BY-SA-4.0 LICENSE；另有 LICENSE-GPL（双文件未划分范围） | GeoLite2、China Operator IP、Tor、Cloudflare、Google、AWS、Fastly、Telegram 等混合输入 | approved-with-obligations（仅 google/netflix/telegram/twitter 四服务类别固定发行，2027-01-02 用户批准） | 双许可证全文+MaxMind 署名全链；最新版分发、旧版 30 天销毁（docs/GEOIP_SERVICE.md）；其余类别仍未放行 |
 | P3TERX/GeoLite.mmdb | GitHub API 未声明仓库 license；README 链接 MaxMind GeoLite2 EULA 与 CC BY-SA 4.0 | MaxMind 数据版权；共享需遵守 EULA 的下游义务、更新与旧版本销毁要求 | restricted | 不得进入永久快照/默认公开 Raw |
 | DB-IP Lite | 官方许可页面 CC BY 4.0 | 免费 Lite 数据可再分发，但必须署名；Web 展示/使用结果需按要求回链 | approved-with-obligations | 仅 Lite 数据、附署名与版本哈希 |
 | gaoyifan/china-operator-ip | 仓库元数据 MIT；ip-lists 分支 | 数据来自 BGP/ASN 与 RIR delegated statistics，需保存输入 provenance | review | 待完成来源链审查 |
