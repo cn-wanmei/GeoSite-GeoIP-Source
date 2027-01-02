@@ -66,6 +66,8 @@
 | GeoSite-GeoIP-Source | `collect-china-list.yml` | 24 | `actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0` | `actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0` |
 | GeoSite-GeoIP-Source | `collect-dbip-country-lite.yml` | 31 | `actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1` | `actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1` |
 | GeoSite-GeoIP-Source | `collect-dbip-country-lite.yml` | 36 | `actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0` | `actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0` |
+| GeoSite-GeoIP-Source | `collect-loyalsoldier-geoip-service.yml` | 32 | `actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1` | `actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1` |
+| GeoSite-GeoIP-Source | `collect-loyalsoldier-geoip-service.yml` | 37 | `actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0` | `actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0` |
 | GeoSite-GeoIP-Source | `collect-geosite.yml` | 24 | `actions/checkout@v4` | `actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1` |
 | GeoSite-GeoIP-Source | `collect-ipverse-snapshots.yml` | 37 | `actions/checkout@v4` | `actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1` |
 | GeoSite-GeoIP-Source | `collect-ipverse-snapshots.yml` | 57 | `actions/upload-artifact@v4` | `actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2` |
@@ -138,5 +140,5 @@
 ## 7. 结论
 
 - 75 处引用涉及 5 个官方 action，目标版本与 SHA 已逐个核实（第 2 节），兼容性风险集中在 download-artifact `artifact-ids` 路径一处，其余为无影响或期望的 fail-closed 变化。
-- Source 已于 2027-01-02 按本方案落地 27 处钉版（PR #9 首批 24 处，合并提交 `03540e2186c047bec8d26ae5efe278e0fbabc52c`；collect-china-list.yml 新增 2 处创建时即钉版；collect-dbip-country-lite.yml 改采集后 2 处创建时即钉版）；Database 46 处、Rules 2 处待按第 5 节逐仓执行与验证。未被 PR 触发的 workflow 不得宣称已验证，须待其实际运行成功后另行记录。
+- Source 已于 2027-01-02 按本方案落地 27 处钉版（PR #9 首批 24 处，合并提交 `03540e2186c047bec8d26ae5efe278e0fbabc52c`；collect-china-list.yml 新增 2 处创建时即钉版；collect-dbip-country-lite.yml 改采集后 2 处创建时即钉版；collect-loyalsoldier-geoip-service.yml 新增 2 处创建时即钉版）；Database 46 处、Rules 2 处待按第 5 节逐仓执行与验证。未被 PR 触发的 workflow 不得宣称已验证，须待其实际运行成功后另行记录。
 
