@@ -159,8 +159,9 @@ class CatalogRegistrationTests(unittest.TestCase):
         # remaining Git registrations are the 5 small approved geosite
         # snapshots plus DB-IP Country Lite 2027-01 (CC BY 4.0, 4.2 MiB
         # csv.gz, below the 10 MiB new-file gate, non-legacy) plus
-        # Loyalsoldier GEOIP service sets (google/netflix/telegram/
-        # twitter only, CC-BY-SA-4.0/GPL-3.0 + MaxMind attribution,
+        # Loyalsoldier GEOIP service sets (ten categories:
+        # cloudflare/cloudfront/facebook/fastly/google/netflix/
+        # private/telegram/tor/twitter, CC-BY-SA-4.0/GPL-3.0 + MaxMind attribution,
         # latest version only, below the gate, non-legacy).
         # Legacy Git bytes of sing old pins are retained untouched;
         # ipverse legacy-pin tree copies were removed from the current

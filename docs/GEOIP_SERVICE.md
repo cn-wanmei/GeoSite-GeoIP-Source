@@ -1,9 +1,11 @@
-# GEOIP 服务类（geoip-service）：Loyalsoldier/geoip 四类别
+# GEOIP 服务类（geoip-service）：Loyalsoldier/geoip 十类别
 
 > 用户决策（2027-01-02）：确认 Claude 审查修复，并批准 GEOIP
 > google / netflix / telegram / twitter 按上游许可全链纳入
 > （Source 采集 → Database `geoip-service` 标准化 → Rules 全客户端
-> 渲染与重新分发）。本文是三仓共同的许可证/保留口径事实源。
+> 渲染与重新分发）；同日扩至十类别，新增 cloudflare / cloudfront /
+> facebook / fastly / tor / private（同一固定发行）。本文是三仓
+> 共同的许可证/保留口径事实源。
 
 ## 固定版本与条数
 
@@ -11,17 +13,23 @@
   （release 分支 commit `5f9d62ce7792bc54d7ce7597baed6194d9519b3a`；
   master commit `18316e94e87170d4888258b87d1920e05ff2b721`）。
 - 归档：`sources/geoip/loyalsoldier/service/202612310016/text/`
-  四个纯文本 CIDR 文件，逐文件 SHA-256/条数 pin 于
+  十个纯文本 CIDR 文件，逐文件 SHA-256/条数 pin 于
   `tools/collect_loyalsoldier_geoip_service.py` 与
   `UPSTREAM_MANIFEST.json`，采集 fail-closed。
 
 | 类别 | 条数 | IPv4 | IPv6 | 来源构成 |
 |---|---:|---:|---:|---|
+| cloudflare | 917 | 837 | 80 | 官方 feed（ips-v4/ips-v6）∪ MaxMind GeoLite2 ASN 筛选 |
+| cloudfront | 249 | 184 | 65 | AWS ip-ranges 过滤 CLOUDFRONT/CLOUDFRONT_ORIGIN_FACING（非完整 AWS 范围） |
+| facebook | 124 | 80 | 44 | 纯 MaxMind GeoLite2 ASN 筛选（无官方 feed） |
+| fastly | 95 | 57 | 38 | 官方 feed（public-ip-list）∪ MaxMind GeoLite2 ASN 筛选 |
 | google | 6,733 | 3,036 | 3,697 | 官方 feed（goog.json/cloud.json）∪ MaxMind GeoLite2 ASN 筛选（45 ASN） |
 | netflix | 122 | 36 | 86 | 纯 MaxMind GeoLite2 ASN 筛选（4 ASN，无官方 feed） |
+| private | 28 | 16 | 12 | 上游配置私有/保留地址集 |
 | telegram | 12 | 8 | 4 | 官方 feed（cidr.txt）∪ MaxMind GeoLite2 ASN 筛选（5 ASN） |
+| tor | 739 | 739 | 0 | Tor bulk exit list（仅 IPv4） |
 | twitter | 20 | 17 | 3 | 纯 MaxMind GeoLite2 ASN 筛选（4 ASN，无官方 feed） |
-| 合计 | 6,887 | 3,097 | 3,790 | 逐条 provenance 上游未标注，不可切分 |
+| 合计 | 9,039 | 5,010 | 4,029 | 逐条 provenance 上游未标注，不可切分 |
 
 ## 许可证与署名（不得只取其一）
 
@@ -33,7 +41,8 @@
   Source 归档、Database snapshot 与 Rules dist
   （`licenses/loyalsoldier-CC-BY-SA-4.0-LICENSE`、
   `licenses/loyalsoldier-GPL-3.0-LICENSE`）一同分发。
-- MaxMind GeoLite2 层：四类别均含 GeoLite2 派生前缀，须保留
+- MaxMind GeoLite2 层：含 ASN 筛选的类别含 GeoLite2 派生前缀，
+  整个服务类集合按同一口径须保留
   署名句「This product includes GeoLite2 data created by
   MaxMind, available from https://www.maxmind.com.」；share-alike
   与下游同等义务适用；不得用于识别特定家庭/个人/街道地址，
@@ -46,7 +55,7 @@
   任一环节缺失，Database/Rules 门禁 fail-closed 拒绝分发。
 - catalog 中 `geoip.maxmind.geolite2`（镜像源）仍为 restricted，
   不因本次纳入而放行；本次放行范围仅限 Loyalsoldier/geoip
-  四个服务类别的固定发行。
+  十个服务类别的固定发行（其余类别如 cn 仍未放行）。
 
 ## 保留口径：最新版分发，旧版 30 天销毁
 
@@ -69,7 +78,8 @@ GeoLite EULA 要求新版发布后旧版在 30 天内停止使用并销毁。
 ## 语义边界（严格区分，不得冒充）
 
 - `geoip-service`：服务前缀集（本文件），类别
-  google/netflix/telegram/twitter。
+  cloudflare/cloudfront/facebook/fastly/google/netflix/private/
+  telegram/tor/twitter。
 - `geoip-country`：DB-IP IP 地理位置国家（CC BY 4.0）。
 - `rir-country`：ipverse RIR 注册国家（CC0），不是地理位置。
 - 三者命名空间、目录、catalog 严格分开；不生成 `geoip.dat`，

@@ -24,16 +24,58 @@
   ],
   "attribution": "GeoIP service prefix sets by Loyalsoldier/geoip (CC-BY-SA-4.0 / GPL-3.0); This product includes GeoLite2 data created by MaxMind, available from https://www.maxmind.com.",
   "required_attribution": "GeoIP service prefix sets by Loyalsoldier/geoip (CC-BY-SA-4.0 / GPL-3.0); This product includes GeoLite2 data created by MaxMind, available from https://www.maxmind.com.",
-  "captured_at": "2027-01-02T01:48:42Z",
+  "captured_at": "2027-01-02T05:18:22Z",
   "categories": [
+    "cloudflare",
+    "cloudfront",
+    "facebook",
+    "fastly",
     "google",
     "netflix",
+    "private",
     "telegram",
+    "tor",
     "twitter"
   ],
-  "file_count": 4,
-  "total_records": 6887,
+  "file_count": 10,
+  "total_records": 9039,
   "files": [
+    {
+      "category": "cloudflare",
+      "path": "text/cloudflare.txt",
+      "sha256": "b9b3345ec2ea456f847ad7a09719bc68cb3408a40328a9b194a2bf9279ffd581",
+      "size_bytes": 14257,
+      "record_count": 917,
+      "cidr_count_ipv4": 837,
+      "cidr_count_ipv6": 80
+    },
+    {
+      "category": "cloudfront",
+      "path": "text/cloudfront.txt",
+      "sha256": "53acc0ff699e5a9df9a519bb358264a888ce75b46c6bfe13fd106da5598304fc",
+      "size_bytes": 4310,
+      "record_count": 249,
+      "cidr_count_ipv4": 184,
+      "cidr_count_ipv6": 65
+    },
+    {
+      "category": "facebook",
+      "path": "text/facebook.txt",
+      "sha256": "8e75fbaa099758485b00ab58fa1475e6926ea9854e217b5ac5ef1a6fb7c799dc",
+      "size_bytes": 2146,
+      "record_count": 124,
+      "cidr_count_ipv4": 80,
+      "cidr_count_ipv6": 44
+    },
+    {
+      "category": "fastly",
+      "path": "text/fastly.txt",
+      "sha256": "e1f68b3892d0130ed38e119cfb30da3b9c5fc43e52e16d785838505e7dbe698d",
+      "size_bytes": 1593,
+      "record_count": 95,
+      "cidr_count_ipv4": 57,
+      "cidr_count_ipv6": 38
+    },
     {
       "category": "google",
       "path": "text/google.txt",
@@ -53,6 +95,15 @@
       "cidr_count_ipv6": 86
     },
     {
+      "category": "private",
+      "path": "text/private.txt",
+      "sha256": "dcde78bca5ce41e7505b5612b0fa2f0f71761abfdb3cdad641759c929ec12440",
+      "size_bytes": 355,
+      "record_count": 28,
+      "cidr_count_ipv4": 16,
+      "cidr_count_ipv6": 12
+    },
+    {
       "category": "telegram",
       "path": "text/telegram.txt",
       "sha256": "53437464eec1ac4396b00e8b6ad427ed0cf54bfac6339575a2cef48d8753e961",
@@ -60,6 +111,15 @@
       "record_count": 12,
       "cidr_count_ipv4": 8,
       "cidr_count_ipv6": 4
+    },
+    {
+      "category": "tor",
+      "path": "text/tor.txt",
+      "sha256": "698f1f752c7c8e1fc004a4e642c4d79da26905922aec184f584cb423f265f330",
+      "size_bytes": 12735,
+      "record_count": 739,
+      "cidr_count_ipv4": 739,
+      "cidr_count_ipv6": 0
     },
     {
       "category": "twitter",
@@ -71,7 +131,7 @@
       "cidr_count_ipv6": 3
     }
   ],
-  "semantics": "Service prefix sets (google/netflix/telegram/twitter), category geoip-service; official feed (google/telegram) union MaxMind GeoLite2 ASN selection (netflix/twitter ASN-only). Not IP geolocation country (geoip-country) and not RIR registration country (rir-country).",
+  "semantics": "Service prefix sets (cloudflare/cloudfront/facebook/fastly/google/netflix/private/telegram/tor/twitter), category geoip-service; official feeds (cloudflare/fastly/google/telegram, AWS ip-ranges filtered to CloudFront, Tor bulk exit list) union MaxMind GeoLite2 ASN selection (facebook/netflix/twitter ASN-only), plus config private ranges. Not IP geolocation country (geoip-country) and not RIR registration country (rir-country).",
   "retention": "Latest version only: superseded versions stop being distributed immediately and are destroyed within 30 days of the successor's publication (GeoLite EULA); see docs/GEOIP_SERVICE.md.",
   "notice": "按 CC-BY-SA-4.0 与 GPL-3.0 双许可归档（上游未划分代码/数据范围，两份许可证全文随附）；含 MaxMind GeoLite2 派生数据，再分发必须保留署名、share-alike 与下游同等义务，旧版在新版发布后 30 天内停止使用并销毁。"
 }

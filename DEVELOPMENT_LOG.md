@@ -469,3 +469,21 @@
 
 - Source PR #31（分支 `muse/source-slim-ipverse-20270102`，提交 `f1e2531c33534315e0c850a739640574a64e8a73`，单提交删 294,822 文件 + 改 7 文件 + 新增 2 文件）；PR CI Validate source manifests Run 53244887010 success（含新增瘦身守卫与存储门禁，checkout 已为瘦身后树）。已合并，合并提交 `b3dc6953620f988ada12004f51cdbe0414a61d1a`；main push CI Validate source manifests Run 53245014336 与 Validate licensed external GeoSite snapshots Run 53245014347 均 success。
 - 合并后回读：跟踪文件 5,847（移除前 300,667），`sources/geoip/ipverse/` 仅 3 个试点样本，ipverse manifest JSONL 为 0，summary 与恢复 manifest 在位，sing SRS 仍 4,064 未动。本地未运行仓库测试（执行风险检查限制，改走 API 核实 + CI 全量验证），如实记录。
+
+## 2027-01-02：Loyalsoldier/geoip GEOIP 服务类扩至十类别（同一发行 202612310016 补齐采集，geoip-service / CC-BY-SA+GPL+MaxMind 署名全链）
+
+### 推进详情
+- geoip-service 由原四类别（google/netflix/telegram/twitter，6,887 条）扩至十类别，新增 cloudflare 917（IPv4 837/IPv6 80）、cloudfront 249（184/65）、facebook 124（80/44）、fastly 95（57/38）、tor 739（739/0）、private 28（16/12），合计新增 2,152 条、总计 9,039 条 CIDR（IPv4 5,010/IPv6 4,029）。新增六类与原四类同一固定发行 202612310016（release 分支 commit `5f9d62ce7792bc54d7ce7597baed6194d9519b3a`，master `18316e94e87170d4888258b87d1920e05ff2b721`），逐文件 SHA-256/条数/家族拆分/规范形 pin 于采集工具 CATEGORIES 并 fail-closed 校验。
+- 来源构成：cloudflare/fastly/google/telegram = 官方 feed ∪ MaxMind GeoLite2 ASN 筛选；facebook/netflix/twitter = 纯 ASN 筛选；cloudfront = AWS ip-ranges 过滤 CLOUDFRONT/CLOUDFRONT_ORIGIN_FACING；tor = Tor bulk exit list；private = 上游配置私有/保留地址集；逐条 provenance 上游未标注。许可证与署名口径不变：CC-BY-SA-4.0 与 GPL-3.0 双全文随附、MaxMind GeoLite2 署名、share-alike、下游同等义务、仅最新版分发、旧版 30 天销毁（docs/GEOIP_SERVICE.md）。
+- 幂等短路修正口径：仅当归档已含全部十类别且逐文件哈希与 pin 一致时才 ALREADY-COLLECTED 跳过；已采集旧四类的归档同发行重跑自动补齐六类并重写 manifest/catalog/file-level 登记，不重复追加本节于已补齐后。
+- 同步更新：采集工具 CATEGORIES 与全部文案/计数、workflow 下载类别清单、tests 期望条数与补齐回归、docs/GEOIP_SERVICE.md 十类别表、README、docs/LICENSE_REVIEW_MATRIX.md、tools/build_file_manifest.py exact_paths；catalog/manifests 由采集工具运行生成（captured_at 为运行时刻 UTC）。
+
+### 当前进度
+- Source 阶段十类别采集与登记完成（本地运行，未 push）；Database geoip-service canonical 与 Rules 全客户端渲染须同步扩至十类别后重新分发，PR/CI/合并 SHA 于回填节核对，不预先宣称通过。
+
+### 是否成功、失败与修复
+- 采集 fail-closed：pin 哈希/条数/家族拆分/许可证文本/catalog 决策不一致均拒绝；旧四类归档补齐路径与补齐后幂等跳过均有回归测试覆盖。
+
+### 后续安排
+1. Database 解析扩至十类别 geoip-service canonical，与 geoip-country/rir-country 命名/目录严格分开。
+2. Rules 全客户端渲染十类别 + 署名全链，逐条对账（合计 9,039）后重新分发 dist 新 tag 并 Raw 回验；失败保留上一版。sing review 仍不分发。

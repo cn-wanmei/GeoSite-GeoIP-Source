@@ -10,26 +10,26 @@
     "ref_type": "release",
     "ref_name": "202612310016",
     "commit_sha": "5f9d62ce7792bc54d7ce7597baed6194d9519b3a",
-    "source_path": "text/{google,netflix,telegram,twitter}.txt",
+    "source_path": "text/{cloudflare,cloudfront,facebook,fastly,google,netflix,private,telegram,tor,twitter}.txt",
     "upstream_default_branch": "master",
     "content_format": "text-cidr",
     "upstream_license_file": "LICENSE"
   },
   "snapshot": {
     "immutable": false,
-    "captured_at": "2027-01-02T01:48:42Z",
+    "captured_at": "2027-01-02T05:18:22Z",
     "tree_or_blob_sha": null,
     "etag": null,
     "last_modified": null
   },
   "artifact": {
     "artifact_type": "raw-source-file",
-    "file_name": "text/{google,netflix,telegram,twitter}.txt",
-    "sha256": "f59963cf66e54d310ebd7ba32a02928a963ea1f8f1990026747c10131f951f41",
+    "file_name": "text/{cloudflare,cloudfront,facebook,fastly,google,netflix,private,telegram,tor,twitter}.txt",
+    "sha256": "e58bf2e6508722ce9811db81b878fd02b5db220812ab0f9cee6be30702e6fd6a",
     "sha256_status": "verified",
     "checksums": {},
     "content_retention": "delete-per-obligations",
-    "size_bytes": 139942
+    "size_bytes": 175338
   },
   "provenance": [],
   "license_review": {
@@ -47,7 +47,7 @@
       "share-alike：改编物同许可分发，下游承担相同或实质相似义务。",
       "仅分发最新版；旧版在新版发布后 30 天内停止使用并销毁（GeoLite EULA）。"
     ],
-    "review_notes": "用户 2027-01-02 确认按上游许可纳入 GEOIP 四类别。固定发行 202612310016（release commit 5f9d62ce7792bc54d7ce7597baed6194d9519b3a）：google 6,733 / netflix 122 / telegram 12 / twitter 20，合计 6,887 条 CIDR，逐文件 SHA-256 与条数 pin 校验。署名全链（文件头/catalog/README/manifest/ATTRIBUTION）由 Database/Rules 门禁强制，缺失即拒绝分发。",
+    "review_notes": "用户 2027-01-02 确认按上游许可纳入 GEOIP 服务类，同日由四类别扩至十类别。固定发行 202612310016（release commit 5f9d62ce7792bc54d7ce7597baed6194d9519b3a）：cloudflare 917 / cloudfront 249 / facebook 124 / fastly 95 / google 6,733 / netflix 122 / private 28 / telegram 12 / tor 739 / twitter 20，合计 9,039 条 CIDR，逐文件 SHA-256 与条数 pin 校验。署名全链（文件头/catalog/README/manifest/ATTRIBUTION）由 Database/Rules 门禁强制，缺失即拒绝分发。",
     "reviewed_at": "2027-01-02"
   },
   "collection_policy": {
