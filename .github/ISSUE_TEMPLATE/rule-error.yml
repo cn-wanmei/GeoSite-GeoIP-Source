@@ -1,0 +1,101 @@
+name: 规则错误
+description: 规则内容、类别条目、格式或链接有误（上游数据采集与归档（v2fly / ipverse / china-list 等 pin 与 manifest））
+title: "[规则错误] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        上游 pin、采集文件、manifest/哈希、许可证登记有误时用本模板。客户端导入/分发链接问题请到 GeoSite-GeoIP-Rules 报告。
+        提交前请先看 Rules README 的 FAQ，并确认链接通道与策略名无误。日志与截图请脱敏，不要包含订阅地址、节点、账号等隐私信息。
+  - type: dropdown
+    id: client
+    attributes:
+      label: 客户端
+      description: 出问题或涉及的客户端；与客户端无关选「不涉及客户端」
+      options:
+        - Mihomo
+        - sing-box
+        - Egern
+        - Surge
+        - Loon
+        - V2Ray
+        - Xray
+        - Shadowrocket
+        - Quantumult X
+        - 其他
+        - 不涉及客户端
+    validations:
+      required: true
+  - type: input
+    id: client-version
+    attributes:
+      label: 客户端版本
+      placeholder: "如 Mihomo v1.19.36 / sing-box v1.14.13 / Surge iOS 6.1.1；不涉及填「无」"
+    validations:
+      required: true
+  - type: input
+    id: os-device
+    attributes:
+      label: 系统与设备
+      placeholder: "如 iOS 26 / Android 16 / macOS 26 / Windows 11 / Linux x86_64；不涉及填「无」"
+    validations:
+      required: false
+  - type: input
+    id: ruleset
+    attributes:
+      label: 规则集 / 类别
+      placeholder: "如 geosite/google、geosite/china-list、rir-country/cn、geosite.dat 的 cn 类别"
+    validations:
+      required: true
+  - type: textarea
+    id: link
+    attributes:
+      label: 使用的链接（完整 URL）
+      description: 请贴完整链接并注明通道（Raw dist / Raw tag / jsDelivr @dist / jsDelivr @tag / Release）
+      placeholder: "粘贴实际使用的完整链接，如 https://raw.githubusercontent.com/cn-wanmei/GeoSite-GeoIP-Rules/dist/... 或 jsDelivr/tag 链接；不要贴订阅地址与节点信息"
+    validations:
+      required: true
+  - type: input
+    id: dist-version
+    attributes:
+      label: 分发版本（tag / build_id）
+      placeholder: "如 rules-20270102-r3 / 20270101-a44bb2a0cd79d8a3；不知道填「dist 最新」"
+    validations:
+      required: false
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期行为
+      placeholder: "你认为应该命中的域名/IP、应有的条目或正确结果"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际行为
+      placeholder: "实际命中的结果、缺失/多出的条目，或导入后的异常表现"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 复现步骤
+      placeholder: "1. 使用的配置片段（脱敏）\n2. 访问的域名/IP\n3. 观察到的结果"
+    validations:
+      required: false
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 证据（条目原文 / 报错 / 对照来源）
+      placeholder: "贴相关规则行、报错原文，或你对照的上游/其他来源链接"
+    validations:
+      required: false
+  - type: checkboxes
+    id: tried
+    attributes:
+      label: 已尝试
+      options:
+        - label: 已更新到 dist 最新版后仍复现
+        - label: 已换 Raw / jsDelivr 通道对照
+        - label: 已用固定 tag 版本对照（请在上方注明 tag）
