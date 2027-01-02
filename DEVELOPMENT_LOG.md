@@ -428,3 +428,8 @@
 ### 后续安排
 1. Database 解析为 geoip-service canonical（snapshot schema 1.4.0、八来源），与 geoip-country/rir-country 命名/目录严格分开。
 2. Rules 全客户端渲染 + 署名全链（文件头/catalog/README/manifest/ATTRIBUTION），新门禁全量验证后重新分发 dist 新 tag 并 Raw 回验；失败保留上一版。sing review 仍不分发。
+
+### 回填（2027-01-02，GEOIP 全链收口）
+- Source PR #29 已合并 `5d3643bc28021cb61406f6f9ba4d239c7c8c44db`（CI Validate source manifests Run 53232478954 success）；合并后 dispatch 采集 workflow Run 53232579884 success（幂等 ALREADY-COLLECTED 验证）。CI 修复记录：file-level `decompressed_payload: null` 省略、storage git 来源计数 7、workflow pinning 29 处、file-manifest 目标改 release 分支 text 四文件。
+- Database PR #36 合并 `fc09f6a1`、Rules PR #42 合并 `3814beca`，dist 新 tag `rules-20270102-r7` 发布成功（dist `6db49450`，24,548 文件），GEOIP 四类别八客户端条数 Raw 回验一致。Source description/topics 已设置（此前为空）。
+- 遗留：上游新版时升级 pin 并同提交移除旧归档目录；旧 dist tag 按 30 天口径 2027-02-01 前删除。
