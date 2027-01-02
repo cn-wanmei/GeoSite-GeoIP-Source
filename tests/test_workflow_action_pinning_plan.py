@@ -1,7 +1,7 @@
 """守卫 workflow action 钉版方案与 Source 实际清单一致。
 
 方案文档 docs/WORKFLOW_ACTION_PINNING_PLAN.md 是三仓库 74 处 uses 的钉版依据。
-Source 已于 2027-01-02 落地 27 处 commit SHA 钉版（collect-dbip-country-lite 改采集后 2 处）；本测试在 Source CI 中做
+Source 已于 2027-01-02 落地 29 处 commit SHA 钉版（collect-dbip-country-lite 改采集后 2 处；collect-loyalsoldier-geoip-service 新增 2 处）；本测试在 Source CI 中做
 全量 SHA 断言：Source 每处 uses 必须钉到目标 SHA 并带版本注释、方案清单
 登记该文件与行号、五 action 目标版本/SHA 齐全。新增 workflow 或回退到
 可变标签会使本测试失败，提示同步更新方案。上游检查报告只报告不升级
@@ -42,7 +42,7 @@ class WorkflowActionPinningPlanTest(unittest.TestCase):
     def test_total_count_documented(self):
         self.assertIn("75 处", self.plan)
         self.assertIn("Source 已落地", self.plan)
-        self.assertIn("27 处", self.plan)
+        self.assertIn("29 处", self.plan)
 
     def test_source_uses_all_pinned_to_target_sha(self):
         workflows = sorted((ROOT / ".github" / "workflows").glob("*.yml"))
@@ -67,7 +67,7 @@ class WorkflowActionPinningPlanTest(unittest.TestCase):
                 )
                 row = f"| GeoSite-GeoIP-Source | `{workflow.name}` | {lineno} |"
                 self.assertIn(row, self.plan, f"方案清单缺行: {row}")
-        self.assertEqual(found, 27)  # dbip collect workflow: 1 -> 2 uses
+        self.assertEqual(found, 29)  # + loyalsoldier collect workflow 2 uses
 
     def test_upstream_report_keeps_pins(self):
         report = UPSTREAM.read_text(encoding="utf-8")
